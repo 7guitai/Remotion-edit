@@ -7,3 +7,6 @@ public/illustrations/*
 # フリーBGMも再配布禁止のためコミットしない（npm run assets で取得）
 public/bgm/
 __pycache__/
+# 参考動画の分析成果物（元動画・抽出フレーム・音声は Git 管理外）
+artifacts/
+.venv/

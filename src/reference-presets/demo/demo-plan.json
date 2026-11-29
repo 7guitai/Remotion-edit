@@ -1,0 +1,95 @@
+{
+  "plan_version": "1.0.0",
+  "id": "reference-demo",
+  "title": "Reference preset demo",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "total_ms": 6000,
+  "total_frames": 180,
+  "has_audio": false,
+  "subtitle_style": {
+    "position": "lower",
+    "max_chars_per_line": 11,
+    "outline": true
+  },
+  "source_analysis": {
+    "id": "basic",
+    "sha256": "a50e879eb74641c499159109ef9bbcb9917b22f9a153679a095b25ab2aa0b41d",
+    "rights_status": "synthetic",
+    "presets_used": [
+      "motion-pan-content-left-2",
+      "motion-zoom-in-1"
+    ],
+    "note": "参考動画からは抽象パラメータ（テンポ・動き）のみ使用。台詞・画像・音源は使用していない"
+  },
+  "cuts": [
+    {
+      "id": "N001",
+      "start_ms": 0,
+      "end_ms": 2000,
+      "from_frame": 0,
+      "duration_frames": 60,
+      "text": "雨の放課後、\nかさを忘れた。",
+      "title": "ある雨の日",
+      "mark": "?",
+      "palette": 0,
+      "enter": "pop",
+      "motion": {
+        "type": "zoom",
+        "from": 1.0,
+        "to": 1.239,
+        "easing": "ease-out",
+        "duration_ms": 1900,
+        "preset_id": "motion-zoom-in-1"
+      },
+      "shake": false
+    },
+    {
+      "id": "N002",
+      "start_ms": 2000,
+      "end_ms": 4000,
+      "from_frame": 60,
+      "duration_frames": 60,
+      "text": "となりの席の子が\n*黄色いかさ*をくれた。",
+      "title": null,
+      "mark": null,
+      "palette": 1,
+      "enter": "slide-up",
+      "motion": {
+        "type": "pan",
+        "dx": -0.15,
+        "dy": -0.0001,
+        "easing": "linear",
+        "duration_ms": 1900,
+        "preset_id": "motion-pan-content-left-2",
+        "clamped_from": {
+          "dx": -0.4751,
+          "dy": -0.0001
+        }
+      },
+      "shake": false
+    },
+    {
+      "id": "N003",
+      "start_ms": 4000,
+      "end_ms": 6000,
+      "from_frame": 120,
+      "duration_frames": 60,
+      "text": "明日は、ぼくが\n返しに行く番だ。",
+      "title": null,
+      "mark": "!",
+      "palette": 2,
+      "enter": "slide-up",
+      "motion": {
+        "type": "zoom",
+        "from": 1.0,
+        "to": 1.239,
+        "easing": "ease-out",
+        "duration_ms": 1900,
+        "preset_id": "motion-zoom-in-1"
+      },
+      "shake": true
+    }
+  ]
+}

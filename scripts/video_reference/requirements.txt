@@ -1,0 +1,7 @@
+# 必須（ffmpeg / ffprobe 6.x は別途 OS にインストール）
+jsonschema>=4.18,<5
+numpy>=1.26
+Pillow>=10
+# 任意: 動きの倍率・回転推定（なければ平行移動のみ） / --detector pyscenedetect
+# opencv-python-headless>=4.8   # Apache-2.0
+# scenedetect>=0.6              # BSD-3-Clause

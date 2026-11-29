@@ -1,6 +1,11 @@
 import React from "react";
 import { Composition } from "remotion";
 import { EPISODES } from "./episodes";
+import {
+  calculateReferenceDemoMetadata,
+  DEMO_PLAN,
+  ReferenceDemo,
+} from "./reference-presets/demo/ReferenceDemo";
 import { calculateMetadata, FPS } from "./slides";
 import { Video } from "./Video";
 
@@ -22,6 +27,17 @@ export const RemotionRoot: React.FC = () => {
           calculateMetadata={calculateMetadata}
         />
       ))}
+      {/* 参考動画の演出分析から作るデモ（既存エピソードとは独立。docs/video-reference 参照） */}
+      <Composition
+        id="reference-demo"
+        component={ReferenceDemo}
+        durationInFrames={DEMO_PLAN.total_frames}
+        fps={DEMO_PLAN.fps}
+        width={DEMO_PLAN.width}
+        height={DEMO_PLAN.height}
+        defaultProps={{ plan: DEMO_PLAN }}
+        calculateMetadata={calculateReferenceDemoMetadata}
+      />
     </>
   );
 };

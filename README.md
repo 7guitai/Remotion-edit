@@ -1,6 +1,8 @@
 # ずんだもん解説動画（Remotion）
 
 > 物理シミュレーションShorts「PHYSICS LAB」は別プロジェクトとして [`physics-lab/`](physics-lab/README.md) にあります。
+>
+> 参考動画の演出を分析して新作に生かす仕組み（分析CLI・Remotion演出部品・品質検査・Claude Code Skill）は [`docs/video-reference/`](docs/video-reference/README.md) にあります。
 
 白い背景に **テロップ（上）＋イラストや図（中央）** を置き、**ずんだもん（VOICEVOX）が読み上げ**、**BGM** が流れる解説動画を作るプロジェクトです。
 

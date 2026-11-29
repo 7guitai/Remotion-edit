@@ -1,0 +1,13 @@
+{
+  "id": "reference-demo",
+  "title": "Reference preset demo",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitle_style": { "position": "lower", "max_chars_per_line": 11, "outline": true },
+  "cuts": [
+    { "text": "雨の放課後、\nかさを忘れた。", "title": "ある雨の日", "duration_ms": 2000, "motion": "auto", "mark": "?" },
+    { "text": "となりの席の子が\n*黄色いかさ*をくれた。", "duration_ms": 2000, "motion": "auto" },
+    { "text": "明日は、ぼくが\n返しに行く番だ。", "duration_ms": 2000, "motion": "auto", "mark": "!", "shake": true }
+  ]
+}
