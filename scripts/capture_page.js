@@ -43,31 +43,51 @@ fs.mkdirSync(outDir, { recursive: true });
       if (pos === "fixed" || pos === "sticky") el.style.setProperty("display", "none", "important");
     }
   });
+  // その文字を含む要素のうち、いちばん小さいもの（リンクや脚注番号を含む段落にも対応）
+  const pick = (t) => {
+    const els = [...document.querySelectorAll("h1,h2,h3,h4,p,span,li,time,a,div,sup,small")].filter(
+      (e) => e.textContent.includes(t) && e.getBoundingClientRect().height > 0,
+    );
+    const area = (e) => e.getBoundingClientRect().width * e.getBoundingClientRect().height;
+    els.sort((a, b) => area(a) - area(b));
+    return els[0] ?? null;
+  };
+  // 画面内での位置（ビューポート基準）
   const find = (t) =>
-    p.evaluate((t) => {
-      // その文字を含む要素のうち、いちばん小さいもの（リンクや脚注番号を含む段落にも対応）
-      const els = [...document.querySelectorAll("h1,h2,h3,h4,p,span,li,time,a,div,sup,small")].filter(
-        (e) => e.textContent.includes(t) && e.getBoundingClientRect().height > 0,
-      );
-      if (!els.length) return null;
-      els.sort((a, b) => a.getBoundingClientRect().width * a.getBoundingClientRect().height - b.getBoundingClientRect().width * b.getBoundingClientRect().height);
-      const r = els[0].getBoundingClientRect();
-      return { x: r.left + window.scrollX, y: r.top + window.scrollY, w: r.width, h: r.height };
-    }, t);
-  let scrollY = 0;
+    p.evaluate(
+      ({ t, pickSrc }) => {
+        const pick = eval(pickSrc);
+        const el = pick(t);
+        if (!el) return null;
+        const r = el.getBoundingClientRect();
+        return { x: r.left, y: r.top, w: r.width, h: r.height };
+      },
+      { t, pickSrc: `(${pick.toString()})` },
+    );
   if (scrollText) {
-    const a = await find(scrollText);
-    if (!a) throw new Error(`見つからない: ${scrollText}`);
-    scrollY = Math.max(0, a.y - 60);
+    // ページ全体でも、中のスクロール領域でも動くように scrollIntoView を使う
+    const ok = await p.evaluate(
+      ({ t, pickSrc }) => {
+        const pick = eval(pickSrc);
+        const el = pick(t);
+        if (!el) return false;
+        el.scrollIntoView({ block: "start" });
+        // 少し上に余白を作る
+        let sc = el.parentElement;
+        while (sc && sc.scrollHeight <= sc.clientHeight) sc = sc.parentElement;
+        (sc && sc !== document.body ? sc : window).scrollBy(0, -60);
+        return true;
+      },
+      { t: scrollText, pickSrc: `(${pick.toString()})` },
+    );
+    if (!ok) throw new Error(`見つからない: ${scrollText}`);
   }
-  await p.evaluate((y) => window.scrollTo(0, y), scrollY);
   await p.waitForTimeout(1500);
-  scrollY = await p.evaluate(() => window.scrollY);
   await p.screenshot({ path: path.join(outDir, `${name}.png`) });
   const boxes = {};
   for (const f of focus) {
     const b = await find(f);
-    if (b) boxes[f] = { x: b.x / 1280, y: (b.y - scrollY) / 860, w: b.w / 1280, h: b.h / 860 };
+    if (b) boxes[f] = { x: b.x / 1280, y: b.y / 860, w: b.w / 1280, h: b.h / 860 };
     else console.warn("強調する文字が見つからない:", f);
   }
   await browser.close();

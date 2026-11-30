@@ -16,7 +16,22 @@ export const Subtitle: React.FC<{
   boxStyle?: React.CSSProperties;
   // { } で囲んだ強調部分の色
   highlight?: string;
-}> = ({ lines, top = 1100, background = "rgba(27,30,41,0.94)", textColor = "#fff", renderName, boxStyle, highlight = "#ffd54a" }) => {
+  // 横動画などで位置・幅・最大文字サイズを変える
+  left?: number;
+  width?: number;
+  maxFontSize?: number;
+}> = ({
+  lines,
+  top = 1100,
+  background = "rgba(27,30,41,0.94)",
+  textColor = "#fff",
+  renderName,
+  boxStyle,
+  highlight = "#ffd54a",
+  left = 24,
+  width = 1032,
+  maxFontSize = 68,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const line = lineAt(lines, frame);
@@ -24,9 +39,9 @@ export const Subtitle: React.FC<{
   const s = spring({ frame: frame - line.from, fps, config: { damping: 20, stiffness: 260 } });
   const rows = line.text.split("\n");
   const longest = Math.max(...rows.map((r) => textWidth(r.replace(/[{}]/g, ""))));
-  const size = Math.min(68, Math.floor(940 / longest));
+  const size = Math.min(maxFontSize, Math.floor((width - 92) / longest));
   return (
-    <div style={{ position: "absolute", top, left: 24, width: 1032, zIndex: 5 }}>
+    <div style={{ position: "absolute", top, left, width, zIndex: 5 }}>
       <div
         style={{
           position: "relative",

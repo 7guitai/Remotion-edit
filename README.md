@@ -20,9 +20,10 @@
 | `ai-subscription-short` | いま契約するべきAI 目的別3選（2026年11月版） | 約72秒 |
 | `orca-short` | AIエージェントを並列で動かすアプリ「Orca」の解説 | 約61秒 |
 | `gemini-mac-short` | Mac版Geminiの新機能「computer use」の解説（11/19発表） | 約60秒 |
+| `codex-wide` | **横動画（1920×1080）**：OpenAI の Codex 解説 | 約93秒 |
 
 共通部品（立ち絵・テロップ・タイムライン・効果音・ロゴ）は `src/shorts/common/` と `public/shorts/common/` にある。
-新しく作るときは `python3 scripts/new_short.py <id>`。作り方は [`.claude/skills/zunda-metan-short/作り方ガイド.md`](.claude/skills/zunda-metan-short/作り方ガイド.md)（Claude Code 用のスキルも同じ場所）。
+新しく作るときは `python3 scripts/new_short.py <id>`（横動画は `--wide`）。作り方は [`.claude/skills/zunda-metan-short/作り方ガイド.md`](.claude/skills/zunda-metan-short/作り方ガイド.md)（Claude Code 用のスキルも同じ場所）。
 
 ```bash
 python3 scripts/download_short_assets.py ai-subscription   # BGM を取得

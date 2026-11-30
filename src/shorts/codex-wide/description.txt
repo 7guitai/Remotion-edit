@@ -1,0 +1,43 @@
+【タイトル】
+【2分でわかる】OpenAIの「Codex」とは？できること・使い方・料金をずんだもんが解説
+
+（ほかの候補）
+・コピペ地獄から卒業！AIが自分でコードを直してテストまでする「Codex」解説
+・Codexの使い方まとめ｜CLI・IDE・アプリ・クラウドの違いと料金【2026年11月】
+
+【概要欄】
+OpenAIのコーディングエージェント「Codex」を、ずんだもんと四国めたんが2分で解説します。
+「AIに聞いて、コピペして、エラーが出て…」をくり返していた人向けに、Codexで何が変わるのかをまとめました。
+
+▼ 目次
+0:00 はじめに
+0:15 Codexとは・使える場所
+0:32 実際の画面
+0:44 Codex Cloudと安全性
+1:00 AGENTS.mdと料金
+1:17 向き不向き・まとめ
+
+▼ ポイント
+・Codexはコードを書く・直す・レビューする、OpenAIのコーディングエージェント
+・ファイルの編集からテストの実行、結果のまとめまで自分で進める
+・使える場所：ターミナル（CLI）、エディタ（IDE拡張）、デスクトップアプリ、Codex Cloud
+・サンドボックスと承認で「どこまで任せるか」を決められる
+・AGENTS.md にプロジェクトのルールを書いておける（/init でひな形）
+・ChatGPTの各プランに含まれる（無料$0・Go$8・Plus$20・Pro$100〜／月）。Codex Cloud は Plus 以上
+
+※2026年11月時点の公式情報です。料金・上限は変わることがあるので公式ページで確認してください。
+
+▼ 出典
+OpenAI ヘルプセンター「Codex in ChatGPT」 https://help.openai.com/en/articles/11369540-codex-in-chatgpt
+Codex 料金ページ https://learn.chatgpt.com/docs/pricing
+Codex 公式リポジトリ（Apache-2.0） https://github.com/openai/codex
+※動画内の CLI 画面は公式リポジトリの画像を使用しています。
+
+▼ クレジット
+VOICEVOX:ずんだもん
+VOICEVOX:四国めたん
+立ち絵：坂本アヒル 様（ずんだもん立ち絵素材2.3／四国めたん立ち絵素材2.1）
+BGM：甘茶の音楽工房「ハッピータイム」
+ロゴ：Simple Icons
+
+#Codex #OpenAI #AIコーディング #ChatGPT #プログラミング #AIツール #ずんだもん

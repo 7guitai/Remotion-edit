@@ -6,13 +6,18 @@ import { OrcaShort } from "./orca/Short";
 import { TIMELINE as ORCA_TIMELINE } from "./orca/theme";
 import { GeminiMacShort } from "./gemini-mac/Short";
 import { TIMELINE as GEMINI_MAC_TIMELINE } from "./gemini-mac/theme";
+import { CodexWide } from "./codex-wide/Short";
+import { TIMELINE as CODEX_WIDE_TIMELINE } from "./codex-wide/theme";
 // <new-short-imports>
 
-export type ShortEntry = { id: string; component: React.FC; durationInFrames: number };
+// width / height を省略すると縦型（1080×1920）。横動画は width: 1920, height: 1080
+export type ShortEntry = { id: string; component: React.FC; durationInFrames: number; width?: number; height?: number };
 
 export const SHORTS: ShortEntry[] = [
   { id: "ai-subscription-short", component: AiSubscriptionShort, durationInFrames: AI_SUBSCRIPTION_TIMELINE.total },
   { id: "orca-short", component: OrcaShort, durationInFrames: ORCA_TIMELINE.total },
   { id: "gemini-mac-short", component: GeminiMacShort, durationInFrames: GEMINI_MAC_TIMELINE.total },
+  // 横動画（1920×1080）
+  { id: "codex-wide", component: CodexWide, durationInFrames: CODEX_WIDE_TIMELINE.total, width: 1920, height: 1080 },
   // <new-short-entries>
 ];
