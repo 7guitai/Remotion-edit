@@ -1,0 +1,73 @@
+{
+  "id": "gemini-tasks-short",
+  "title": "Geminiの「タスク」が日本で無料に！AIに仕事を丸ごと任せる新機能",
+  "header": { "kicker": "11月17日から・日本でも無料", "title": "Gemini「タスク」", "badge": "公式リリースノートより（2026年11月時点）" },
+  "bgm": {
+    "file": "houkagonoumibe.mp3",
+    "title": "放課後の海辺",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_houkagonoumibe.html",
+    "url": "https://amachamusic.chagasi.com/mp3/houkagonoumibe.mp3"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "chapter": "つかみ",
+      "lines": [
+        { "who": "metan", "face": "think", "text": "AIに{仕事を丸ごと}\n任せられたらいいのに", "speech": "エーアイに、仕事を丸ごと、任せられたらいいのに。", "mark": "?" },
+        { "who": "zundamon", "face": "happy", "text": "Geminiの{タスク}が\n日本でも{無料}になったのだ！", "speech": "ジェミニのタスクが、日本でも、無料になったのだ！", "mark": "!" }
+      ]
+    },
+    {
+      "type": "news",
+      "chapter": "ニュース",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "11月17日から\n{有料プランなしでも}使えるのだ", "speech": "11月17日から、有料プランなしでも、使えるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "対象は日本を含む{6か国}なのだ", "speech": "対象は、日本を含む、6か国なのだ。" }
+      ]
+    },
+    {
+      "type": "diff",
+      "chapter": "チャットとの違い",
+      "lines": [
+        { "who": "metan", "face": "think", "text": "ふつうのチャットと\n何が違うの？", "speech": "ふつうのチャットと、何が違うの？" },
+        { "who": "zundamon", "face": "explain", "text": "チャットは{その場で答える}\nタスクは{時間のかかる仕事}を任せるのだ", "speech": "チャットは、その場で答える。タスクは、時間のかかる仕事を、任せるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{裏で作業を進めて}\n終わったら{通知}してくれるのだ", "speech": "裏で作業を進めて、終わったら、通知してくれるのだ。" }
+      ]
+    },
+    {
+      "type": "how",
+      "chapter": "使い方",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "使い方は入力欄の下を\n{「チャット」から「タスク」}に切り替えるだけなのだ", "speech": "使い方は、入力欄の下を、チャットから、タスクに、切り替えるだけなのだ。" },
+        { "who": "metan", "face": "happy", "text": "それなら{すぐ試せる}わね", "speech": "それなら、すぐ試せるわね。", "mark": "♪" }
+      ]
+    },
+    {
+      "type": "examples",
+      "chapter": "できること",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "たとえば{旅行の計画}を\nまとめて立ててもらえるのだ", "speech": "たとえば、旅行の計画を、まとめて、立ててもらえるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{毎朝メールと予定を確認}して\nその日の優先事項をまとめることもできるのだ", "speech": "毎朝、メールと予定を確認して、その日の、優先事項をまとめることも、できるのだ。" },
+        { "who": "metan", "face": "happy", "text": "{毎日くり返す作業}にも\n使えるのね", "speech": "毎日くり返す作業にも、使えるのね。" }
+      ]
+    },
+    {
+      "type": "limits",
+      "chapter": "注意点",
+      "lines": [
+        { "who": "metan", "face": "think", "text": "無料だと\n何か制限はある？", "speech": "無料だと、何か制限はある？" },
+        { "who": "zundamon", "face": "explain", "text": "無料だと時間は{「夕方」などのざっくり指定}\n定期実行は{10個まで}なのだ", "speech": "無料だと、時間は、夕方などの、ざっくり指定。定期実行は、10個までなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{電話や買い物の代行}は\n今のところ米国だけなのだ", "speech": "電話や、買い物の代行は、今のところ、米国だけなのだ。", "mark": "汗" }
+      ]
+    },
+    {
+      "type": "summary",
+      "chapter": "まとめ",
+      "lines": [
+        { "who": "metan", "face": "happy", "text": "答えるAIから\n{動いてくれるAI}になったのね", "speech": "答えるエーアイから、動いてくれるエーアイに、なったのね。" },
+        { "who": "zundamon", "face": "happy", "text": "保存して\n{今日さっそく試す}のだ！", "speech": "保存して、今日さっそく、試すのだ！", "mark": "!" }
+      ]
+    }
+  ]
+}

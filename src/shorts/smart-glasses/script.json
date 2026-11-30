@@ -1,0 +1,259 @@
+{
+  "id": "smart-glasses",
+  "title": "【買う前に絶対見て】2026年AIスマートグラス徹底比較！Ray-Ban Meta Gen 3・Meta Glasses・Even G2の違いと5つの落とし穴",
+  "header": { "kicker": "2026年 購入前の完全ガイド", "title": "AIスマートグラス 徹底比較", "badge": "2026年11月時点・日本で買えるモデル" },
+  "bgm": {
+    "file": "houkagonoumibe.mp3",
+    "title": "放課後の海辺",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_houkagonoumibe.html",
+    "url": "https://amachamusic.chagasi.com/mp3/houkagonoumibe.mp3"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "chapter": "オープニング",
+      "events": [
+        { "month": "5月", "name": "Ray-Ban Meta", "sub": "日本上陸", "at": 2 },
+        { "month": "8月", "name": "Meta Glasses", "sub": "5万円台から", "at": 3 },
+        { "month": "9月", "name": "Ray-Ban Meta（Gen 3）", "sub": "最新世代", "at": 4 }
+      ],
+      "lines": [
+        { "who": "metan", "face": "think", "text": "最近{AIメガネ}って\nよく見かけるわよね", "speech": "最近、エーアイメガネって、よく見かけるわよね。", "mark": "?" },
+        { "who": "zundamon", "face": "explain", "text": "2026年はAIスマートグラスが\n{一気に日本で買えるように}なったのだ", "speech": "2026年は、エーアイスマートグラスが、一気に日本で買えるようになったのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "5月に{Ray-Ban Meta}が日本上陸", "speech": "5月に、レイバンメタが、日本上陸。" },
+        { "who": "zundamon", "face": "normal", "text": "8月に5万円台の{Meta Glasses}", "speech": "8月に、5万円台の、メタグラス。" },
+        { "who": "zundamon", "face": "explain", "text": "9月には最新世代の\n{Ray-Ban Meta（Gen 3）}まで出たのだ", "speech": "9月には、最新世代の、レイバンメタ、ジェンスリーまで出たのだ。" },
+        { "who": "metan", "face": "happy", "text": "SNSでも盛り上がってるし\n{ちょっと欲しい}かも", "speech": "エスエヌエスでも盛り上がってるし、ちょっと欲しいかも。", "mark": "♪" }
+      ]
+    },
+    {
+      "type": "warning",
+      "chapter": "オープニング",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "でも勢いで買うと\n{「思ってたのと違う」}になりがちなのだ", "speech": "でも、勢いで買うと、思ってたのと違う、になりがちなのだ。", "mark": "汗" },
+        { "who": "metan", "face": "think", "text": "え、どうして？", "speech": "え、どうして？", "mark": "?" },
+        { "who": "zundamon", "face": "explain", "text": "「スマートグラス」という同じ名前に\n{まったく別モノが3種類}混ざっているのだ", "speech": "スマートグラスという、同じ名前に、まったく別モノが、3種類混ざっているのだ。" },
+        { "who": "metan", "face": "normal", "text": "名前は同じでも\n{中身が違う}ってことね", "speech": "名前は同じでも、中身が違うってことね。" }
+      ]
+    },
+    {
+      "type": "agenda",
+      "chapter": "オープニング",
+      "promises": ["3つのタイプ", "注目の4機種", "5つの落とし穴", "用途別の診断"],
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "今日は購入前の{完全ガイド}なのだ", "speech": "今日は、購入前の、完全ガイドなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "3つのタイプ、注目の4機種\n{5つの落とし穴}を全部整理するのだ", "speech": "3つのタイプ、注目の4機種、5つの落とし穴を、全部整理するのだ。" },
+        { "who": "zundamon", "face": "happy", "text": "最後に{「今買うべき人・待つべき人」}の\n診断チャートもあるのだ", "speech": "最後に、今買うべき人、待つべき人の、診断チャートもあるのだ。" },
+        { "who": "metan", "face": "happy", "text": "検討中なら\n{最後まで}見たほうがよさそうね", "speech": "検討中なら、最後まで見たほうが、よさそうね。" }
+      ]
+    },
+    {
+      "type": "types",
+      "chapter": "3つのタイプ",
+      "types": [
+        { "no": 1, "name": "カメラ＆音声AI型", "rep": "Ray-Ban Meta／Meta Glasses", "has": ["カメラ", "マイク", "スピーカー"], "no_": "画面なし", "use": "撮影・音楽・音声AI", "at": 3 },
+        { "no": 2, "name": "HUD 文字表示型", "rep": "Even Realities G2", "has": ["文字の表示"], "no_": "カメラなし", "use": "翻訳字幕・カンペ・通知", "at": 7 },
+        { "no": 3, "name": "大画面 XR／AR型", "rep": "XREAL シリーズなど", "has": ["大画面の映像"], "no_": "ケーブル接続が前提", "use": "映画・ゲーム・PC作業", "at": 11 }
+      ],
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "機種の比較の前に\nまず{3つのタイプ}を押さえるのだ", "speech": "機種の比較の前に、まず、3つのタイプを、押さえるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "ここを間違えると\n{8万〜11万円がタンスの肥やし}なのだ", "speech": "ここを間違えると、8万から11万円が、タンスの肥やしなのだ。", "mark": "汗" },
+        { "who": "metan", "face": "think", "text": "それは{絶対いや}ね…", "speech": "それは、絶対いやね。" },
+        { "who": "zundamon", "face": "explain", "text": "タイプ1は{カメラ＆音声AI型}\nRay-Ban MetaやMeta Glassesなのだ", "speech": "タイプ1は、カメラアンド音声エーアイ型。レイバンメタや、メタグラスなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "レンズに{画面は映らない}のだ\nフレームにカメラやマイクが入っているのだ", "speech": "レンズに、画面は映らないのだ。フレームに、カメラやマイクが、入っているのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{目線のまま撮影}したり\n耳をふさがずに音楽や通話ができるのだ", "speech": "目線のまま撮影したり、耳をふさがずに、音楽や通話ができるのだ。" },
+        { "who": "metan", "face": "normal", "text": "声でAIに質問したり\n翻訳もできるのね", "speech": "声でエーアイに質問したり、翻訳もできるのね。" },
+        { "who": "zundamon", "face": "explain", "text": "タイプ2は{HUD 文字表示型}\n代表はEven Realities G2なのだ", "speech": "タイプ2は、ハッド文字表示型。代表は、イーブンリアリティーズ、ジーツーなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "こっちは逆に{カメラがない}のだ", "speech": "こっちは逆に、カメラがないのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "必要なときだけ\n{レンズの中に文字が浮かぶ}のだ", "speech": "必要なときだけ、レンズの中に、文字が浮かぶのだ。" },
+        { "who": "metan", "face": "happy", "text": "翻訳の字幕や\n{プレゼンのカンペ}に使えそうね", "speech": "翻訳の字幕や、プレゼンのカンペに、使えそうね。" },
+        { "who": "zundamon", "face": "explain", "text": "タイプ3は{大画面 XR／AR型}\n目の前に大きな仮想モニターを映すのだ", "speech": "タイプ3は、大画面、エックスアール、エーアール型。目の前に、大きな仮想モニターを、映すのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "映画やゲーム向けで\n{ケーブル接続}が前提なのだ", "speech": "映画やゲーム向けで、ケーブル接続が、前提なのだ。" },
+        { "who": "metan", "face": "normal", "text": "街を歩くAIメガネとは\n{用途が別物}なのね", "speech": "街を歩くエーアイメガネとは、用途が、別物なのね。" }
+      ]
+    },
+    {
+      "type": "rule",
+      "chapter": "3つのタイプ",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "今回の主役は\n普段使いできる{タイプ1と2}なのだ", "speech": "今回の主役は、普段使いできる、タイプ1と2なのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{手ぶら撮影と音声AI}が欲しいならタイプ1", "speech": "手ぶら撮影と、音声エーアイが欲しいなら、タイプ1。" },
+        { "who": "zundamon", "face": "normal", "text": "{視界に文字や翻訳}を出したいならタイプ2\nこれが鉄則なのだ", "speech": "視界に、文字や翻訳を出したいなら、タイプ2。これが、鉄則なのだ。" },
+        { "who": "metan", "face": "happy", "text": "まず{何がしたいか}で\n分かれるのね", "speech": "まず、何がしたいかで、分かれるのね。" }
+      ]
+    },
+    {
+      "type": "table",
+      "chapter": "注目の4機種",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "ここからは2026年の\n{注目4機種}を比べるのだ", "speech": "ここからは、2026年の、注目4機種を、比べるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "価格・重さ・電池・特徴を\n{一覧}にしたのだ", "speech": "価格、重さ、電池、特徴を、一覧にしたのだ。" },
+        { "who": "metan", "face": "think", "text": "{5万円から11万円}まで\nずいぶん幅があるのね", "speech": "5万円から、11万円まで、ずいぶん、幅があるのね。" },
+        { "who": "zundamon", "face": "explain", "text": "1つずつ{くわしく}見ていくのだ", "speech": "1つずつ、くわしく見ていくのだ。" }
+      ]
+    },
+    {
+      "type": "model",
+      "chapter": "注目の4機種",
+      "model": "rayban",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "まず大本命\n{Ray-Ban Meta（Gen 3）}なのだ", "speech": "まず大本命、レイバンメタ、ジェンスリーなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "2026年{9月24日}に\n日本で発売されたのだ", "speech": "2026年、9月24日に、日本で発売されたのだ。" },
+        { "who": "metan", "face": "happy", "text": "一番の強みは何？", "speech": "一番の強みは、何？" },
+        { "who": "zundamon", "face": "happy", "text": "{見た目が普通にカッコいいレイバン}\nということなのだ", "speech": "見た目が、普通にカッコいい、レイバン、ということなのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "1,200万画素のカメラで\n{3K・30fps}の動画が撮れるのだ", "speech": "1200万画素のカメラで、スリーケー、30フレームの動画が、撮れるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "バッテリーは前の世代より1時間長い\n{最大9時間}なのだ", "speech": "バッテリーは、前の世代より1時間長い、最大9時間なのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{6つのマイク}と{アクションボタン}も\n加わったのだ", "speech": "6つのマイクと、アクションボタンも、加わったのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "6月のアップデートで\n{日本語のライブ翻訳}にも対応したのだ", "speech": "6月のアップデートで、日本語のライブ翻訳にも、対応したのだ。" },
+        { "who": "metan", "face": "normal", "text": "迷ったらこれ\nって感じかしら", "speech": "迷ったらこれ、って感じかしら。" },
+        { "who": "zundamon", "face": "explain", "text": "完成度は高いけど\n価格は{78,980円から}なのだ", "speech": "完成度は高いけど、価格は、7万8980円からなのだ。" }
+      ]
+    },
+    {
+      "type": "model",
+      "chapter": "注目の4機種",
+      "model": "metaglasses",
+      "lines": [
+        { "who": "metan", "face": "think", "text": "もっと安く試せるものは\nないの？", "speech": "もっと安く、試せるものは、ないの？" },
+        { "who": "zundamon", "face": "explain", "text": "それなら{Meta Glasses}なのだ\n2026年8月26日に登場したのだ", "speech": "それなら、メタグラスなのだ。2026年、8月26日に、登場したのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "価格は{税込50,600円から}\nMeta AIを試す入門機なのだ", "speech": "価格は、税込、5万600円から。メタエーアイを試す、入門機なのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "一部の{ソフトバンクショップ}でも\n扱われるようになったのだ", "speech": "一部の、ソフトバンクショップでも、扱われるようになったのだ。" },
+        { "who": "metan", "face": "happy", "text": "{店頭で実物}を見られるのは\nうれしいわね", "speech": "店頭で、実物を見られるのは、うれしいわね。", "mark": "♪" },
+        { "who": "zundamon", "face": "normal", "text": "レイバンブランドに\nこだわらない人向けなのだ", "speech": "レイバンブランドに、こだわらない人向けなのだ。" }
+      ]
+    },
+    {
+      "type": "model",
+      "chapter": "注目の4機種",
+      "model": "even",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "3つ目は字幕特化の\n{Even Realities G2}なのだ", "speech": "3つ目は、字幕特化の、イーブンリアリティーズ、ジーツーなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{カメラはいらない}から\n視界に文字を出したい人向けなのだ", "speech": "カメラはいらないから、視界に、文字を出したい人向けなのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "普段は{透明なメガネ}で\n必要なときだけ文字が浮かぶのだ", "speech": "普段は、透明なメガネで、必要なときだけ、文字が浮かぶのだ。" },
+        { "who": "metan", "face": "think", "text": "どうやって操作するの？", "speech": "どうやって、操作するの？", "mark": "?" },
+        { "who": "zundamon", "face": "explain", "text": "別売りの指輪{Even R1}で\nポケットの中でタップするのだ", "speech": "別売りの指輪、イーブンアールワンで、ポケットの中で、タップするのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{周りに気づかれずに}\n表示を切り替えられるのだ", "speech": "周りに気づかれずに、表示を、切り替えられるのだ。" },
+        { "who": "metan", "face": "normal", "text": "会議や語学には\n{ぴったり}ね", "speech": "会議や語学には、ぴったりね。" },
+        { "who": "zundamon", "face": "explain", "text": "価格は{99,800円から}と\n高めなのだ", "speech": "価格は、9万9800円からと、高めなのだ。" }
+      ]
+    },
+    {
+      "type": "model",
+      "chapter": "注目の4機種",
+      "model": "sabera",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "4つ目はダークホース\n国産の{SABERA}なのだ", "speech": "4つ目は、ダークホース。国産の、サベラなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "福井県{鯖江市}の会社や\n老舗の眼鏡メーカーが共同開発したのだ", "speech": "福井県、鯖江市の会社や、老舗の眼鏡メーカーが、共同開発したのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "Makuakeで{1億9,291万円}\n2,743人の応援を集めたのだ", "speech": "マクアケで、1億9291万円、2743人の応援を、集めたのだ。", "mark": "!" },
+        { "who": "metan", "face": "happy", "text": "すごい{注目度}ね！", "speech": "すごい、注目度ね！" },
+        { "who": "zundamon", "face": "normal", "text": "重さは{約40g}、バッテリーは最大12時間\n価格は{99,990円}なのだ", "speech": "重さは、約40グラム。バッテリーは、最大12時間。価格は、9万9990円なのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "{日本人の顔に合う掛け心地}を\n重視する人は要チェックなのだ", "speech": "日本人の顔に合う、掛け心地を、重視する人は、要チェックなのだ。" }
+      ]
+    },
+    {
+      "type": "pitfall",
+      "chapter": "5つの落とし穴",
+      "no": 0,
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "ここからが{一番大事}なのだ", "speech": "ここからが、一番大事なのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "買う前に知っておきたい\n{5つの落とし穴}なのだ", "speech": "買う前に知っておきたい、5つの落とし穴なのだ。" },
+        { "who": "metan", "face": "think", "text": "{ポチる前}に\nちゃんと聞いておくわ", "speech": "ポチる前に、ちゃんと聞いておくわ。" }
+      ]
+    },
+    {
+      "type": "pitfall",
+      "chapter": "5つの落とし穴",
+      "no": 1,
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "1つ目は\n{「レンズに映像が映る」という誤解}なのだ", "speech": "1つ目は、レンズに映像が映る、という誤解なのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "Ray-Ban MetaやMeta Glassesには\n{ディスプレイがない}のだ", "speech": "レイバンメタや、メタグラスには、ディスプレイがないのだ。" },
+        { "who": "metan", "face": "think", "text": "画面付きのモデルは\nないの？", "speech": "画面付きのモデルは、ないの？" },
+        { "who": "zundamon", "face": "explain", "text": "画面付きの{Meta Ray-Ban Display}は\n11月時点で{日本発売の予定なし}と報じられているのだ", "speech": "画面付きの、メタレイバンディスプレイは、11月時点で、日本発売の予定なし、と報じられているのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "視界に表示が欲しいなら\n{HUD型}を選ぶ必要があるのだ", "speech": "視界に表示が欲しいなら、ハッド型を、選ぶ必要があるのだ。" }
+      ]
+    },
+    {
+      "type": "pitfall",
+      "chapter": "5つの落とし穴",
+      "no": 2,
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "2つ目は\n{重さと度付きレンズのコスト}なのだ", "speech": "2つ目は、重さと、度付きレンズのコストなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "Ray-Ban Meta（Gen 3）は\n重さが{約50g}あるのだ", "speech": "レイバンメタ、ジェンスリーは、重さが、約50グラムあるのだ。" },
+        { "who": "metan", "face": "think", "text": "普段のメガネと比べると？", "speech": "普段のメガネと、比べると？" },
+        { "who": "zundamon", "face": "explain", "text": "20g台の軽いメガネの人には\n{約2倍の重さ}なのだ", "speech": "20グラム台の、軽いメガネの人には、約2倍の重さなのだ。", "mark": "汗" },
+        { "who": "zundamon", "face": "normal", "text": "度付きレンズにもできるけど\n{総額は8〜10万円台}になりやすいのだ", "speech": "度付きレンズにもできるけど、総額は、8万から10万円台に、なりやすいのだ。" },
+        { "who": "metan", "face": "normal", "text": "{店頭で試着}して\n鼻が痛くならないか確かめるべきね", "speech": "店頭で試着して、鼻が痛くならないか、確かめるべきね。" }
+      ]
+    },
+    {
+      "type": "pitfall",
+      "chapter": "5つの落とし穴",
+      "no": 3,
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "3つ目は\n{日本でのAI機能の制限}なのだ", "speech": "3つ目は、日本での、エーアイ機能の、制限なのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "ライブ翻訳は日本語に対応したけど\nカメラで見て答える{ライブAIは英語のみ}なのだ", "speech": "ライブ翻訳は、日本語に対応したけど、カメラで見て答える、ライブエーアイは、英語のみなのだ。" },
+        { "who": "metan", "face": "think", "text": "海外のレビュー動画を見て\n{期待しすぎる}のは危険ね", "speech": "海外のレビュー動画を見て、期待しすぎるのは、危険ね。" },
+        { "who": "zundamon", "face": "explain", "text": "その通りなのだ\n{日本で使える機能}を確認するのだ", "speech": "その通りなのだ。日本で使える機能を、確認するのだ。" }
+      ]
+    },
+    {
+      "type": "pitfall",
+      "chapter": "5つの落とし穴",
+      "no": 4,
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "4つ目は\n{音声操作の恥ずかしさ}なのだ", "speech": "4つ目は、音声操作の、恥ずかしさなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{「Hey Meta」}と声に出すのは\n静かな電車やカフェだとハードルが高いのだ", "speech": "ヘイメタ、と声に出すのは、静かな電車やカフェだと、ハードルが高いのだ。" },
+        { "who": "metan", "face": "think", "text": "たしかに\nちょっと{勇気がいる}わね", "speech": "たしかに、ちょっと、勇気がいるわね。", "mark": "汗" },
+        { "who": "zundamon", "face": "explain", "text": "ボタンやタッチ、リングの操作が\n{自分の生活に合うか}想像しておくのだ", "speech": "ボタンやタッチ、リングの操作が、自分の生活に合うか、想像しておくのだ。" }
+      ]
+    },
+    {
+      "type": "pitfall",
+      "chapter": "5つの落とし穴",
+      "no": 5,
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "5つ目は\n{プライバシーと撮影マナー}なのだ", "speech": "5つ目は、プライバシーと、撮影マナーなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "カメラ付きモデルは\n録画中に{LEDが光る}設計なのだ", "speech": "カメラ付きモデルは、録画中に、エルイーディーが光る、設計なのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "それでも飲食店やジム、オフィスでは\n{周りの目}が気になりやすいのだ", "speech": "それでも、飲食店や、ジム、オフィスでは、周りの目が、気になりやすいのだ。" },
+        { "who": "metan", "face": "normal", "text": "{普段のメガネ}にするか\n{旅行用のサブ}にするかで変わりそうね", "speech": "普段のメガネにするか、旅行用のサブにするかで、変わりそうね。" },
+        { "who": "zundamon", "face": "happy", "text": "まさにそこで\n{満足度が大きく変わる}のだ", "speech": "まさにそこで、満足度が、大きく変わるのだ。" }
+      ]
+    },
+    {
+      "type": "chart",
+      "chapter": "用途別の診断",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "最後に{30秒でわかる}\n診断チャートなのだ", "speech": "最後に、30秒でわかる、診断チャートなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "質問1、視界に{文字や翻訳字幕}を\n映したいのだ？", "speech": "質問1。視界に、文字や翻訳字幕を、映したいのだ？" },
+        { "who": "zundamon", "face": "explain", "text": "イエスなら\n{Even Realities G2}なのだ", "speech": "イエスなら、イーブンリアリティーズ、ジーツーなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "ノーなら質問2\n{デザインと3K撮影}を妥協したくない？", "speech": "ノーなら、質問2。デザインと、スリーケー撮影を、妥協したくない？" },
+        { "who": "zundamon", "face": "explain", "text": "イエスなら{Ray-Ban Meta（Gen 3）}\nノーなら{Meta Glasses}なのだ", "speech": "イエスなら、レイバンメタ、ジェンスリー。ノーなら、メタグラスなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "そして重さ50gがどうしても無理なら\n{SABERA}の動向をチェックなのだ", "speech": "そして、重さ50グラムが、どうしても無理なら、サベラの動向を、チェックなのだ。" },
+        { "who": "metan", "face": "happy", "text": "これなら{自分に合う1本}が\nすぐわかるわね", "speech": "これなら、自分に合う1本が、すぐわかるわね。", "mark": "!" }
+      ]
+    },
+    {
+      "type": "verdict",
+      "chapter": "まとめ",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "2026年秋は\nAIグラスが{実用ガジェットになった元年}なのだ", "speech": "2026年秋は、エーアイグラスが、実用ガジェットになった、元年なのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{今買って満足しやすい}のは\n旅行や日常を手ぶらで撮りたい人", "speech": "今買って、満足しやすいのは、旅行や日常を、手ぶらで撮りたい人。" },
+        { "who": "zundamon", "face": "normal", "text": "イヤホンとメガネを\n{1本にまとめたい人}", "speech": "イヤホンと、メガネを、1本にまとめたい人。" },
+        { "who": "zundamon", "face": "normal", "text": "プレゼンや語学で\n{文字表示の使い道がはっきりしている人}なのだ", "speech": "プレゼンや語学で、文字表示の使い道が、はっきりしている人なのだ。" },
+        { "who": "metan", "face": "think", "text": "{待ったほうがいい}のは\nどんな人？", "speech": "待ったほうがいいのは、どんな人？", "mark": "?" },
+        { "who": "zundamon", "face": "explain", "text": "カメラもカラー画面も付いて\n{30g台}という完全体を求める人なのだ", "speech": "カメラも、カラー画面も付いて、30グラム台、という完全体を、求める人なのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "Googleの{Android XR}対応グラスなど\n2027年以降は選択肢が広がるのだ", "speech": "グーグルの、アンドロイドエックスアール対応グラスなど、2027年以降は、選択肢が広がるのだ。" }
+      ]
+    },
+    {
+      "type": "summary",
+      "chapter": "まとめ",
+      "lines": [
+        { "who": "metan", "face": "happy", "text": "あなたは{カメラ＆音声のRay-Ban Meta派}？\nそれとも{文字表示のEven G2派}？", "speech": "あなたは、カメラアンド音声の、レイバンメタ派？それとも、文字表示の、イーブンジーツー派？" },
+        { "who": "zundamon", "face": "explain", "text": "「この機種を検証してほしい」という\nリクエストも{コメント}で教えてほしいのだ", "speech": "この機種を検証してほしい、というリクエストも、コメントで教えてほしいのだ。" },
+        { "who": "zundamon", "face": "happy", "text": "役に立ったら{高評価とチャンネル登録}\nよろしくなのだ！", "speech": "役に立ったら、高評価と、チャンネル登録、よろしくなのだ！", "mark": "!" }
+      ]
+    }
+  ]
+}
