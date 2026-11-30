@@ -1,0 +1,27 @@
+# 使い方:
+#   docker compose up -d voicevox                       # VOICEVOX エンジン（CPU 版）
+#   docker compose run --rm render                      # 素材取得 → 音声 → レンダリング → 検査（konjac-short）
+#   docker compose run --rm render bash docker/make-short.sh <id>
+services:
+  voicevox:
+    image: voicevox/voicevox_engine:cpu-latest
+    ports:
+      - "127.0.0.1:50021:50021"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://127.0.0.1:50021/version || exit 1"]
+      interval: 5s
+      retries: 30
+
+  render:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    depends_on:
+      voicevox:
+        condition: service_started
+    environment:
+      VOICEVOX_URL: http://voicevox:50021
+    volumes:
+      - .:/app
+      - /app/node_modules
+    shm_size: "1gb"

@@ -5,14 +5,38 @@ import test from "node:test";
 import { LAYOUT, cardHeight, lineFits, stackFits } from "../../../src/reference-presets/shorts2ch/layout.ts";
 import { frameBoundaries } from "../../../src/reference-presets/timeline.ts";
 
-const sb = JSON.parse(fs.readFileSync(new URL("../../../src/reference-presets/shorts2ch/konjac-short.json", import.meta.url), "utf8"));
+const sb = JSON.parse(fs.readFileSync(new URL("../../../src/reference-presets/shorts2ch/konjac-short.timed.json", import.meta.url), "utf8"));
 const W = sb.width, H = sb.height;
 
-test("合計尺 48 秒・30/60fps で同じ秒数", () => {
+test("合計尺は 60 秒以内・30/60fps で同じ秒数", () => {
   const d = sb.cuts.map((c) => c.duration_ms);
-  assert.equal(d.reduce((a, b) => a + b, 0), 48000);
-  assert.equal(frameBoundaries(d, 30).at(-1), 1440);
-  assert.equal(frameBoundaries(d, 60).at(-1), 2880);
+  const total = d.reduce((a, b) => a + b, 0);
+  assert.ok(total <= 60000, `${total} ms`);
+  assert.equal(frameBoundaries(d, 30).at(-1), Math.round((total * 30) / 1000));
+  assert.equal(frameBoundaries(d, 60).at(-1), Math.round((total * 60) / 1000));
+});
+
+test("音声はカット内に収まり、重ならない", () => {
+  for (const c of sb.cuts) {
+    let prevEnd = 0;
+    for (const card of [c.top, ...(c.bottom ?? [])]) {
+      assert.ok(fs.existsSync(new URL(`../../../public/${card.voice}`, import.meta.url)), `${c.id}: ${card.voice} がない`);
+      assert.ok(card.delay_ms >= prevEnd, `${c.id}: 音声が重なる`);
+      prevEnd = card.delay_ms + card.voice_ms;
+    }
+    assert.ok(prevEnd < c.duration_ms, `${c.id}: 音声がカットからはみ出す`);
+  }
+});
+
+test("素材は 20 点以内（いらすとやの商用利用条件）で、すべて絵コンテに登録済み", () => {
+  const used = new Set();
+  for (const c of sb.cuts) {
+    if (typeof c.visual === "string") continue;
+    if (c.visual.bgImage) used.add(c.visual.bgImage);
+    for (const it of c.visual.items) if (it.src) used.add(it.src);
+  }
+  assert.ok(used.size <= 20);
+  for (const f of used) assert.ok(sb.illustrations[f], `${f} が illustrations に未登録`);
 });
 
 test("上部カードは中央画像枠に重ならない（3 行まで）・幅に収まる", () => {

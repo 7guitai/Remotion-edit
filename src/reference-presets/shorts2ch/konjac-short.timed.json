@@ -1,0 +1,645 @@
+{
+  "id": "konjac-short",
+  "title": "生だと口が痛い芋を、日本人はなぜ食べる？（こんにゃく芋）",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "reference": {
+    "source_id": "youtube-shorts-ye7ufNgKvhE",
+    "rights_status": "unknown",
+    "note": "参考動画からは抽象構造（11カット対比型・カード配色規則・積み上げツッコミ・回転背景）のみ使用。題材・台本・絵はすべて独自"
+  },
+  "background": {
+    "rayCount": 24,
+    "colorA": "#F7931E",
+    "colorB": "#FFD046",
+    "degPerSec": 6
+  },
+  "illustrations_dir": "illustrations/konjac-short",
+  "illustrations": {
+    "bg_hatake.jpg": {
+      "title": "山と川と畑のイラスト（背景素材）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOKtdLd77BAQ6GlIZ4P1QBkHaIfw2eV4W3fLab-AkydtU9A-UW2DNzQCclsBUrfBKjaZ793sR9xl0yDq2hiZtp1Y-aArOa8KP0qnUaXNPHyoGg_dTnURqF8w-xtzzmTmDqG31UJzRENH8/s800/bg_hatake.jpg",
+      "site": "いらすとや"
+    },
+    "cooking_nabe_futa.png": {
+      "title": "鍋とフタのイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisSqbEJ8AD9oIcLWkGkjGBWDUmZyGRxF07TiDCftledqDABYfIa6GspeQZBnSC_kCBUW_sm83tihd5QW5viSO418w1BFTadZcibdYxcg95o5tcqpCT9gcJ3oSFtgpcNxs_9o-dEC9tySiF/s800/cooking_nabe_futa.png",
+      "site": "いらすとや"
+    },
+    "cooking_oroshigane.png": {
+      "title": "調理器具のイラスト「おろし金」",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMFUNsd_iZ6DkkmgAbzfcaGuILxvEh0H2RqcCkGYu5XKEdKj2sbAMSSaaX-p5hZud1b24Vnkbq5vBxMrdAIdm0NXrmTsLNdo2bJ04GKpH9T-cNzO_jY68JcaII05hYUhCbqGo4imcI7k8K/s800/cooking_oroshigane.png",
+      "site": "いらすとや"
+    },
+    "food_character_konnyaku.png": {
+      "title": "こんにゃくのキャラクター",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ-xGwQMqpI-K0GJXgdigateU_3iCLdB7ZiTMEgWhQrt6evMwzCEHPTbOt6F78PDiYk5woVSLwTzo9KWVc2Mkkz3D5ptC-3JuJz11NpMpZKA0SNwaJ_qgu5M9VJFt29QynJdF4cvBEa7ss/s800/food_character_konnyaku.png",
+      "site": "いらすとや"
+    },
+    "food_eiyou6_syokumotsu_seni.png": {
+      "title": "食物繊維のイラスト（栄養素）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc1ke1Vz2zErQedewsLDgc0ANQ2yG3PkQoa0QA_5eG-dB-syQKWB9KzlaV7gCmVl3VYCFBAEZxJRk9iFo7lIs-X9FVgDddrOG7bCL1N9tBU-qWWNG0Qj_LmSnPeRp_LfIqf6rc7yOZ9uU/s800/food_eiyou6_syokumotsu_seni.png",
+      "site": "いらすとや"
+    },
+    "food_konnyaku.png": {
+      "title": "こんにゃくのイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXUYVxrthr4rIDTg77dn5pCoi1G2aTic_2C_30HfuKPhXnEtrbkkGsmFdJAecFZAcnxoj4hOU62SNbRNKSq5ZJUuPMPMZHH_Rv6-p3flelb6fJIWQrGToZOF8etzapaY1qwxZlNolL-jIz/s800/food_konnyaku.png",
+      "site": "いらすとや"
+    },
+    "food_oden_konnyaku.png": {
+      "title": "こんにゃくのイラスト（おでん）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEFekbn4SrAgmSGjICC5cXi417YZyM7muRIdbIkva01lQx5HgV9Z4jQUnMnTHNZrnadSKarXE6xz3_e0a5hsCZZt9UF4mFuQVmrqCPMhOwnBYDKrnZ7FC3_wKJ-O2C-BB1D2bUk7-aQuw/s800/food_oden_konnyaku.png",
+      "site": "いらすとや"
+    },
+    "food_oden_nabe.png": {
+      "title": "コンビニのおでんのイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAqJdOLlq71pnmCIfuRJHdBtPNKApUBwI3Da3fT_MKGN1cYdwQlOk75iTEAj89t2ZcaxMED2N0_6hqqH31zW1bClcj7d_NyDMOwr1gWpmucCdkWb5TQttCUgp9D2AuOlZG5B9MbCjec-hC/s800/food_oden_nabe.png",
+      "site": "いらすとや"
+    },
+    "japan_character3_kantou3__gunma.png": {
+      "title": "群馬県のキャラクター",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivG2NcupxTAgjlJ97uWOAp5v7GkqMfzLV9i8Z-jXfz-RjYdjQHWbp7aF8qzgxNq6VcnMKnlBrzfSpkROm_diBxGfltPa4FnekSWq-Nt1v03tq-D9m6JU2ivkYnt0B1CGSrxxc0GIzKeoGU/s800/japan_character3_kantou3__gunma.png",
+      "site": "いらすとや"
+    },
+    "kangaeruhito.png": {
+      "title": "考える人のイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcuypX2JbyiD4JVxLKSb-wEau7GHS1WjK4ITmIk2QYGzwwRhYGidjl1FWbb6OeBRYS2bJEQEDxjnMvsGuB895DBHn9bb_2L5BfBTnNRkkO2TTWu94h7TAHYt38pX2pwnBRfg9Npy9EUySq/s800/kangaeruhito.png",
+      "site": "いらすとや"
+    },
+    "keirou_obaachan_smile2.png": {
+      "title": "おばあちゃんのイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQyiWYynAXndf2LljF_W9IQcDpvS3jJh8E0l_O3dlLgul1kfagl16H1EM_tdk2jWml0k0k_rj3D9RlpzYnkmzwIDb7xDtJYDQW6O_P3JuAP4zoUqzfMQimYmN_GLxx0iwPzaQLThx92I7W/s800/keirou_obaachan_smile2.png",
+      "site": "いらすとや"
+    },
+    "kenkyu_man_naayamu.png": {
+      "title": "研究が上手く行かない人のイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDBtcBFlYMQXSG8gzYiyzOkilWcnEnVOk0r57h0ruT_SnPP55EUICStQunuAZxLgi2igwmNxyeq1tzJDgD7UnRU2SfyHYhyu0GO_7Hupw2KIWnM1PIgLlkOJRqpvfLjptYsTwa-OL5CdfL/s800/kenkyu_man_naayamu.png",
+      "site": "いらすとや"
+    },
+    "kounaien.png": {
+      "title": "口内炎のイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrUBH4lo_03SPTjEhA21ncJ2alDVSXS5pQklkLXK7FA5OUNg3bbriGN-7CSB9PPhtjDQP__28hOv3VWDzXmeHyhDDjU87acsuC_if4S4bKJecALTSVlIosgghefwwkjnxehWGM6GPG8tCt/s800/kounaien.png",
+      "site": "いらすとや"
+    },
+    "manpuku_syokugo_woman.png": {
+      "title": "満腹な人のイラスト（女性）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqnI1FeLPvZ_E-rWv8GuA6Yah-1mMbK2m7j7xsEiUGmz77hPN9GHBatgJj1NGc_ipVoBO7tkOw0eQCLa6TtRepQK2siC1RHC8yCi-FW1t_vtReb8Pur0a36CpkETWYZaMtttTL_Zm2154/s800/manpuku_syokugo_woman.png",
+      "site": "いらすとや"
+    },
+    "nouka_man_hatake.png": {
+      "title": "野菜農家のイラスト（農業）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBDnTRnixdyhhDZ-_0Z3Or2F7mOMfGofTzLhwFyyuwW5PrXdyQz8x-5xP8xaeUIWUoMBdMTlahy6oOH_TQX5xGAX9kqwqD5GCvFaYzCI4Y8G7Im9Wr48aDmlzmRmTiJ2NhJWjwnOOQR4GO/s800/nouka_man_hatake.png",
+      "site": "いらすとや"
+    },
+    "ship_tousen_karabune.png": {
+      "title": "唐船のイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSNqCq2__VIsgYggbzzmyK-puU5e7_KeyMPNH06TfXCHQGErUaEybBWmVNHGX2xhfW6XMzCTtYsVz-tmgfyP2U7DfuywcWc6wAwfbZmxwCJGlDKCpr1wFatti-7B_i3vtVoyQre8XkfFqx/s800/ship_tousen_karabune.png",
+      "site": "いらすとや"
+    },
+    "tensai_boy.png": {
+      "title": "天才のイラスト（男の子）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqbaeanqmMPTkenzlhrCNBCrvrdoiJiLfoGlxrCa2u_xjpvSO3SCgp4IWybt_zEbhZOOdRF8xiwusoYI6Sg00e1iMg8nnpbQ7RxtQ28dQevrGxjdjUlyyjY9pp8pFYz_3FoUYKtK1iEsmQ/s800/tensai_boy.png",
+      "site": "いらすとや"
+    },
+    "vegetable_konnyaku_imo.png": {
+      "title": "こんにゃく芋のイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMZBYSp1aSJnz8E9uFCHb1iKDXaBGpDY2F0ESKJUU0XwGJOCDeWoeA93y9Tj1eoudSI659uI3lPCsjlo66kX1sipU9z0zCuzoErjot4OlJ3bg8xBcJASapdQqYHmuI8EMz194hCeyARYBS/s800/vegetable_konnyaku_imo.png",
+      "site": "いらすとや"
+    }
+  },
+  "voices": {
+    "speakerA": {
+      "speaker": 2,
+      "name": "四国めたん",
+      "speed": 1.22,
+      "intonation": 1.25
+    },
+    "speakerB": {
+      "speaker": 3,
+      "name": "ずんだもん",
+      "speed": 1.22,
+      "intonation": 1.15
+    },
+    "narrator": {
+      "speaker": 13,
+      "name": "青山龍星",
+      "speed": 1.2
+    },
+    "sceneLabel": {
+      "speaker": 13,
+      "name": "青山龍星",
+      "speed": 1.15
+    },
+    "tsukkomi": {
+      "speaker": 8,
+      "name": "春日部つむぎ",
+      "speed": 1.25,
+      "intonation": 1.2
+    }
+  },
+  "bgm": {
+    "file": "sanjinooyatsu.mp3",
+    "title": "3時のおやつ",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_sanjinooyatsu.html",
+    "url": "https://amachamusic.chagasi.com/mp3/sanjinooyatsu.mp3",
+    "volume": 0.085
+  },
+  "se": {
+    "card": "se/card-pop.wav",
+    "punch": "se/punch.wav",
+    "volume": 0.35
+  },
+  "credits": [
+    "VOICEVOX:四国めたん",
+    "VOICEVOX:ずんだもん",
+    "VOICEVOX:青山龍星",
+    "VOICEVOX:春日部つむぎ",
+    "イラスト: いらすとや",
+    "BGM: 甘茶の音楽工房「3時のおやつ」"
+  ],
+  "cuts": [
+    {
+      "id": "C01",
+      "duration_ms": 5565,
+      "beat": "冒頭フック（対比）",
+      "visual": {
+        "bg": "#FFE8E8",
+        "items": [
+          {
+            "src": "kounaien.png",
+            "x": 0.3,
+            "y": 0.55,
+            "h": 0.92,
+            "bob": true
+          },
+          {
+            "src": "vegetable_konnyaku_imo.png",
+            "x": 0.73,
+            "y": 0.56,
+            "h": 0.72
+          }
+        ]
+      },
+      "top": {
+        "text": "生だと口が痛くなる\nこの芋を…食べる！？",
+        "role": "speakerA",
+        "speech": "生だと口が痛くなるこの芋を、食べる！？",
+        "delay_ms": 200,
+        "voice": "voice/konjac-short/C01_0.wav",
+        "voice_ms": 2432
+      },
+      "bottom": [
+        {
+          "text": "煮て固めれば\nぷるぷるでうまい！",
+          "role": "speakerB",
+          "speech": "煮てから固めれば、ぷるぷるでうまい！",
+          "delay_ms": 2762,
+          "voice": "voice/konjac-short/C01_1.wav",
+          "voice_ms": 2453
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "duration_ms": 6034,
+      "beat": "舞台設定・常識の提示",
+      "visual": {
+        "bg": "#cfe8ff",
+        "bgImage": "bg_hatake.jpg",
+        "items": [
+          {
+            "src": "japan_character3_kantou3__gunma.png",
+            "x": 0.24,
+            "y": 0.55,
+            "h": 0.62,
+            "bob": true
+          },
+          {
+            "src": "vegetable_konnyaku_imo.png",
+            "x": 0.76,
+            "y": 0.62,
+            "h": 0.5
+          }
+        ]
+      },
+      "caption": "こんにゃく芋",
+      "top": {
+        "text": "群馬県の山あいの畑",
+        "role": "sceneLabel",
+        "speech": "群馬県の、山あいの畑。",
+        "delay_ms": 200,
+        "voice": "voice/konjac-short/C02_0.wav",
+        "voice_ms": 2005
+      },
+      "bottom": [
+        {
+          "text": "その芋、針みたいな\n結晶が入ってて\n危ないんじゃ…！？",
+          "role": "speakerA",
+          "speech": "その芋、針みたいな結晶が入ってて、危ないんじゃ！？",
+          "delay_ms": 2335,
+          "voice": "voice/konjac-short/C02_1.wav",
+          "voice_ms": 3349
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "duration_ms": 5467,
+      "beat": "常識破り＋3連ツッコミ",
+      "visual": {
+        "bg": "#FFF1D6",
+        "items": [
+          {
+            "src": "cooking_oroshigane.png",
+            "x": 0.24,
+            "y": 0.5,
+            "h": 0.78
+          },
+          {
+            "src": "cooking_nabe_futa.png",
+            "x": 0.68,
+            "y": 0.52,
+            "h": 0.88
+          },
+          {
+            "src": "food_konnyaku.png",
+            "x": 0.68,
+            "y": 0.62,
+            "h": 0.36,
+            "show": "bottom-2"
+          }
+        ]
+      },
+      "caption": "すりおろして煮る",
+      "top": {
+        "text": "すりおろして\n灰を溶かした水で煮る！",
+        "role": "speakerB",
+        "speech": "すりおろして、灰を溶かした水で煮る！",
+        "delay_ms": 200,
+        "voice": "voice/konjac-short/C03_0.wav",
+        "voice_ms": 2528
+      },
+      "bottom": [
+        {
+          "text": "灰！？",
+          "role": "speakerA",
+          "speech": "灰！？",
+          "delay_ms": 2858,
+          "voice": "voice/konjac-short/C03_1.wav",
+          "voice_ms": 469
+        },
+        {
+          "text": "なんで灰！？",
+          "role": "speakerA",
+          "speech": "なんで灰！？",
+          "delay_ms": 3417,
+          "voice": "voice/konjac-short/C03_2.wav",
+          "voice_ms": 725
+        },
+        {
+          "text": "固まるから！",
+          "role": "speakerB",
+          "speech": "固まるから！",
+          "delay_ms": 4232,
+          "voice": "voice/konjac-short/C03_3.wav",
+          "voice_ms": 885
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "duration_ms": 2897,
+      "beat": "核心の謎",
+      "visual": {
+        "bg": "#ECE8FF",
+        "items": [
+          {
+            "src": "kenkyu_man_naayamu.png",
+            "x": 0.32,
+            "y": 0.53,
+            "h": 0.95
+          },
+          {
+            "src": "food_character_konnyaku.png",
+            "x": 0.77,
+            "y": 0.55,
+            "h": 0.72,
+            "bob": true
+          }
+        ]
+      },
+      "top": {
+        "text": "待って、そもそも\nなんで固まるの！？",
+        "role": "speakerA",
+        "speech": "待って、そもそも、なんで固まるの！？",
+        "delay_ms": 200,
+        "voice": "voice/konjac-short/C04_0.wav",
+        "voice_ms": 2347
+      }
+    },
+    {
+      "id": "C05",
+      "duration_ms": 6371,
+      "beat": "とぼけ＋2連ツッコミ",
+      "visual": {
+        "bg": "#FFF4DD",
+        "items": [
+          {
+            "src": "keirou_obaachan_smile2.png",
+            "x": 0.3,
+            "y": 0.55,
+            "h": 0.95,
+            "bob": true
+          },
+          {
+            "src": "food_konnyaku.png",
+            "x": 0.74,
+            "y": 0.62,
+            "h": 0.44
+          }
+        ]
+      },
+      "caption": "おばあちゃん直伝",
+      "top": {
+        "text": "昔からこうだから\n知らん！うまい！",
+        "role": "speakerB",
+        "speech": "昔からこうだから、知らん！うまい！",
+        "delay_ms": 200,
+        "voice": "voice/konjac-short/C05_0.wav",
+        "voice_ms": 2827
+      },
+      "bottom": [
+        {
+          "text": "理屈ゼロで草",
+          "role": "tsukkomi",
+          "speech": "理屈ゼロで、くさ",
+          "delay_ms": 3157,
+          "voice": "voice/konjac-short/C05_1.wav",
+          "voice_ms": 1291
+        },
+        {
+          "text": "でも味は本物",
+          "role": "tsukkomi",
+          "speech": "でも、味は本物",
+          "delay_ms": 4538,
+          "voice": "voice/konjac-short/C05_2.wav",
+          "voice_ms": 1483
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "duration_ms": 4219,
+      "beat": "事実アンカー1（仕組み）",
+      "visual": {
+        "bg": "#E9F7EC",
+        "items": [
+          {
+            "src": "food_eiyou6_syokumotsu_seni.png",
+            "x": 0.3,
+            "y": 0.52,
+            "h": 0.8
+          },
+          {
+            "text": "→",
+            "color": "#0F7B3F",
+            "x": 0.56,
+            "y": 0.5,
+            "h": 0.22,
+            "show": "top"
+          },
+          {
+            "src": "food_character_konnyaku.png",
+            "x": 0.78,
+            "y": 0.53,
+            "h": 0.7,
+            "bob": true
+          }
+        ]
+      },
+      "top": {
+        "text": "芋の食物繊維が\nアルカリで網目になり\nぷるぷるに固まる",
+        "role": "narrator",
+        "speech": "芋の食物繊維が、アルカリで網目になり、ぷるぷるに固まる。",
+        "delay_ms": 200,
+        "voice": "voice/konjac-short/C06_0.wav",
+        "voice_ms": 3669
+      }
+    },
+    {
+      "id": "C07",
+      "duration_ms": 5627,
+      "beat": "事実アンカー2（数値）",
+      "visual": {
+        "bg": "#E6F3FF",
+        "items": [
+          {
+            "src": "nouka_man_hatake.png",
+            "x": 0.3,
+            "y": 0.54,
+            "h": 0.95
+          },
+          {
+            "src": "vegetable_konnyaku_imo.png",
+            "x": 0.75,
+            "y": 0.58,
+            "h": 0.55,
+            "bob": true
+          }
+        ]
+      },
+      "caption": "2〜3年がかり",
+      "top": {
+        "text": "芋は畑で2〜3年かけて\n大きく育てる\n寒さに弱く冬は掘って保管",
+        "role": "narrator",
+        "speech": "芋は畑で、にさんねんかけて大きく育てる。寒さに弱く、冬は掘って保管。",
+        "delay_ms": 200,
+        "voice": "voice/konjac-short/C07_0.wav",
+        "voice_ms": 5077
+      }
+    },
+    {
+      "id": "C08",
+      "duration_ms": 7005,
+      "beat": "予想の裏切り",
+      "visual": {
+        "bg": "#FFF8D9",
+        "items": [
+          {
+            "text": "5kcal",
+            "color": "#C81E1E",
+            "x": 0.3,
+            "y": 0.26,
+            "h": 0.2
+          },
+          {
+            "src": "food_konnyaku.png",
+            "x": 0.3,
+            "y": 0.64,
+            "h": 0.46
+          },
+          {
+            "src": "manpuku_syokugo_woman.png",
+            "x": 0.74,
+            "y": 0.52,
+            "h": 0.88,
+            "show": "bottom-0",
+            "bob": true
+          }
+        ]
+      },
+      "top": {
+        "text": "しかもカロリーは\n100gでたった5kcal\nほぼ水と食物繊維！？",
+        "role": "speakerA",
+        "speech": "しかもカロリーは、100グラムでたった5キロカロリー。ほぼ水と食物繊維！？",
+        "delay_ms": 200,
+        "voice": "voice/konjac-short/C08_0.wav",
+        "voice_ms": 4448
+      },
+      "bottom": [
+        {
+          "text": "じゃあなんで\nお腹ふくれるの！？",
+          "role": "speakerA",
+          "speech": "じゃあなんで、お腹ふくれるの！？",
+          "delay_ms": 4778,
+          "voice": "voice/konjac-short/C08_1.wav",
+          "voice_ms": 1877
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "duration_ms": 4557,
+      "beat": "天丼＋視聴者代弁",
+      "visual": {
+        "bg": "#FFE9D2",
+        "items": [
+          {
+            "src": "food_oden_nabe.png",
+            "x": 0.3,
+            "y": 0.52,
+            "h": 0.86
+          },
+          {
+            "src": "food_oden_konnyaku.png",
+            "x": 0.79,
+            "y": 0.6,
+            "h": 0.48,
+            "bob": true
+          }
+        ]
+      },
+      "caption": "おでんの主役",
+      "top": {
+        "text": "味がしみて\nうまいからヨシ！",
+        "role": "speakerB",
+        "speech": "味がしみて、うまいからヨシ！",
+        "delay_ms": 200,
+        "voice": "voice/konjac-short/C09_0.wav",
+        "voice_ms": 2091
+      },
+      "bottom": [
+        {
+          "text": "おかわり！",
+          "role": "speakerB",
+          "speech": "お代わり！",
+          "delay_ms": 2421,
+          "voice": "voice/konjac-short/C09_1.wav",
+          "voice_ms": 651
+        },
+        {
+          "text": "結局それなのよ",
+          "role": "tsukkomi",
+          "speech": "結局それなのよ",
+          "delay_ms": 3162,
+          "voice": "voice/konjac-short/C09_2.wav",
+          "voice_ms": 1045
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "duration_ms": 5083,
+      "beat": "有力説と残る謎",
+      "visual": {
+        "bg": "#DDF0FF",
+        "items": [
+          {
+            "src": "ship_tousen_karabune.png",
+            "x": 0.4,
+            "y": 0.52,
+            "h": 0.95,
+            "anim": "slide"
+          },
+          {
+            "text": "？",
+            "color": "#0F7B3F",
+            "x": 0.82,
+            "y": 0.45,
+            "h": 0.42,
+            "show": "top"
+          }
+        ]
+      },
+      "top": {
+        "text": "灰で固める食べ方は\n大陸から伝わったとされ\n最初の発見者は不明",
+        "role": "narrator",
+        "speech": "灰で固める食べ方は、大陸から伝わったとされ、最初の発見者は不明。",
+        "delay_ms": 200,
+        "voice": "voice/konjac-short/C10_0.wav",
+        "voice_ms": 4533
+      }
+    },
+    {
+      "id": "C11",
+      "duration_ms": 6057,
+      "beat": "メタ視点オチ",
+      "visual": {
+        "bg": "#F4EEE3",
+        "items": [
+          {
+            "src": "kangaeruhito.png",
+            "x": 0.23,
+            "y": 0.54,
+            "h": 0.86
+          },
+          {
+            "src": "vegetable_konnyaku_imo.png",
+            "x": 0.75,
+            "y": 0.56,
+            "h": 0.5,
+            "hide": "bottom-0"
+          },
+          {
+            "src": "tensai_boy.png",
+            "x": 0.69,
+            "y": 0.53,
+            "h": 0.7,
+            "show": "bottom-0"
+          }
+        ]
+      },
+      "top": {
+        "text": "最初に『この芋を\n灰で煮よう』と\n思った人、何者…？",
+        "role": "speakerA",
+        "speech": "最初に、この芋を灰で煮ようと思った人、何者…？",
+        "delay_ms": 200,
+        "voice": "voice/konjac-short/C11_0.wav",
+        "voice_ms": 3435
+      },
+      "bottom": [
+        {
+          "text": "天才すぎる！",
+          "role": "speakerB",
+          "speech": "天才すぎる！",
+          "fontScale": 1.25,
+          "delay_ms": 3765,
+          "voice": "voice/konjac-short/C11_1.wav",
+          "voice_ms": 992
+        }
+      ]
+    }
+  ]
+}

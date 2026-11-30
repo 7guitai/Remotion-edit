@@ -6,7 +6,7 @@ import {
   DEMO_PLAN,
   ReferenceDemo,
 } from "./reference-presets/demo/ReferenceDemo";
-import konjacShort from "./reference-presets/shorts2ch/konjac-short.json";
+import konjacShort from "./reference-presets/shorts2ch/konjac-short.timed.json";
 import { calculateTwoChShortMetadata, TwoChShort } from "./reference-presets/shorts2ch/TwoChShort";
 import type { ShortStoryboard } from "./reference-presets/shorts2ch/types";
 import { calculateMetadata, FPS } from "./slides";
@@ -45,7 +45,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="konjac-short"
         component={TwoChShort}
-        durationInFrames={1440}
+        durationInFrames={1767}
         fps={30}
         width={1080}
         height={1920}

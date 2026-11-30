@@ -114,7 +114,10 @@ def review(video: Path, plan: dict, out_dir: Path, reference_job: Path | None = 
 
         audio_info = loudness(video, -50.0, 1.0)
         tp = audio_info["true_peak_dbtp"]
+        lufs = audio_info["integrated_lufs"]
         st = "pass" if tp is not None and tp <= -1.0 else "warn"
+        gates.append(gate("ラウドネス", "pass" if lufs is not None and -16.5 <= lufs <= -11.5 else "warn",
+                          f"integrated {lufs} LUFS（配信向け目安 -14 LUFS ±2.5）"))
         gates.append(gate("音声ピーク", st, f"integrated {audio_info['integrated_lufs']} LUFS / true peak {tp} dBTP / 1 秒以上の無音 {audio_info['silences_ms']}"))
 
     # 6. 動きの再現（レンダー結果の全体運動を推定し、plan の motion.type と比較）
