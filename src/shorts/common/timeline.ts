@@ -39,19 +39,33 @@ export type TimedScene<S extends SceneSpec = SceneSpec> = Omit<S, "lines"> & {
   lines: TimedLine[]; // from はシーン先頭からの相対値
 };
 
+// 章の切れ目（アイキャッチを入れる区間）
+export type ChapterBreak = { from: number; to: number; index: number; chapter: string };
+
 export type Timeline<S extends SceneSpec = SceneSpec> = {
   lines: TimedLine[];
   scenes: TimedScene<S>[];
   total: number;
+  breaks: ChapterBreak[];
 };
 
-export const buildTimeline = <S extends SceneSpec>(scenesIn: S[], timing: number[]): Timeline<S> => {
+// chapterBreak: 章（scene.chapter）が変わるところに入れる間（フレーム）。アイキャッチ用。0 なら入れない
+export const buildTimeline = <S extends SceneSpec>(scenesIn: S[], timing: number[], opts: { chapterBreak?: number } = {}): Timeline<S> => {
   const lines: TimedLine[] = [];
   const scenes: TimedScene<S>[] = [];
+  const breaks: ChapterBreak[] = [];
+  const chapters: string[] = [];
   let f = HEAD;
   let n = 0;
   scenesIn.forEach((scene, si) => {
+    const chapter = (scene as { chapter?: string }).chapter;
+    if (chapter && !chapters.includes(chapter)) chapters.push(chapter);
     if (si > 0) f += SCENE_GAP;
+    const prevChapter = si > 0 ? (scenesIn[si - 1] as { chapter?: string }).chapter : undefined;
+    if (si > 0 && opts.chapterBreak && chapter && chapter !== prevChapter) {
+      breaks.push({ from: f, to: f + opts.chapterBreak, index: chapters.length, chapter });
+      f += opts.chapterBreak;
+    }
     const sceneFrom = si === 0 ? 0 : f;
     const sceneLines: TimedLine[] = [];
     scene.lines.forEach((line) => {
@@ -70,7 +84,7 @@ export const buildTimeline = <S extends SceneSpec>(scenesIn: S[], timing: number
   scenes.forEach((s, i) => {
     s.end = i + 1 < scenes.length ? scenes[i + 1].from : total;
   });
-  return { lines, scenes, total };
+  return { lines, scenes, total, breaks };
 };
 
 export const lineAt = (lines: TimedLine[], frame: number): TimedLine => {

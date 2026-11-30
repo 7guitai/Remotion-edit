@@ -1,6 +1,6 @@
 import React from "react";
 import { Img, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { AppIcon, Pill, Sfx, useRise, useSpring } from "../common/parts";
+import { AppIcon, Pill, useRise, useSpring } from "../common/parts";
 import { ShotFrame } from "../common/ShotFrame";
 import { TimedScene } from "../common/timeline";
 import { ASSET, C, GRAD, MONO, Scene, SHADOW, SHOTS, text } from "./theme";
@@ -98,8 +98,6 @@ export const HookScene: React.FC<{ scene: S }> = ({ scene }) => {
           </div>
         </div>
       ) : null}
-      <Sfx at={10} name="pop" volume={0.2} />
-      <Sfx at={ansAt + 4} name="ding" volume={0.25} />
     </Stage>
   );
 };
@@ -174,9 +172,6 @@ export const PainScene: React.FC<{ scene: S }> = ({ scene }) => {
           <div style={{ textAlign: "center", ...text(26, C.sub, 700) }}>ここまで自分でやってくれる</div>
         </Card>
       </div>
-      {[0, 10, 20, 30].map((d) => (
-        <Sfx key={d} at={at + 6 + d} name="pop" volume={0.18} />
-      ))}
     </Stage>
   );
 };
@@ -220,9 +215,6 @@ export const WhatScene: React.FC<{ scene: S }> = ({ scene }) => {
       <div style={{ position: "absolute", left: 0, top: 560, width: STAGE.width, textAlign: "center", ...text(24, C.sub, 700) }}>
         出典：OpenAI ヘルプセンター「Codex, OpenAI's coding agent that helps you write, review, and ship code.」
       </div>
-      {VERBS.map((_, i) => (
-        <Sfx key={i} at={at + 20 + (dur * 0.6 * i) / VERBS.length} name="pop" volume={0.2} />
-      ))}
     </Stage>
   );
 };
@@ -297,9 +289,6 @@ export const SurfacesScene: React.FC<{ scene: S }> = ({ scene }) => {
           );
         })}
       </div>
-      {SURFACES.map((_, i) => (
-        <Sfx key={i} at={at + 2 + (dur * 0.8 * i) / SURFACES.length} name="pop" volume={0.2} />
-      ))}
     </Stage>
   );
 };
@@ -380,9 +369,6 @@ export const CliScene: React.FC<{ scene: S }> = ({ scene }) => {
           </Pill>
         )}
       </div>
-      {starts.slice(1, 4).map((s, i) => (
-        <Sfx key={i} at={s + 4} name="pop" volume={0.2} />
-      ))}
     </Stage>
   );
 };
@@ -441,9 +427,6 @@ export const CloudScene: React.FC<{ scene: S }> = ({ scene }) => {
           </Pill>
         </div>
       ) : null}
-      {[20, parAt + 2, parAt + 10, parAt + 18].map((f, i) => (
-        <Sfx key={i} at={f} name="pop" volume={0.18} />
-      ))}
     </Stage>
   );
 };
@@ -490,7 +473,6 @@ export const SafetyScene: React.FC<{ scene: S }> = ({ scene }) => {
       <div style={{ position: "absolute", left: 0, top: 560, width: STAGE.width, textAlign: "center", fontFamily: MONO, fontSize: 24, color: C.sub }}>
         例）sandbox_mode = &quot;read-only&quot; ／ approval_policy = &quot;on-request&quot;（公式ヘルプより）
       </div>
-      <Sfx at={at + 10} name="pop" volume={0.18} />
     </Stage>
   );
 };
@@ -534,8 +516,6 @@ export const AgentsMdScene: React.FC<{ scene: S }> = ({ scene }) => {
           </div>
         </Card>
       </div>
-      <Sfx at={20} name="pop" volume={0.18} />
-      <Sfx at={scene.lines[1].from + 4} name="pop" volume={0.2} />
     </Stage>
   );
 };
@@ -605,8 +585,6 @@ export const PriceScene: React.FC<{ scene: S }> = ({ scene }) => {
           <div style={{ ...text(20, C.sub, 700), padding: "6px 0 4px" }}>※ 月額・2026年11月時点。上限はプランと使い方で変わる</div>
         </Card>
       </div>
-      <Sfx at={l1 + 6} name="pop" volume={0.18} />
-      <Sfx at={l2 + 6} name="pop" volume={0.18} />
     </Stage>
   );
 };
@@ -690,8 +668,6 @@ export const SummaryScene: React.FC<{ scene: S }> = ({ scene }) => {
           </div>
         </div>
       ) : null}
-      <Sfx at={4} name="ding" volume={0.22} />
-      <Sfx at={subAt + 2} name="pop" volume={0.22} />
     </Stage>
   );
 };

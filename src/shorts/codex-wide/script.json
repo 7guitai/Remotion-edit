@@ -1,106 +1,253 @@
 {
   "id": "codex-wide",
   "title": "【2分でわかる】OpenAIのCodexとは？できること・使い方・料金をずんだもんが解説",
-  "header": { "kicker": "AIコーディングエージェント解説", "title": "Codex 完全ガイド", "badge": "公式情報より（2026年11月時点）" },
+  "header": {
+    "kicker": "AIコーディングエージェント解説",
+    "title": "Codex 完全ガイド",
+    "badge": "公式情報より（2026年11月時点）"
+  },
   "bgm": {
-    "file": "happytime.mp3",
-    "title": "ハッピータイム",
+    "file": "yuruyakanaasayake.mp3",
+    "title": "ゆるやかな朝焼け",
     "credit": "甘茶の音楽工房",
-    "page": "https://amachamusic.chagasi.com/music_happytime.html",
-    "url": "https://amachamusic.chagasi.com/mp3/happytime.mp3"
+    "page": "https://amachamusic.chagasi.com/music_yuruyakanaasayake.html",
+    "url": "https://amachamusic.chagasi.com/mp3/yuruyakanaasayake.mp3"
   },
   "scenes": [
     {
       "type": "hook",
       "chapter": "はじめに",
       "lines": [
-        { "who": "metan", "face": "think", "text": "コードを書くのを\nAIに{丸ごと任せられたら}いいのに…", "speech": "コードを書くのを、エーアイに丸ごと任せられたらいいのに。", "mark": "?" },
-        { "who": "zundamon", "face": "happy", "text": "それができるのが\nOpenAIの{Codex}なのだ！", "speech": "それができるのが、オープンエーアイの、コーデックスなのだ！", "mark": "!" }
+        {
+          "who": "metan",
+          "face": "think",
+          "text": "コードを書くのを\nAIに{丸ごと任せられたら}いいのに…",
+          "speech": "コードを書くのを、エーアイに丸ごと任せられたらいいのに。",
+          "mark": "?"
+        },
+        {
+          "who": "zundamon",
+          "face": "happy",
+          "text": "それができるのが\nOpenAIの{Codex}なのだ！",
+          "speech": "それができるのが、オープンエーアイの、コーデックスなのだ！",
+          "mark": "!"
+        }
       ]
     },
     {
       "type": "pain",
       "chapter": "はじめに",
       "lines": [
-        { "who": "metan", "face": "think", "text": "AIに聞いて、コピペして\nエラーが出て、{また聞いて}…", "speech": "エーアイに聞いて、コピペして、エラーが出て、また聞いて。", "mark": "汗" },
-        { "who": "zundamon", "face": "explain", "text": "Codexは{自分でファイルを直して}\n{テストまで}実行してくれるのだ", "speech": "コーデックスは、自分でファイルを直して、テストまで実行してくれるのだ。" }
+        {
+          "who": "metan",
+          "face": "think",
+          "text": "AIに聞いて、コピペして\nエラーが出て、{また聞いて}…",
+          "speech": "エーアイに聞いて、コピペして、エラーが出て、また聞いて。",
+          "mark": "汗"
+        },
+        {
+          "who": "zundamon",
+          "face": "explain",
+          "text": "Codexは{自分でファイルを直して}\n{テストまで}実行してくれるのだ",
+          "speech": "コーデックスは、自分でファイルを直して、テストまで実行してくれるのだ。"
+        }
       ]
     },
     {
       "type": "what",
       "chapter": "Codexとは",
       "lines": [
-        { "who": "metan", "face": "normal", "text": "そもそもCodexって何者なの？", "speech": "そもそも、コーデックスって何者なの？" },
-        { "who": "zundamon", "face": "explain", "text": "OpenAIの{コーディングエージェント}\nコードを{書く・直す・レビュー}するのだ", "speech": "オープンエーアイのコーディングエージェント。コードを書く、直す、レビューするのだ。" }
+        {
+          "who": "metan",
+          "face": "normal",
+          "text": "そもそもCodexって何者なの？",
+          "speech": "そもそも、コーデックスって何者なの？"
+        },
+        {
+          "who": "zundamon",
+          "face": "explain",
+          "text": "OpenAIの{コーディングエージェント}\nコードを{書く・直す・レビュー}するのだ",
+          "speech": "オープンエーアイのコーディングエージェント。コードを書く、直す、レビューするのだ。"
+        }
       ]
     },
     {
       "type": "surfaces",
       "chapter": "使える場所",
       "lines": [
-        { "who": "zundamon", "face": "explain", "text": "使える場所は\n大きく{4つ}なのだ", "speech": "使える場所は、大きく4つなのだ。" },
-        { "who": "zundamon", "face": "normal", "text": "{ターミナル}、{エディタ}\n{デスクトップアプリ}、そして{クラウド}", "speech": "ターミナル、エディタ、デスクトップアプリ、そして、クラウド。" },
-        { "who": "metan", "face": "happy", "text": "自分に合う場所で\n使えるのね", "speech": "自分に合う場所で、使えるのね。", "mark": "♪" }
+        {
+          "who": "zundamon",
+          "face": "explain",
+          "text": "使える場所は\n大きく{4つ}なのだ",
+          "speech": "使える場所は、大きく4つなのだ。"
+        },
+        {
+          "who": "zundamon",
+          "face": "normal",
+          "text": "{ターミナル}、{エディタ}\n{デスクトップアプリ}、そして{クラウド}",
+          "speech": "ターミナル、エディタ、デスクトップアプリ、そして、クラウド。"
+        },
+        {
+          "who": "metan",
+          "face": "happy",
+          "text": "自分に合う場所で\n使えるのね",
+          "speech": "自分に合う場所で、使えるのね。",
+          "mark": "♪"
+        }
       ]
     },
     {
       "type": "cli",
       "chapter": "実際の画面",
       "lines": [
-        { "who": "zundamon", "face": "explain", "text": "たとえばCLIで\n「{検索を速くして}」と頼むと", "speech": "たとえば、シーエルアイで、検索を速くして、と頼むと。" },
-        { "who": "zundamon", "face": "normal", "text": "コードを{書き換えて}…", "speech": "コードを書き換えて。" },
-        { "who": "zundamon", "face": "explain", "text": "{テストを実行}して\n結果を{レポート}にまとめるのだ", "speech": "テストを実行して、結果をレポートにまとめるのだ。" },
-        { "who": "metan", "face": "happy", "text": "頼んでから確認まで\n{全部やってくれる}のね", "speech": "頼んでから確認まで、全部やってくれるのね。", "mark": "!" }
+        {
+          "who": "zundamon",
+          "face": "explain",
+          "text": "たとえばCLIで\n「{検索を速くして}」と頼むと",
+          "speech": "たとえば、シーエルアイで、検索を速くして、と頼むと。"
+        },
+        {
+          "who": "zundamon",
+          "face": "normal",
+          "text": "コードを{書き換えて}…",
+          "speech": "コードを書き換えて。"
+        },
+        {
+          "who": "zundamon",
+          "face": "explain",
+          "text": "{テストを実行}して\n結果を{レポート}にまとめるのだ",
+          "speech": "テストを実行して、結果をレポートにまとめるのだ。"
+        },
+        {
+          "who": "metan",
+          "face": "happy",
+          "text": "頼んでから確認まで\n{全部やってくれる}のね",
+          "speech": "頼んでから確認まで、全部やってくれるのね。",
+          "mark": "!"
+        }
       ]
     },
     {
       "type": "cloud",
       "chapter": "クラウド",
       "lines": [
-        { "who": "zundamon", "face": "explain", "text": "Codex Cloudなら\n{OpenAIのクラウド}で作業が進むのだ", "speech": "コーデックスクラウドなら、オープンエーアイのクラウドで、作業が進むのだ。" },
-        { "who": "metan", "face": "think", "text": "いくつも同時に\n頼めたりするの？", "speech": "いくつも同時に、頼めたりするの？", "mark": "?" },
-        { "who": "zundamon", "face": "happy", "text": "タスクを{並べて任せられる}のだ", "speech": "タスクを、並べて任せられるのだ。" }
+        {
+          "who": "zundamon",
+          "face": "explain",
+          "text": "Codex Cloudなら\n{OpenAIのクラウド}で作業が進むのだ",
+          "speech": "コーデックスクラウドなら、オープンエーアイのクラウドで、作業が進むのだ。"
+        },
+        {
+          "who": "metan",
+          "face": "think",
+          "text": "いくつも同時に\n頼めたりするの？",
+          "speech": "いくつも同時に、頼めたりするの？",
+          "mark": "?"
+        },
+        {
+          "who": "zundamon",
+          "face": "happy",
+          "text": "タスクを{並べて任せられる}のだ",
+          "speech": "タスクを、並べて任せられるのだ。"
+        }
       ]
     },
     {
       "type": "safety",
       "chapter": "安全性",
       "lines": [
-        { "who": "metan", "face": "think", "text": "勝手にファイルを\n消されたりしない？", "speech": "勝手にファイルを、消されたりしない？", "mark": "汗" },
-        { "who": "zundamon", "face": "explain", "text": "{サンドボックス}と{承認}で\nどこまで任せるか決められるのだ", "speech": "サンドボックスと承認で、どこまで任せるか、決められるのだ。" }
+        {
+          "who": "metan",
+          "face": "think",
+          "text": "勝手にファイルを\n消されたりしない？",
+          "speech": "勝手にファイルを、消されたりしない？",
+          "mark": "汗"
+        },
+        {
+          "who": "zundamon",
+          "face": "explain",
+          "text": "{サンドボックス}と{承認}で\nどこまで任せるか決められるのだ",
+          "speech": "サンドボックスと承認で、どこまで任せるか、決められるのだ。"
+        }
       ]
     },
     {
       "type": "agentsmd",
       "chapter": "コツ",
       "lines": [
-        { "who": "zundamon", "face": "explain", "text": "{AGENTS.md}にルールを書くと\nプロジェクトの決まりを守るのだ", "speech": "エージェンツエムディーにルールを書くと、プロジェクトの決まりを守るのだ。" },
-        { "who": "metan", "face": "happy", "text": "毎回説明しなくて\nよくなるのね", "speech": "毎回説明しなくて、よくなるのね。" }
+        {
+          "who": "zundamon",
+          "face": "explain",
+          "text": "{AGENTS.md}にルールを書くと\nプロジェクトの決まりを守るのだ",
+          "speech": "エージェンツエムディーにルールを書くと、プロジェクトの決まりを守るのだ。"
+        },
+        {
+          "who": "metan",
+          "face": "happy",
+          "text": "毎回説明しなくて\nよくなるのね",
+          "speech": "毎回説明しなくて、よくなるのね。"
+        }
       ]
     },
     {
       "type": "price",
       "chapter": "料金",
       "lines": [
-        { "who": "metan", "face": "normal", "text": "お値段はどうなってるの？", "speech": "お値段は、どうなってるの？" },
-        { "who": "zundamon", "face": "explain", "text": "{ChatGPTのプランに含まれる}のだ\n無料プランでも試せるのだ", "speech": "チャットジーピーティーのプランに含まれるのだ。無料プランでも試せるのだ。" },
-        { "who": "zundamon", "face": "normal", "text": "がっつり使うなら{Plus以上}\nCodex Cloudも{Plusから}なのだ", "speech": "がっつり使うなら、プラス以上。コーデックスクラウドも、プラスからなのだ。" }
+        {
+          "who": "metan",
+          "face": "normal",
+          "text": "お値段はどうなってるの？",
+          "speech": "お値段は、どうなってるの？"
+        },
+        {
+          "who": "zundamon",
+          "face": "explain",
+          "text": "{ChatGPTのプランに含まれる}のだ\n無料プランでも試せるのだ",
+          "speech": "チャットジーピーティーのプランに含まれるのだ。無料プランでも試せるのだ。"
+        },
+        {
+          "who": "zundamon",
+          "face": "normal",
+          "text": "がっつり使うなら{Plus以上}\nCodex Cloudも{Plusから}なのだ",
+          "speech": "がっつり使うなら、プラス以上。コーデックスクラウドも、プラスからなのだ。"
+        }
       ]
     },
     {
       "type": "who",
       "chapter": "向き不向き",
       "lines": [
-        { "who": "metan", "face": "think", "text": "どんな人に\n向いてるのかしら？", "speech": "どんな人に、向いてるのかしら？" },
-        { "who": "zundamon", "face": "explain", "text": "{毎日コードを書く人}や\n{レビューやテストを任せたい人}なのだ", "speech": "毎日コードを書く人や、レビューやテストを任せたい人なのだ。" }
+        {
+          "who": "metan",
+          "face": "think",
+          "text": "どんな人に\n向いてるのかしら？",
+          "speech": "どんな人に、向いてるのかしら？"
+        },
+        {
+          "who": "zundamon",
+          "face": "explain",
+          "text": "{毎日コードを書く人}や\n{レビューやテストを任せたい人}なのだ",
+          "speech": "毎日コードを書く人や、レビューやテストを任せたい人なのだ。"
+        }
       ]
     },
     {
       "type": "summary",
       "chapter": "まとめ",
       "lines": [
-        { "who": "metan", "face": "happy", "text": "書くだけじゃなく\n{確かめるところまで}やってくれるのね", "speech": "書くだけじゃなく、確かめるところまで、やってくれるのね。" },
-        { "who": "zundamon", "face": "happy", "text": "まずは無料で試して\n{チャンネル登録}もよろしくなのだ！", "speech": "まずは無料で試して、チャンネル登録も、よろしくなのだ！", "mark": "!" }
+        {
+          "who": "metan",
+          "face": "happy",
+          "text": "書くだけじゃなく\n{確かめるところまで}やってくれるのね",
+          "speech": "書くだけじゃなく、確かめるところまで、やってくれるのね。"
+        },
+        {
+          "who": "zundamon",
+          "face": "happy",
+          "text": "まずは無料で試して\n{チャンネル登録}もよろしくなのだ！",
+          "speech": "まずは無料で試して、チャンネル登録も、よろしくなのだ！",
+          "mark": "!"
+        }
       ]
     }
   ]

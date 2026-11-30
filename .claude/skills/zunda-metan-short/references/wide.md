@@ -22,6 +22,15 @@ python3 scripts/generate_short_voice.py <id> --speed 1.25   # 横は少し落ち
 
 キャラを大きくしすぎるとステージのカードに重なる。scale は 0.4〜0.45 が目安。
 
+## アイキャッチ（章の切れ目）
+
+章（`chapter`）が変わるたびに 1.4 秒の全画面アイキャッチを入れ、その間は BGM も消す（無音）。ひな形に入っている：
+
+- `theme.ts`：`buildTimeline(SCRIPT.scenes, TIMING, { chapterBreak: 42 })`
+- `Short.tsx`：`<Eyecatches breaks={TIMELINE.breaks} …/>` と `<ShortAudio mutes={TIMELINE.breaks} …/>`
+
+アイキャッチには「CHAPTER 03」＋次の章の名前＋進み具合のドットが出る。章の名前は短く（10文字以内）。
+
 ## 縦との違い
 
 - 尺は長めにできる（サンプルは 11 章・27 セリフ・約 90 秒。本番は 3〜5 分も可）。章が多いので、ヘッダーの章一覧が目次の役目をする。

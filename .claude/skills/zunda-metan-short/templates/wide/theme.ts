@@ -45,4 +45,6 @@ export const SCRIPT = script as unknown as {
 };
 
 export const TIMING = timing as number[];
-export const TIMELINE = buildTimeline(SCRIPT.scenes, TIMING);
+// 章の切れ目に 1.4 秒のアイキャッチ（無音）を入れる（横動画の基本）
+export const TIMELINE = buildTimeline(SCRIPT.scenes, TIMING, { chapterBreak: 42 });
+export const CHAPTERS = [...new Set(SCRIPT.scenes.map((s) => s.chapter))];

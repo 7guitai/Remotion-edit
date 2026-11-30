@@ -2,10 +2,11 @@ import React from "react";
 import { AbsoluteFill, Sequence, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { ShortAudio } from "../common/audio";
 import { Character } from "../common/Character";
+import { Eyecatches } from "../common/Eyecatch";
 import { Subtitle } from "../common/Subtitle";
 import envelope from "./envelope.json";
 import { SCENES } from "./scenes";
-import { ASSET, C, FONT, SCRIPT, TIMELINE, TIMING } from "./theme";
+import { ASSET, C, CHAPTERS, FONT, SCRIPT, TIMELINE, TIMING } from "./theme";
 
 // ================= 横動画（1920×1080）のひな形 =================
 
@@ -16,8 +17,6 @@ const Background: React.FC = () => (
 );
 
 // ---------------- ヘッダー（横動画）：左にタイトル、右に章の一覧 ----------------
-
-const CHAPTERS = [...new Set(SCRIPT.scenes.map((s) => s.chapter))];
 
 const Header: React.FC = () => {
   const frame = useCurrentFrame();
@@ -95,8 +94,18 @@ export const __Component__: React.FC = () => (
     <Subtitle lines={TIMELINE.lines} top={840} left={330} width={1260} maxFontSize={56} background={C.deep} highlight={C.accent2} boxStyle={{ minHeight: 170, padding: "38px 36px 30px" }} />
     <Character id="metan" lines={TIMELINE.lines} envelope={envelope as number[][]} layout={LAYOUT.metan} />
     <Character id="zundamon" lines={TIMELINE.lines} envelope={envelope as number[][]} layout={LAYOUT.zundamon} />
+    {/* 章の切れ目のアイキャッチ（この間は BGM も消す） */}
+    <Eyecatches
+      breaks={TIMELINE.breaks}
+      chapters={CHAPTERS}
+      width={1920}
+      height={1080}
+      colors={{ bg: C.ice, ink: C.ink, accent: C.accent, soft: "#e7f6ec", sub: C.sub }}
+      label={SCRIPT.header.title}
+    />
     {/* セリフ音声＋BGM（BGM は小さめ＋セリフ中はさらに下げる。音声が無いセリフは鳴らさない） */}
     <ShortAudio
+      mutes={TIMELINE.breaks}
       lines={TIMELINE.lines}
       total={TIMELINE.total}
       voice={(i) => ASSET(`voice/${String(i).padStart(3, "0")}.wav`)}

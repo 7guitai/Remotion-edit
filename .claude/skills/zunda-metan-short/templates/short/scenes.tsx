@@ -1,6 +1,6 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
-import { Pill, Sfx, useRise, useSpring } from "../common/parts";
+import { Pill, useRise, useSpring } from "../common/parts";
 import { TimedScene } from "../common/timeline";
 import { C, FONT, Scene, SHADOW, text } from "./theme";
 
@@ -50,8 +50,6 @@ export const HookScene: React.FC<{ scene: S }> = ({ scene }) => {
           </div>
         </Center>
       ) : null}
-      <Sfx at={4} name="pop" volume={0.25} />
-      <Sfx at={ansAt + 2} name="ding" volume={0.35} />
     </Stage>
   );
 };
@@ -98,9 +96,6 @@ export const PointsScene: React.FC<{ scene: S }> = ({ scene }) => {
           })}
         </Card>
       </Center>
-      {items.map((_, i) => (
-        <Sfx key={i} at={from + (span * i) / items.length} name="pop" volume={0.22} />
-      ))}
     </Stage>
   );
 };
@@ -174,7 +169,6 @@ export const SummaryScene: React.FC<{ scene: S }> = ({ scene }) => {
           </div>
         </Center>
       ) : null}
-      <Sfx at={saveAt + 2} name="ding" volume={0.35} />
     </Stage>
   );
 };

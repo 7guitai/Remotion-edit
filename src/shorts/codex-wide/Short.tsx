@@ -2,11 +2,12 @@ import React from "react";
 import { AbsoluteFill, Sequence, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { ShortAudio } from "../common/audio";
 import { Character } from "../common/Character";
+import { Eyecatches } from "../common/Eyecatch";
 import { AppIcon } from "../common/parts";
 import { Subtitle } from "../common/Subtitle";
 import envelope from "./envelope.json";
 import { SCENES } from "./scenes";
-import { ASSET, C, FONT, SCRIPT, TIMELINE, TIMING } from "./theme";
+import { ASSET, C, CHAPTERS, FONT, SCRIPT, TIMELINE, TIMING } from "./theme";
 
 // ================= 横動画（1920×1080）の掛け合い解説 =================
 // 上：ヘッダー（タイトル＋章）／中央：ステージ／下：テロップ／左右：キャラクター
@@ -46,8 +47,6 @@ const Background: React.FC = () => {
 };
 
 // ---------------- ヘッダー：左にタイトル、右に章の一覧（今の章をハイライト） ----------------
-
-const CHAPTERS = [...new Set(SCRIPT.scenes.map((s) => s.chapter))];
 
 const Header: React.FC = () => {
   const frame = useCurrentFrame();
@@ -140,7 +139,18 @@ export const CodexWide: React.FC = () => (
     />
     <Character id="metan" lines={TIMELINE.lines} envelope={envelope as number[][]} layout={LAYOUT.metan} />
     <Character id="zundamon" lines={TIMELINE.lines} envelope={envelope as number[][]} layout={LAYOUT.zundamon} />
+    {/* 章の切れ目のアイキャッチ（この間は BGM も消す） */}
+    <Eyecatches
+      breaks={TIMELINE.breaks}
+      chapters={CHAPTERS}
+      width={1920}
+      height={1080}
+      colors={{ bg: C.ice, ink: C.ink, accent: C.green, soft: C.pale, sub: C.sub }}
+      logo={<AppIcon icon="openai" color="#000" size={88} />}
+      label="Codex 完全ガイド"
+    />
     <ShortAudio
+      mutes={TIMELINE.breaks}
       lines={TIMELINE.lines}
       total={TIMELINE.total}
       voice={(i) => ASSET(`voice/${String(i).padStart(3, "0")}.wav`)}
