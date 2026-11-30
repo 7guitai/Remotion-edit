@@ -1,10 +1,11 @@
 import React from "react";
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { EPISODES } from "./episodes";
 import { calculateMetadata, FPS } from "./slides";
 import { Video } from "./Video";
 import { FPS as SHORT_FPS, HEIGHT, WIDTH } from "./shorts/common/timeline";
 import { SHORTS } from "./shorts";
+import { CodexGuideThumb } from "./shorts/codex-guide/Thumbnail";
 
 // src/episodes/*.json の1ファイル＝1本の動画（コンポジションIDはエピソードの id）
 export const RemotionRoot: React.FC = () => {
@@ -36,6 +37,8 @@ export const RemotionRoot: React.FC = () => {
           height={s.height ?? HEIGHT}
         />
       ))}
+      {/* サムネイル */}
+      <Still id="codex-guide-thumb" component={CodexGuideThumb} width={1280} height={720} />
     </>
   );
 };

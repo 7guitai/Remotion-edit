@@ -8,6 +8,8 @@ import { GeminiMacShort } from "./gemini-mac/Short";
 import { TIMELINE as GEMINI_MAC_TIMELINE } from "./gemini-mac/theme";
 import { CodexWide } from "./codex-wide/Short";
 import { TIMELINE as CODEX_WIDE_TIMELINE } from "./codex-wide/theme";
+import { CodexGuide } from "./codex-guide/Short";
+import { TIMELINE as CODEX_GUIDE_TIMELINE } from "./codex-guide/theme";
 // <new-short-imports>
 
 // width / height を省略すると縦型（1080×1920）。横動画は width: 1920, height: 1080
@@ -19,5 +21,6 @@ export const SHORTS: ShortEntry[] = [
   { id: "gemini-mac-short", component: GeminiMacShort, durationInFrames: GEMINI_MAC_TIMELINE.total },
   // 横動画（1920×1080）
   { id: "codex-wide", component: CodexWide, durationInFrames: CODEX_WIDE_TIMELINE.total, width: 1920, height: 1080 },
+  { id: "codex-guide", component: CodexGuide, durationInFrames: CODEX_GUIDE_TIMELINE.total, width: 1920, height: 1080 },
   // <new-short-entries>
 ];

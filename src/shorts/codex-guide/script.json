@@ -1,0 +1,294 @@
+{
+  "id": "codex-guide",
+  "title": "【完全版】OpenAI Codexの使い方を全部解説！始め方・コマンド・安全設定・AGENTS.md・料金まで",
+  "header": { "kicker": "AIコーディングエージェント 完全ガイド", "title": "Codex の使い方 完全版", "badge": "公式情報より（2026年11月時点）" },
+  "bgm": {
+    "file": "yuruyakanaasayake.mp3",
+    "title": "ゆるやかな朝焼け",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_yuruyakanaasayake.html",
+    "url": "https://amachamusic.chagasi.com/mp3/yuruyakanaasayake.mp3"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "chapter": "オープニング",
+      "promises": ["何ができるか", "始め方と使い方", "安全な任せ方", "料金とコツ"],
+      "lines": [
+        { "who": "metan", "face": "think", "text": "Codexって最近よく聞くけど\n{結局なにがすごい}の？", "speech": "コーデックスって、最近よく聞くけど、結局なにがすごいの？", "mark": "?" },
+        { "who": "zundamon", "face": "happy", "text": "AIが{自分で手を動かして}\nコードを仕上げてくれるのだ！", "speech": "エーアイが自分で手を動かして、コードを仕上げてくれるのだ！", "mark": "!" },
+        { "who": "metan", "face": "normal", "text": "名前は知ってても\n使い方がよくわからないのよね", "speech": "名前は知ってても、使い方がよくわからないのよね。" },
+        { "who": "zundamon", "face": "explain", "text": "この動画で{始め方からコツまで}\n全部まとめて解説するのだ", "speech": "この動画で、始め方からコツまで、全部まとめて解説するのだ。" }
+      ]
+    },
+    {
+      "type": "agenda",
+      "chapter": "オープニング",
+      "lines": [
+        { "who": "zundamon", "face": "normal", "text": "今日の内容はこんな感じなのだ", "speech": "今日の内容は、こんな感じなのだ。" },
+        { "who": "metan", "face": "happy", "text": "盛りだくさんね\nよろしくお願いするわ", "speech": "盛りだくさんね。よろしくお願いするわ。", "mark": "♪" }
+      ]
+    },
+    {
+      "type": "compare",
+      "chapter": "Codexとは",
+      "title": "チャットAI と コーディングエージェント の違い",
+      "left": { "title": "チャットAI", "color": "gray", "items": ["質問に答えてくれる", "コードを貼り付けるのは自分", "動かして確かめるのも自分"] },
+      "right": { "title": "Codex（エージェント）", "color": "green", "items": ["ファイルを読んで理解する", "コードを自分で書き換える", "コマンドやテストも実行する"] },
+      "rightAt": 2,
+      "lines": [
+        { "who": "metan", "face": "think", "text": "ChatGPTに聞くのと\n何が違うの？", "speech": "チャットジーピーティーに聞くのと、何が違うの？", "mark": "?" },
+        { "who": "zundamon", "face": "explain", "text": "チャットAIは{答えるだけ}\n貼り付けて動かすのは自分なのだ", "speech": "チャットエーアイは答えるだけ。貼り付けて動かすのは、自分なのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "Codexは{ファイルを読んで、書き換えて}\n{テストまで実行}するのだ", "speech": "コーデックスは、ファイルを読んで、書き換えて、テストまで実行するのだ。" },
+        { "who": "metan", "face": "happy", "text": "相談相手じゃなくて\n{手を動かす同僚}って感じね", "speech": "相談相手じゃなくて、手を動かす同僚って感じね。" },
+        { "who": "zundamon", "face": "happy", "text": "まさにそれなのだ！\n公式も{コーディングエージェント}と呼んでいるのだ", "speech": "まさにそれなのだ！公式も、コーディングエージェントと呼んでいるのだ。", "mark": "!" }
+      ]
+    },
+    {
+      "type": "cards",
+      "chapter": "4つの使い方",
+      "title": "Codex を使える場所は <g>4つ</g>",
+      "cols": 4,
+      "items": [
+        { "icon": "terminal", "kicker": "ターミナル", "title": "CLI", "sub": "codex と打って起動", "at": 1 },
+        { "icon": "editor", "kicker": "エディタ", "title": "IDE 拡張", "sub": "VS Code・Cursor など", "at": 2 },
+        { "icon": "app", "kicker": "アプリ", "title": "デスクトップ", "sub": "ChatGPT アプリで", "at": 3 },
+        { "icon": "cloud", "kicker": "クラウド", "title": "Codex Cloud", "sub": "Web・スマホからも", "at": 4 }
+      ],
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "Codexを使える場所は\n{4つ}あるのだ", "speech": "コーデックスを使える場所は、4つあるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "1つ目は{CLI}\nターミナルで直接使うのだ", "speech": "1つ目は、シーエルアイ。ターミナルで、直接使うのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "2つ目は{IDE拡張}\nVS CodeやCursorの中で使えるのだ", "speech": "2つ目は、アイディーイー拡張。ブイエスコードや、カーソルの中で使えるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "3つ目は{デスクトップアプリ}\n画面で操作したい人向けなのだ", "speech": "3つ目は、デスクトップアプリ。画面で操作したい人向けなのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "4つ目は{Codex Cloud}\nクラウドに作業を任せられるのだ", "speech": "4つ目は、コーデックスクラウド。クラウドに作業を任せられるのだ。" },
+        { "who": "metan", "face": "think", "text": "どれから使えばいいのかしら？", "speech": "どれから使えばいいのかしら？", "mark": "?" },
+        { "who": "zundamon", "face": "explain", "text": "普段エディタを使うなら{IDE拡張}\n黒い画面に慣れてるなら{CLI}がおすすめなのだ", "speech": "普段エディタを使うなら、アイディーイー拡張。黒い画面に慣れてるなら、シーエルアイがおすすめなのだ。" }
+      ]
+    },
+    {
+      "type": "terminal",
+      "chapter": "始め方",
+      "title": "インストールして <g>サインイン</g> するだけ",
+      "window": "ターミナル",
+      "termLines": [
+        { "t": "# Mac / Linux", "c": "comment", "at": 1 },
+        { "t": "$ curl -fsSL https://chatgpt.com/codex/install.sh | sh", "at": 1 },
+        { "t": "# npm や Homebrew でもOK", "c": "comment", "at": 2 },
+        { "t": "$ npm install -g @openai/codex", "at": 2 },
+        { "t": "$ brew install --cask codex", "at": 2 },
+        { "t": "", "at": 3 },
+        { "t": "$ cd my-project", "at": 3 },
+        { "t": "$ codex", "at": 3 },
+        { "t": "> Sign in with ChatGPT", "c": "accent", "at": 4 }
+      ],
+      "side": [
+        { "title": "① インストール", "body": "公式スクリプト・npm・Homebrew", "at": 1 },
+        { "title": "② プロジェクトで起動", "body": "フォルダに移動して codex", "at": 3 },
+        { "title": "③ ChatGPT でサインイン", "body": "プランの範囲で使える", "at": 4 }
+      ],
+      "lines": [
+        { "who": "metan", "face": "normal", "text": "始めるのは難しいの？", "speech": "始めるのは、難しいの？" },
+        { "who": "zundamon", "face": "explain", "text": "Macなら{コマンド1行}で\nインストールできるのだ", "speech": "マックなら、コマンド1行で、インストールできるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{npm}や{Homebrew}からでも\n入れられるのだ", "speech": "エヌピーエムや、ホームブリューからでも、入れられるのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "あとはプロジェクトのフォルダで\n{codex}と打つだけなのだ", "speech": "あとは、プロジェクトのフォルダで、コーデックスと打つだけなのだ。" },
+        { "who": "zundamon", "face": "happy", "text": "最初に{ChatGPTでサインイン}すれば\n準備完了なのだ", "speech": "最初に、チャットジーピーティーでサインインすれば、準備完了なのだ。" },
+        { "who": "metan", "face": "happy", "text": "思ったより{かんたん}ね", "speech": "思ったより、かんたんね。", "mark": "♪" }
+      ]
+    },
+    {
+      "type": "splash",
+      "chapter": "実際の使い方",
+      "steps": [
+        { "label": "① 日本語でも英語でも、やりたいことを書く", "at": 1, "box": [180, 190, 920, 210] },
+        { "label": "② コードを読んで書き換える（差分が見える）", "at": 2, "box": [180, 390, 920, 300] },
+        { "label": "③ テストを実行して結果を確認", "at": 3, "box": [180, 690, 920, 200] },
+        { "label": "④ 結果をレポートにまとめる", "at": 4, "box": [1090, 180, 620, 880] }
+      ],
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "実際の画面を見てみるのだ\nこれは{公式の画面}なのだ", "speech": "実際の画面を、見てみるのだ。これは、公式の画面なのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "まず「{検索を速くして、計測して}」と\nやりたいことを書くのだ", "speech": "まず、検索を速くして、計測して、と、やりたいことを書くのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "するとCodexがコードを読んで\n{書き換えた差分}を見せてくれるのだ", "speech": "すると、コーデックスがコードを読んで、書き換えた差分を見せてくれるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "そのまま{テストを実行}して\n15個のチェックが通ったと報告してるのだ", "speech": "そのままテストを実行して、15個のチェックが通ったと、報告してるのだ。" },
+        { "who": "zundamon", "face": "happy", "text": "最後に{比較の表}まで作って\nまとめてくれたのだ", "speech": "最後に、比較の表まで作って、まとめてくれたのだ。" },
+        { "who": "metan", "face": "happy", "text": "頼んでから確認まで\n{全部ひとりで}やってるのね", "speech": "頼んでから確認まで、全部ひとりでやってるのね。", "mark": "!" }
+      ]
+    },
+    {
+      "type": "cards",
+      "chapter": "実際の使い方",
+      "title": "知っておくと便利な <g>機能</g>",
+      "cols": 3,
+      "items": [
+        { "icon": "image", "kicker": "画像を渡す", "title": "--image", "sub": "スクショや図を見せて頼める", "at": 1 },
+        { "icon": "search", "kicker": "Web検索", "title": "--search", "sub": "最新情報を調べながら作業", "at": 2 },
+        { "icon": "resume", "kicker": "続きから", "title": "codex resume", "sub": "前回の会話を再開", "at": 3 }
+      ],
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "便利な機能も\n{3つ}紹介するのだ", "speech": "便利な機能も、3つ紹介するのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{画像}を渡せば\nスクショを見ながら直してくれるのだ", "speech": "画像を渡せば、スクショを見ながら、直してくれるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{Web検索}をオンにすれば\n最新の情報も調べてくれるのだ", "speech": "ウェブ検索をオンにすれば、最新の情報も、調べてくれるのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "{codex resume}で\n前回の続きから再開できるのだ", "speech": "コーデックスレジュームで、前回の続きから、再開できるのだ。" },
+        { "who": "metan", "face": "happy", "text": "画面のスクショで頼めるのは\n{助かる}わね", "speech": "画面のスクショで頼めるのは、助かるわね。" }
+      ]
+    },
+    {
+      "type": "cards",
+      "chapter": "コマンド",
+      "title": "覚えておきたい <g>スラッシュコマンド</g>",
+      "cols": 4,
+      "mono": true,
+      "items": [
+        { "title": "/init", "sub": "AGENTS.md のひな形を作る", "at": 1 },
+        { "title": "/model", "sub": "モデルと考える深さを選ぶ", "at": 1 },
+        { "title": "/review", "sub": "変更をレビューしてもらう", "at": 2 },
+        { "title": "/diff", "sub": "変更内容（差分）を見る", "at": 2 },
+        { "title": "/permissions", "sub": "どこまで任せるか設定", "at": 3 },
+        { "title": "/status", "sub": "今の設定と使用量を確認", "at": 3 },
+        { "title": "/compact", "sub": "会話を要約して軽くする", "at": 4 },
+        { "title": "/new", "sub": "新しい会話を始める", "at": 4 }
+      ],
+      "lines": [
+        { "who": "metan", "face": "think", "text": "スラッシュで始まるコマンドも\nあるのよね？", "speech": "スラッシュで始まるコマンドも、あるのよね？" },
+        { "who": "zundamon", "face": "explain", "text": "{/init}でルールファイルを作って\n{/model}でモデルを選ぶのだ", "speech": "スラッシュイニットで、ルールファイルを作って、スラッシュモデルで、モデルを選ぶのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{/review}でレビュー\n{/diff}で変更内容を確認するのだ", "speech": "スラッシュレビューで、レビュー。スラッシュディフで、変更内容を確認するのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{/permissions}で任せる範囲\n{/status}で今の設定がわかるのだ", "speech": "スラッシュパーミッションズで、任せる範囲。スラッシュステータスで、今の設定がわかるのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "会話が長くなったら\n{/compact}か{/new}なのだ", "speech": "会話が長くなったら、スラッシュコンパクトか、スラッシュニューなのだ。" },
+        { "who": "metan", "face": "normal", "text": "まずは{/review}と{/diff}を\n覚えておけばよさそうね", "speech": "まずは、スラッシュレビューと、スラッシュディフを、覚えておけばよさそうね。" }
+      ]
+    },
+    {
+      "type": "safety",
+      "chapter": "安全な任せ方",
+      "lines": [
+        { "who": "metan", "face": "think", "text": "AIが勝手にコマンドを動かすの\nちょっと{怖い}わね", "speech": "エーアイが勝手にコマンドを動かすの、ちょっと怖いわね。", "mark": "汗" },
+        { "who": "zundamon", "face": "explain", "text": "だから{サンドボックス}という\n囲いの中で動くのだ", "speech": "だから、サンドボックスという、囲いの中で動くのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{読み取りのみ}なら\nファイルを書き換えないのだ", "speech": "読み取りのみなら、ファイルを書き換えないのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "Gitのフォルダでは\n{作業フォルダの中だけ}書き換えられるのが基本なのだ", "speech": "ギットのフォルダでは、作業フォルダの中だけ、書き換えられるのが基本なのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "制限なしの{フルアクセス}もあるけど\n公式も{おすすめしていない}のだ", "speech": "制限なしの、フルアクセスもあるけど、公式も、おすすめしていないのだ。", "mark": "汗" },
+        { "who": "zundamon", "face": "explain", "text": "それに{ネット接続は最初オフ}\n必要なときだけオンにするのだ", "speech": "それに、ネット接続は、最初はオフ。必要なときだけ、オンにするのだ。" },
+        { "who": "metan", "face": "happy", "text": "まずは{せまく任せて}\n慣れたら広げればいいのね", "speech": "まずは、せまく任せて、慣れたら広げればいいのね。" }
+      ]
+    },
+    {
+      "type": "agentsmd",
+      "chapter": "AGENTS.md",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "上手に使うカギが\n{AGENTS.md}なのだ", "speech": "上手に使うカギが、エージェンツエムディーなのだ。" },
+        { "who": "metan", "face": "think", "text": "なにを書くファイルなの？", "speech": "なにを書くファイルなの？", "mark": "?" },
+        { "who": "zundamon", "face": "normal", "text": "テストの実行方法など\n{プロジェクトのルール}を書いておくのだ", "speech": "テストの実行方法など、プロジェクトのルールを書いておくのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "Codexは作業の前に\n{必ずこのファイルを読む}のだ", "speech": "コーデックスは、作業の前に、必ずこのファイルを読むのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "全体用、リポジトリ用、フォルダ用と\n{近い場所のルールが優先}されるのだ", "speech": "全体用、リポジトリ用、フォルダ用と、近い場所のルールが、優先されるのだ。" },
+        { "who": "metan", "face": "happy", "text": "毎回説明しなくて\n{よくなる}のね", "speech": "毎回説明しなくて、よくなるのね。", "mark": "♪" }
+      ]
+    },
+    {
+      "type": "cloud",
+      "chapter": "Codex Cloud",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "時間のかかる作業は\n{Codex Cloud}に任せるのだ", "speech": "時間のかかる作業は、コーデックスクラウドに任せるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "GitHubのリポジトリをつないで\n{クラウド上の環境}で作業するのだ", "speech": "ギットハブのリポジトリをつないで、クラウド上の環境で、作業するのだ。" },
+        { "who": "metan", "face": "think", "text": "いくつも同時に\n頼めるの？", "speech": "いくつも、同時に頼めるの？", "mark": "?" },
+        { "who": "zundamon", "face": "happy", "text": "タスクごとに作業場所が分かれて\n{並べて進められる}のだ", "speech": "タスクごとに作業場所が分かれて、並べて進められるのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "公式によると\n{パソコンがスリープ中でも}進むのだ", "speech": "公式によると、パソコンがスリープ中でも、進むのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "終わったら中身を確認して\n{プルリクエスト}を作れるのだ", "speech": "終わったら中身を確認して、プルリクエストを作れるのだ。" }
+      ]
+    },
+    {
+      "type": "review",
+      "chapter": "コードレビュー",
+      "lines": [
+        { "who": "metan", "face": "normal", "text": "チームで使うときに\n便利な機能はある？", "speech": "チームで使うときに、便利な機能はある？" },
+        { "who": "zundamon", "face": "explain", "text": "GitHubのプルリクエストで\n{@codex review}とコメントするのだ", "speech": "ギットハブのプルリクエストで、アットコーデックスレビューと、コメントするのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "するとCodexが\n{レビューを投稿}してくれるのだ", "speech": "すると、コーデックスが、レビューを投稿してくれるのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "指摘するのは{重要度の高い問題だけ}\nP0とP1にしぼっているのだ", "speech": "指摘するのは、重要度の高い問題だけ。ピーゼロと、ピーワンに、しぼっているのだ。" },
+        { "who": "metan", "face": "happy", "text": "細かすぎない指摘は\n{ありがたい}わね", "speech": "細かすぎない指摘は、ありがたいわね。" }
+      ]
+    },
+    {
+      "type": "terminal",
+      "chapter": "自動化",
+      "title": "<g>codex exec</g> で自動化",
+      "window": "ターミナル（自動化）",
+      "termLines": [
+        { "t": "$ codex exec \"リポジトリの構成を要約して\"", "at": 1 },
+        { "t": "→ 最終結果だけが出力される", "c": "comment", "at": 1 },
+        { "t": "", "at": 2 },
+        { "t": "$ codex exec --json \"テストの失敗を調べて\"", "at": 2 },
+        { "t": "→ JSON で受け取ってスクリプトで処理", "c": "comment", "at": 2 },
+        { "t": "", "at": 3 },
+        { "t": "# 編集させるときは", "c": "comment", "at": 3 },
+        { "t": "$ codex exec --sandbox workspace-write \"...\"", "at": 3 }
+      ],
+      "side": [
+        { "title": "対話なしで1回実行", "body": "CI やスクリプトに組み込める", "at": 1 },
+        { "title": "--json で機械向けの出力", "body": "結果を別の処理へ渡せる", "at": 2 },
+        { "title": "最初は読み取りのみ", "body": "編集させるときだけ許可する", "at": 3 }
+      ],
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "上級者向けには\n{codex exec}もあるのだ", "speech": "上級者向けには、コーデックスエグゼックもあるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "対話なしで1回だけ動かして\n{結果だけ}受け取れるのだ", "speech": "対話なしで1回だけ動かして、結果だけ、受け取れるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{JSON}で出力すれば\nほかのスクリプトにも渡せるのだ", "speech": "ジェイソンで出力すれば、ほかのスクリプトにも、渡せるのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "最初は{読み取りのみ}だから\n編集させるときは許可するのだ", "speech": "最初は、読み取りのみだから、編集させるときは、許可するのだ。" },
+        { "who": "metan", "face": "happy", "text": "毎晩のチェックとかに\n{使えそう}ね", "speech": "毎晩のチェックとかに、使えそうね。" }
+      ]
+    },
+    {
+      "type": "price",
+      "chapter": "料金",
+      "lines": [
+        { "who": "metan", "face": "normal", "text": "気になるお値段は？", "speech": "気になる、お値段は？" },
+        { "who": "zundamon", "face": "explain", "text": "Codexは{ChatGPTのプランに含まれる}のだ\n別料金はいらないのだ", "speech": "コーデックスは、チャットジーピーティーのプランに含まれるのだ。別料金は、いらないのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{無料プランやGo}でも\n軽く試すことはできるのだ", "speech": "無料プランや、ゴーでも、軽く試すことはできるのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "CLIやIDE、Cloudまで使うなら\n{月20ドルのPlus}からなのだ", "speech": "シーエルアイや、アイディーイー、クラウドまで使うなら、月20ドルの、プラスからなのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "がっつり使う人は\n{月100ドルからのPro}もあるのだ", "speech": "がっつり使う人は、月100ドルからの、プロもあるのだ。" },
+        { "who": "metan", "face": "think", "text": "使える量には\n{上限}があるのよね？", "speech": "使える量には、上限があるのよね？" },
+        { "who": "zundamon", "face": "explain", "text": "プランと使い方で変わるのだ\n{/status}で使用量を確認できるのだ", "speech": "プランと使い方で、変わるのだ。スラッシュステータスで、使用量を確認できるのだ。" }
+      ]
+    },
+    {
+      "type": "cards",
+      "chapter": "上手に使うコツ",
+      "title": "Codex を上手に使う <g>5つのコツ</g>",
+      "cols": 5,
+      "numbered": true,
+      "items": [
+        { "title": "ゴールを具体的に", "sub": "完了条件まで書く", "at": 1 },
+        { "title": "小さく分けて頼む", "sub": "1回1テーマ", "at": 2 },
+        { "title": "AGENTS.mdを育てる", "sub": "テスト方法を書く", "at": 3 },
+        { "title": "差分は必ず読む", "sub": "/diff と /review", "at": 4 },
+        { "title": "権限はせまく", "sub": "慣れたら広げる", "at": 5 }
+      ],
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "最後に{上手に使うコツ}を\n5つ紹介するのだ", "speech": "最後に、上手に使うコツを、5つ紹介するのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "1つ目、{ゴールを具体的に}\n「テストが通ったら完了」まで書くのだ", "speech": "1つ目、ゴールを具体的に。テストが通ったら完了、まで書くのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "2つ目、{小さく分けて}頼むのだ\n1回に1テーマが基本なのだ", "speech": "2つ目、小さく分けて頼むのだ。1回に1テーマが基本なのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "3つ目、{AGENTS.md}に\nテストの方法を書いておくのだ", "speech": "3つ目、エージェンツエムディーに、テストの方法を書いておくのだ。" },
+        { "who": "zundamon", "face": "explain", "text": "4つ目、{差分は必ず自分で読む}\nAIまかせにしないのだ", "speech": "4つ目、差分は必ず自分で読む。エーアイまかせにしないのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "5つ目、{権限はせまく}始めて\n慣れたら広げるのだ", "speech": "5つ目、権限はせまく始めて、慣れたら広げるのだ。" },
+        { "who": "metan", "face": "happy", "text": "人に仕事を頼むときと\n{同じコツ}なのね", "speech": "人に仕事を頼むときと、同じコツなのね。", "mark": "!" }
+      ]
+    },
+    {
+      "type": "compare",
+      "chapter": "まとめ",
+      "title": "Codex が向いている人",
+      "left": { "title": "向いている人", "color": "green", "items": ["毎日コードを書く", "テストやレビューを任せたい", "作業を並べて進めたい"] },
+      "right": { "title": "今のままでOK", "color": "gray", "items": ["たまに質問するだけ", "コードはほとんど書かない"] },
+      "rightAt": 1,
+      "rightFrac": 0.55,
+      "lines": [
+        { "who": "metan", "face": "think", "text": "結局どんな人に\nおすすめなのかしら？", "speech": "結局、どんな人に、おすすめなのかしら？" },
+        { "who": "zundamon", "face": "explain", "text": "{毎日コードを書く人}には強い味方\nたまに聞くだけなら今のままでOKなのだ", "speech": "毎日コードを書く人には、強い味方。たまに聞くだけなら、今のままで、オーケーなのだ。" }
+      ]
+    },
+    {
+      "type": "summary",
+      "chapter": "まとめ",
+      "lines": [
+        { "who": "metan", "face": "happy", "text": "書くだけじゃなく\n{確かめるところまで}やってくれるのね", "speech": "書くだけじゃなく、確かめるところまで、やってくれるのね。" },
+        { "who": "zundamon", "face": "explain", "text": "まずは{無料プランで試して}\n小さな作業から任せてみるのだ", "speech": "まずは無料プランで試して、小さな作業から、任せてみるのだ。" },
+        { "who": "zundamon", "face": "happy", "text": "役に立ったら{高評価とチャンネル登録}\nよろしくなのだ！", "speech": "役に立ったら、高評価と、チャンネル登録、よろしくなのだ！", "mark": "!" }
+      ]
+    }
+  ]
+}

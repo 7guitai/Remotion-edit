@@ -1,0 +1,66 @@
+【タイトル】
+【完全版】OpenAI Codexの使い方を全部解説！始め方・コマンド・安全設定・AGENTS.md・料金まで
+
+（ほかの候補）
+・Codex完全ガイド｜AIが自分でコードを直してテストまでする「コーディングエージェント」の使い方【2026年11月】
+・もうコピペしない。OpenAI Codexの始め方から上手な任せ方まで6分で解説【ずんだもん】
+
+【概要欄】
+OpenAIのコーディングエージェント「Codex」の使い方を、ずんだもんと四国めたんが約6分でまとめて解説します。
+チャットAIとの違い、4つの使い方、インストール、実際の画面、スラッシュコマンド、安全な任せ方（サンドボックス）、AGENTS.md、Codex Cloud、GitHubでのコードレビュー、codex execでの自動化、料金、上手に使うコツまで、この1本でひと通りわかります。
+
+▼ 目次
+0:00 オープニング
+0:20 Codexとは（チャットAIとの違い）
+0:41 4つの使い方（CLI・IDE・アプリ・Cloud）
+1:12 始め方（インストールとサインイン）
+1:32 実際の使い方
+2:17 覚えておきたいスラッシュコマンド
+2:47 安全な任せ方（サンドボックス）
+3:17 AGENTS.md
+3:39 Codex Cloud
+4:02 GitHubでのコードレビュー
+4:23 codex execで自動化
+4:43 料金
+5:13 上手に使う5つのコツ
+5:43 まとめ
+
+▼ この動画のポイント
+・Codexはファイルを読んで、コードを書き換えて、テストまで実行するコーディングエージェント
+・使える場所：CLI（ターミナル）／IDE拡張（VS Code・Cursorなど）／デスクトップアプリ／Codex Cloud
+・始め方：インストールして、プロジェクトのフォルダで codex → ChatGPTでサインイン
+・便利な機能：--image（画像を渡す）、--search（Web検索）、codex resume（続きから）
+・スラッシュコマンド：/init /model /review /diff /permissions /status /compact /new
+・サンドボックス：読み取りのみ（read-only）／作業フォルダ内（workspace-write）／フルアクセス（非推奨）。ネット接続は最初オフ
+・AGENTS.md：作業の前に読むプロジェクトのルール。近い場所のファイルが優先（/initでひな形）
+・Codex Cloud：タスクごとに作業場所が分かれ、並べて進められる。確認してプルリクエストへ
+・コードレビュー：GitHubのPRで「@codex review」。重要度の高い問題（P0・P1）を指摘
+・自動化：codex exec（--jsonで機械向けの出力、最初は読み取りのみ）
+・料金：ChatGPTのプランに含まれる（無料$0・Go$8・Plus$20・Pro$100〜／月）。CLI・IDE・CloudはPlusから
+
+▼ 上手に使う5つのコツ
+1. ゴールを具体的に（完了の条件まで書く）
+2. 小さく分けて頼む
+3. AGENTS.md にテストの方法を書く
+4. 差分は必ず自分で読む（/diff・/review）
+5. 権限はせまく始めて、慣れたら広げる
+
+※2026年11月時点の公式情報にもとづいています。料金・上限・機能は変わることがあるので、最新は公式ページで確認してください。
+
+▼ 出典
+OpenAI ヘルプセンター「Codex in ChatGPT」 https://help.openai.com/en/articles/11369540-codex-in-chatgpt
+Codex ドキュメント https://learn.chatgpt.com/docs
+Codex 料金 https://learn.chatgpt.com/docs/pricing
+GitHub連携・コードレビュー https://learn.chatgpt.com/docs/third-party/github
+AGENTS.md https://learn.chatgpt.com/docs/agent-configuration/agents-md
+Codex 公式リポジトリ（Apache-2.0） https://github.com/openai/codex
+※動画内のCLI画面は公式リポジトリの画像、ドキュメント画面は公式ドキュメントのものです。
+
+▼ クレジット
+VOICEVOX:ずんだもん
+VOICEVOX:四国めたん
+立ち絵：坂本アヒル 様（ずんだもん立ち絵素材2.3／四国めたん立ち絵素材2.1）
+BGM：甘茶の音楽工房「ゆるやかな朝焼け」
+ロゴ：Simple Icons
+
+#Codex #OpenAI #AIコーディング #ChatGPT #プログラミング #AIエージェント #ずんだもん
