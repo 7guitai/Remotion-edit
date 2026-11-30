@@ -1,9 +1,13 @@
 #!/usr/bin/env bash
 # ショート動画を 素材取得 → 音声合成（VOICEVOX）→ レンダリング → 品質検査 まで通しで作る
-# 使い方（ホスト側）: docker compose run --rm render bash docker/make-short.sh konjac-short
+# 使い方（ホスト側）: docker compose run --rm render bash docker/make-short.sh tkg-short
 set -euo pipefail
-ID="${1:-konjac-short}"
-SB="src/reference-presets/shorts2ch/${ID}.json"
+ID="${1:-tkg-short}"
+SB=""
+for d in trend shorts2ch; do
+  if [ -f "src/reference-presets/${d}/${ID}.json" ]; then SB="src/reference-presets/${d}/${ID}.json"; break; fi
+done
+[ -n "$SB" ] || { echo "絵コンテ ${ID}.json が見つかりません" >&2; exit 1; }
 VOICEVOX_URL="${VOICEVOX_URL:-http://voicevox:50021}"
 
 echo "== 1/4 素材の取得（いらすとや・甘茶の音楽工房。Git には含めない）"
@@ -19,5 +23,5 @@ python3 scripts/master_audio.py "out/${ID}.raw.mp4" "out/${ID}.mp4"
 
 echo "== 4/4 品質検査"
 python3 -m scripts.video_reference review --video "out/${ID}.mp4" \
-  --plan "src/reference-presets/shorts2ch/${ID}.timed.json" --out "artifacts/video-reference/review/${ID}" || true
+  --plan "${SB%.json}.timed.json" --out "artifacts/video-reference/review/${ID}" || true
 echo "完了: out/${ID}.mp4 / artifacts/video-reference/review/${ID}/quality-report.md"

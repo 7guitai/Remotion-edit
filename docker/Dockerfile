@@ -13,8 +13,8 @@ COPY package.json package-lock.json ./
 # 社内プロキシ等で独自 CA が必要な環境では、ビルド時に secret "extra_ca" として渡せる（任意）
 RUN --mount=type=secret,id=extra_ca,required=false \
     if [ -f /run/secrets/extra_ca ]; then export NODE_EXTRA_CA_CERTS=/run/secrets/extra_ca; fi; \
-    npm ci --no-audit --no-fund && npx remotion browser ensure
+    npm ci --no-audit --no-fund --maxsockets=4 --fetch-retries=4 && npx remotion browser ensure
 
 # ソースはビルド時に焼き込まず、compose でリポジトリをマウントする（node_modules はイメージ側を使う）
 ENV REMOTION_CONCURRENCY=4
-CMD ["bash", "docker/make-short.sh", "konjac-short"]
+CMD ["bash", "docker/make-short.sh", "tkg-short"]

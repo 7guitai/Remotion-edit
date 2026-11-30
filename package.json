@@ -11,9 +11,9 @@
     "lint": "tsc --noEmit",
     "description": "python3 scripts/make_description.py",
     "video-ref": "python3 -m scripts.video_reference",
-    "test:video-ref": "python3 -m unittest discover -s scripts/video_reference/tests -t . && node --experimental-strip-types --test scripts/video_reference/tests/timeline.test.mjs scripts/video_reference/tests/shorts2ch.test.mjs",
+    "test:video-ref": "python3 -m unittest discover -s scripts/video_reference/tests -t . && node --experimental-strip-types --test scripts/video_reference/tests/timeline.test.mjs scripts/video_reference/tests/trend.test.mjs",
     "render:reference-demo": "remotion render src/index.ts reference-demo out/reference-demo.mp4",
-    "render:konjac-short": "remotion render src/index.ts konjac-short out/konjac-short.mp4"
+    "short": "docker compose run --rm render bash docker/make-short.sh"
   },
   "dependencies": {
     "@remotion/cli": "4.0.529",

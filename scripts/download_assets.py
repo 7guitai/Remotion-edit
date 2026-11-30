@@ -2,7 +2,7 @@
 
 - いらすとや の画像 → public/illustrations/
 - フリーBGM（甘茶の音楽工房）→ public/bgm/
-- ショート動画の絵コンテ（src/reference-presets/shorts2ch/*.json）の素材 → public/<illustrations_dir>/, public/bgm/
+- ショート動画の絵コンテ（src/reference-presets/{shorts2ch,trend}/*.json）の素材（いらすとや・ぱくたそ等）→ public/<illustrations_dir>/, public/bgm/
 
 どちらも素材の再配布が禁止されているため Git には含めていない。レンダリング前にこのスクリプトで取得する。
 """
@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 EPISODES = ROOT / "src" / "episodes"
-SHORTS = ROOT / "src" / "reference-presets" / "shorts2ch"
+SHORTS_DIRS = [ROOT / "src" / "reference-presets" / d for d in ("shorts2ch", "trend")]
 
 
 def download(url: str, out: Path, label: str) -> None:
@@ -43,7 +43,7 @@ def main() -> None:
             download(url, ROOT / "public" / "illustrations" / name, info["irasutoya"])
 
 
-    for path in sorted(SHORTS.glob("*.json")):
+    for path in sorted(p for d in SHORTS_DIRS for p in d.glob("*.json")):
         if path.name.endswith(".timed.json"):
             continue
         sb = json.loads(path.read_text(encoding="utf-8"))

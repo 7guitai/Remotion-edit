@@ -6,9 +6,9 @@ import {
   DEMO_PLAN,
   ReferenceDemo,
 } from "./reference-presets/demo/ReferenceDemo";
-import konjacShort from "./reference-presets/shorts2ch/konjac-short.timed.json";
-import { calculateTwoChShortMetadata, TwoChShort } from "./reference-presets/shorts2ch/TwoChShort";
-import type { ShortStoryboard } from "./reference-presets/shorts2ch/types";
+import tkgShort from "./reference-presets/trend/tkg-short.timed.json";
+import { calculateTrendShortMetadata, TrendShort } from "./reference-presets/trend/TrendShort";
+import type { TrendStoryboard } from "./reference-presets/trend/types";
 import { calculateMetadata, FPS } from "./slides";
 import { Video } from "./Video";
 
@@ -41,16 +41,16 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{ plan: DEMO_PLAN }}
         calculateMetadata={calculateReferenceDemoMetadata}
       />
-      {/* 参考動画 ye7ufNgKvhE の抽象構造（2ch 風対比型）を独自台本で再構築したショート */}
+      {/* 参考動画 ye7ufNgKvhE の抽象構造（話者「台詞」形式の対比型ショート）を独自台本・フリー写真で再構築 */}
       <Composition
-        id="konjac-short"
-        component={TwoChShort}
-        durationInFrames={1767}
+        id="tkg-short"
+        component={TrendShort}
+        durationInFrames={1632}
         fps={30}
         width={1080}
         height={1920}
-        defaultProps={{ storyboard: konjacShort as ShortStoryboard }}
-        calculateMetadata={calculateTwoChShortMetadata}
+        defaultProps={{ storyboard: tkgShort as TrendStoryboard }}
+        calculateMetadata={calculateTrendShortMetadata}
       />
     </>
   );

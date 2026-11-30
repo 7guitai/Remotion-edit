@@ -31,22 +31,27 @@
 
 - 分析キット: `docs/video-reference/references/ye7ufNgKvhE/`（YouTube 1fps 観察ベースの推定。rights_status=unknown のため抽象構造のみ使用）
 - プリセット: `src/reference-presets/shorts2ch/`（SunburstRotatingBg、FramedCard、TsukkomiStack、CenterPhotoFrame + PhotoCaptionPill、自作 SVG イラスト）
-- 新作: Composition `konjac-short`（こんにゃく芋・11 カット・約 59 秒）。絵コンテ `konjac-short.json`（手書き）→ 音声合成で `konjac-short.timed.json`（生成物）
-- 素材: いらすとや 18 点（1 作品 20 点以内）、BGM 甘茶の音楽工房「3時のおやつ」。どちらも再配布禁止のため Git には含めず `npm run assets` で取得
-- 音声: VOICEVOX（四国めたん=驚き役 赤、ずんだもん=マイペース役 青、青山龍星=解説 緑/見出し、春日部つむぎ=ツッコミ 黄土）。効果音は FFmpeg で合成（自作）
-- 仕上げ: FFmpeg loudnorm 2 パスで -14 LUFS / -1.5 dBTP
+- 新作: Composition `tkg-short`（卵かけご飯・11 カット・約 54 秒）。`src/reference-presets/trend/`
+  - 参考動画の実フレーム（YouTube 公開サムネイル、確認用のみ・非再利用）で採寸した型: 極太ゴシック（Noto Sans JP Black, OFL）の
+    白カード＋太い黒枠＋右下の硬い影、`話者「台詞」` 形式、中央に実写写真、回転する集中線背景。上段カードは写真上端に接して上へ伸びる
+  - 絵コンテ `tkg-short.json`（手書き）→ 音声合成で `tkg-short.timed.json`（生成物。カード表示 = 発話開始）
+  - 写真: ぱくたそ 11 点（人物が写らない食材・道具・風景のみ。規約上、人物写真を「話者」に見立てる使い方はしない）。
+    再配布禁止のため Git には含めず `npm run assets` で取得
+  - 音声: VOICEVOX（玄野武宏=外国人/科学者 赤、ずんだもん=日本人 青、四国めたん=解説 緑・見出し、春日部つむぎ=ツッコミ 黄土）。読みは audio_query の kana で全文確認
+  - BGM 甘茶の音楽工房「3時のおやつ」、効果音は FFmpeg で自作。仕上げは loudnorm 2 パスで -14 LUFS / -1.5 dBTP
 
 ### Docker で通し実行
 
 ```bash
 docker compose up -d voicevox          # VOICEVOX エンジン（CPU）
-docker compose run --rm render         # 素材取得 → 音声合成・タイミング決定 → レンダリング → 音量正規化 → 品質検査
-# → out/konjac-short.mp4, artifacts/video-reference/review/konjac-short/quality-report.md
+docker compose run --rm render         # 素材取得 → 音声合成・タイミング決定 → レンダリング → 音量正規化 → 品質検査（tkg-short）
+docker compose run --rm render bash docker/make-short.sh <id>   # 他の絵コンテ
+# → out/<id>.mp4, artifacts/video-reference/review/<id>/quality-report.md
 ```
 
 プロキシ配下でビルドする場合は Docker 標準のビルド引数 `HTTPS_PROXY` と、独自 CA を secret `extra_ca` で渡せる。
 
 ### 公開時に概要欄へ入れるクレジット
 
-VOICEVOX:四国めたん / VOICEVOX:ずんだもん / VOICEVOX:青山龍星 / VOICEVOX:春日部つむぎ / イラスト: いらすとや / BGM: 甘茶の音楽工房「3時のおやつ」
+VOICEVOX:玄野武宏 / VOICEVOX:ずんだもん / VOICEVOX:四国めたん / VOICEVOX:春日部つむぎ / 写真: ぱくたそ（https://www.pakutaso.com、表記は任意）/ BGM: 甘茶の音楽工房「3時のおやつ」
 （甘茶の音楽工房の曲を使った動画は Content ID に登録しない）

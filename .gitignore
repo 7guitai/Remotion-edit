@@ -10,3 +10,5 @@ __pycache__/
 # 参考動画の分析成果物（元動画・抽出フレーム・音声は Git 管理外）
 artifacts/
 .venv/
+# フリー写真素材（ぱくたそ等）も再配布しない（npm run assets で取得）
+public/photos/

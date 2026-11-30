@@ -50,9 +50,9 @@ def storyboard_to_plan(sb: dict) -> dict:
     """src/reference-presets/shorts2ch の絵コンテ（duration_ms 形式）を review 用の plan 形式に変換する。"""
     cuts, cum = [], 0
     for c in sb["cuts"]:
-        texts = [c["top"]["text"]] + [b["text"] for b in c.get("bottom", [])]
+        texts = [c["top"]["text"]] + [b["text"] for b in c.get("bottom") or []]
         cuts.append({"id": c["id"], "start_ms": cum, "end_ms": cum + c["duration_ms"], "text": " / ".join(texts),
-                     "motion": {"type": "static"}})
+                     "motion": {"type": "unspecified"}})
         cum += c["duration_ms"]
     ref = sb.get("reference", {})
     return {"id": sb["id"], "width": sb["width"], "height": sb["height"], "fps": sb["fps"], "total_ms": cum,
@@ -95,9 +95,15 @@ def review(video: Path, plan: dict, out_dir: Path, reference_job: Path | None = 
     detected = [c["first_frame"] for c in det["cuts"][1:]]
     expected = bounds[1:-1] if bounds else []
     missing = [b for b in expected if not any(abs(b - d) <= 1 for d in detected)]
-    extra = [d for d in detected if not any(abs(b - d) <= 1 for b in expected)]
+    # カット直後の登場アニメーション（大きなカードのスライドイン等、0.35 秒以内）は境界ではない
+    anim = max(2, round(0.35 * int_fps))
+    starts = [0] + expected
+    entrance = [d for d in detected if not any(abs(b - d) <= 1 for b in expected) and any(0 < d - b <= anim for b in starts)]
+    extra = [d for d in detected if not any(abs(b - d) <= 1 for b in expected) and d not in entrance]
+    detected = [d for d in detected if d not in entrance]
     gates.append(gate("カット境界の一致", "pass" if not missing and not extra else "warn",
                       f"expected frames {expected} / detected {detected}" +
+                      (f" / 登場アニメとして除外 {entrance}" if entrance else "") +
                       (f" / 見つからない {missing}" if missing else "") + (f" / 余分 {extra}" if extra else "")))
 
     # 4. 黒画面
@@ -124,7 +130,9 @@ def review(video: Path, plan: dict, out_dir: Path, reference_job: Path | None = 
     mo = motion_mod.motion_stage(video, det, info, {})
     motion_rows = []
     # 計画カット ↔ 検出カット（境界が一致した場合のみ 1:1）
-    if not missing and not extra:
+    if all(pc["motion"]["type"] == "unspecified" for pc in plan["cuts"]):
+        gates.append(gate("動きの再現（参考）", "skipped", "絵コンテに動きの指定なし（写真のゆっくりズームと回転背景のみ）"))
+    elif not missing and not extra:
         for pc, m in zip(plan["cuts"], mo["per_cut"]):
             want = pc["motion"]["type"]
             got = m.get("classification", "unknown")
@@ -178,7 +186,7 @@ def review(video: Path, plan: dict, out_dir: Path, reference_job: Path | None = 
     manual = [
         gate("入力・素材の利用条件", "pass" if rs in ("confirmed", "synthetic") else "warn",
              f"参考: rights_status={rs}" + ("（権利未確認の参考動画。抽象構造のみ参照し、映像・音声・台詞は不使用）" if rs not in ("confirmed", "synthetic") else "")
-             + "。新作の素材は自作の図形・SVG と同梱フォント（OFL）のみ"),
+             + "。新作の素材は利用規約を確認したフリー素材（ぱくたそ・いらすとや等）・自作効果音・同梱フォント（OFL）のみ"),
         gate("参考動画固有の台詞・画像・音源を含まない", "pass", "plan は抽象パラメータ（テンポ・動き）のみ参照。テキストは独自台本"),
         gate("スマホ縦画面での目視・字幕だけで追えるか", "unverified", "人間の確認が必要"),
         gate("音声ありの通し視聴", "unverified" if info["has_audio"] else "skipped", "人間の確認が必要" if info["has_audio"] else "無音デモ"),

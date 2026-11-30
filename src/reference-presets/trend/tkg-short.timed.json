@@ -1,0 +1,430 @@
+{
+  "id": "tkg-short",
+  "title": "外国人「生卵をご飯に！？」日本人「うまい！（ズルズル）」",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "reference": {
+    "source_id": "youtube-shorts-ye7ufNgKvhE",
+    "rights_status": "unknown",
+    "note": "参考動画からは抽象構造（話者「台詞」形式の対比・11カット構成・カード配色・積み上げツッコミ・回転背景）のみ使用。題材・台本・写真・音声はすべて別"
+  },
+  "background": {
+    "rayCount": 20,
+    "colorA": "#F29B30",
+    "colorB": "#F7C548",
+    "degPerSec": 6
+  },
+  "illustrations_dir": "photos/tkg-short",
+  "illustrations": {
+    "wattawattaPAR597521575_TP_V.jpg": {
+      "title": "割れかけの卵を落とす卵かけご飯、白米の上に卵を割り落とす瞬間の写真素材",
+      "url": "https://www.pakutaso.com/shared/img/thumb/wattawattaPAR597521575_TP_V.jpg",
+      "page": "https://www.pakutaso.com/20210819224post-36183.html",
+      "site": "ぱくたそ"
+    },
+    "YAMA845007_TP_V.jpg": {
+      "title": "白い茶碗に盛られた卵かけご飯（TKG）召し上がれの写真素材",
+      "url": "https://www.pakutaso.com/shared/img/thumb/YAMA845007_TP_V.jpg",
+      "page": "https://www.pakutaso.com/20170435108tkg-6.html",
+      "site": "ぱくたそ"
+    },
+    "YAMA845002_TP_V.jpg": {
+      "title": "白いお皿の黄身に特製醤油をかける瞬間の写真素材",
+      "url": "https://www.pakutaso.com/shared/img/thumb/YAMA845002_TP_V.jpg",
+      "page": "https://www.pakutaso.com/20170423108post-11137.html",
+      "site": "ぱくたそ"
+    },
+    "reai_2567LOS06_TP_V.jpg": {
+      "title": "ガラス張りの窓から光が差し込む理科室の実験台とフラスコのAI素材",
+      "url": "https://www.pakutaso.com/shared/img/thumb/reai_2567LOS06_TP_V.jpg",
+      "page": "https://www.pakutaso.com/20250826216post-55075.html",
+      "site": "ぱくたそ"
+    },
+    "YAMA845013_TP_V.jpg": {
+      "title": "見ているだけで食欲をそそる竹かごの生たまごの写真素材",
+      "url": "https://www.pakutaso.com/shared/img/thumb/YAMA845013_TP_V.jpg",
+      "page": "https://www.pakutaso.com/20170440108post-11146.html",
+      "site": "ぱくたそ"
+    },
+    "04kissaten22_TP_V.jpg": {
+      "title": "籠に置かれた茶色い卵の食材の写真素材",
+      "url": "https://www.pakutaso.com/shared/img/thumb/04kissaten22_TP_V.jpg",
+      "page": "https://www.pakutaso.com/20220446116post-39940.html",
+      "site": "ぱくたそ"
+    },
+    "YAMA845001_TP_V.jpg": {
+      "title": "平湯温泉の旅館で提供されるTKG用の卵と薬味のネギとゴマの写真素材",
+      "url": "https://www.pakutaso.com/shared/img/thumb/YAMA845001_TP_V.jpg",
+      "page": "https://www.pakutaso.com/20170421108tkg-5.html",
+      "site": "ぱくたそ"
+    },
+    "yuta12-057_TP_V.jpg": {
+      "title": "金属製の餌入れからエサをついばむ白い鶏の採食風景の写真素材",
+      "url": "https://www.pakutaso.com/shared/img/thumb/yuta12-057_TP_V.jpg",
+      "page": "https://www.pakutaso.com/20240317089post-50925.html",
+      "site": "ぱくたそ"
+    },
+    "YAMA845021_TP_V.jpg": {
+      "title": "栄太郎の朝食メニュー、湯気立つ卵かけご飯（TKG）の写真素材",
+      "url": "https://www.pakutaso.com/shared/img/thumb/YAMA845021_TP_V.jpg",
+      "page": "https://www.pakutaso.com/20170443108tkg-10.html",
+      "site": "ぱくたそ"
+    },
+    "PAK65_chikyuugitohon_TP_V.jpg": {
+      "title": "地球儀と古書が並ぶアンティーク棚の写真素材",
+      "url": "https://www.pakutaso.com/shared/img/thumb/PAK65_chikyuugitohon_TP_V.jpg",
+      "page": "https://www.pakutaso.com/20130821218post-3139.html",
+      "site": "ぱくたそ"
+    },
+    "oogriPAR59721-94_TP_V.jpg": {
+      "title": "卵の殻が割れて生卵がたれるたまご欠けごはんの写真素材",
+      "url": "https://www.pakutaso.com/shared/img/thumb/oogriPAR59721-94_TP_V.jpg",
+      "page": "https://www.pakutaso.com/20250202052post-53887.html",
+      "site": "ぱくたそ"
+    }
+  },
+  "voices": {
+    "speakerA": {
+      "speaker": 11,
+      "name": "玄野武宏",
+      "speed": 1.22,
+      "intonation": 1.3
+    },
+    "speakerB": {
+      "speaker": 3,
+      "name": "ずんだもん",
+      "speed": 1.22,
+      "intonation": 1.15
+    },
+    "narrator": {
+      "speaker": 2,
+      "name": "四国めたん",
+      "speed": 1.22
+    },
+    "sceneLabel": {
+      "speaker": 2,
+      "name": "四国めたん",
+      "speed": 1.15
+    },
+    "tsukkomi": {
+      "speaker": 8,
+      "name": "春日部つむぎ",
+      "speed": 1.25,
+      "intonation": 1.2
+    }
+  },
+  "bgm": {
+    "file": "sanjinooyatsu.mp3",
+    "title": "3時のおやつ",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_sanjinooyatsu.html",
+    "url": "https://amachamusic.chagasi.com/mp3/sanjinooyatsu.mp3",
+    "volume": 0.085
+  },
+  "se": {
+    "card": "se/card-pop.wav",
+    "punch": "se/punch.wav",
+    "volume": 0.35
+  },
+  "credits": [
+    "VOICEVOX:玄野武宏",
+    "VOICEVOX:ずんだもん",
+    "VOICEVOX:四国めたん",
+    "VOICEVOX:春日部つむぎ",
+    "写真: ぱくたそ（https://www.pakutaso.com）",
+    "BGM: 甘茶の音楽工房「3時のおやつ」"
+  ],
+  "cuts": [
+    {
+      "id": "C01",
+      "duration_ms": 4296,
+      "beat": "冒頭フック（対比）",
+      "photo": {
+        "src": "wattawattaPAR597521575_TP_V.jpg",
+        "position": "50% 60%"
+      },
+      "top": {
+        "text": "外国人\n「生卵を\nご飯にかけて\n食べるの！？」",
+        "role": "speakerA",
+        "speech": "生卵をご飯に、かけて食べるの！？",
+        "delay_ms": 200,
+        "voice": "voice/tkg-short/C01_0.wav",
+        "voice_ms": 2101
+      },
+      "bottom": [
+        {
+          "text": "日本人「うまい！\n（ズルズル）」",
+          "role": "speakerB",
+          "speech": "うまい！ずるずる",
+          "delay_ms": 2431,
+          "voice": "voice/tkg-short/C01_1.wav",
+          "voice_ms": 1515
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "duration_ms": 5682,
+      "beat": "舞台設定・常識の提示",
+      "photo": {
+        "src": "YAMA845001_TP_V.jpg",
+        "position": "50% 50%"
+      },
+      "top": {
+        "text": "日本の朝の定番\n「卵かけご飯」",
+        "role": "sceneLabel",
+        "speech": "にほんの朝の定番、卵かけご飯。",
+        "delay_ms": 200,
+        "voice": "voice/tkg-short/C02_0.wav",
+        "voice_ms": 2517
+      },
+      "bottom": [
+        {
+          "text": "外国人「生の卵は\nお腹を壊すって\n習ったぞ！？」",
+          "role": "speakerA",
+          "speech": "生の卵は、お腹を壊すって習ったぞ！？",
+          "delay_ms": 2847,
+          "voice": "voice/tkg-short/C02_1.wav",
+          "voice_ms": 2485
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "duration_ms": 5117,
+      "beat": "常識破り＋3連ツッコミ",
+      "photo": {
+        "src": "YAMA845002_TP_V.jpg",
+        "position": "50% 55%"
+      },
+      "top": {
+        "text": "日本人\n「醤油をたらして\n混ぜたら完成！」",
+        "role": "speakerB",
+        "speech": "醤油をたらして、混ぜたら完成！",
+        "delay_ms": 200,
+        "voice": "voice/tkg-short/C03_0.wav",
+        "voice_ms": 2347
+      },
+      "bottom": [
+        {
+          "text": "外国人「混ぜる！？」",
+          "role": "speakerA",
+          "speech": "混ぜる！？",
+          "delay_ms": 2677,
+          "voice": "voice/tkg-short/C03_1.wav",
+          "voice_ms": 544
+        },
+        {
+          "text": "外国人「生のまま！？」",
+          "role": "speakerA",
+          "speech": "生のまま！？",
+          "delay_ms": 3311,
+          "voice": "voice/tkg-short/C03_2.wav",
+          "voice_ms": 715
+        },
+        {
+          "text": "日本人「おかわり！」",
+          "role": "speakerB",
+          "speech": "お代わり！",
+          "delay_ms": 4116,
+          "voice": "voice/tkg-short/C03_3.wav",
+          "voice_ms": 651
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "duration_ms": 2993,
+      "beat": "核心の謎",
+      "photo": {
+        "src": "reai_2567LOS06_TP_V.jpg",
+        "position": "50% 60%"
+      },
+      "top": {
+        "text": "科学者\n「なんで日本の\n卵だけ生で\n平気なんや…？」",
+        "role": "speakerA",
+        "speech": "なんでにほんの卵だけ、なまで平気なんや？",
+        "delay_ms": 200,
+        "voice": "voice/tkg-short/C04_0.wav",
+        "voice_ms": 2443
+      }
+    },
+    {
+      "id": "C05",
+      "duration_ms": 6083,
+      "beat": "とぼけ＋2連ツッコミ",
+      "photo": {
+        "src": "oogriPAR59721-94_TP_V.jpg",
+        "position": "50% 60%"
+      },
+      "top": {
+        "text": "日本人\n「子どもの頃から\n食べてるし\n知らん！」",
+        "role": "speakerB",
+        "speech": "子どもの頃から食べてるし、知らん！",
+        "delay_ms": 200,
+        "voice": "voice/tkg-short/C05_0.wav",
+        "voice_ms": 2347
+      },
+      "bottom": [
+        {
+          "text": "理由ゼロで草",
+          "role": "tsukkomi",
+          "speech": "理由ゼロで、くさ",
+          "delay_ms": 2677,
+          "voice": "voice/tkg-short/C05_1.wav",
+          "voice_ms": 1291
+        },
+        {
+          "text": "でも説得力はある",
+          "role": "tsukkomi",
+          "speech": "でも、説得力はある",
+          "delay_ms": 4058,
+          "voice": "voice/tkg-short/C05_2.wav",
+          "voice_ms": 1675
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "duration_ms": 4891,
+      "beat": "事実アンカー1（仕組み）",
+      "photo": {
+        "src": "yuta12-057_TP_V.jpg",
+        "position": "50% 40%"
+      },
+      "top": {
+        "text": "日本の卵は\n出荷前に洗浄・殺菌\nヒビも1個ずつ\n検査している",
+        "role": "narrator",
+        "speech": "にほんの卵は出荷前に洗浄、殺菌。ヒビも一個ずつ検査している。",
+        "delay_ms": 200,
+        "voice": "voice/tkg-short/C06_0.wav",
+        "voice_ms": 4341
+      }
+    },
+    {
+      "id": "C07",
+      "duration_ms": 4443,
+      "beat": "事実アンカー2（期限）",
+      "photo": {
+        "src": "04kissaten22_TP_V.jpg",
+        "position": "50% 50%"
+      },
+      "top": {
+        "text": "賞味期限は\n「生で食べられる\n期限」のこと\n過ぎたら加熱調理",
+        "role": "narrator",
+        "speech": "賞味期限は、なまで食べられる期限のこと。過ぎたら加熱調理。",
+        "delay_ms": 200,
+        "voice": "voice/tkg-short/C07_0.wav",
+        "voice_ms": 3893
+      }
+    },
+    {
+      "id": "C08",
+      "duration_ms": 4467,
+      "beat": "予想の裏切り",
+      "photo": {
+        "src": "YAMA845013_TP_V.jpg",
+        "position": "50% 30%"
+      },
+      "top": {
+        "text": "科学者「つまり…\n生で食べる前提で\n管理されてる\nってことか！」",
+        "role": "speakerA",
+        "speech": "つまり、なまで食べる前提で、管理されてるってことか！",
+        "delay_ms": 200,
+        "voice": "voice/tkg-short/C08_0.wav",
+        "voice_ms": 3200
+      },
+      "bottom": [
+        {
+          "text": "科学者\n「ガチすぎる…」",
+          "role": "speakerA",
+          "speech": "ガチすぎる",
+          "delay_ms": 3530,
+          "voice": "voice/tkg-short/C08_1.wav",
+          "voice_ms": 587
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "duration_ms": 5420,
+      "beat": "天丼＋視聴者代弁",
+      "photo": {
+        "src": "YAMA845007_TP_V.jpg",
+        "position": "50% 58%"
+      },
+      "top": {
+        "text": "日本人\n「難しいことは\nいいから\nもう1杯！」",
+        "role": "speakerB",
+        "speech": "難しいことはいいから、もう一杯！",
+        "delay_ms": 200,
+        "voice": "voice/tkg-short/C09_0.wav",
+        "voice_ms": 2485
+      },
+      "bottom": [
+        {
+          "text": "日本人「卵もう1個！」",
+          "role": "speakerB",
+          "speech": "卵、もう一個！",
+          "delay_ms": 2815,
+          "voice": "voice/tkg-short/C09_1.wav",
+          "voice_ms": 1408
+        },
+        {
+          "text": "結局それ",
+          "role": "tsukkomi",
+          "speech": "結局それ",
+          "delay_ms": 4313,
+          "voice": "voice/tkg-short/C09_2.wav",
+          "voice_ms": 757
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "duration_ms": 4507,
+      "beat": "由来と残る謎",
+      "photo": {
+        "src": "PAK65_chikyuugitohon_TP_V.jpg",
+        "position": "50% 50%"
+      },
+      "top": {
+        "text": "卵かけご飯を\n広めたのは\n明治時代の\n岸田吟香とされる",
+        "role": "narrator",
+        "speech": "卵かけご飯を広めたのは、明治時代の、岸田吟香とされる。",
+        "delay_ms": 200,
+        "voice": "voice/tkg-short/C10_0.wav",
+        "voice_ms": 3957
+      }
+    },
+    {
+      "id": "C11",
+      "duration_ms": 6548,
+      "beat": "メタ視点オチ",
+      "photo": {
+        "src": "YAMA845021_TP_V.jpg",
+        "position": "50% 58%"
+      },
+      "top": {
+        "text": "外国人\n「でも最初に\n生卵をご飯に\nかけた人\n勇者すぎない？」",
+        "role": "speakerA",
+        "speech": "でも最初に、生卵をご飯にかけた人、勇者すぎない？",
+        "delay_ms": 200,
+        "voice": "voice/tkg-short/C11_0.wav",
+        "voice_ms": 3435
+      },
+      "bottom": [
+        {
+          "text": "日本人\n「勇者に感謝！」",
+          "role": "speakerB",
+          "speech": "勇者に、感謝！",
+          "fontScale": 1.2,
+          "delay_ms": 3765,
+          "voice": "voice/tkg-short/C11_1.wav",
+          "voice_ms": 1483
+        }
+      ]
+    }
+  ]
+}

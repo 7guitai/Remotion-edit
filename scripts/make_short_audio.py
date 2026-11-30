@@ -1,6 +1,6 @@
 """ショート動画の絵コンテに音声を付け、音声の長さに合わせてカードとカットの時間を決め直す。
 
-    python3 scripts/make_short_audio.py src/reference-presets/shorts2ch/konjac-short.json
+    python3 scripts/make_short_audio.py src/reference-presets/trend/tkg-short.json
     → public/voice/<id>/<cut>_<n>.wav（VOICEVOX）、public/se/*.wav（自作の効果音）、<storyboard>.timed.json
 
 VOICEVOX エンジンは Docker で起動しておく（docker compose up -d voicevox）。

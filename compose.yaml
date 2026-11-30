@@ -1,6 +1,6 @@
 # 使い方:
 #   docker compose up -d voicevox                       # VOICEVOX エンジン（CPU 版）
-#   docker compose run --rm render                      # 素材取得 → 音声 → レンダリング → 検査（konjac-short）
+#   docker compose run --rm render                      # 素材取得 → 音声 → レンダリング → 検査（tkg-short）
 #   docker compose run --rm render bash docker/make-short.sh <id>
 services:
   voicevox:
@@ -19,6 +19,7 @@ services:
     depends_on:
       voicevox:
         condition: service_started
+    command: ["bash", "docker/make-short.sh", "tkg-short"]
     environment:
       VOICEVOX_URL: http://voicevox:50021
     volumes:
