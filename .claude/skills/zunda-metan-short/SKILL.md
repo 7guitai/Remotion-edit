@@ -21,7 +21,7 @@ description: ずんだもん＋四国めたんの掛け合いで、AIツール�
 7. **静止画で確認 → 修正**を繰り返す（文字のはみ出し・重なりを必ず目で見る）
 8. **書き出し＋音量調整**（-14 LUFS）→ `references/render.md`
 9. **タイトルと概要欄**：`src/shorts/<id>/description.txt` → `references/description.md`
-10. コミット・プッシュし、動画ファイルと概要欄をユーザーに渡す。
+10. コミット・プッシュし、`scripts/package_video.py` で作った **`<ID>_一式.zip`（圧縮動画＋サムネイル＋概要欄）と `<ID>_720p.mp4`** をユーザーに渡す（毎回この形・`references/render.md`）。
 
 ## 守ること
 
