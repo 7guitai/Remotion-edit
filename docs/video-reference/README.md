@@ -26,3 +26,11 @@
 - Remotion 公式 Agent Skills（`npx remotion skills add`）の導入: 外部取得のため未実施。必要なら Remotion 4.0.529 との互換を確認のうえ別途導入
 - 非公式の外部 Skill（06-sources.md 記載）: 未監査・未導入
 - 音声付きデモ・VOICEVOX 連携、既存エピソード形式へのアダプタ
+
+## 参考動画 ye7ufNgKvhE（Gemini 分析キット）からの制作
+
+- 分析キット: `docs/video-reference/references/ye7ufNgKvhE/`（YouTube 1fps 観察ベースの推定。rights_status=unknown のため抽象構造のみ使用）
+- プリセット: `src/reference-presets/shorts2ch/`（SunburstRotatingBg、FramedCard、TsukkomiStack、CenterPhotoFrame + PhotoCaptionPill、自作 SVG イラスト）
+- 新作: Composition `konjac-short`（こんにゃく芋・11 カット 48 秒、独自台本 `konjac-short.json`）。`npm run render:konjac-short`
+- 検査: `python3 -m scripts.video_reference review --video out/konjac-short.mp4 --plan src/reference-presets/shorts2ch/konjac-short.json --out artifacts/video-reference/review/konjac-short`
+- 未対応: 音声（VOICEVOX ナレーション・BGM）なしの無音版

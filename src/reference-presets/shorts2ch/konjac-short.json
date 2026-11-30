@@ -1,0 +1,54 @@
+{
+  "id": "konjac-short",
+  "title": "生だと口が痛い芋を、日本人はなぜ食べる？（こんにゃく芋）",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "reference": {
+    "source_id": "youtube-shorts-ye7ufNgKvhE",
+    "rights_status": "unknown",
+    "note": "参考動画からは抽象構造（11カット対比型・カード配色規則・積み上げツッコミ・回転背景）のみ使用。題材・台本・絵はすべて独自"
+  },
+  "background": { "rayCount": 24, "colorA": "#F7931E", "colorB": "#FFD046", "degPerSec": 6 },
+  "cuts": [
+    { "id": "C01", "duration_ms": 3000, "beat": "冒頭フック（対比）", "visual": "imo-ouch",
+      "top": { "text": "生だと口が痛くなる\nこの芋を…食べる！？", "role": "speakerA" },
+      "bottom": [{ "text": "煮て固めれば\nぷるぷるでうまい！", "role": "speakerB", "delay_ms": 1500 }] },
+    { "id": "C02", "duration_ms": 4000, "beat": "舞台設定・常識の提示", "visual": "field", "caption": "こんにゃく芋",
+      "top": { "text": "群馬県の山あいの畑", "role": "sceneLabel" },
+      "bottom": [{ "text": "その芋、針みたいな\n結晶が入ってて\n危ないんじゃ…！？", "role": "speakerA", "delay_ms": 1000 }] },
+    { "id": "C03", "duration_ms": 5000, "beat": "常識破り＋3連ツッコミ", "visual": "pot", "caption": "ぐつぐつ",
+      "top": { "text": "すりおろして\n灰を溶かした水で煮る！", "role": "speakerB" },
+      "bottom": [
+        { "text": "灰！？", "role": "speakerA", "delay_ms": 2500 },
+        { "text": "なんで灰！？", "role": "speakerA", "delay_ms": 3250 },
+        { "text": "固まるから！", "role": "speakerB", "delay_ms": 4000 }
+      ] },
+    { "id": "C04", "duration_ms": 3000, "beat": "核心の謎", "visual": "question",
+      "top": { "text": "待って、そもそも\nなんで固まるの！？", "role": "speakerA" } },
+    { "id": "C05", "duration_ms": 4000, "beat": "とぼけ＋2連ツッコミ", "visual": "grandma", "caption": "おばあちゃん直伝",
+      "top": { "text": "昔からこうだから\n知らん！うまい！", "role": "speakerB" },
+      "bottom": [
+        { "text": "理屈ゼロで草", "role": "tsukkomi", "delay_ms": 2000 },
+        { "text": "でも味は本物", "role": "tsukkomi", "delay_ms": 2750 }
+      ] },
+    { "id": "C06", "duration_ms": 3000, "beat": "事実アンカー1（仕組み）", "visual": "net",
+      "top": { "text": "芋の食物繊維が\nアルカリで網目になり\nぷるぷるに固まる", "role": "narrator" } },
+    { "id": "C07", "duration_ms": 4000, "beat": "事実アンカー2（数値）", "visual": "years",
+      "top": { "text": "芋は畑で2〜3年かけて\n大きく育てる\n寒さに弱く冬は掘って保管", "role": "narrator" } },
+    { "id": "C08", "duration_ms": 6000, "beat": "予想の裏切り", "visual": "scale",
+      "top": { "text": "しかもカロリーは\n100gでたった5kcal\nほぼ水と食物繊維！？", "role": "speakerA" },
+      "bottom": [{ "text": "じゃあなんで\nお腹ふくれるの！？", "role": "speakerA", "delay_ms": 4500 }] },
+    { "id": "C09", "duration_ms": 5000, "beat": "天丼＋視聴者代弁", "visual": "oden",
+      "top": { "text": "味がしみて\nうまいからヨシ！", "role": "speakerB" },
+      "bottom": [
+        { "text": "おかわり！", "role": "speakerB", "delay_ms": 2500 },
+        { "text": "結局それなのよ", "role": "tsukkomi", "delay_ms": 3250 }
+      ] },
+    { "id": "C10", "duration_ms": 5000, "beat": "有力説と残る謎", "visual": "origin",
+      "top": { "text": "灰で固める食べ方は\n大陸から伝わったとされ\n最初の発見者は不明", "role": "narrator" } },
+    { "id": "C11", "duration_ms": 6000, "beat": "メタ視点オチ", "visual": "thinker",
+      "top": { "text": "最初に『この芋を\n灰で煮よう』と\n思った人、何者…？", "role": "speakerA" },
+      "bottom": [{ "text": "天才すぎる！", "role": "speakerB", "delay_ms": 4000, "fontScale": 1.25 }] }
+  ]
+}

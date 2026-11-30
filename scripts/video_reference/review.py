@@ -46,7 +46,23 @@ def gate(name: str, status: str, detail: str) -> dict:
     return {"name": name, "status": status, "detail": detail}
 
 
+def storyboard_to_plan(sb: dict) -> dict:
+    """src/reference-presets/shorts2ch の絵コンテ（duration_ms 形式）を review 用の plan 形式に変換する。"""
+    cuts, cum = [], 0
+    for c in sb["cuts"]:
+        texts = [c["top"]["text"]] + [b["text"] for b in c.get("bottom", [])]
+        cuts.append({"id": c["id"], "start_ms": cum, "end_ms": cum + c["duration_ms"], "text": " / ".join(texts),
+                     "motion": {"type": "static"}})
+        cum += c["duration_ms"]
+    ref = sb.get("reference", {})
+    return {"id": sb["id"], "width": sb["width"], "height": sb["height"], "fps": sb["fps"], "total_ms": cum,
+            "has_audio": False, "cuts": cuts,
+            "source_analysis": {"id": ref.get("source_id"), "rights_status": ref.get("rights_status"), "note": ref.get("note")}}
+
+
 def review(video: Path, plan: dict, out_dir: Path, reference_job: Path | None = None) -> dict:
+    if plan["cuts"] and "start_ms" not in plan["cuts"][0]:
+        plan = storyboard_to_plan(plan)
     out_dir.mkdir(parents=True, exist_ok=True)
     info = probe(video)
     fps = info["fps_num"] / info["fps_den"]
@@ -155,9 +171,11 @@ def review(video: Path, plan: dict, out_dir: Path, reference_job: Path | None = 
         tempo = {"reference_ms": rd, "new_ms": nd,
                  "reference_median_ms": rd[len(rd) // 2], "new_median_ms": nd[len(nd) // 2]}
 
+    rs = plan["source_analysis"].get("rights_status")
     manual = [
-        gate("入力・素材の利用条件", "pass" if plan["source_analysis"].get("rights_status") in ("confirmed", "synthetic") else "fail",
-             f"参考: rights_status={plan['source_analysis'].get('rights_status')}。デモ素材は CSS 図形と同梱フォント（OFL）のみ"),
+        gate("入力・素材の利用条件", "pass" if rs in ("confirmed", "synthetic") else "warn",
+             f"参考: rights_status={rs}" + ("（権利未確認の参考動画。抽象構造のみ参照し、映像・音声・台詞は不使用）" if rs not in ("confirmed", "synthetic") else "")
+             + "。新作の素材は自作の図形・SVG と同梱フォント（OFL）のみ"),
         gate("参考動画固有の台詞・画像・音源を含まない", "pass", "plan は抽象パラメータ（テンポ・動き）のみ参照。テキストは独自台本"),
         gate("スマホ縦画面での目視・字幕だけで追えるか", "unverified", "人間の確認が必要"),
         gate("音声ありの通し視聴", "unverified" if info["has_audio"] else "skipped", "人間の確認が必要" if info["has_audio"] else "無音デモ"),

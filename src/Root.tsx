@@ -6,6 +6,9 @@ import {
   DEMO_PLAN,
   ReferenceDemo,
 } from "./reference-presets/demo/ReferenceDemo";
+import konjacShort from "./reference-presets/shorts2ch/konjac-short.json";
+import { calculateTwoChShortMetadata, TwoChShort } from "./reference-presets/shorts2ch/TwoChShort";
+import type { ShortStoryboard } from "./reference-presets/shorts2ch/types";
 import { calculateMetadata, FPS } from "./slides";
 import { Video } from "./Video";
 
@@ -37,6 +40,17 @@ export const RemotionRoot: React.FC = () => {
         height={DEMO_PLAN.height}
         defaultProps={{ plan: DEMO_PLAN }}
         calculateMetadata={calculateReferenceDemoMetadata}
+      />
+      {/* 参考動画 ye7ufNgKvhE の抽象構造（2ch 風対比型）を独自台本で再構築したショート */}
+      <Composition
+        id="konjac-short"
+        component={TwoChShort}
+        durationInFrames={1440}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ storyboard: konjacShort as ShortStoryboard }}
+        calculateMetadata={calculateTwoChShortMetadata}
       />
     </>
   );
