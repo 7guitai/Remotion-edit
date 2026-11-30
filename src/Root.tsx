@@ -6,6 +6,7 @@ import { Video } from "./Video";
 import { FPS as SHORT_FPS, HEIGHT, WIDTH } from "./shorts/common/timeline";
 import { SHORTS } from "./shorts";
 import { CodexGuideThumb } from "./shorts/codex-guide/Thumbnail";
+import { AiBasicsThumb } from "./shorts/ai-basics/Thumbnail";
 
 // src/episodes/*.json の1ファイル＝1本の動画（コンポジションIDはエピソードの id）
 export const RemotionRoot: React.FC = () => {
@@ -39,6 +40,7 @@ export const RemotionRoot: React.FC = () => {
       ))}
       {/* サムネイル */}
       <Composition id="codex-guide-thumb" component={CodexGuideThumb} durationInFrames={30} fps={30} width={1280} height={720} />
+      <Composition id="ai-basics-thumb" component={AiBasicsThumb} durationInFrames={30} fps={30} width={1280} height={720} />
     </>
   );
 };

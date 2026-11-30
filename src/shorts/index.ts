@@ -10,6 +10,8 @@ import { CodexWide } from "./codex-wide/Short";
 import { TIMELINE as CODEX_WIDE_TIMELINE } from "./codex-wide/theme";
 import { CodexGuide } from "./codex-guide/Short";
 import { TIMELINE as CODEX_GUIDE_TIMELINE } from "./codex-guide/theme";
+import { AiBasics } from "./ai-basics/Short";
+import { TIMELINE as AI_BASICS_TIMELINE } from "./ai-basics/theme";
 // <new-short-imports>
 
 // width / height を省略すると縦型（1080×1920）。横動画は width: 1920, height: 1080
@@ -22,5 +24,6 @@ export const SHORTS: ShortEntry[] = [
   // 横動画（1920×1080）
   { id: "codex-wide", component: CodexWide, durationInFrames: CODEX_WIDE_TIMELINE.total, width: 1920, height: 1080 },
   { id: "codex-guide", component: CodexGuide, durationInFrames: CODEX_GUIDE_TIMELINE.total, width: 1920, height: 1080 },
+  { id: "ai-basics", component: AiBasics, durationInFrames: AI_BASICS_TIMELINE.total, width: 1920, height: 1080 },
   // <new-short-entries>
 ];
