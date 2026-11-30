@@ -1,5 +1,5 @@
 import React from "react";
-import { Composition, Still } from "remotion";
+import { Composition } from "remotion";
 import { EPISODES } from "./episodes";
 import { calculateMetadata, FPS } from "./slides";
 import { Video } from "./Video";
@@ -38,7 +38,7 @@ export const RemotionRoot: React.FC = () => {
         />
       ))}
       {/* サムネイル */}
-      <Still id="codex-guide-thumb" component={CodexGuideThumb} width={1280} height={720} />
+      <Composition id="codex-guide-thumb" component={CodexGuideThumb} durationInFrames={30} fps={30} width={1280} height={720} />
     </>
   );
 };

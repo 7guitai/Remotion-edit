@@ -5,10 +5,10 @@ import { AppIcon } from "../common/parts";
 import { TimedLine } from "../common/timeline";
 import { ASSET, C, FONT, GRAD, SHADOW } from "./theme";
 
-// YouTube サムネイル（1280×720）。npx remotion still codex-guide-thumb out/codex-guide-thumb.png
+// YouTube サムネイル（1280×720）。npx remotion still codex-guide-thumb out/codex-guide-thumb.png --frame=10（frame 0 はまばたき中）
 const POSE: TimedLine[] = [
   { who: "zundamon", face: "explain", text: "", index: 0, from: 0, duration: 1, end: 1 },
-  { who: "metan", face: "happy", text: "", index: 1, from: 0, duration: 1, end: 1 },
+  { who: "metan", face: "normal", text: "", index: 1, from: 0, duration: 1, end: 1 },
 ];
 
 export const CodexGuideThumb: React.FC = () => (
