@@ -43,7 +43,7 @@
 VOICEVOX:ずんだもん
 VOICEVOX:四国めたん
 立ち絵：坂本アヒル 様（ずんだもん立ち絵素材2.3／四国めたん立ち絵素材2.1）
-BGM：甘茶の音楽工房「ゆるやかな朝焼け」
+BGM：甘茶の音楽工房「放課後の海辺」
 ロゴ：Simple Icons
 
 #生成AI #ChatGPT #AI入門 #Claude #Gemini #初心者 #ずんだもん
