@@ -16,6 +16,7 @@ import { SmartGlasses } from "./smart-glasses/Short";
 import { TIMELINE as SMART_GLASSES_TIMELINE } from "./smart-glasses/theme";
 import { GeminiTasksShort } from "./gemini-tasks/Short";
 import { TIMELINE as GEMINI_TASKS_TIMELINE } from "./gemini-tasks/theme";
+import { ChannelTrailer, TRAILER_TIMELINE } from "./channel-trailer/Trailer";
 // <new-short-imports>
 
 // width / height を省略すると縦型（1080×1920）。横動画は width: 1920, height: 1080
@@ -31,5 +32,7 @@ export const SHORTS: ShortEntry[] = [
   { id: "ai-basics", component: AiBasics, durationInFrames: AI_BASICS_TIMELINE.total, width: 1920, height: 1080 },
   { id: "smart-glasses", component: SmartGlasses, durationInFrames: SMART_GLASSES_TIMELINE.total, width: 1920, height: 1080 },
   { id: "gemini-tasks-short", component: GeminiTasksShort, durationInFrames: GEMINI_TASKS_TIMELINE.total },
+  // チャンネル紹介の予告編（横）
+  { id: "channel-trailer", component: ChannelTrailer, durationInFrames: TRAILER_TIMELINE.total, width: 1920, height: 1080 },
   // <new-short-entries>
 ];

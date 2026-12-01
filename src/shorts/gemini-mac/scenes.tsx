@@ -170,8 +170,6 @@ export const HookScene: React.FC<{ scene: S }> = ({ scene }) => {
           </div>
         </Center>
       ) : null}
-      <Sfx at={8} name="pop" volume={0.25} />
-      <Sfx at={ansAt + 6} name="ding" volume={0.3} />
     </Stage>
   );
 };
@@ -240,9 +238,6 @@ export const PainScene: React.FC<{ scene: S }> = ({ scene }) => {
           コピペ {count}回目…
         </Pill>
       </div>
-      {[0, 34, 68, 102, 136].map((f) => (
-        <Sfx key={f} at={f + 17} name="pop" volume={0.12} />
-      ))}
     </Stage>
   );
 };
@@ -283,7 +278,6 @@ export const NewsScene: React.FC<{ scene: S }> = ({ scene }) => {
           </Card>
         </Center>
       ) : null}
-      <Sfx at={nameAt} name="ding" volume={0.3} />
     </Stage>
   );
 };
@@ -383,7 +377,6 @@ export const DemoScene: React.FC<{ scene: S }> = ({ scene }) => {
           )}
         </Pill>
       </Center>
-      <Sfx at={l1} name="pop" volume={0.25} />
     </Stage>
   );
 };
@@ -430,9 +423,6 @@ export const ExamplesScene: React.FC<{ scene: S }> = ({ scene }) => {
           );
         })}
       </div>
-      {at.map((f, i) => (
-        <Sfx key={i} at={f} name="pop" volume={0.22} />
-      ))}
     </Stage>
   );
 };
@@ -504,11 +494,6 @@ export const SafetyScene: React.FC<{ scene: S }> = ({ scene }) => {
           </div>
         </Card>
       </div>
-      <Sfx at={at + 2} name="pop" volume={0.22} />
-      <Sfx at={at + 14} name="pop" volume={0.18} />
-      <Sfx at={at + 22} name="pop" volume={0.18} />
-      <Sfx at={at + dur * 0.45} name="pop" volume={0.22} />
-      <Sfx at={at + dur * 0.45 + 30} name="ding" volume={0.3} />
     </Stage>
   );
 };
@@ -575,9 +560,6 @@ export const CaveatScene: React.FC<{ scene: S }> = ({ scene }) => {
           </Pill>
         </div>
       ) : null}
-      {REQS.map((_, i) => (
-        <Sfx key={i} at={at + 2 + i * 7} name="pop" volume={0.18} />
-      ))}
     </Stage>
   );
 };
@@ -629,9 +611,6 @@ export const PrepareScene: React.FC<{ scene: S }> = ({ scene }) => {
           );
         })}
       </div>
-      {TODO.map((_, i) => (
-        <Sfx key={i} at={at + 4 + (span * 0.7 * i) / TODO.length} name="pop" volume={0.22} />
-      ))}
     </Stage>
   );
 };
@@ -666,8 +645,6 @@ export const SummaryScene: React.FC<{ scene: S }> = ({ scene }) => {
           </div>
         </Center>
       ) : null}
-      <Sfx at={2} name="ding" volume={0.3} />
-      <Sfx at={saveAt + 2} name="pop" volume={0.3} />
     </Stage>
   );
 };

@@ -1,5 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Audio, Img, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { ShortAudio } from "../common/audio";
 import { Character } from "../common/Character";
 import { Subtitle } from "../common/Subtitle";
 import envelope from "./envelope.json";
@@ -116,13 +117,6 @@ const NameTab = (name: string, color: string) => (
 // ---------------- 全体 ----------------
 
 export const OrcaShort: React.FC = () => {
-  const { durationInFrames } = useVideoConfig();
-  const bgmVolume = (f: number) =>
-    interpolate(f, [0, 10, durationInFrames - 40, durationInFrames], [0, BGM_VOLUME, BGM_VOLUME, 0], {
-      extrapolateLeft: "clamp",
-      extrapolateRight: "clamp",
-    });
-
   return (
     <AbsoluteFill style={{ background: C.bg, overflow: "hidden" }}>
       <Background />
@@ -145,12 +139,12 @@ export const OrcaShort: React.FC = () => {
       <Character id="metan" lines={TIMELINE.lines} envelope={envelope as number[][]} />
       <Character id="zundamon" lines={TIMELINE.lines} envelope={envelope as number[][]} />
 
-      {TIMELINE.lines.map((l) => (
-        <Sequence key={l.index} from={l.from} durationInFrames={l.duration + 6} layout="none">
-          <Audio src={ASSET(`voice/${String(l.index).padStart(3, "0")}.wav`)} />
-        </Sequence>
-      ))}
-      <Audio src={staticFile(`bgm/${SCRIPT.bgm.file}`)} volume={bgmVolume} loop />
+      <ShortAudio
+        lines={TIMELINE.lines}
+        total={TIMELINE.total}
+        voice={(i) => ASSET(`voice/${String(i).padStart(3, "0")}.wav`)}
+        bgmFile={SCRIPT.bgm.file}
+      />
     </AbsoluteFill>
   );
 };

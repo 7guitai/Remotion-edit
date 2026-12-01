@@ -61,9 +61,6 @@ export const HookScene: React.FC<{ scene: TimedScene }> = ({ scene }) => {
           </div>
         );
       })}
-      {[2, 8, 14].map((f) => (
-        <Sfx key={f} at={f} name="pop" volume={0.25} />
-      ))}
 
       <Center top={470} style={{ ...q, opacity: (q.opacity as number) * (frame >= answerAt ? dim : 1) }}>
         <Panel style={{ padding: "26px 54px 32px" }}>
@@ -85,7 +82,6 @@ export const HookScene: React.FC<{ scene: TimedScene }> = ({ scene }) => {
           </div>
         </Center>
       ) : null}
-      <Sfx at={answerAt + 2} name="ding" volume={0.35} />
     </Stage>
   );
 };
@@ -147,10 +143,6 @@ export const PainScene: React.FC<{ scene: TimedScene }> = ({ scene }) => {
           </div>
         </Panel>
       </Center>
-      {[6, 12, 18].map((f) => (
-        <Sfx key={f} at={f} name="pop" volume={0.25} />
-      ))}
-      <Sfx at={totalAt + 20} name="register" volume={0.45} />
 
       {frame >= tagAt ? (
         <div style={{ position: "absolute", right: 50, top: 0, transform: `scale(${tag}) rotate(3deg)` }}>
@@ -159,7 +151,6 @@ export const PainScene: React.FC<{ scene: TimedScene }> = ({ scene }) => {
           </Pill>
         </div>
       ) : null}
-      <Sfx at={tagAt} name="pop" volume={0.4} />
     </Stage>
   );
 };
@@ -195,10 +186,6 @@ export const IntroScene: React.FC<{ scene: TimedScene }> = () => {
           );
         })}
       </Center>
-      <Sfx at={0} name="whoosh" volume={0.3} />
-      {[14, 20, 26].map((f) => (
-        <Sfx key={f} at={f} name="pop" volume={0.25} />
-      ))}
     </Stage>
   );
 };
@@ -268,12 +255,6 @@ export const PickScene: React.FC<{ scene: TimedScene }> = ({ scene }) => {
           </Pill>
         </div>
       ) : null}
-      <Sfx at={0} name="whoosh" volume={0.35} />
-      <Sfx at={20} name="pop" volume={0.3} />
-      {p.tags.map((_, i) => (
-        <Sfx key={i} at={tagsAt + 2 + (scene.lines[1].duration * 0.7 * i) / p.tags.length} name="pop" volume={0.25} />
-      ))}
-      <Sfx at={badgeAt} name="ding" volume={0.3} />
     </Stage>
   );
 };
@@ -303,8 +284,6 @@ export const BudgetScene: React.FC<{ scene: TimedScene }> = ({ scene }) => {
           </div>
         </Panel>
       </Center>
-      <Sfx at={0} name="whoosh" volume={0.3} />
-      <Sfx at={at + 4} name="ding" volume={0.35} />
     </Stage>
   );
 };
@@ -357,13 +336,6 @@ export const WhoScene: React.FC<{ scene: TimedScene }> = ({ scene }) => {
           );
         })}
       </Center>
-      <Sfx at={0} name="whoosh" volume={0.3} />
-      {[0, 6, 12].map((d) => (
-        <Sfx key={`l${d}`} at={at + 2 + d} name="pop" volume={0.22} />
-      ))}
-      {[0, 6, 12].map((d) => (
-        <Sfx key={`r${d}`} at={at + 2 + dur * 0.5 + d} name="pop" volume={0.22} />
-      ))}
     </Stage>
   );
 };
@@ -404,9 +376,6 @@ export const SummaryScene: React.FC<{ scene: TimedScene }> = ({ scene }) => {
           </div>
         );
       })}
-      {SUMMARY.map((_, i) => (
-        <Sfx key={i} at={4 + (dur * i) / 3} name="pop" volume={0.25} />
-      ))}
 
       {frame >= saveAt ? (
         <Center top={620} style={{ opacity: save, transform: `translateY(${(1 - save) * 40}px)` }}>
@@ -416,7 +385,6 @@ export const SummaryScene: React.FC<{ scene: TimedScene }> = ({ scene }) => {
           </Pill>
         </Center>
       ) : null}
-      <Sfx at={saveAt + 2} name="ding" volume={0.35} />
     </Stage>
   );
 };

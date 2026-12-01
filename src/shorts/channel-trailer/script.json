@@ -1,0 +1,58 @@
+{
+  "id": "channel-trailer",
+  "channelName": "ずんだもんのAIノート",
+  "bgm": {
+    "file": "houkagonoumibe.mp3",
+    "title": "放課後の海辺",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_houkagonoumibe.html",
+    "url": "https://amachamusic.chagasi.com/mp3/houkagonoumibe.mp3"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "chapter": "ようこそ",
+      "lines": [
+        { "who": "metan", "face": "think", "text": "AIって気になるけど\n{なんだか難しそう}…", "speech": "エーアイって、気になるけど、なんだか難しそう。", "mark": "?" },
+        { "who": "zundamon", "face": "happy", "text": "そんな人のための\n{ずんだもんのAIノート}なのだ！", "speech": "そんな人のための、ずんだもんの、エーアイノートなのだ！", "mark": "!" }
+      ]
+    },
+    {
+      "type": "pillars",
+      "chapter": "届けるもの",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "ここでは{3つの動画}を届けるのだ", "speech": "ここでは、3つの動画を、届けるのだ。" },
+        { "who": "zundamon", "face": "normal", "text": "{AIの基本}、{ツール完全ガイド}\nそして{1分AIニュース}なのだ", "speech": "エーアイの基本、ツール完全ガイド、そして、1分エーアイニュースなのだ。" }
+      ]
+    },
+    {
+      "type": "promise",
+      "chapter": "約束",
+      "lines": [
+        { "who": "metan", "face": "normal", "text": "料金や機能は\n{公式の情報で確認}してるのよね", "speech": "料金や機能は、公式の情報で、確認してるのよね。" },
+        { "who": "zundamon", "face": "explain", "text": "{日本で使えるか}も\nはっきり伝えるのだ", "speech": "日本で使えるかも、はっきり伝えるのだ。" }
+      ]
+    },
+    {
+      "type": "schedule",
+      "chapter": "スケジュール",
+      "lines": [
+        { "who": "zundamon", "face": "normal", "text": "横動画は{毎週土曜19時}\nショートは{月・水・金の18時}なのだ", "speech": "横動画は、毎週土曜19時。ショートは、月、水、金の、18時なのだ。" }
+      ]
+    },
+    {
+      "type": "start",
+      "chapter": "はじめに",
+      "lines": [
+        { "who": "metan", "face": "happy", "text": "はじめての人は\n{「生成AI 超入門」}から見てね", "speech": "はじめての人は、生成エーアイ超入門から、見てね。", "mark": "♪" }
+      ]
+    },
+    {
+      "type": "cta",
+      "chapter": "チャンネル登録",
+      "lines": [
+        { "who": "zundamon", "face": "happy", "text": "チャンネル登録して\n{一緒にAIを使いこなす}のだ！", "speech": "チャンネル登録して、一緒に、エーアイを使いこなすのだ！", "mark": "!" }
+      ]
+    }
+  ]
+}

@@ -147,9 +147,6 @@ export const HookScene: React.FC<{ scene: Scene }> = ({ scene }) => {
           </div>
         </Center>
       ) : null}
-      <Sfx at={10} name="pop" volume={0.25} />
-      <Sfx at={ansAt + 2} name="whoosh" volume={0.35} />
-      <Sfx at={ansAt + 8} name="ding" volume={0.3} />
     </Stage>
   );
 };
@@ -239,12 +236,6 @@ export const PainScene: React.FC<{ scene: Scene }> = ({ scene }) => {
           </div>
         );
       })}
-      {[8, 22, 36].map((f) => (
-        <Sfx key={f} at={f} name="pop" volume={0.2} />
-      ))}
-      {[0, 4, 8, 12, 16].map((d) => (
-        <Sfx key={`m${d}`} at={messAt + 2 + d} name="pop" volume={0.18} />
-      ))}
     </Stage>
   );
 };
@@ -304,10 +295,6 @@ export const IntroScene: React.FC<{ scene: Scene }> = ({ scene }) => {
           ※ Claude Code などエージェント本体の利用料は別途必要
         </div>
       </div>
-      <Sfx at={0} name="whoosh" volume={0.3} />
-      {[0, 8, 16].map((d) => (
-        <Sfx key={d} at={factsAt + 2 + d} name="pop" volume={0.25} />
-      ))}
     </Stage>
   );
 };
@@ -345,10 +332,6 @@ export const FeatureScene: React.FC<{ scene: Scene }> = ({ scene }) => {
           </Center>
         </>
       )}
-      <Sfx at={0} name="whoosh" volume={0.3} />
-      {(scene.points ?? []).map((_, i) => (
-        <Sfx key={i} at={pointsFrom + (span * i) / (scene.points ?? []).length} name="pop" volume={0.22} />
-      ))}
     </Stage>
   );
 };
@@ -459,12 +442,6 @@ export const OrchestrateScene: React.FC<{ scene: Scene }> = ({ scene }) => {
           <AppWindow width={W} height={560} video="orchestration" startFrom={7 * 30} zoom={{ x: 0.42, y: 0.0, w: 0.58 }} zoomAt={reportAt + 5} />
         </Center>
       ) : null}
-      <Sfx at={10} name="pop" volume={0.25} />
-      {[36, 41, 46].map((f) => (
-        <Sfx key={f} at={f} name="pop" volume={0.22} />
-      ))}
-      <Sfx at={reportAt - 30} name="ding" volume={0.3} />
-      <Sfx at={reportAt} name="whoosh" volume={0.3} />
     </Stage>
   );
 };
@@ -527,9 +504,6 @@ export const AgentsScene: React.FC<{ scene: Scene }> = ({ scene }) => {
           ターミナルで動けば <span style={{ color: C.sea }}>Orcaで動く</span>
         </Pill>
       </Center>
-      {AGENTS.map((_, i) => (
-        <Sfx key={i} at={6 + (span * 0.6 * i) / AGENTS.length} name="pop" volume={0.2} />
-      ))}
     </Stage>
   );
 };
@@ -593,13 +567,6 @@ export const WhoScene: React.FC<{ scene: Scene }> = ({ scene }) => {
           </div>
         );
       })}
-      <Sfx at={0} name="whoosh" volume={0.3} />
-      {[0, 7, 14].map((d) => (
-        <Sfx key={`a${d}`} at={at + 2 + d} name="pop" volume={0.2} />
-      ))}
-      {[0, 7].map((d) => (
-        <Sfx key={`b${d}`} at={at + 2 + dur * 0.55 + d} name="pop" volume={0.2} />
-      ))}
     </Stage>
   );
 };
@@ -666,8 +633,6 @@ export const SummaryScene: React.FC<{ scene: Scene }> = ({ scene }) => {
           </div>
         </Center>
       ) : null}
-      <Sfx at={0} name="whoosh" volume={0.3} />
-      <Sfx at={saveAt + 2} name="ding" volume={0.35} />
     </Stage>
   );
 };

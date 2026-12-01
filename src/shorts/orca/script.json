@@ -2,11 +2,11 @@
   "id": "orca-short",
   "title": "AIエージェントを何体も同時に動かせる「Orca」を解説",
   "bgm": {
-    "file": "happytime.mp3",
-    "title": "ハッピータイム",
+    "file": "houkagonoumibe.mp3",
+    "title": "放課後の海辺",
     "credit": "甘茶の音楽工房",
-    "page": "https://amachamusic.chagasi.com/music_happytime.html",
-    "url": "https://amachamusic.chagasi.com/mp3/happytime.mp3"
+    "page": "https://amachamusic.chagasi.com/music_houkagonoumibe.html",
+    "url": "https://amachamusic.chagasi.com/mp3/houkagonoumibe.mp3"
   },
   "scenes": [
     {
