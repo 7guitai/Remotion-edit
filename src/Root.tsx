@@ -1,10 +1,11 @@
 import React from "react";
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { EPISODES } from "./episodes";
 import { MATH_SHORTS } from "./math-shorts";
 import { calculateMathMetadata, MATH_FPS } from "./math-shorts/timeline";
 import { MATH_LONGS } from "./math-long";
 import { calculateLongMetadata, LONG_FPS } from "./math-long/timeline";
+import { NapierEThumb } from "./math-long/NapierEThumb";
 import { calculateMetadata, FPS } from "./slides";
 import { Video } from "./Video";
 
@@ -60,6 +61,7 @@ export const RemotionRoot: React.FC = () => {
           calculateMetadata={calculateLongMetadata}
         />
       ))}
+      <Still id="napier-e-long-thumbnail" component={NapierEThumb} width={1280} height={720} />
     </>
   );
 };
