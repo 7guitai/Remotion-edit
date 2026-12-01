@@ -8,7 +8,7 @@ const TAIL = 4.0;
 // 文と文のあいだ（音声ファイル自体にも前後に約0.15秒の無音がある）
 const GAP = 0.45;
 
-export type LongLine = { text: string; pause?: number; chapter?: string };
+export type LongLine = { text: string; pause?: number; chapter?: string; key?: string; speech?: string };
 
 export type LongProps = {
   id: string;
