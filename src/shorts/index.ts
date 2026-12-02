@@ -17,6 +17,7 @@ import { TIMELINE as SMART_GLASSES_TIMELINE } from "./smart-glasses/theme";
 import { GeminiTasksShort } from "./gemini-tasks/Short";
 import { TIMELINE as GEMINI_TASKS_TIMELINE } from "./gemini-tasks/theme";
 import { ChannelTrailer, TRAILER_TIMELINE } from "./channel-trailer/Trailer";
+import { PROMPT_LEVELS_TIMELINE, PromptLevelsShort } from "./prompt-levels/Short";
 // <new-short-imports>
 
 // width / height を省略すると縦型（1080×1920）。横動画は width: 1920, height: 1080
@@ -34,5 +35,6 @@ export const SHORTS: ShortEntry[] = [
   { id: "gemini-tasks-short", component: GeminiTasksShort, durationInFrames: GEMINI_TASKS_TIMELINE.total },
   // チャンネル紹介の予告編（横）
   { id: "channel-trailer", component: ChannelTrailer, durationInFrames: TRAILER_TIMELINE.total, width: 1920, height: 1080 },
+  { id: "prompt-levels-short", component: PromptLevelsShort, durationInFrames: PROMPT_LEVELS_TIMELINE.total },
   // <new-short-entries>
 ];

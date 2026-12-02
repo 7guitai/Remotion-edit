@@ -1,0 +1,65 @@
+{
+  "id": "prompt-levels-short",
+  "title": "AIへの頼み方、Lv.1→Lv.3でこんなに変わる",
+  "bgm": {
+    "file": "houkagonoumibe.mp3",
+    "title": "放課後の海辺",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_houkagonoumibe.html",
+    "url": "https://amachamusic.chagasi.com/mp3/houkagonoumibe.mp3"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "chapter": "つかみ",
+      "lines": [
+        { "who": "metan", "face": "think", "text": "AIの答えって\nなんか{微妙}じゃない？", "speech": "エーアイの答えって、なんか、微妙じゃない？", "mark": "?" },
+        { "who": "zundamon", "face": "happy", "text": "頼み方を{レベル3}にすれば\n一発で変わるのだ！", "speech": "頼み方を、レベル3にすれば、一発で変わるのだ！", "mark": "!" }
+      ]
+    },
+    {
+      "type": "level",
+      "chapter": "Lv.1",
+      "level": 1,
+      "prompt": "メール書いて",
+      "reply": "どんなメールでしょうか？\n宛先や目的を教えてください。",
+      "grade": "△",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "Lv.1は{一言だけ}\n「メール書いて」なのだ", "speech": "レベル1は、一言だけ。メール書いて、なのだ。" },
+        { "who": "metan", "face": "think", "text": "これじゃ{何のメールか}\nわからないわね", "speech": "これじゃ、何のメールか、わからないわね。", "mark": "汗" }
+      ]
+    },
+    {
+      "type": "level",
+      "chapter": "Lv.2",
+      "level": 2,
+      "prompt": "取引先の山田さんに、\n打ち合わせの日程変更を\nお願いするメールを書いて",
+      "reply": "山田様\nお世話になっております。\n打ち合わせの日程を変更させて\nいただけないでしょうか…",
+      "grade": "○",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "Lv.2は{相手と目的}を\n足すのだ", "speech": "レベル2は、相手と目的を、足すのだ。" },
+        { "who": "metan", "face": "normal", "text": "だいぶ{それっぽく}\nなったわ", "speech": "だいぶ、それっぽく、なったわ。" }
+      ]
+    },
+    {
+      "type": "level",
+      "chapter": "Lv.3",
+      "level": 3,
+      "prompt": "＋ ていねいに、200字くらいで。\n＋ 候補日を2つ入れて\n（木曜15時／金曜10時）",
+      "reply": "件名：お打ち合わせ日程変更のお願い\n山田様\nいつもお世話になっております。\n来週のお打ち合わせですが、\n①木曜15時 ②金曜10時\nのいずれかに変更いただけますと幸いです。",
+      "grade": "◎",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "Lv.3は{条件}も渡すのだ\n長さ・口調・入れたい情報", "speech": "レベル3は、条件も渡すのだ。長さ、口調、入れたい情報。" },
+        { "who": "metan", "face": "happy", "text": "{そのまま送れる}\nレベルじゃない！", "speech": "そのまま、送れる、レベルじゃない！", "mark": "!" }
+      ]
+    },
+    {
+      "type": "summary",
+      "chapter": "まとめ",
+      "lines": [
+        { "who": "zundamon", "face": "explain", "text": "{相手・目的・条件}\nこの3つを書くだけなのだ", "speech": "相手、目的、条件。この3つを、書くだけなのだ。" },
+        { "who": "metan", "face": "happy", "text": "保存して\n{次に頼むとき}に使ってみてね", "speech": "保存して、次に頼むときに、使ってみてね。", "mark": "♪" }
+      ]
+    }
+  ]
+}

@@ -48,3 +48,12 @@ Shorts の右側（いいね等のボタン）と下部（タイトル・チャ�
 - `useRise`（下からふわっと）、`useSpring`、`Sfx` は `src/shorts/common/parts.tsx`。
 - 長い文字は `whiteSpace: "nowrap"` にして、はみ出したら文字を小さくするか文言を短くする。
 - **必ず静止画で確認**：`npx remotion still <id>-short out.png --frame=<n> --scale=0.4` を各シーン1枚ずつ書き出し、数枚を横に並べて見る。テロップとカードの重なり、カードからのはみ出し、折り返しを直す。
+
+## 「AIノート」演出キット（2026年12月〜の標準）
+
+競合と差別化するため、新しいショートは白い罫線ノートに書き込む演出を基本にする（理由とデータは `channel/09_競合分析と差別化.md`）。
+部品は `src/shorts/common/notebook.tsx`：`NotebookPaper`・`HandText`（手書き文字 Klee One）・`Marker`・`HandCircle`・`HandArrow`・`Sticky`・`Stamp`・`Squiggle`。
+見本は `src/shorts/prompt-levels/Short.tsx`（Lv.1→Lv.3 比較＋ハンコ判定＋付箋まとめ）。
+- 見出しは「ずんだもんのAIノート No.xx」で通し番号を付ける。
+- 手書き文字はスマホで読めるよう 40px 以上。ハンコの文字は2文字までにする。
+- 効果音は付けない（動きだけで見せる）。
