@@ -1,0 +1,13 @@
+# 再生成できる大きなファイル
+assets/
+data/sim.json
+data/tex/
+data/*.blend
+data/*.blend1
+render/frames/
+render/full/
+render/log.txt
+render/list.txt
+audio/out/
+out/
+remotion/node_modules/
