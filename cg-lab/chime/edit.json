@@ -1,0 +1,25 @@
+{
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "duration": 36.0,
+  "sim_offset": 4.3,
+  "release": 3.35,
+  "shots": [
+    {"id": "A_top",    "start": 0.0,  "end": 4.9,  "kind": "move"},
+    {"id": "B_follow", "start": 4.9,  "end": 10.0, "kind": "move"},
+    {"id": "C_macro",  "start": 10.0, "end": 14.3, "kind": "move"},
+    {"id": "D_wide",   "start": 14.3, "end": 19.3, "kind": "move"},
+    {"id": "E_above",  "start": 19.3, "end": 23.4, "kind": "move"},
+    {"id": "F_tray",   "start": 23.4, "end": 26.8, "kind": "move"},
+    {"id": "G_slow",   "start": 26.8, "end": 30.8, "kind": "slow", "sim_from": 12.84, "rate": 0.2},
+    {"id": "H_end",    "start": 30.8, "end": 36.0, "kind": "still"}
+  ],
+  "telops": [
+    {"text": "ビー玉を1個落とすだけで\n1曲、演奏できる？", "from": 0.35, "to": 3.2, "y": 0.62},
+    {"text": "64枚のバーの位置と角度を\n物理シミュレーションで計算", "from": 15.0, "to": 18.9, "y": 0.70},
+    {"text": "0.2倍速", "from": 27.0, "to": 30.5, "y": 0.12, "small": true},
+    {"text": "64枚のバーで、1曲。", "from": 31.8, "to": 35.6, "y": 0.66}
+  ],
+  "counter": {"from": 4.4, "to": 26.0}
+}
