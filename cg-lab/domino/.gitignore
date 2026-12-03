@@ -11,3 +11,5 @@ render/list.txt
 audio/out/
 out/
 remotion/node_modules/
+render/bundle/assets/
+render/bundle/frames/
