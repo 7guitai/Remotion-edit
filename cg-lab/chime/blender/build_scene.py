@@ -436,17 +436,23 @@ for b in D["bars"]:
     t.rotation_euler = (0, 0, math.radians(90))
     # 支え: 振動の節（端から 0.224L）の下にゴムの台、そこへ柱から真鍮の腕
     ang = math.atan2(ctr.y, ctr.x)
+    feet = []
     for k, sx in enumerate((-1, 1)):
         node = ctr + ex * (sx * (0.5 - 0.224) * b["L"]) - ez * (BAR_T / 2 + 0.002)
         g = cylz(f"Grommet_{b['i']:02d}_{k}", 0.0042, 0.004, node, mat_rubber, 24)
         g.rotation_mode = "QUATERNION"
         g.rotation_quaternion = q
         foot = node - ez * 0.0035
-        zp = foot.z if sx < 0 else foot.z - 0.10
-        pa = Vector((math.cos(ang) * POLE_R, math.sin(ang) * POLE_R, zp))
-        rod(f"Arm_{b['i']:02d}_{k}", pa, foot, 0.0022, mat_brass_dark, 12)
-        cylz(f"Collar_{b['i']:02d}_{k}", POLE_R + 0.0035, 0.008, (0, 0, zp), mat_brass_dark, 32, bevel=0.001)
-        cylz(f"Cup_{b['i']:02d}_{k}", 0.0034, 0.003, foot + ez * 0.0, mat_brass_dark, 20)
+        cylz(f"Cup_{b['i']:02d}_{k}", 0.0034, 0.003, foot, mat_brass_dark, 20)
+        feet.append(foot)
+    # 柱から1本の腕: 内側の節の下を通って外側の節まで（バーの下に沿う）
+    zp = feet[0].z - 0.004
+    pa = Vector((math.cos(ang) * POLE_R, math.sin(ang) * POLE_R, zp))
+    elbow = feet[0] - Vector((0, 0, 0.004))
+    rod(f"Arm_{b['i']:02d}", pa, elbow, 0.0019, mat_brass_dark, 12)
+    rod(f"ArmOut_{b['i']:02d}", elbow, feet[1] - ez * 0.002, 0.0017, mat_brass_dark, 12)
+    rod(f"Post_{b['i']:02d}", elbow, feet[0], 0.0015, mat_brass_dark, 10)
+    cylz(f"Collar_{b['i']:02d}", POLE_R + 0.003, 0.007, (0, 0, zp), mat_brass_dark, 32, bevel=0.001)
 
 # ---------------------------------------------------------------- レール（真鍮の丸棒2本）とゲート
 RAIL_R = 0.0022
@@ -508,7 +514,7 @@ glass.name = "MarbleGlass"
 glass.data.shade_smooth()
 mat_set(glass, glass_material("Glass"))
 glass.parent = marble
-vane_cols = [(0.01, 0.10, 0.70), (0.95, 0.42, 0.02), (0.02, 0.45, 0.55)]
+vane_cols = [(0.03, 0.30, 0.95), (1.0, 0.50, 0.05), (0.05, 0.65, 0.75)]
 for k in range(3):
     m, nd, ln = new_mat(f"Vane{k}")
     vb = nd["Principled BSDF"]
@@ -520,7 +526,7 @@ for k in range(3):
     v.name = f"Vane{k}"
     for vert in v.data.vertices:
         x, y = vert.co.x, vert.co.y + 0.5            # x: -0.5..0.5, y: 0..1
-        r = y * 0.62 * MR * math.sqrt(max(0.0, 1 - (2 * x) ** 2 * 0.55))
+        r = y * 0.42 * MR * math.sqrt(max(0.0, 1 - (2 * x) ** 2 * 0.55))
         a = k * 2 * math.pi / 3 + x * math.radians(220)
         vert.co = (x * 1.5 * MR, r * math.cos(a), r * math.sin(a))
     sol = v.modifiers.new("sol", "SOLIDIFY")
@@ -637,23 +643,30 @@ def unwrap(prev, a):
     return a
 
 
-def follow_track(s, tau_p, tau_a, lead=0.0):
-    """カットの各フレームでの、ビー玉の滑らかな位置と、柱まわりの滑らかな角度（先読み lead 秒）"""
+def follow_track(s, sigma_p, sigma_a=None):
+    """カットの各フレームでの、ビー玉の滑らかな位置と柱まわりの角度。
+    前後の時刻を使うガウス平滑（遅れのない追従）: 跳ねる細かい動きはならし、画面の中にビー玉を保つ"""
+    sigma_a = sigma_a or sigma_p
     f0, f1 = frames_of(s)
-    # 先に少し前から追い始めて、カットの頭で落ち着いているようにする
-    pre = int(1.5 * FPS)
-    fs = list(range(max(1, f0 - pre), f1 + 1))
-    lf = lambda f: MPOS.get(min(NFR, f + int(round(lead * FPS))), MPOS[min(NFR, f)])
-    p0 = lf(fs[0])
-    dp = Damped(p0.copy(), tau_p)
-    a_prev = angle_of(p0)
-    da = Damped(a_prev, tau_a)
+    pad = int(3 * max(sigma_p, sigma_a) * FPS) + 1
+    fs = list(range(f0 - pad, f1 + pad + 1))
+    P = [MPOS[min(NFR, max(1, f))] for f in fs]
+    A = []
+    for p in P:
+        a = angle_of(p)
+        A.append(unwrap(A[-1], a) if A else a)
     out = {}
-    for f in fs:
-        p = lf(f)
-        a = unwrap(a_prev, angle_of(p))
-        a_prev = a
-        out[f] = (dp.step(p, 1 / FPS).copy(), da.step(a, 1 / FPS))
+    for k, f in enumerate(fs):
+        if f < f0 or f > f1:
+            continue
+        def gs(vals, sig, zero):
+            acc, wsum = zero, 0.0
+            for j in range(max(0, k - pad), min(len(fs), k + pad + 1)):
+                w = math.exp(-0.5 * ((j - k) / (sig * FPS)) ** 2)
+                acc = acc + vals[j] * w
+                wsum += w
+            return acc / wsum
+        out[f] = (gs(P, sigma_p, Vector()), gs(A, sigma_a, 0.0))
     return out
 
 
@@ -685,7 +698,7 @@ TRK = {}
 def cam_A(f, tv, u):
     # レールの上のビー玉のマクロ。ゲートが開くと転がり出て、最初のバーへ
     s = SH["A_top"]
-    tr = TRK.setdefault("A", follow_track(s, 0.22, 0.3))
+    tr = TRK.setdefault("A", follow_track(s, 0.06))
     mp, _ = tr[f]
     rest = MPOS[1]
     k = smoother((tv - plan.RELEASE) / 1.0)
@@ -696,45 +709,47 @@ def cam_A(f, tv, u):
 
 def cam_B(f, tv, u):
     # 斜め上から、らせんを下っていくビー玉を追う
-    tr = TRK.setdefault("B", follow_track(SH["B_follow"], 0.45, 0.6))
+    tr = TRK.setdefault("B", follow_track(SH["B_follow"], 0.16, 0.3))
     mp, a = tr[f]
-    loc = polar(a - math.radians(42), 0.98, mp.z + 0.24)
-    tgt = Vector((mp.x * 0.75, mp.y * 0.75, mp.z - 0.02))
-    return dict(loc=loc + handheld(tv, 0.003), target=tgt, lens=34, focus=(MPOS[f] - loc).length, fstop=4.0)
+    loc = polar(a - math.radians(38), 0.95, mp.z + 0.22)
+    tgt = mp + Vector((0, 0, -0.02))
+    return dict(loc=loc + handheld(tv, 0.003), target=tgt, lens=50, focus=(MPOS[f] - loc).length, fstop=4.0)
 
 
 def cam_C(f, tv, u):
     # 望遠マクロでバーの高さから並走
-    tr = TRK.setdefault("C", follow_track(SH["C_macro"], 0.28, 0.4))
+    tr = TRK.setdefault("C", follow_track(SH["C_macro"], 0.09, 0.25))
     mp, a = tr[f]
-    loc = polar(a + math.radians(lerp(20, 12, u)), 0.80, mp.z + 0.035)
+    loc = polar(a + math.radians(lerp(24, 16, u)), 0.80, mp.z + 0.045)
     return dict(loc=loc + handheld(tv, 0.0015), target=mp + Vector((0, 0, -0.012)), lens=85, focus=(MPOS[f] - loc).length, fstop=2.8)
 
 
 def cam_D(f, tv, u):
     # 引きの全景: タワー全体と、ゆっくり回り込む
     az = math.radians(lerp(-78, -58, smooth(u)))
-    r = lerp(2.75, 2.45, smooth(u))
+    r = lerp(2.3, 2.05, smooth(u))
     loc = polar(az, r, lerp(1.05, 1.0, u))
     tgt = Vector((0, 0, lerp(1.0, 0.95, u)))
-    return dict(loc=loc + handheld(tv, 0.004), target=tgt, lens=30, focus=(MPOS[f] - loc).length, fstop=5.6)
+    return dict(loc=loc + handheld(tv, 0.004), target=tgt, lens=33, focus=(MPOS[f] - loc).length, fstop=5.6)
 
 
 def cam_E(f, tv, u):
-    # 真上から見下ろす: らせん階段の形。ゆっくり回転
-    loc = Vector((0.10, -0.22, 2.75)) + handheld(tv, 0.004)
-    tgt = Vector((0.02, -0.04, 0.6))
-    return dict(loc=loc, target=tgt, lens=22, focus=(MPOS[f] - loc).length, fstop=8.0, roll=math.radians(lerp(-10, 14, smooth(u))))
+    # 上から見下ろして追う: 下にらせん階段が続く
+    tr = TRK.setdefault("E", follow_track(SH["E_above"], 0.2, 0.4))
+    mp, a = tr[f]
+    loc = polar(a - math.radians(25), 0.62, mp.z + 0.62)
+    return dict(loc=loc + handheld(tv, 0.003), target=mp + Vector((0, 0, -0.03)), lens=32, focus=(MPOS[f] - loc).length, fstop=5.6,
+                roll=math.radians(lerp(-6, 6, smooth(u))))
 
 
 def cam_F(f, tv, u):
     # 床の高さから: 最後の数音と、トレーに飛び込むところ
-    tr = TRK.setdefault("F", follow_track(SH["F_tray"], 0.5, 0.6))
+    tr = TRK.setdefault("F", follow_track(SH["F_tray"], 0.2))
     mp, _ = tr[f]
     tc = Vector((*D["tray"]["center"], 0.03))
     loc = vlerp((1.12, -0.62, 0.30), (1.0, -0.50, 0.24), smooth(u))
     k = smooth((tv - (SH["F_tray"]["start"] + 1.4)) / 1.2)
-    tgt = Vector((0.36, -0.08, 0.30)).lerp(tc + Vector((0, 0, 0.04)), k)
+    tgt = (mp + Vector((0, 0, -0.06))).lerp(tc + Vector((0, 0, 0.04)), k)
     fp = mp.lerp(tc, 0.3 * k)
     return dict(loc=loc + handheld(tv, 0.003), target=tgt, lens=lerp(34, 40, smooth(u)), focus=(fp - loc).length, fstop=4.0)
 
