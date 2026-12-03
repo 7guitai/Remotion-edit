@@ -3,6 +3,7 @@
 > 物理シミュレーションShorts「PHYSICS LAB」は別プロジェクトとして [`physics-lab/`](physics-lab/README.md) にあります。
 > Blender のフォトリアル CG Shorts「小さなドミノで巨大なドミノは倒せる？」は [`cg-lab/domino/`](cg-lab/domino/README.md) にあります。
 > 第2弾「積み木は、机の端からどこまではみ出せる？」は [`cg-lab/overhang/`](cg-lab/overhang/README.md) にあります。
+> 第3弾「ビー玉を1個落とすだけで、1曲演奏できる？」（ASMR）は [`cg-lab/chime/`](cg-lab/chime/README.md) にあります。
 
 白い背景に **テロップ（上）＋イラストや図（中央）** を置き、**ずんだもん（VOICEVOX）が読み上げ**、**BGM** が流れる解説動画を作るプロジェクトです。
 
