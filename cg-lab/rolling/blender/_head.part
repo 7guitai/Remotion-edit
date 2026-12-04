@@ -1,0 +1,47 @@
+"""「中身の詰まった球と、中が空っぽの球。坂を転がすとどっちが速い？」の Blender シーンを組み立てて data/rolling.blend に保存する。
+
+  blender -b -P blender/build_scene.py              # 本番設定
+  blender -b -P blender/build_scene.py -- --preview # 低解像度・低サンプルのプレビュー設定
+
+球の動きは plan.py（MuJoCo のシミュレーションの再生）を毎フレームのキーフレームとして焼き込む。
+カット割り・時間は edit.json、カメラワークはこのファイルの cam_* 関数で決める。
+部屋・床・壁・照明は「積み木」回（cg-lab/overhang）と同じ。
+（このファイルは blender/_head.part, _room.part, _scene.part, _light.part を tools/assemble.sh でつないだもの）
+"""
+import bpy
+import json
+import math
+import random
+import sys
+from pathlib import Path
+from mathutils import Vector, Quaternion, Matrix, noise
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+import plan  # noqa: E402
+
+ARGS = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
+PREVIEW = "--preview" in ARGS
+
+
+def arg(name, default):
+    for a in ARGS:
+        if a.startswith(f"--{name}="):
+            return float(a.split("=", 1)[1])
+    return default
+
+
+WINDOW_W = arg("window", 420.0)
+FILL_W = arg("fill", 140.0)
+SUN_W = arg("sun", 6.0)
+EXPOSURE = arg("exposure", 0.0)
+SPP = int(arg("spp", 12 if PREVIEW else 12))
+
+EDIT = plan.EDIT
+FPS = EDIT["fps"]
+NFR = int(round(EDIT["duration"] * FPS))
+TABLE = dict(x0=plan.TABLE["cx"] - plan.TABLE["w"] / 2, x1=plan.TABLE["cx"] + plan.TABLE["w"] / 2,
+             y0=plan.TABLE["cy"] - plan.TABLE["d"] / 2, y1=plan.TABLE["cy"] + plan.TABLE["d"] / 2, t=plan.TABLE["t"])
+TZ = plan.TABLE["top"]
+
+

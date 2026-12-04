@@ -1,0 +1,400 @@
+# ---------------------------------------------------------------- ユーティリティ
+def clamp(x, a=0.0, b=1.0):
+    return max(a, min(b, x))
+
+
+def smooth(u):
+    u = clamp(u)
+    return u * u * (3 - 2 * u)
+
+
+def smoother(u):
+    u = clamp(u)
+    return u * u * u * (u * (6 * u - 15) + 10)
+
+
+def lerp(a, b, u):
+    return a + (b - a) * u
+
+
+def vlerp(a, b, u):
+    return Vector(a).lerp(Vector(b), u)
+
+
+def mat_set(obj, mat):
+    obj.data.materials.clear()
+    obj.data.materials.append(mat)
+
+
+def new_mat(name):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    return m, m.node_tree.nodes, m.node_tree.links
+
+
+def box(name, size, loc, mat=None, bevel=0.0, segs=2):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=loc)
+    o = bpy.context.object
+    o.name = name
+    o.scale = size
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    if bevel > 0:
+        m = o.modifiers.new("bevel", "BEVEL")
+        m.width = bevel
+        m.segments = segs
+        m.limit_method = "ANGLE"
+        m.harden_normals = True
+        o.data.shade_smooth()
+    if mat:
+        mat_set(o, mat)
+    return o
+
+
+# ---------------------------------------------------------------- シーン初期化
+bpy.ops.wm.read_factory_settings(use_empty=True)
+sc = bpy.context.scene
+sc.render.fps = FPS
+sc.frame_start = 1
+sc.frame_end = NFR
+bpy.context.preferences.edit.keyframe_new_interpolation_type = "LINEAR"
+
+ASSET = ROOT / "assets"
+
+
+def tex_node(nodes, path, colorspace="sRGB"):
+    n = nodes.new("ShaderNodeTexImage")
+    n.image = bpy.data.images.load(str(path), check_existing=True)
+    n.image.colorspace_settings.name = colorspace
+    return n
+
+
+# ---------------------------------------------------------------- マテリアル
+def oak_material(name, scale, sat, val, hue=0.5, rough=(0.26, 0.55), rot=90.0, fine=900.0):
+    """ambientCG WoodFloor051 を元にした木の床・天板"""
+    m, nd, ln = new_mat(name)
+    bsdf = nd["Principled BSDF"]
+    tc = nd.new("ShaderNodeTexCoord")
+    mp = nd.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (1 / scale, 1 / scale, 1)
+    mp.inputs["Rotation"].default_value = (0, 0, math.radians(rot))
+    ln.new(tc.outputs["Object"], mp.inputs["Vector"])
+    base = "WoodFloor051_4K-JPG/WoodFloor051_4K-JPG"
+    col = tex_node(nd, ASSET / f"{base}_Color.jpg")
+    rgh = tex_node(nd, ASSET / f"{base}_Roughness.jpg", "Non-Color")
+    nrm = tex_node(nd, ASSET / f"{base}_NormalGL.jpg", "Non-Color")
+    for t in (col, rgh, nrm):
+        t.projection = "BOX"
+        t.projection_blend = 0.2
+        ln.new(mp.outputs["Vector"], t.inputs["Vector"])
+    hsv = nd.new("ShaderNodeHueSaturation")
+    hsv.inputs["Hue"].default_value = hue
+    hsv.inputs["Saturation"].default_value = sat
+    hsv.inputs["Value"].default_value = val
+    ln.new(col.outputs["Color"], hsv.inputs["Color"])
+    ln.new(hsv.outputs["Color"], bsdf.inputs["Base Color"])
+    rm = nd.new("ShaderNodeMapRange")
+    rm.inputs["To Min"].default_value = rough[0]
+    rm.inputs["To Max"].default_value = rough[1]
+    ln.new(rgh.outputs["Color"], rm.inputs["Value"])
+    nz = nd.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = fine
+    nz.inputs["Detail"].default_value = 1.5
+    ln.new(tc.outputs["Object"], nz.inputs["Vector"])
+    add = nd.new("ShaderNodeMath")
+    add.operation = "MULTIPLY_ADD"
+    add.inputs[1].default_value = 0.1
+    ln.new(nz.outputs["Fac"], add.inputs[0])
+    ln.new(rm.outputs["Result"], add.inputs[2])
+    ln.new(add.outputs["Value"], bsdf.inputs["Roughness"])
+    nm = nd.new("ShaderNodeNormalMap")
+    nm.inputs["Strength"].default_value = 0.5
+    ln.new(nrm.outputs["Color"], nm.inputs["Color"])
+    bump = nd.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.06
+    bump.inputs["Distance"].default_value = 0.0002
+    ln.new(nz.outputs["Fac"], bump.inputs["Height"])
+    ln.new(nm.outputs["Normal"], bump.inputs["Normal"])
+    ln.new(bump.outputs["Normal"], bsdf.inputs["Normal"])
+    bsdf.inputs["Specular IOR Level"].default_value = 0.5
+    return m
+
+
+def plaster_material(name, color=(0.86, 0.855, 0.84), scale=1.5, rough=0.85):
+    m, nd, ln = new_mat(name)
+    bsdf = nd["Principled BSDF"]
+    bsdf.inputs["Base Color"].default_value = (*color, 1)
+    bsdf.inputs["Roughness"].default_value = rough
+    tc = nd.new("ShaderNodeTexCoord")
+    mp = nd.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (1 / scale,) * 3
+    ln.new(tc.outputs["Object"], mp.inputs["Vector"])
+    nrm = tex_node(nd, ASSET / "Plaster001_2K-JPG/Plaster001_2K-JPG_NormalGL.jpg", "Non-Color")
+    nrm.projection = "BOX"
+    nrm.projection_blend = 0.3
+    ln.new(mp.outputs["Vector"], nrm.inputs["Vector"])
+    nm = nd.new("ShaderNodeNormalMap")
+    nm.inputs["Strength"].default_value = 0.25
+    ln.new(nrm.outputs["Color"], nm.inputs["Color"])
+    ln.new(nm.outputs["Normal"], bsdf.inputs["Normal"])
+    return m
+
+
+def paint_material(name, color, rough=0.35, coat=0.0):
+    m, nd, ln = new_mat(name)
+    b = nd["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*color, 1)
+    b.inputs["Roughness"].default_value = rough
+    if coat:
+        b.inputs["Coat Weight"].default_value = coat
+        b.inputs["Coat Roughness"].default_value = 0.08
+    return m
+
+
+def metal_material(name, color, rough=0.25):
+    m, nd, ln = new_mat(name)
+    b = nd["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*color, 1)
+    b.inputs["Metallic"].default_value = 1.0
+    b.inputs["Roughness"].default_value = rough
+    return m
+
+
+def maple_material(name, light=(0.66, 0.43, 0.21), dark=(0.40, 0.22, 0.085), ring_scale=110.0, coat=0.35):
+    """メープル材の積み木。長さ方向（X）を軸にした年輪で、長い面には木目の筋、端の面には年輪が出る。
+    積み木ごとの違いは Object Info の Random で木目の位置と色味をずらす。"""
+    m, nd, ln = new_mat(name)
+    bsdf = nd["Principled BSDF"]
+    tc = nd.new("ShaderNodeTexCoord")
+    oi = nd.new("ShaderNodeObjectInfo")
+    # 木の芯を積み木の外（下の方）に置く: 年輪が緩やかな筋になる
+    off = nd.new("ShaderNodeVectorMath")
+    off.operation = "ADD"
+    rnd = nd.new("ShaderNodeCombineXYZ")
+    mul_y = nd.new("ShaderNodeMath")
+    mul_y.operation = "MULTIPLY_ADD"
+    mul_y.inputs[1].default_value = 0.09
+    mul_y.inputs[2].default_value = 0.05
+    ln.new(oi.outputs["Random"], mul_y.inputs[0])
+    mul_z = nd.new("ShaderNodeMath")
+    mul_z.operation = "MULTIPLY_ADD"
+    mul_z.inputs[1].default_value = -0.05
+    mul_z.inputs[2].default_value = -0.06
+    ln.new(oi.outputs["Random"], mul_z.inputs[0])
+    mul_x = nd.new("ShaderNodeMath")
+    mul_x.operation = "MULTIPLY"
+    mul_x.inputs[1].default_value = 37.0
+    ln.new(oi.outputs["Random"], mul_x.inputs[0])
+    ln.new(mul_x.outputs[0], rnd.inputs["X"])
+    ln.new(mul_y.outputs[0], rnd.inputs["Y"])
+    ln.new(mul_z.outputs[0], rnd.inputs["Z"])
+    ln.new(tc.outputs["Object"], off.inputs[0])
+    ln.new(rnd.outputs["Vector"], off.inputs[1])
+    # 木目のゆらぎ
+    warp = nd.new("ShaderNodeTexNoise")
+    warp.inputs["Scale"].default_value = 9.0
+    warp.inputs["Detail"].default_value = 3.0
+    ln.new(off.outputs["Vector"], warp.inputs["Vector"])
+    wsub = nd.new("ShaderNodeVectorMath")
+    wsub.operation = "SUBTRACT"
+    ln.new(warp.outputs["Color"], wsub.inputs[0])
+    wsub.inputs[1].default_value = (0.5, 0.5, 0.5)
+    wsc = nd.new("ShaderNodeVectorMath")
+    wsc.operation = "SCALE"
+    wsc.inputs["Scale"].default_value = 0.011
+    ln.new(wsub.outputs["Vector"], wsc.inputs[0])
+    wadd = nd.new("ShaderNodeVectorMath")
+    wadd.operation = "ADD"
+    ln.new(off.outputs["Vector"], wadd.inputs[0])
+    ln.new(wsc.outputs["Vector"], wadd.inputs[1])
+    # 年輪（X 軸まわりの距離）
+    sep = nd.new("ShaderNodeSeparateXYZ")
+    ln.new(wadd.outputs["Vector"], sep.inputs["Vector"])
+    cmb = nd.new("ShaderNodeCombineXYZ")
+    ln.new(sep.outputs["Y"], cmb.inputs["X"])
+    ln.new(sep.outputs["Z"], cmb.inputs["Y"])
+    rlen = nd.new("ShaderNodeVectorMath")
+    rlen.operation = "LENGTH"
+    ln.new(cmb.outputs["Vector"], rlen.inputs[0])
+    rs = nd.new("ShaderNodeMath")
+    rs.operation = "MULTIPLY"
+    rs.inputs[1].default_value = ring_scale * 6.2832
+    ln.new(rlen.outputs["Value"], rs.inputs[0])
+    sn = nd.new("ShaderNodeMath")
+    sn.operation = "SINE"
+    ln.new(rs.outputs[0], sn.inputs[0])
+    # 鋭い晩材の線
+    pw = nd.new("ShaderNodeMapRange")
+    pw.inputs["From Min"].default_value = 0.55
+    pw.inputs["From Max"].default_value = 1.0
+    ln.new(sn.outputs[0], pw.inputs["Value"])
+    # 細かい繊維（X 方向に伸ばしたノイズ）
+    fib_map = nd.new("ShaderNodeMapping")
+    fib_map.inputs["Scale"].default_value = (12.0, 900.0, 900.0)
+    ln.new(off.outputs["Vector"], fib_map.inputs["Vector"])
+    fib = nd.new("ShaderNodeTexNoise")
+    fib.inputs["Scale"].default_value = 1.0
+    fib.inputs["Detail"].default_value = 2.0
+    ln.new(fib_map.outputs["Vector"], fib.inputs["Vector"])
+    # 大きな色ムラ
+    blot = nd.new("ShaderNodeTexNoise")
+    blot.inputs["Scale"].default_value = 14.0
+    blot.inputs["Detail"].default_value = 2.0
+    ln.new(off.outputs["Vector"], blot.inputs["Vector"])
+    # 色: ムラ → 木目線で暗く → 繊維
+    c1 = nd.new("ShaderNodeMix")
+    c1.data_type = "RGBA"
+    c1.inputs["A"].default_value = (*light, 1)
+    c1.inputs["B"].default_value = (light[0] * 0.9, light[1] * 0.86, light[2] * 0.8, 1)
+    ln.new(blot.outputs["Fac"], c1.inputs["Factor"])
+    c2 = nd.new("ShaderNodeMix")
+    c2.data_type = "RGBA"
+    c2.inputs["B"].default_value = (*dark, 1)
+    ln.new(c1.outputs["Result"], c2.inputs["A"])
+    g = nd.new("ShaderNodeMath")
+    g.operation = "MULTIPLY"
+    g.inputs[1].default_value = 0.55
+    ln.new(pw.outputs["Result"], g.inputs[0])
+    ln.new(g.outputs[0], c2.inputs["Factor"])
+    c3 = nd.new("ShaderNodeMix")
+    c3.data_type = "RGBA"
+    c3.blend_type = "MULTIPLY"
+    ln.new(c2.outputs["Result"], c3.inputs["A"])
+    fr = nd.new("ShaderNodeMapRange")
+    fr.inputs["To Min"].default_value = 0.86
+    fr.inputs["To Max"].default_value = 1.08
+    ln.new(fib.outputs["Fac"], fr.inputs["Value"])
+    fcol = nd.new("ShaderNodeCombineColor")
+    for k in ("Red", "Green", "Blue"):
+        ln.new(fr.outputs["Result"], fcol.inputs[k])
+    ln.new(fcol.outputs["Color"], c3.inputs["B"])
+    c3.inputs["Factor"].default_value = 1.0
+    # 積み木ごとの色味のばらつき
+    hsv = nd.new("ShaderNodeHueSaturation")
+    hv = nd.new("ShaderNodeMath")
+    hv.operation = "MULTIPLY_ADD"
+    hv.inputs[1].default_value = 0.16
+    hv.inputs[2].default_value = 0.92
+    ln.new(oi.outputs["Random"], hv.inputs[0])
+    ln.new(hv.outputs[0], hsv.inputs["Value"])
+    ao = nd.new("ShaderNodeAmbientOcclusion")
+    ao.samples = 4
+    ao.inputs["Distance"].default_value = 0.004
+    aom = nd.new("ShaderNodeMapRange")
+    aom.inputs["To Min"].default_value = 0.55
+    ln.new(ao.outputs["AO"], aom.inputs["Value"])
+    c4 = nd.new("ShaderNodeMix")
+    c4.data_type = "RGBA"
+    c4.blend_type = "MULTIPLY"
+    c4.inputs["Factor"].default_value = 1.0
+    ln.new(c3.outputs["Result"], c4.inputs["A"])
+    aoc = nd.new("ShaderNodeCombineColor")
+    for k in ("Red", "Green", "Blue"):
+        ln.new(aom.outputs["Result"], aoc.inputs[k])
+    ln.new(aoc.outputs["Color"], c4.inputs["B"])
+    ln.new(c4.outputs["Result"], hsv.inputs["Color"])
+    ln.new(hsv.outputs["Color"], bsdf.inputs["Base Color"])
+    # 粗さ: 木目線はわずかに粗い。オイル仕上げ＋薄いクリア
+    rr = nd.new("ShaderNodeMapRange")
+    rr.inputs["To Min"].default_value = 0.42
+    rr.inputs["To Max"].default_value = 0.6
+    ln.new(pw.outputs["Result"], rr.inputs["Value"])
+    ln.new(rr.outputs["Result"], bsdf.inputs["Roughness"])
+    bsdf.inputs["Coat Weight"].default_value = coat
+    bsdf.inputs["Coat Roughness"].default_value = 0.22
+    bsdf.inputs["Subsurface Weight"].default_value = 0.04
+    bsdf.inputs["Subsurface Radius"].default_value = (0.004, 0.0025, 0.0015)
+    # 凹凸: 木目線と繊維
+    bh = nd.new("ShaderNodeMath")
+    bh.operation = "MULTIPLY_ADD"
+    bh.inputs[1].default_value = 0.35
+    ln.new(fib.outputs["Fac"], bh.inputs[0])
+    ln.new(pw.outputs["Result"], bh.inputs[2])
+    bump = nd.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.35
+    bump.inputs["Distance"].default_value = 0.00012
+    bump.invert = True
+    ln.new(bh.outputs[0], bump.inputs["Height"])
+    ln.new(bump.outputs["Normal"], bsdf.inputs["Normal"])
+    return m
+
+
+# ---------------------------------------------------------------- 部屋
+ROOM = dict(x0=-3.6, x1=3.4, y0=-4.4, y1=2.4, h=3.0)
+WALL_T = 0.2
+mat_floor = oak_material("Floor_Oak", 2.4, 0.72, 1.15)
+mat_wall = plaster_material("WallPlaster")
+mat_trim = paint_material("TrimWhite", (0.88, 0.875, 0.86), 0.3)
+mat_door = paint_material("DoorPaint", (0.74, 0.745, 0.74), 0.32)
+mat_brushed = metal_material("BrushedSteel", (0.75, 0.75, 0.74), 0.3)
+
+cx, cy = (ROOM["x0"] + ROOM["x1"]) / 2, (ROOM["y0"] + ROOM["y1"]) / 2
+bpy.ops.mesh.primitive_plane_add(size=1, location=(cx, cy, 0))
+floor = bpy.context.object
+floor.name = "Floor"
+floor.scale = (ROOM["x1"] - ROOM["x0"] + 1, ROOM["y1"] - ROOM["y0"] + 1, 1)
+bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+mat_set(floor, mat_floor)
+
+HR = ROOM["h"]
+WINDOWS = [(-1.9, 1.5), (0.45, 1.5), (2.55, 1.2)]  # (中心x, 幅)
+WIN_Z0, WIN_Z1 = 0.55, 2.6
+xs = [ROOM["x0"] - WALL_T]
+for wx, ww in WINDOWS:
+    xs += [wx - ww / 2, wx + ww / 2]
+xs.append(ROOM["x1"] + WALL_T)
+yb = ROOM["y1"] + WALL_T / 2
+for k in range(0, len(xs), 2):
+    a, b = xs[k], xs[k + 1]
+    box("BackWall", (b - a, WALL_T, HR), ((a + b) / 2, yb, HR / 2), mat_wall)
+for wx, ww in WINDOWS:
+    box("BackWallSill", (ww, WALL_T, WIN_Z0), (wx, yb, WIN_Z0 / 2), mat_wall)
+    box("BackWallHead", (ww, WALL_T, HR - WIN_Z1), (wx, yb, (HR + WIN_Z1) / 2), mat_wall)
+    ft = 0.06
+    fy = ROOM["y1"] + 0.06
+    for (sx, sz, px, pz) in [
+        (ww, ft, wx, WIN_Z0 + ft / 2), (ww, ft, wx, WIN_Z1 - ft / 2),
+        (ft, WIN_Z1 - WIN_Z0, wx - ww / 2 + ft / 2, (WIN_Z0 + WIN_Z1) / 2),
+        (ft, WIN_Z1 - WIN_Z0, wx + ww / 2 - ft / 2, (WIN_Z0 + WIN_Z1) / 2),
+        (0.035, WIN_Z1 - WIN_Z0, wx, (WIN_Z0 + WIN_Z1) / 2),
+        (ww, 0.035, wx, WIN_Z0 + (WIN_Z1 - WIN_Z0) * 0.62),
+    ]:
+        box("WindowFrame", (sx, 0.09, sz), (px, fy, pz), mat_trim, bevel=0.004)
+    box("WindowSill", (ww + 0.12, 0.2, 0.035), (wx, ROOM["y1"] - 0.02, WIN_Z0 - 0.0175), mat_trim, bevel=0.006)
+
+box("LeftWall", (WALL_T, ROOM["y1"] - ROOM["y0"] + 2 * WALL_T, HR), (ROOM["x0"] - WALL_T / 2, cy, HR / 2), mat_wall)
+box("RightWall", (WALL_T, ROOM["y1"] - ROOM["y0"] + 2 * WALL_T, HR), (ROOM["x1"] + WALL_T / 2, cy, HR / 2), mat_wall)
+box("FrontWall", (ROOM["x1"] - ROOM["x0"] + 2 * WALL_T, WALL_T, HR), (cx, ROOM["y0"] - WALL_T / 2, HR / 2), mat_wall)
+BB_H, BB_T = 0.09, 0.015
+box("Baseboard", (ROOM["x1"] - ROOM["x0"], BB_T, BB_H), (cx, ROOM["y1"] - BB_T / 2, BB_H / 2), mat_trim, bevel=0.003)
+box("Baseboard", (ROOM["x1"] - ROOM["x0"], BB_T, BB_H), (cx, ROOM["y0"] + BB_T / 2, BB_H / 2), mat_trim, bevel=0.003)
+box("Baseboard", (BB_T, ROOM["y1"] - ROOM["y0"], BB_H), (ROOM["x0"] + BB_T / 2, cy, BB_H / 2), mat_trim, bevel=0.003)
+box("Baseboard", (BB_T, ROOM["y1"] - ROOM["y0"], BB_H), (ROOM["x1"] - BB_T / 2, cy, BB_H / 2), mat_trim, bevel=0.003)
+
+# 右の壁: パネルドアとチェスト
+RX = ROOM["x1"]
+DOOR_Y, DOOR_W, DOOR_H = 0.7, 0.95, 2.15
+box("DoorCasing", (0.03, DOOR_W + 0.16, DOOR_H + 0.08), (RX - 0.015, DOOR_Y, (DOOR_H + 0.08) / 2), mat_trim, bevel=0.005)
+box("Door", (0.045, DOOR_W, DOOR_H), (RX - 0.04, DOOR_Y, DOOR_H / 2), mat_door, bevel=0.004)
+for (pz, ph) in [(0.75, 1.0), (1.75, 0.62)]:
+    for py in (-0.22, 0.22):
+        box("DoorPanel", (0.012, 0.34, ph), (RX - 0.066, DOOR_Y + py, pz), mat_door, bevel=0.006)
+bpy.ops.mesh.primitive_uv_sphere_add(radius=0.03, location=(RX - 0.11, DOOR_Y - DOOR_W / 2 + 0.09, 1.0))
+knob = bpy.context.object
+knob.data.shade_smooth()
+mat_set(knob, mat_brushed)
+CH_Y, CH_W, CH_D, CH_H = -1.7, 1.2, 0.45, 0.82
+box("Chest", (CH_D, CH_W, CH_H), (RX - CH_D / 2 - 0.02, CH_Y, CH_H / 2 + 0.05), mat_trim, bevel=0.008)
+box("ChestTop", (CH_D + 0.02, CH_W + 0.02, 0.03), (RX - CH_D / 2 - 0.02, CH_Y, CH_H + 0.065), mat_trim, bevel=0.006)
+for k in range(3):
+    dz = 0.17 + k * 0.255
+    box("Drawer", (0.02, CH_W - 0.04, 0.235), (RX - CH_D - 0.03, CH_Y, dz + 0.1175), mat_trim, bevel=0.005)
+    box("Handle", (0.02, 0.16, 0.014), (RX - CH_D - 0.05, CH_Y, dz + 0.2), mat_brushed, bevel=0.005)
+# 左奥: 観葉植物の代わりに陶器の花瓶と小さな棚
+box("Shelf", (0.9, 0.32, 0.75), (-3.0, 1.9, 0.375), mat_trim, bevel=0.006)
+bpy.ops.mesh.primitive_cylinder_add(radius=0.08, depth=0.3, location=(-3.15, 1.9, 0.75 + 0.15))
+vase = bpy.context.object
+vase.modifiers.new("bev", "BEVEL").width = 0.02
+vase.modifiers["bev"].segments = 4
+vase.data.shade_smooth()
+mat_set(vase, paint_material("Ceramic", (0.9, 0.89, 0.86), 0.15))
+
