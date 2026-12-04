@@ -12,8 +12,11 @@ import math
 import sys
 from pathlib import Path
 
-import mujoco
 import numpy as np
+try:
+    import mujoco
+except ImportError:          # Blender の中では物理は使わない（配置だけ）
+    mujoco = None
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -29,6 +32,15 @@ DT = 1e-4
 TABLE_Z = 0.75
 
 
+def mat2quat(R):
+    w = math.sqrt(max(0.0, 1 + R[0, 0] + R[1, 1] + R[2, 2])) / 2
+    x = math.copysign(math.sqrt(max(0.0, 1 + R[0, 0] - R[1, 1] - R[2, 2])) / 2, R[2, 1] - R[1, 2])
+    y = math.copysign(math.sqrt(max(0.0, 1 - R[0, 0] + R[1, 1] - R[2, 2])) / 2, R[0, 2] - R[2, 0])
+    z = math.copysign(math.sqrt(max(0.0, 1 - R[0, 0] - R[1, 1] + R[2, 2])) / 2, R[1, 0] - R[0, 1])
+    q = np.array([w, x, y, z])
+    return q / np.linalg.norm(q)
+
+
 def card_quat(kind, side=0):
     """kind: 'lean'（side=-1 左, +1 右）or 'flat'。ボックスのローカル x=幅(CW)… を使わず、
     サイズ (CW/2, CH/2, CT/2) で y=高さ方向 にしたいので、回転で合わせる"""
@@ -42,9 +54,7 @@ def card_quat(kind, side=0):
         ex = np.array([0, 1.0, 0])            # 幅は奥行き方向
         n = np.cross(ex, u)
         R = np.stack([ex, u, n], axis=1)
-    q = np.zeros(4)
-    mujoco.mju_mat2Quat(q, R.flatten())
-    return q, R
+    return mat2quat(R), R
 
 
 def layout():

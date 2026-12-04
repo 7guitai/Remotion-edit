@@ -9,3 +9,4 @@ node_modules
 __pycache__
 data/sim_*.json
 data/tex
+assets
