@@ -39,6 +39,8 @@ FPS_REC = 120
 REDS = [(4.0, -0.0006), (6.2, 0.0011), (8.4, 0.0002)]   # 赤い玉: (動画の時刻, 首での x のずれ)
 GATE_OPEN = 11.6        # 動画の時刻: ゲートを開ける
 T_END = 43.0
+STIR_Z, STIR_R = 0.008, 0.0012   # 首の上で左右に小さくゆれる棒（玉のアーチを崩して詰まりを防ぐ）
+STIR_A, STIR_HZ = 0.0035, 6.0
 
 
 def peg_xs(r):
@@ -53,6 +55,10 @@ def peg_xs(r):
             xs.append(x)
         k += 1
     return xs
+
+
+def stir_x(tv):
+    return STIR_A * math.sin(2 * math.pi * STIR_HZ * tv) if tv >= GATE_OPEN else 0.0
 
 
 def peg_z(r):
@@ -117,7 +123,9 @@ def build_xml():
     for j in range(len(REDS)):
         bodies.append(f'<body name="red{j}" pos="{0.5 + j*0.02} 0 -1"><freejoint/><geom class="ball"/></body>')
     gate = (f'<body name="gate" mocap="true" pos="0 0 {Z_NECK + 0.001}">'
-            f'<geom type="box" size="0.012 0.01 0.001" class="wall"/></body>')
+            f'<geom type="box" size="0.012 0.01 0.001" class="wall"/></body>'
+            f'<body name="stir" mocap="true" pos="0 0 {Z_NECK + STIR_Z}">'
+            f'<geom type="cylinder" size="{STIR_R} 0.006" euler="90 0 0" class="wall"/></body>')
     xml = f"""
 <mujoco>
   <option timestep="0.0004" gravity="0 0 -9.81" integrator="implicitfast" solver="PGS" iterations="20">
@@ -189,6 +197,7 @@ def run(save=False, quick=False):
                 drop_red(j)
                 dropped[j] = True
         d.mocap_pos[0][0] = min(0.03, max(0.0, (tv - GATE_OPEN) / 0.15 * 0.03))
+        d.mocap_pos[1][0] = stir_x(tv)
         for k, a in enumerate(qadr):
             traj[f, k] = d.qpos[a:a + 3]
             rot[f, k] = d.qpos[a + 3:a + 7]
