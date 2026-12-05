@@ -6,7 +6,7 @@ rm -rf render/full && mkdir -p render/full out
 ffmpeg -loglevel error -y -i render/frames.mp4 -start_number 1 render/full/f%04d.png
 echo "frames $(ls render/full | wc -l)"
 cd remotion
-rm -rf public/frames && ln -sfn ../../render/full public/frames
+mkdir -p public && rm -rf public/frames && ln -sfn ../../render/full public/frames
 mkdir -p public/audio && rm -f public/audio/mix.wav && cp ../audio/out/mix.wav public/audio/mix.wav
 CH=${REMOTION_BROWSER:-$(ls -d /opt/pw-browsers/chromium_headless_shell-*/chrome-*/chrome-headless-shell 2>/dev/null | head -1)}
 REMOTION_BROWSER=$CH npx remotion render GaltonShort ../out/raw.mp4 --concurrency=${CONC:-4} --log=error
