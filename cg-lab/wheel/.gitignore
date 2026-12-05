@@ -1,0 +1,11 @@
+assets/
+audio/out/
+data/wheel.blend
+data/wheel.blend1
+data/sim.json
+out/
+render/
+remotion/node_modules/
+remotion/public/
+__pycache__/
+*.pyc
