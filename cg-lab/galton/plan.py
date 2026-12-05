@@ -55,13 +55,16 @@ def bell():
         tops.append((k * P, float(p[m, 2].max() + s["R"]) if m.any() else 0.0))
     xs = np.array([t[0] for t in tops])
     hs = np.array([t[1] for t in tops])
-    w = hs / hs.sum()
-    mu = float((xs * w).sum())
-    sig = float(math.sqrt(((xs - mu) ** 2 * w).sum()))
-    # 振幅は最小二乗
-    g = np.exp(-(xs - mu) ** 2 / (2 * sig ** 2))
-    A = float((g * hs).sum() / (g * g).sum())
-    return mu, sig, A, tops
+    # 中心・幅・高さを最小二乗で合わせる（中心と幅は格子で探し、高さはそのつど解く）
+    best = None
+    for mu in np.linspace(-1.5 * P, 1.5 * P, 61):
+        for sig in np.linspace(1.0 * P, 5.0 * P, 161):
+            g = np.exp(-(xs - mu) ** 2 / (2 * sig ** 2))
+            A = (g * hs).sum() / (g * g).sum()
+            err = ((A * g - hs) ** 2).sum()
+            if best is None or err < best[0]:
+                best = (err, float(mu), float(sig), float(A))
+    return best[1], best[2], best[3], tops
 
 
 def export():
@@ -78,7 +81,7 @@ if __name__ == "__main__":
 
 
 # かき混ぜ棒（sim/board.py の STIR_* と同じ値）
-STIR_Z, STIR_R, STIR_A, STIR_HZ = 0.008, 0.0012, 0.0035, 6.0
+STIR_Z, STIR_R, STIR_A, STIR_HZ = 0.008, 0.0012, 0.0025, 6.0
 
 
 def stir_x(tv):

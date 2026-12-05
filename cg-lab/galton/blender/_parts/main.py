@@ -62,7 +62,8 @@ box("FrameBottom", (2 * WALL_X + 2 * FR, DEPTH, 0.012), (0, YC, BZ - 0.006), mat
 # 台座（テーブルに置く足）
 box("Base", (2 * WALL_X + 2 * FR + 0.08, 0.16, BASE_H := plan.BASE_H - 0.012), (0, YC + 0.01, TABLE_Z + (plan.BASE_H - 0.012) / 2), mat_wal, bevel=0.003)
 # 前のガラス（枠の内側）
-box("Glass", (2 * WALL_X, GL, Z_TOP), (0, -YW - GL / 2, BZ + Z_TOP / 2), mat_glass)
+glass = box("Glass", (2 * WALL_X, GL, Z_TOP), (0, -YW - GL / 2, BZ + Z_TOP / 2), mat_glass)
+glass.visible_shadow = False       # ガラスの影で中が暗くならないように
 # ガラスを押さえる細い縁
 for s in (-1, 1):
     box("GlassStop", (0.006, 0.004, Z_TOP), (s * (WALL_X - 0.003), -YW - GL - 0.002, BZ + Z_TOP / 2), mat_wal, bevel=0.001)
@@ -279,8 +280,8 @@ ZMID = Z_TOP / 2
 def cam_A(tv, u):
     # 正面やや下から全体へゆっくり寄る（玉がたまったじょうご）
     e = smooth(u)
-    loc = vlerp(V3(-0.10, ZMID - 0.06, -1.55), V3(-0.08, ZMID - 0.03, -1.32), e)
-    tgt = V3(0.0, ZMID + 0.02)
+    loc = vlerp(V3(-0.10, ZMID + 0.02, -1.05), V3(-0.07, ZMID + 0.04, -0.92), e)
+    tgt = V3(0.0, ZMID + 0.06)
     return dict(loc=loc + handheld(tv, 0.002), target=tgt, lens=42, focus=(tgt - loc).length, fstop=5.6)
 
 

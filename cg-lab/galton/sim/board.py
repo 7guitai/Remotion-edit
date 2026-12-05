@@ -36,11 +36,11 @@ WALL_X = (NBIN / 2) * P
 GAP_Y = 0.0004
 YW = R + GAP_Y          # 前後の壁の内側
 FPS_REC = 120
-REDS = [(4.0, -0.0006), (6.2, 0.0011), (8.4, 0.0002)]   # 赤い玉: (動画の時刻, 首での x のずれ)
+REDS = [(4.0, 0.002), (6.2, -0.002), (8.4, -0.001)]   # 赤い玉: (動画の時刻, 首での x のずれ) → ビン +2, -2, +1
 GATE_OPEN = 11.6        # 動画の時刻: ゲートを開ける
 T_END = 48.0
 STIR_Z, STIR_R = 0.008, 0.0012   # 首の上で左右に小さくゆれる棒（玉のアーチを崩して詰まりを防ぐ）
-STIR_A, STIR_HZ = 0.0035, 6.0
+STIR_A, STIR_HZ = 0.0025, 6.0
 
 
 def peg_xs(r):
@@ -133,7 +133,7 @@ def build_xml():
   </option>
   <size memory="400M"/>
   <default>
-    <geom solref="0.0025 0.35" solimp="0.95 0.99 0.0002" friction="0.25 0.002 0.0002" condim="3"/>
+    <geom solref="0.0025 0.45" solimp="0.95 0.99 0.0002" friction="0.25 0.002 0.0002" condim="3"/>
     <default class="wall"><geom contype="1" conaffinity="1" rgba="0.5 0.5 0.6 0.2"/></default>
     <default class="peg"><geom contype="1" conaffinity="1" rgba="0.8 0.7 0.3 1"/></default>
     <default class="ball"><geom type="sphere" size="{R}" density="7850" contype="1" conaffinity="1"/></default>
