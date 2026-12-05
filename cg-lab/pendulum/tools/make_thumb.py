@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 R = Path(__file__).resolve().parent.parent
-FR = int(sys.argv[1]) if len(sys.argv) > 1 else 560
+FR = int(sys.argv[1]) if len(sys.argv) > 1 else 505
 FONT = sys.argv[2] if len(sys.argv) > 2 else "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc"
 im = Image.open(R / f"render/full/f{FR:04d}.png").convert("RGB")
 W, H = im.size
