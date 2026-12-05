@@ -75,3 +75,11 @@ if __name__ == "__main__":
     for tv in range(0, int(EDIT["duration"]) + 1, 2):
         print(tv, landed(tv))
     print("bell", bell()[:3])
+
+
+# かき混ぜ棒（sim/board.py の STIR_* と同じ値）
+STIR_Z, STIR_R, STIR_A, STIR_HZ = 0.008, 0.0012, 0.0035, 6.0
+
+
+def stir_x(tv):
+    return STIR_A * math.sin(2 * math.pi * STIR_HZ * tv) if tv >= sim()["gate_open"] else 0.0

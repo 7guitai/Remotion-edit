@@ -3,7 +3,7 @@
   "width": 1080,
   "height": 1920,
   "duration": 42.0,
-  "balls": 700,
+  "balls": 500,
   "shots": [
     {
       "id": "A_hook",

@@ -112,6 +112,17 @@ for f, dx in ((GATE_F - 1, 0.0), (GATE_F + 3, 0.03)):
     gate.location.x = gx0 + dx
     gate.keyframe_insert("location", index=0, frame=f)
 
+# かき混ぜ棒（首の上で左右に小さくゆれる細い真ちゅうの棒。ゲートを開けると動き出す）
+bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=plan.STIR_R, depth=2 * YW + 0.004, location=W(0, Z_NECK + plan.STIR_Z),
+                                    rotation=(math.radians(90), 0, 0))
+stir = bpy.context.object
+stir.name = "Stirrer"
+stir.data.shade_smooth()
+mat_set(stir, mat_brass)
+for f in range(int(S["gate_open"] * FPS), NFR + 1, 1):
+    stir.location.x = plan.stir_x((f - 1) / FPS)
+    stir.keyframe_insert("location", index=0, frame=f)
+
 # ---------------------------------------------------------------- 玉（鉄 700 個・赤 3 個）: 毎フレームの位置を F カーブに直接書く
 bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=12, radius=R, location=(0, 0, 0))
 _b = bpy.context.object
