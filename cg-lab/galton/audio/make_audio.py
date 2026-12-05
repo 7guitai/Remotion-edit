@@ -80,7 +80,7 @@ hits = S["hits"]
 for k, (t, x, z, v, red) in enumerate(hits):
     if t < 0:
         continue
-    g = 0.035 * min(1.3, v / 1.2) ** 1.3 * (1.6 if red else 1.0)
+    g = 0.07 * min(1.3, v / 1.2) ** 1.3 * (1.6 if red else 1.0)
     add(FX, PEG[k % len(PEG)], t, g, 0.8 * x / XW)
 
 # ビンに入って止まった瞬間（120Hz の軌跡から）
@@ -99,7 +99,7 @@ for i in range(S["n"]):
     if pos[0, i, 2] < 0:          # 赤い玉の待機位置
         pass
     v = float(spd[max(f0 + st[0] - 3, 0), i])
-    g = 0.03 * min(1.0, 0.3 + v)
+    g = 0.05 * min(1.0, 0.3 + v)
     add(FX, LAND[i % len(LAND)], t, g, 0.8 * float(pos[f0 + st[0], i, 0]) / XW)
 
 # ゲートを引く音（真ちゅうの板がこすれる）
@@ -127,7 +127,7 @@ duck = np.convolve(duck, np.ones(9600) / 9600, "same")
 
 # ---------------------------------------------------------------- 最後のやわらかい和音（F メジャー）
 EN = stereo()
-t0 = 42.0
+t0 = 47.0
 n = int((DUR - t0) * SR)
 tt = np.arange(n) / SR
 env = np.minimum(1, tt / 1.8) * np.minimum(1, (DUR - t0 - tt) / 1.6)

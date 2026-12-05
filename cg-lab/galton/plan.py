@@ -41,7 +41,8 @@ def landed(tv):
     """ゲートを開けてからビンに入った黒い玉の数"""
     s = sim()
     p = pos_at(tv)[: s["nb"]]
-    return int(np.sum(p[:, 2] < s["HB"] - 0.004))
+    # いちばん下のくぎより下まで来た玉（ビンからあふれて仕切りの上に乗った玉も数える）
+    return int(np.sum(p[:, 2] < s["Z_LAST"] - s["RP"] - s["R"] - 0.001))
 
 
 def bell():

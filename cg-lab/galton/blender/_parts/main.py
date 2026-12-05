@@ -318,11 +318,11 @@ def cam_E(tv, u):
 
 
 def cam_F(tv, u):
-    # 正面の引き（流れが終わり、曲線が描かれる）
+    # 正面からビンの山に寄る（流れが終わり、曲線が描かれる）
     e = smoother(u)
-    loc = vlerp(V3(0.06, ZMID - 0.08, -1.45), V3(0.0, ZMID - 0.12, -1.30), e)
-    tgt = V3(0.0, ZMID - 0.10)
-    return dict(loc=loc + handheld(tv, 0.002), target=tgt, lens=40, focus=(tgt - loc).length, fstop=6.3)
+    loc = vlerp(V3(0.05, 0.22, -0.92), V3(0.0, 0.20, -0.78), e)
+    tgt = V3(0.0, 0.19)
+    return dict(loc=loc + handheld(tv, 0.0015), target=tgt, lens=40, focus=(tgt - loc).length, fstop=5.6)
 
 
 def cam_G(tv, u):
