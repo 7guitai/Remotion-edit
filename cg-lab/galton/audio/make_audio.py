@@ -127,7 +127,7 @@ duck = np.convolve(duck, np.ones(9600) / 9600, "same")
 
 # ---------------------------------------------------------------- 最後のやわらかい和音（F メジャー）
 EN = stereo()
-t0 = 42.0
+t0 = 36.5
 n = int((DUR - t0) * SR)
 tt = np.arange(n) / SR
 env = np.minimum(1, tt / 1.8) * np.minimum(1, (DUR - t0 - tt) / 1.6)
