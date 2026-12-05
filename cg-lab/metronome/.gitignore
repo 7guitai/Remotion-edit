@@ -10,3 +10,5 @@ assets
 render/bundle/
 data/*.blend
 data/*.blend1
+remotion/public/audio/
+render/frames.mp4
