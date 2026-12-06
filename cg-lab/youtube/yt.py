@@ -82,9 +82,10 @@ def cmd_me(a):
 
 def parse_description(path, idx):
     md = open(path, encoding="utf-8").read()
-    titles = re.findall(r"^- (.+)$", md.split("## 概要欄")[0], re.M)
+    head, body = re.split(r"^## (?:概要欄|Description)\s*$", md, maxsplit=1, flags=re.M)
+    titles = re.findall(r"^- (.+)$", head, re.M)
     title = titles[idx - 1].strip()
-    body = md.split("## 概要欄", 1)[1].strip()
+    body = body.strip()
     body = re.sub(r"^```\w*\n|\n```$", "", body).strip()
     tags = re.findall(r"#(\S+)", body.splitlines()[-1]) if body.splitlines()[-1].startswith("#") else []
     return title, body, [t for t in tags if t.lower() != "shorts"]
