@@ -1,0 +1,40 @@
+{
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "duration": 57.5,
+  "shots": [
+    { "id": "A_hook",  "start": 0.0,  "end": 6.4,  "kind": "static" },
+    { "id": "B_drop",  "start": 6.4,  "end": 8.6,  "kind": "drop", "release": 6.9 },
+    { "id": "C_slow",  "start": 8.6,  "end": 21.0, "kind": "slow", "release": 10.4, "speed": 0.03333 },
+    { "id": "D_freeze","start": 21.0, "end": 29.0, "kind": "freeze", "sim": 0.262 },
+    { "id": "E_still", "start": 29.0, "end": 38.6, "kind": "static" },
+    { "id": "E_slow",  "start": 38.6, "end": 51.0, "kind": "slow", "release": 40.5, "speed": 0.0357, "glow": true },
+    { "id": "F_end",   "start": 51.0, "end": 57.5, "kind": "drop", "release": 56.0 }
+  ],
+  "narration": [
+    { "id": "n01", "at": 0.3,  "y": 0.13 },
+    { "id": "n02", "at": 4.3,  "y": 0.13 },
+    { "id": "n03", "at": 8.75, "y": 0.13 },
+    { "id": "n04", "at": 10.5, "y": 0.13 },
+    { "id": "n05", "at": 13.3, "y": 0.13 },
+    { "id": "n06", "at": 16.75,"y": 0.13 },
+    { "id": "n07", "at": 19.05,"y": 0.13 },
+    { "id": "n08", "at": 21.2, "y": 0.13 },
+    { "id": "n09", "at": 25.0, "y": 0.13 },
+    { "id": "n10", "at": 29.3, "y": 0.11 },
+    { "id": "n11", "at": 35.0, "y": 0.13 },
+    { "id": "n12", "at": 38.9, "y": 0.11 },
+    { "id": "n13", "at": 44.4, "y": 0.13 },
+    { "id": "n14", "at": 47.9, "y": 0.13 },
+    { "id": "n15", "at": 51.3, "y": 0.13 }
+  ],
+  "stopwatch": [ { "from": 6.4, "to": 8.6 }, { "from": 8.6, "to": 21.0, "slow": "1/30" }, { "from": 21.0, "to": 29.0 }, { "from": 38.6, "to": 51.0, "slow": "1/28" } ],
+  "labels": [
+    { "from": 10.8, "to": 18.2, "pt": "bottom", "text": "止まったまま", "side": "left" },
+    { "from": 23.0, "to": 28.8, "pt": "bottom", "text": "まだ動いていない", "side": "left" },
+    { "from": 25.0, "to": 28.8, "pt": "ball", "text": "34cm 落下", "side": "right" },
+    { "from": 41.0, "to": 48.6, "pt": "front", "text": "知らせ", "side": "left" }
+  ],
+  "forces": { "from": 30.2, "to": 38.4 }
+}
