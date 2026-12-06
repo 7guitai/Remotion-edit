@@ -9,7 +9,7 @@ subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(R / "out/lights-
 im = Image.open(tmp).convert("RGB")
 d = ImageDraw.Draw(im)
 font = ImageFont.truetype("/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc", 120)
-for i, (txt, col) in enumerate([("12 lightss", (255, 255, 255)), ("endless loop", (255, 214, 0))]):
+for i, (txt, col) in enumerate([("441 lights", (255, 255, 255)), ("1 perfect loop", (255, 214, 0))]):
     w = d.textlength(txt, font=font)
     d.text(((im.width - w) / 2, 150 + i * 150), txt, font=font, fill=col, stroke_width=10, stroke_fill=(0, 0, 0))
 im.save(R / "out" / "lights-thumbnail.jpg", quality=92)
