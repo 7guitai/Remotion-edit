@@ -1,0 +1,74 @@
+{
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "duration": 54.0,
+  "shots": [
+    {
+      "id": "A_hook",
+      "start": 0.0,
+      "end": 7.1,
+      "sublabel": "最速降下曲線（サイクロイド）/ 原理模型",
+      "hud": "none"
+    },
+    {
+      "id": "B_gate",
+      "start": 7.1,
+      "end": 13.0,
+      "sublabel": "スタートゲート / 同時リリース",
+      "hud": "none"
+    },
+    {
+      "id": "C_drop",
+      "start": 13.0,
+      "end": 19.3,
+      "sublabel": "スロー再生 / スタート直後の急加速",
+      "hud": "speed"
+    },
+    {
+      "id": "D_overtake",
+      "start": 19.3,
+      "end": 26.3,
+      "sublabel": "スロー再生 / 中盤のスピード差",
+      "hud": "speed"
+    },
+    {
+      "id": "E_finish",
+      "start": 26.3,
+      "end": 33.2,
+      "sublabel": "ゴール地点 / 到着タイム比較",
+      "hud": "finish"
+    },
+    {
+      "id": "F_compare",
+      "start": 33.2,
+      "end": 39.6,
+      "sublabel": "横からの比較リプレイ / 距離と速度",
+      "hud": "compare"
+    },
+    {
+      "id": "G_tautochrone",
+      "start": 39.6,
+      "end": 46.8,
+      "sublabel": "等時性テスト / 途中から放しても同時着",
+      "hud": "tautochrone"
+    },
+    {
+      "id": "H_end",
+      "start": 46.8,
+      "end": 54.0,
+      "sublabel": "最速降下曲線（サイクロイド）/ 原理模型",
+      "hud": "none"
+    }
+  ],
+  "narration": [
+    { "id": "n01", "at": 0.3 },
+    { "id": "n02", "at": 7.3 },
+    { "id": "n03", "at": 13.2 },
+    { "id": "n04", "at": 19.5 },
+    { "id": "n05", "at": 26.5 },
+    { "id": "n06", "at": 33.4 },
+    { "id": "n07", "at": 39.8 },
+    { "id": "n08", "at": 47.1 }
+  ]
+}
