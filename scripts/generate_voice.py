@@ -74,7 +74,7 @@ def synth_openjtalk(text: str, out: Path, speed: float) -> None:
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("episode", help="src/episodes/ のファイル名（拡張子なし）")
+    p.add_argument("episode", help="src/episodes/ のファイル名（拡張子なし）、または JSON ファイルのパス")
     p.add_argument("--engine", choices=["auto", "voicevox", "openjtalk"], default="auto")
     p.add_argument("--voicevox-url", default="http://127.0.0.1:50021")
     p.add_argument("--speaker", type=int, default=3, help="VOICEVOX の話者ID（3=ずんだもん ノーマル）")
@@ -88,7 +88,9 @@ def main() -> None:
         sys.exit(f"VOICEVOX エンジンに接続できません: {args.voicevox_url}")
     print(f"engine: {engine}")
 
-    episode = json.loads((EPISODES / f"{args.episode}.json").read_text(encoding="utf-8"))
+    # 拡張子 .json 付きならそのパス（src/portfolio/ など）、なければ src/episodes/<id>.json
+    src = Path(args.episode) if args.episode.endswith(".json") else EPISODES / f"{args.episode}.json"
+    episode = json.loads(src.read_text(encoding="utf-8"))
     readings = episode.get("readings", {})
     OUT_DIR = ROOT / "public" / "voice" / episode["id"]
     OUT_DIR.mkdir(parents=True, exist_ok=True)

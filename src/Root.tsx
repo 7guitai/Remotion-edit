@@ -3,6 +3,8 @@ import { Composition } from "remotion";
 import { EPISODES } from "./episodes";
 import { calculateMetadata, FPS } from "./slides";
 import { Video } from "./Video";
+import { SampleVideo } from "./portfolio/SampleVideo";
+import { calculateSampleMetadata } from "./portfolio/timing";
 
 // src/episodes/*.json の1ファイル＝1本の動画（コンポジションIDはエピソードの id）
 export const RemotionRoot: React.FC = () => {
@@ -22,6 +24,17 @@ export const RemotionRoot: React.FC = () => {
           calculateMetadata={calculateMetadata}
         />
       ))}
+      {/* 応募用サンプル（静止画＋字幕＋ナレーションの解説動画） */}
+      <Composition
+        id="sample-72rule"
+        component={SampleVideo}
+        durationInFrames={FPS}
+        fps={FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{ lines: [], scenes: [] }}
+        calculateMetadata={calculateSampleMetadata}
+      />
     </>
   );
 };
