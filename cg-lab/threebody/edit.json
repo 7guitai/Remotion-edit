@@ -1,0 +1,32 @@
+{
+  "fps": 24, "width": 1080, "height": 1920, "duration": 66.5,
+  "two": {"from": 0.0, "to": 8.0, "rate": 1.75, "tau0": 0.6},
+  "pyth": {"from": 8.0, "to": 48.3, "release": 15.7, "eject_v": 35.0, "eject_tau": 59.42, "post_rate": 1.25},
+  "eight": {"from": 48.3, "to": 66.5, "rate": 1.15, "tau0": 0.0},
+  "shots": [
+    {"id": "A_two",     "start": 0.0,  "end": 8.0},
+    {"id": "B_setup",   "start": 8.0,  "end": 15.7},
+    {"id": "C_chaos",   "start": 15.7, "end": 26.6},
+    {"id": "D_chaos2",  "start": 26.6, "end": 34.2},
+    {"id": "E_eject",   "start": 34.2, "end": 42.0},
+    {"id": "F_history", "start": 42.0, "end": 48.3},
+    {"id": "G_eight",   "start": 48.3, "end": 60.8},
+    {"id": "H_end",     "start": 60.8, "end": 66.5}
+  ],
+  "narration": [
+    {"id": "n01", "at": 0.5},
+    {"id": "n02", "at": 2.3},
+    {"id": "n03", "at": 8.3},
+    {"id": "n04", "at": 10.0},
+    {"id": "n05", "at": 17.2},
+    {"id": "n06", "at": 21.6},
+    {"id": "n07", "at": 27.4},
+    {"id": "n08", "at": 35.3},
+    {"id": "n09", "at": 38.2},
+    {"id": "n10", "at": 42.4},
+    {"id": "n11", "at": 48.6},
+    {"id": "n12", "at": 51.5},
+    {"id": "n13", "at": 56.1},
+    {"id": "n14", "at": 61.6}
+  ]
+}
