@@ -1,0 +1,8 @@
+assets/
+render/
+out/
+audio/out/
+data/*.blend
+data/*.blend1
+remotion/public/
+remotion/node_modules/

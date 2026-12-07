@@ -1,0 +1,233 @@
+{
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "duration": 58.5,
+  "shots": [
+    {
+      "id": "A_hook",
+      "start": 0.0,
+      "end": 5.0,
+      "air": "static",
+      "vac": "static"
+    },
+    {
+      "id": "B_air",
+      "start": 5.0,
+      "end": 11.4,
+      "air": "drop",
+      "vac": "static",
+      "release": 6.8
+    },
+    {
+      "id": "C_pump",
+      "start": 11.4,
+      "end": 19.6,
+      "air": "landed",
+      "vac": "static"
+    },
+    {
+      "id": "D_vac",
+      "start": 19.6,
+      "end": 22.6,
+      "air": "landed",
+      "vac": "drop",
+      "release": 19.8
+    },
+    {
+      "id": "E_slow",
+      "start": 22.6,
+      "end": 34.2,
+      "air": "landed",
+      "vac": "slow",
+      "release": 23.9,
+      "speed": 0.058824
+    },
+    {
+      "id": "F_why",
+      "start": 34.2,
+      "end": 48.3,
+      "air": "landed",
+      "vac": "freeze",
+      "sim": 0.3
+    },
+    {
+      "id": "G_both",
+      "start": 48.3,
+      "end": 58.5,
+      "air": "drop",
+      "vac": "drop",
+      "release": 50.4
+    }
+  ],
+  "pump": {
+    "start": 12.6,
+    "end": 18.6,
+    "tau": 0.6,
+    "p0": 1013.0,
+    "floor": 0.05
+  },
+  "narration": [
+    {
+      "id": "n01",
+      "at": 0.3,
+      "y": 0.035
+    },
+    {
+      "id": "n02",
+      "at": 2.1,
+      "y": 0.035
+    },
+    {
+      "id": "n03",
+      "at": 5.1,
+      "y": 0.035
+    },
+    {
+      "id": "n04",
+      "at": 7.5,
+      "y": 0.035
+    },
+    {
+      "id": "n05",
+      "at": 11.6,
+      "y": 0.13
+    },
+    {
+      "id": "n06",
+      "at": 16.3,
+      "y": 0.13
+    },
+    {
+      "id": "n07",
+      "at": 20.55,
+      "y": 0.035
+    },
+    {
+      "id": "n08",
+      "at": 22.8,
+      "y": 0.13
+    },
+    {
+      "id": "n09",
+      "at": 25.0,
+      "y": 0.13
+    },
+    {
+      "id": "n10",
+      "at": 29.6,
+      "y": 0.13
+    },
+    {
+      "id": "n11",
+      "at": 34.6,
+      "y": 0.13
+    },
+    {
+      "id": "n12",
+      "at": 41.5,
+      "y": 0.13
+    },
+    {
+      "id": "n13",
+      "at": 45.0,
+      "y": 0.13
+    },
+    {
+      "id": "n14",
+      "at": 48.5,
+      "y": 0.035
+    },
+    {
+      "id": "n15",
+      "at": 53.7,
+      "y": 0.035
+    }
+  ],
+  "tags": [
+    {
+      "from": 3.3,
+      "to": 4.9,
+      "tube": "air",
+      "text": "空気あり"
+    },
+    {
+      "from": 3.3,
+      "to": 4.9,
+      "tube": "vac",
+      "text": "空気なし"
+    },
+    {
+      "from": 5.1,
+      "to": 11.3,
+      "tube": "air",
+      "text": "空気あり"
+    },
+    {
+      "from": 19.7,
+      "to": 22.5,
+      "tube": "vac",
+      "text": "空気なし"
+    },
+    {
+      "from": 48.4,
+      "to": 58.0,
+      "tube": "air",
+      "text": "空気あり"
+    },
+    {
+      "from": 48.4,
+      "to": 58.0,
+      "tube": "vac",
+      "text": "空気なし"
+    }
+  ],
+  "gauge": {
+    "from": 11.5,
+    "to": 22.5
+  },
+  "speed": [
+    {
+      "from": 5.1,
+      "to": 11.3
+    },
+    {
+      "from": 19.7,
+      "to": 22.5
+    },
+    {
+      "from": 22.7,
+      "to": 34.1,
+      "slow": "1/17"
+    },
+    {
+      "from": 34.3,
+      "to": 48.2,
+      "freeze": true
+    },
+    {
+      "from": 48.4,
+      "to": 58.0
+    }
+  ],
+  "labels": [
+    {
+      "from": 25.6,
+      "to": 33.0,
+      "pt": "vball",
+      "text": "鉄の玉 263g",
+      "side": "left"
+    },
+    {
+      "from": 25.6,
+      "to": 33.0,
+      "pt": "vfeather",
+      "text": "羽 0.1g",
+      "side": "right"
+    }
+  ],
+  "forces": {
+    "from": 34.3,
+    "to": 48.1
+  }
+}
