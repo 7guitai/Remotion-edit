@@ -930,6 +930,11 @@ comp = nt.nodes.new("CompositorNodeComposite")
 nt.links.new(rl.outputs["Image"], gl.inputs["Image"])
 nt.links.new(gl.outputs["Image"], comp.inputs["Image"])
 
+# 光る網目・軌跡・星の面は「照明」として使わない（見た目はそのまま。照明は星の点光源が受け持つ）。
+# 面が光源の扱いになると、毎フレーム数十万枚の光る面を光源として計算することになり、とても遅くなる。
+for mt in bpy.data.materials:
+    mt.cycles.emission_sampling = "NONE"
+
 sc["cut_frames"] = sorted(int(round(s["end"] * FPS)) for s in EDIT["shots"])
 out = ROOT / "data" / ("threebody_preview.blend" if PREVIEW else "threebody.blend")
 bpy.ops.wm.save_as_mainfile(filepath=str(out))
