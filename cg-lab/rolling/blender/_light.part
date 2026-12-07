@@ -1,0 +1,157 @@
+# ---------------------------------------------------------------- ライティング
+SUN_EL, SUN_AZ = 33.0, 212.0
+sun_dir = Vector((math.cos(math.radians(SUN_AZ - 180)) * math.cos(math.radians(SUN_EL)),
+                  math.sin(math.radians(SUN_AZ - 180)) * math.cos(math.radians(SUN_EL)),
+                  math.sin(math.radians(SUN_EL))))
+sund = bpy.data.lights.new("Sun", "SUN")
+sund.energy = SUN_W
+sund.angle = math.radians(1.0)
+sund.color = (1.0, 0.94, 0.86)
+sun = bpy.data.objects.new("Sun", sund)
+sc.collection.objects.link(sun)
+sun.rotation_mode = "QUATERNION"
+sun.rotation_quaternion = (-sun_dir).to_track_quat("-Z", "Y")
+
+world = bpy.data.worlds.new("World")
+sc.world = world
+world.use_nodes = True
+wn, wl = world.node_tree.nodes, world.node_tree.links
+bg = wn["Background"]
+sky = wn.new("ShaderNodeTexSky")
+sky.sky_type = "NISHITA"
+sky.sun_disc = False
+sky.sun_elevation = math.radians(SUN_EL)
+sky.sun_rotation = math.radians(SUN_AZ - 90)
+sky.altitude = 200
+sky.air_density = 1.0
+sky.dust_density = 1.5
+wl.new(sky.outputs["Color"], bg.inputs["Color"])
+bg.inputs["Strength"].default_value = 0.22
+
+bpy.ops.mesh.primitive_plane_add(size=1, location=(0, ROOM["y1"] + 30, -0.3))
+yard = bpy.context.object
+yard.name = "Yard"
+yard.scale = (120, 60, 1)
+bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+ym, ynd, yln = new_mat("Yard")
+ynz = ynd.new("ShaderNodeTexNoise")
+ynz.inputs["Scale"].default_value = 0.4
+ynz.inputs["Detail"].default_value = 4
+yc = ynd.new("ShaderNodeMix")
+yc.data_type = "RGBA"
+yc.inputs["A"].default_value = (0.10, 0.17, 0.05, 1)
+yc.inputs["B"].default_value = (0.26, 0.30, 0.12, 1)
+yln.new(ynz.outputs["Fac"], yc.inputs["Factor"])
+yln.new(yc.outputs["Result"], ynd["Principled BSDF"].inputs["Base Color"])
+ynd["Principled BSDF"].inputs["Roughness"].default_value = 0.9
+mat_set(yard, ym)
+# 遠くの木立（ぼけて見える緑の帯）
+for k in range(14):
+    rr = random.Random(k)
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=5, radius=rr.uniform(3.0, 5.0),
+                                          location=(-24 + k * 3.8 + rr.uniform(-1, 1), ROOM["y1"] + 26 + rr.uniform(-2, 5), rr.uniform(1.5, 3.0)))
+    tree = bpy.context.object
+    tree.name = "Tree"
+    tree.scale.z = rr.uniform(1.1, 1.5)
+    tree.data.shade_smooth()
+    tx = bpy.data.textures.new(f"TreeNoise{k}", "CLOUDS")
+    tx.noise_scale = 1.2
+    dm = tree.modifiers.new("disp", "DISPLACE")
+    dm.texture = tx
+    dm.strength = 1.0
+    mat_set(tree, paint_material(f"Tree{k}", (0.05 + rr.uniform(0, 0.04), 0.11 + rr.uniform(0, 0.05), 0.03), 0.9))
+
+box("Ceiling", (ROOM["x1"] - ROOM["x0"] + 0.4, ROOM["y1"] - ROOM["y0"] + 0.4, 0.2), (cx, cy, HR + 0.1),
+    plaster_material("CeilingPlaster", (0.9, 0.9, 0.89), 2.0, 0.9))
+for wx, ww in WINDOWS:
+    wl_ = bpy.data.lights.new("WindowLight", "AREA")
+    wl_.shape = "RECTANGLE"
+    wl_.size, wl_.size_y = ww - 0.1, WIN_Z1 - WIN_Z0 - 0.1
+    wl_.energy = WINDOW_W * ww / 1.5
+    wl_.color = (0.93, 0.96, 1.0)
+    wo = bpy.data.objects.new("WindowLight", wl_)
+    wo.location = (wx, ROOM["y1"] + 0.12, (WIN_Z0 + WIN_Z1) / 2)
+    wo.rotation_euler = (math.radians(90), 0, 0)
+    wo.visible_camera = False
+    wo.visible_glossy = False
+    sc.collection.objects.link(wo)
+fill = bpy.data.lights.new("Fill", "AREA")
+fill.shape = "RECTANGLE"
+fill.size, fill.size_y = 6.0, 6.0
+fill.energy = FILL_W
+fill.color = (1.0, 0.98, 0.96)
+fo = bpy.data.objects.new("Fill", fill)
+fo.location = (cx + 0.5, cy + 0.5, HR - 0.05)
+fo.visible_camera = False
+fo.visible_glossy = False
+sc.collection.objects.link(fo)
+# カメラ側（部屋の手前）からのごく弱い面光源: 積み木の手前の面が沈みすぎないように
+key = bpy.data.lights.new("FrontBounce", "AREA")
+key.shape = "RECTANGLE"
+key.size, key.size_y = 2.5, 1.5
+key.energy = arg("front", 35.0)
+key.color = (1.0, 0.97, 0.93)
+ko = bpy.data.objects.new("FrontBounce", key)
+ko.location = (0.3, -2.6, 1.6)
+ko.rotation_mode = "QUATERNION"
+ko.rotation_quaternion = (Vector((0.0, 0, 0.25)) - ko.location).to_track_quat("-Z", "Y")
+ko.visible_camera = False
+ko.visible_glossy = False
+sc.collection.objects.link(ko)
+
+# ---------------------------------------------------------------- レンダー設定
+r = sc.render
+r.engine = "CYCLES"
+r.resolution_x, r.resolution_y = EDIT["width"], EDIT["height"]
+r.resolution_percentage = 30 if PREVIEW else 100
+r.use_motion_blur = True
+r.motion_blur_shutter = 0.5
+r.motion_blur_position = "START"
+r.film_transparent = False
+r.image_settings.file_format = "PNG"
+r.image_settings.color_mode = "RGB"
+r.image_settings.color_depth = "8"
+r.use_persistent_data = True
+cy_ = sc.cycles
+cy_.device = "CPU"
+cy_.samples = SPP
+cy_.use_adaptive_sampling = True
+cy_.adaptive_threshold = 0.04
+cy_.use_denoising = True
+cy_.denoiser = "OPENIMAGEDENOISE"
+cy_.denoising_input_passes = "RGB_ALBEDO_NORMAL"
+cy_.denoising_prefilter = "ACCURATE"
+cy_.max_bounces = 6
+cy_.diffuse_bounces = 2
+cy_.glossy_bounces = 2
+cy_.transmission_bounces = 2
+cy_.transparent_max_bounces = 2
+cy_.volume_bounces = 0
+cy_.caustics_reflective = False
+cy_.caustics_refractive = False
+cy_.blur_glossy = 1.0
+cy_.sample_clamp_indirect = 6.0
+cy_.use_light_tree = True
+cy_.filter_width = 1.5
+sc.view_settings.view_transform = "AgX"
+try:
+    sc.view_settings.look = "AgX - Medium High Contrast"
+except TypeError:
+    pass
+sc.view_settings.exposure = EXPOSURE
+
+sc.use_nodes = True
+nt = sc.node_tree
+for n in list(nt.nodes):
+    nt.nodes.remove(n)
+rl = nt.nodes.new("CompositorNodeRLayers")
+gl = nt.nodes.new("CompositorNodeGlare")
+gl.glare_type = "FOG_GLOW"
+gl.quality = "HIGH"
+gl.mix = -0.9
+gl.threshold = 0.9
+gl.size = 8
+comp = nt.nodes.new("CompositorNodeComposite")
+nt.links.new(rl.outputs["Image"], gl.inputs["Image"])
+nt.links.new(gl.outputs["Image"], comp.inputs["Image"])
+

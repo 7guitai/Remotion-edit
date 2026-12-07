@@ -1,0 +1,4 @@
+
+out = ROOT / "data" / ("rolling_preview.blend" if PREVIEW else "rolling.blend")
+bpy.ops.wm.save_as_mainfile(filepath=str(out))
+print("saved", out, "frames", NFR)

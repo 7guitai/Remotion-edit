@@ -1,0 +1,732 @@
+
+# ================================================================ ここから「転がる球」回のシーン
+def felt_material(name, color=(0.035, 0.11, 0.07)):
+    m, nd, ln = new_mat(name)
+    b = nd["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*color, 1)
+    b.inputs["Roughness"].default_value = 0.95
+    b.inputs["Sheen Weight"].default_value = 0.6
+    b.inputs["Sheen Roughness"].default_value = 0.4
+    b.inputs["Sheen Tint"].default_value = (0.7, 0.85, 0.75, 1)
+    tc = nd.new("ShaderNodeTexCoord")
+    nz = nd.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = 900.0
+    nz.inputs["Detail"].default_value = 4.0
+    ln.new(tc.outputs["Object"], nz.inputs["Vector"])
+    bump = nd.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.4
+    bump.inputs["Distance"].default_value = 0.0004
+    ln.new(nz.outputs["Fac"], bump.inputs["Height"])
+    ln.new(bump.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def ball_material(name, color, line=(0.9, 0.9, 0.88), width=0.05):
+    """塗装した球。物体座標で X=0 と Z=0 の大円に白い線（どちらも転がる軸 Y を含むので、回る様子が見える）"""
+    m, nd, ln = new_mat(name)
+    b = nd["Principled BSDF"]
+    tc = nd.new("ShaderNodeTexCoord")
+    nrm = nd.new("ShaderNodeVectorMath")
+    nrm.operation = "NORMALIZE"
+    ln.new(tc.outputs["Object"], nrm.inputs[0])
+    sep = nd.new("ShaderNodeSeparateXYZ")
+    ln.new(nrm.outputs["Vector"], sep.inputs["Vector"])
+    ax = nd.new("ShaderNodeMath")
+    ax.operation = "ABSOLUTE"
+    ln.new(sep.outputs["X"], ax.inputs[0])
+    az = nd.new("ShaderNodeMath")
+    az.operation = "ABSOLUTE"
+    ln.new(sep.outputs["Z"], az.inputs[0])
+    mn = nd.new("ShaderNodeMath")
+    mn.operation = "MINIMUM"
+    ln.new(ax.outputs[0], mn.inputs[0])
+    ln.new(az.outputs[0], mn.inputs[1])
+    mr = nd.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value = width
+    mr.inputs["From Max"].default_value = width + 0.008
+    mr.inputs["To Min"].default_value = 1.0
+    mr.inputs["To Max"].default_value = 0.0
+    ln.new(mn.outputs[0], mr.inputs["Value"])
+    mix = nd.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    mix.inputs["A"].default_value = (*color, 1)
+    mix.inputs["B"].default_value = (*line, 1)
+    ln.new(mr.outputs["Result"], mix.inputs["Factor"])
+    ln.new(mix.outputs["Result"], b.inputs["Base Color"])
+    # 塗装のごく細かいムラ
+    nz = nd.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = 160.0
+    nz.inputs["Detail"].default_value = 3.0
+    ln.new(tc.outputs["Object"], nz.inputs["Vector"])
+    rr = nd.new("ShaderNodeMapRange")
+    rr.inputs["To Min"].default_value = 0.16
+    rr.inputs["To Max"].default_value = 0.30
+    ln.new(nz.outputs["Fac"], rr.inputs["Value"])
+    ln.new(rr.outputs["Result"], b.inputs["Roughness"])
+    b.inputs["Coat Weight"].default_value = 0.8
+    b.inputs["Coat Roughness"].default_value = 0.05
+    b.inputs["Specular IOR Level"].default_value = 0.5
+    return m
+
+
+def cut_metal(name, color, rough, rings=0.0):
+    """切断面の金属。旋盤で削ったような同心円の筋（rings>0）"""
+    m, nd, ln = new_mat(name)
+    b = nd["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*color, 1)
+    b.inputs["Metallic"].default_value = 1.0
+    b.inputs["Roughness"].default_value = rough
+    if rings:
+        tc = nd.new("ShaderNodeTexCoord")
+        sep = nd.new("ShaderNodeSeparateXYZ")
+        ln.new(tc.outputs["Object"], sep.inputs["Vector"])
+        cmb = nd.new("ShaderNodeCombineXYZ")
+        ln.new(sep.outputs["X"], cmb.inputs["X"])
+        ln.new(sep.outputs["Y"], cmb.inputs["Y"])
+        vl = nd.new("ShaderNodeVectorMath")
+        vl.operation = "LENGTH"
+        ln.new(cmb.outputs["Vector"], vl.inputs[0])
+        wv = nd.new("ShaderNodeTexWave")
+        wv.wave_type = "BANDS"
+        wv.inputs["Scale"].default_value = rings
+        wv.inputs["Distortion"].default_value = 2.0
+        wv.inputs["Detail"].default_value = 2.0
+        ln.new(vl.outputs["Value"], wv.inputs["Vector"])
+        mr = nd.new("ShaderNodeMapRange")
+        mr.inputs["To Min"].default_value = rough * 0.75
+        mr.inputs["To Max"].default_value = rough * 1.3
+        ln.new(wv.outputs["Fac"], mr.inputs["Value"])
+        ln.new(mr.outputs["Result"], b.inputs["Roughness"])
+        bump = nd.new("ShaderNodeBump")
+        bump.inputs["Strength"].default_value = 0.2
+        bump.inputs["Distance"].default_value = 0.0001
+        ln.new(wv.outputs["Fac"], bump.inputs["Height"])
+        ln.new(bump.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def acrylic_material(name):
+    m, nd, ln = new_mat(name)
+    b = nd["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (0.97, 0.98, 0.99, 1)
+    b.inputs["Transmission Weight"].default_value = 1.0
+    b.inputs["Roughness"].default_value = 0.03
+    b.inputs["IOR"].default_value = 1.49
+    return m
+
+
+def mesh_obj(name, verts, faces, mat_list, mat_idx=None, smooth_idx=None):
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    me.update()
+    o = bpy.data.objects.new(name, me)
+    sc.collection.objects.link(o)
+    for mt in mat_list:
+        me.materials.append(mt)
+    if mat_idx is not None:
+        for p, k in zip(me.polygons, mat_idx):
+            p.material_index = k
+    for i, p in enumerate(me.polygons):
+        p.use_smooth = bool(smooth_idx[i]) if smooth_idx is not None else False
+    return o
+
+
+# ---------------------------------------------------------------- 脇机（はかり・断面）
+mat_table = oak_material("Table_Walnut", 1.6, 0.85, 0.62, hue=0.49, rough=(0.22, 0.42), rot=90.0, fine=1400.0)
+T = TABLE
+TT = T["t"]
+box("TableTop", (T["x1"] - T["x0"], T["y1"] - T["y0"], TT),
+    ((T["x0"] + T["x1"]) / 2, (T["y0"] + T["y1"]) / 2, TZ - TT / 2), mat_table, bevel=0.0012, segs=3)
+for lx in (T["x0"] + 0.05, T["x1"] - 0.05):
+    for ly in (T["y0"] + 0.05, T["y1"] - 0.05):
+        box("TableLeg", (0.045, 0.045, TZ - TT), (lx, ly, (TZ - TT) / 2), mat_table, bevel=0.003)
+AP = 0.08
+for (sx, sy, px, py) in [(T["x1"] - T["x0"] - 0.14, 0.02, (T["x0"] + T["x1"]) / 2, T["y0"] + 0.05),
+                         (T["x1"] - T["x0"] - 0.14, 0.02, (T["x0"] + T["x1"]) / 2, T["y1"] - 0.05),
+                         (0.02, T["y1"] - T["y0"] - 0.14, T["x0"] + 0.05, (T["y0"] + T["y1"]) / 2),
+                         (0.02, T["y1"] - T["y0"] - 0.14, T["x1"] - 0.05, (T["y0"] + T["y1"]) / 2)]:
+    box("Apron", (sx, sy, AP), (px, py, TZ - TT - AP / 2), mat_table, bevel=0.002)
+
+# ---------------------------------------------------------------- 坂（板の上面の形に沿って押し出す）
+THETA, RF, ZF, XF = plan.THETA, plan.RF, plan.ZF, plan.XF
+P0, P1 = plan.P0, plan.P1
+L_INCL = plan.S1["L_incl"]
+X_END, X_FINISH, X_FELT, LANE = plan.X_END, plan.X_FINISH, plan.X_FELT, plan.LANE
+S_ARC = L_INCL + RF * THETA
+X_BOARD_END = X_END + 0.065
+S_TOTAL = S_ARC + (X_BOARD_END - XF)
+
+
+def prof(s):
+    """板の上面の、斜面の上端からの道のり s の点 (x, z) と上向きの法線 (nx, nz)"""
+    if s <= L_INCL:
+        return (P0[0] + s * math.cos(THETA), P0[1] - s * math.sin(THETA)), (math.sin(THETA), math.cos(THETA))
+    if s <= S_ARC:
+        ph = THETA - (s - L_INCL) / RF
+        return (XF - RF * math.sin(ph), ZF + RF * (1 - math.cos(ph))), (math.sin(ph), math.cos(ph))
+    return (XF + (s - S_ARC), ZF), (0.0, 1.0)
+
+
+def s_of_x(x):
+    if x <= P1[0]:
+        return (x - P0[0]) / math.cos(THETA)
+    if x <= XF:
+        return L_INCL + (THETA - math.asin(clamp((XF - x) / RF, 0, 1))) * RF
+    return S_ARC + (x - XF)
+
+
+def sweep(name, s0, s1, y0, y1, h_top, h_bot, mat, floor=False, bevel=0.0):
+    """板の上面から法線方向に h_bot..h_top の厚みで、y0..y1 の幅の棒を s0..s1 に押し出す。
+    floor=True なら下の面は床（z=0）まで真下に伸ばす"""
+    ss = [s0]
+    for k in range(1, 200):
+        x = s0 + (s1 - s0) * k / 200
+        ss.append(x)
+    ss.append(s1)
+    # 直線部分は粗く、円弧は細かく
+    pts = sorted(set([s0, s1] + [s for s in ss if L_INCL - 0.02 < s < S_ARC + 0.02] +
+                     [s for s in (L_INCL, S_ARC) if s0 < s < s1] + [s0 + (s1 - s0) * k / 12 for k in range(13)]))
+    verts, faces = [], []
+    for s in pts:
+        (x, z), (nx, nz) = prof(s)
+        top = (x + nx * h_top, z + nz * h_top)
+        bot = (x, 0.0) if floor else (x + nx * h_bot, z + nz * h_bot)
+        verts += [(top[0], y0, top[1]), (top[0], y1, top[1]), (bot[0], y1, bot[1]), (bot[0], y0, bot[1])]
+    n = len(pts)
+    for i in range(n - 1):
+        a, b = 4 * i, 4 * (i + 1)
+        for k in range(4):
+            k2 = (k + 1) % 4
+            faces.append((a + k, b + k, b + k2, a + k2))
+    faces.append((3, 2, 1, 0))
+    e = 4 * (n - 1)
+    faces.append((e, e + 1, e + 2, e + 3))
+    o = mesh_obj(name, verts, faces, [mat])
+    # 面の向きを外向きにそろえる
+    bpy.context.view_layer.objects.active = o
+    o.select_set(True)
+    bpy.ops.object.mode_set(mode="EDIT")
+    bpy.ops.mesh.select_all(action="SELECT")
+    bpy.ops.mesh.normals_make_consistent(inside=False)
+    bpy.ops.object.mode_set(mode="OBJECT")
+    o.select_set(False)
+    if bevel:
+        m = o.modifiers.new("bevel", "BEVEL")
+        m.width = bevel
+        m.segments = 2
+        m.limit_method = "ANGLE"
+        m.angle_limit = math.radians(25)
+        m.harden_normals = True
+        o.data.shade_smooth()
+    return o
+
+
+mat_birch = maple_material("Board_Birch", light=(0.80, 0.62, 0.42), dark=(0.58, 0.40, 0.24), ring_scale=120.0, coat=0.25)
+mat_walnut = maple_material("Rail_Walnut", light=(0.30, 0.165, 0.085), dark=(0.13, 0.065, 0.03), ring_scale=70.0, coat=0.4)
+mat_felt = felt_material("Felt")
+BW = 0.215          # 板の半幅
+RAIL_IN = 0.172     # 側板の内側
+BOARD_T = 0.018
+s_felt = s_of_x(X_FELT)
+s_end = s_of_x(X_END)
+sweep("Board", 0.0, S_TOTAL, -BW, BW, 0.0, -BOARD_T, mat_birch, bevel=0.0015)
+# 斜面の下が床に近いところ（円弧〜平ら）は床まで木の台
+s_base = s_of_x(-0.42)
+sweep("Base", s_base, S_TOTAL, -BW + 0.012, BW - 0.012, -BOARD_T, -BOARD_T, mat_walnut, floor=True, bevel=0.002)
+for sgn in (-1, 1):
+    y_in, y_out = sgn * RAIL_IN, sgn * BW
+    sweep("Rail", 0.0, s_end, min(y_in, y_out), max(y_in, y_out), 0.030, 0.0, mat_walnut, bevel=0.0018)
+sweep("Divider", 0.0, s_end, -0.007, 0.007, 0.016, 0.0, mat_walnut, bevel=0.0018)
+# フェルトのマット（球の下に薄く）
+sweep("FeltMat", s_felt, s_end, -RAIL_IN, RAIL_IN, 0.0006, -0.0004, mat_felt)
+# 止め: クルミの木口＋手前にフェルト
+box("StopBlock", (0.05, 2 * BW, 0.10), (X_END + 0.012 + 0.025, 0, ZF + 0.05), mat_table, bevel=0.003)
+box("StopFelt", (0.012, 2 * RAIL_IN, 0.09), (X_END + 0.006, 0, ZF + 0.045), mat_felt, bevel=0.002)
+# 斜面の上端の背板
+(xa, za), _ = prof(0.0)
+box("HeadBlock", (0.05, 2 * BW, 0.11), (xa - 0.025, 0, za + 0.02), mat_table, bevel=0.003)
+# 斜面を支える脚（2本の柱と横木）
+for xs in (-1.80, -1.22, -0.70):
+    zt = plan.surface_z(xs) - BOARD_T
+    for sgn in (-1, 1):
+        box("Leg", (0.04, 0.03, zt), (xs, sgn * (BW - 0.03), zt / 2), mat_table, bevel=0.002)
+    box("LegBar", (0.04, 2 * BW - 0.03, 0.035), (xs, 0, zt - 0.03), mat_table, bevel=0.002)
+    box("LegFoot", (0.07, 2 * BW, 0.02), (xs, 0, 0.01), mat_table, bevel=0.002)
+
+# ゴールライン（市松模様のテープ）
+cm, cnd, cln = new_mat("Checker")
+ck = cnd.new("ShaderNodeTexChecker")
+ck.inputs["Scale"].default_value = 1.0
+ck.inputs["Color1"].default_value = (0.02, 0.02, 0.02, 1)
+ck.inputs["Color2"].default_value = (0.85, 0.85, 0.83, 1)
+ctc = cnd.new("ShaderNodeTexCoord")
+cmp_ = cnd.new("ShaderNodeMapping")
+cmp_.inputs["Scale"].default_value = (1 / 0.0125, 1 / 0.0125, 1)
+cln.new(ctc.outputs["Object"], cmp_.inputs["Vector"])
+cln.new(cmp_.outputs["Vector"], ck.inputs["Vector"])
+cln.new(ck.outputs["Color"], cnd["Principled BSDF"].inputs["Base Color"])
+cnd["Principled BSDF"].inputs["Roughness"].default_value = 0.45
+for sgn in (-1, 1):
+    y0, y1 = (0.007, RAIL_IN) if sgn > 0 else (-RAIL_IN, -0.007)
+    o = box("FinishTape", (0.025, y1 - y0, 0.0005), (X_FINISH, (y0 + y1) / 2, ZF + 0.00025), cm)
+
+# スタートの色の目印（背板に赤・青の丸）
+for k, col in (("R", (0.62, 0.035, 0.03)), ("B", (0.02, 0.12, 0.55))):
+    yy = -LANE if k == "R" else LANE
+    bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=0.017, depth=0.003,
+                                        location=(xa - 0.0515, yy, za + 0.04), rotation=(0, math.radians(90), 0))
+    dot = bpy.context.object
+    dot.name = f"StartDot{k}"
+    mat_set(dot, paint_material(f"Dot{k}", col, 0.3))
+
+# ---------------------------------------------------------------- 球
+COL_RED = (0.60, 0.03, 0.025)
+COL_BLUE = (0.02, 0.11, 0.52)
+mat_red = ball_material("BallRed", COL_RED)
+mat_blue = ball_material("BallBlue", COL_BLUE)
+BALLS = {}
+for k, mt in (("R1S", mat_red), ("R1H", mat_blue), ("R2S", mat_red), ("R2H", mat_blue)):
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=96, ring_count=48, radius=plan.RADIUS[k], location=(0, 4, -5))
+    o = bpy.context.object
+    o.name = f"Ball_{k}"
+    o.data.shade_smooth()
+    mat_set(o, mt)
+    o.rotation_mode = "QUATERNION"
+    try:
+        o.cycles.motion_steps = 4
+    except Exception:
+        pass
+    BALLS[k] = o
+
+# ---------------------------------------------------------------- 断面（C のカット）: 半球を2つずつ
+mat_alu_cut = cut_metal("AluCut", (0.92, 0.93, 0.94), 0.15, rings=900.0)
+mat_steel_cut = cut_metal("SteelCut", (0.58, 0.59, 0.60), 0.2, rings=700.0)
+mat_steel_in = cut_metal("SteelInner", (0.22, 0.22, 0.225), 0.55)
+
+
+def hemisphere(name, R, r_in, paint, cutm, innerm, nseg=128, nring=40):
+    """切断面が +Z を向いたお椀（球の中心が原点）。中空なら内側の面もつくる"""
+    verts, faces, mids, smooth_ = [], [], [], []
+
+    def ring(r, k):
+        ph = -math.pi / 2 * (1 - k / nring)   # -90°（底）→ 0°（切断面）
+        return [(r * math.cos(ph) * math.cos(2 * math.pi * j / nseg), r * math.cos(ph) * math.sin(2 * math.pi * j / nseg),
+                 r * math.sin(ph)) for j in range(nseg)]
+
+    def shell(r, inward):
+        base = len(verts)
+        verts.append((0, 0, -r))
+        for k in range(1, nring + 1):
+            verts.extend(ring(r, k))
+        for j in range(nseg):
+            a, b = base + 1 + j, base + 1 + (j + 1) % nseg
+            f = (base, b, a) if not inward else (base, a, b)
+            faces.append(f)
+            mids.append(2 if inward else 0)
+            smooth_.append(1)
+        for k in range(nring - 1):
+            r0 = base + 1 + k * nseg
+            r1 = r0 + nseg
+            for j in range(nseg):
+                a, b, c, d = r0 + j, r0 + (j + 1) % nseg, r1 + (j + 1) % nseg, r1 + j
+                faces.append((a, b, c, d) if not inward else (d, c, b, a))
+                mids.append(2 if inward else 0)
+                smooth_.append(1)
+        return base + 1 + (nring - 1) * nseg   # 一番上（切断面）の輪の最初の頂点
+
+    top_out = shell(R, False)
+    if r_in > 0:
+        top_in = shell(r_in, True)
+        for j in range(nseg):
+            a, b = top_out + j, top_out + (j + 1) % nseg
+            c, d = top_in + (j + 1) % nseg, top_in + j
+            faces.append((a, b, c, d))
+            mids.append(1)
+            smooth_.append(0)
+    else:
+        verts.append((0, 0, 0))
+        cidx = len(verts) - 1
+        for j in range(nseg):
+            faces.append((top_out + j, top_out + (j + 1) % nseg, cidx))
+            mids.append(1)
+            smooth_.append(0)
+    o = mesh_obj(name, verts, faces, [paint, cutm, innerm], mids, smooth_)
+    o.rotation_mode = "XYZ"
+    return o
+
+
+R1 = plan.RADIUS["R1S"]
+HALVES = []
+for j, (k, mt, cutm) in enumerate((("R1S", mat_red, mat_alu_cut), ("R1H", mat_blue, mat_steel_cut))):
+    sg = -1 if j == 0 else 1
+    xb = plan.TABLE["cx"] + sg * 0.062
+    yb = plan.TABLE["cy"]
+    up = hemisphere(f"Half_{k}_up", R1, plan.RIN[k], mt, cutm, mat_steel_in)
+    up.location = (xb, yb - 0.03, plan.ring_center_z(TZ, R1))
+    up.rotation_euler = (math.radians(34), 0, math.radians(sg * -8))
+    dn = hemisphere(f"Half_{k}_dn", R1, plan.RIN[k], mt, cutm, mat_steel_in)
+    dn.location = (xb + sg * 0.03, yb + 0.085, TZ)
+    dn.rotation_euler = (math.radians(180), 0, math.radians(70 if j == 0 else -110))
+    HALVES += [up, dn]
+
+# 球を載せる黒いゴムの輪
+mat_rubber = paint_material("Rubber", (0.025, 0.025, 0.025), 0.7)
+
+
+def rubber_ring(name, x, y, z0):
+    bpy.ops.mesh.primitive_torus_add(major_radius=plan.RING["r"], minor_radius=plan.RING["tube"],
+                                     major_segments=64, minor_segments=24, location=(x, y, z0 + plan.RING["tube"]))
+    o = bpy.context.object
+    o.name = name
+    o.data.shade_smooth()
+    mat_set(o, mat_rubber)
+    return o
+
+
+CUT_PROPS = list(HALVES)
+for h in HALVES:
+    if h.name.endswith("_up"):
+        CUT_PROPS.append(rubber_ring(h.name + "_ring", h.location.x, h.location.y, TZ))
+
+# ---------------------------------------------------------------- はかり（B のカット）
+mat_plastic = paint_material("ScalePlastic", (0.86, 0.86, 0.85), 0.32)
+mat_lcd = paint_material("LCD", (0.004, 0.004, 0.005), 0.08, coat=0.0)
+mat_digits = new_mat("Digits")[0]
+_dn = mat_digits.node_tree.nodes
+_dn["Principled BSDF"].inputs["Base Color"].default_value = (0, 0, 0, 1)
+_dn["Principled BSDF"].inputs["Emission Color"].default_value = (0.75, 0.92, 1.0, 1)
+_dn["Principled BSDF"].inputs["Emission Strength"].default_value = 6.0
+FONT_PATH = "/System/Library/Fonts/Supplemental/DIN Alternate Bold.ttf"
+try:
+    FONT = bpy.data.fonts.load(FONT_PATH)
+except Exception:
+    FONT = None
+SCALE_PROPS = []
+for j, k in enumerate(("R1S", "R1H")):
+    xs = plan.TABLE["cx"] + (-1 if j == 0 else 1) * plan.SCALE["dx"]
+    ys = plan.TABLE["cy"]
+    S_ = plan.SCALE
+    body = box(f"Scale{j}", (S_["w"], S_["d"], S_["h"] - 0.004), (xs, ys - 0.01, TZ + (S_["h"] - 0.004) / 2), mat_plastic,
+               bevel=0.006, segs=4)
+    plate = box(f"ScalePlate{j}", (S_["w"] - 0.022, S_["w"] - 0.022, 0.004), (xs, ys, TZ + S_["h"] - 0.002), mat_brushed,
+                bevel=0.0015, segs=2)
+    lcd = box(f"ScaleLCD{j}", (0.072, 0.012, 0.016), (xs, ys - 0.01 - S_["d"] / 2 + 0.002, TZ + 0.0125), mat_lcd, bevel=0.001)
+    cu = bpy.data.curves.new(f"ScaleText{j}", "FONT")
+    cu.body = f"{plan.MASS[k] * 1000:.0f} g"
+    cu.align_x = "RIGHT"
+    cu.align_y = "CENTER"
+    cu.size = 0.0125
+    if FONT:
+        cu.font = FONT
+    tx = bpy.data.objects.new(f"ScaleText{j}", cu)
+    sc.collection.objects.link(tx)
+    tx.location = (xs + 0.031, ys - 0.01 - S_["d"] / 2 - 0.0042, TZ + 0.0125)
+    tx.rotation_euler = (math.radians(90), 0, 0)
+    tx.data.materials.append(mat_digits)
+    # 電源ボタン
+    bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.0045, depth=0.003,
+                                        location=(xs - 0.052, ys - 0.01 - S_["d"] / 2 + 0.0, TZ + 0.0125),
+                                        rotation=(math.radians(90), 0, 0))
+    btn = bpy.context.object
+    btn.name = f"ScaleBtn{j}"
+    mat_set(btn, paint_material(f"Btn{j}", (0.7, 0.7, 0.69), 0.5))
+    rg = rubber_ring(f"ScaleRing{j}", xs, ys, TZ + S_["h"])
+    SCALE_PROPS += [body, plate, lcd, tx, btn, rg]
+
+# ---------------------------------------------------------------- スタートのゲート（透明なアクリル板が上に跳ね上がる）
+S_GATE = plan.S1["S_GATE"]
+mat_acrylic = acrylic_material("Acrylic")
+(gx, gz), (gnx, gnz) = prof(S_GATE)
+H_HINGE = 0.15
+hinge = bpy.data.objects.new("GateHinge", None)
+sc.collection.objects.link(hinge)
+hinge.location = (gx + gnx * H_HINGE + 0.004, 0, gz + gnz * H_HINGE)
+hinge.rotation_mode = "XYZ"
+GATE_BASE = THETA
+hinge.rotation_euler = (0, GATE_BASE, 0)
+flaps = []
+for sgn in (-1, 1):
+    yc = sgn * (RAIL_IN + 0.007) / 2
+    fl = box("GateFlap", (0.005, RAIL_IN - 0.007 - 0.006, H_HINGE - 0.005), (0, 0, 0), mat_acrylic, bevel=0.0008)
+    fl.location = (0, yc, -(H_HINGE - 0.005) / 2 - 0.004)
+    fl.parent = hinge
+    flaps.append(fl)
+bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.005, depth=2 * BW + 0.05, location=(0, 0, 0),
+                                    rotation=(math.radians(90), 0, 0))
+shaft = bpy.context.object
+shaft.name = "GateShaft"
+mat_set(shaft, mat_brushed)
+shaft.parent = hinge
+# 軸受けの柱（側板の外側、鉛直）
+for sgn in (-1, 1):
+    hx, hz = hinge.location.x, hinge.location.z
+    zb = plan.surface_z(hx) - BOARD_T
+    box("GatePost", (0.022, 0.016, hz - zb + 0.018), (hx, sgn * (BW + 0.01), (hz + zb) / 2 + 0.009), mat_table, bevel=0.002)
+
+
+# ---------------------------------------------------------------- アニメーションの焼き込み
+CUT_FRAMES = set(int(round(s["end"] * FPS)) for s in EDIT["shots"])
+
+
+def tv_of(f):
+    return (f - 1) / FPS
+
+
+def is_realtime(tv):
+    s = plan.shot_at(tv)
+    return s["kind"] == "race" and "release" in s
+
+
+def keyvis(objs, vis, f, prev):
+    if prev.get(id(objs[0])) != vis:
+        for o in objs:
+            o.hide_render = not vis
+            o.keyframe_insert("hide_render", frame=f)
+        prev[id(objs[0])] = vis
+
+
+prev_vis = {}
+last_q = {}
+for f in range(1, NFR + 1):
+    tv = tv_of(f)
+    subs = [0.0, 0.5] if is_realtime(tv) else [0.0]
+    for sub in subs:
+        st = plan.state(tv + sub / FPS)
+        for k, o in BALLS.items():
+            loc, q, vis = st["balls"][k]
+            q = Quaternion(q)
+            if k in last_q and last_q[k].dot(q) < 0:
+                q = -q
+            last_q[k] = q
+            o.location = loc
+            o.rotation_quaternion = q
+            o.keyframe_insert("location", frame=f + sub)
+            o.keyframe_insert("rotation_quaternion", frame=f + sub)
+            if sub == 0.0:
+                if prev_vis.get(k) != vis:
+                    o.hide_render = not vis
+                    o.keyframe_insert("hide_render", frame=f)
+                    prev_vis[k] = vis
+        if sub == 0.0:
+            hinge.rotation_euler = (0, GATE_BASE - math.radians(112) * st["gate"], 0)
+            hinge.keyframe_insert("rotation_euler", frame=f)
+            keyvis(SCALE_PROPS, st["props"]["scales"], f, prev_vis)
+            keyvis(CUT_PROPS, st["props"]["cut"], f, prev_vis)
+
+
+def fcurves_of(obj):
+    ad = obj.animation_data
+    if ad is None or ad.action is None:
+        return []
+    act = ad.action
+    try:
+        return list(act.fcurves)
+    except Exception:
+        from bpy_extras import anim_utils
+        cb = anim_utils.action_get_channelbag_for_slot(act, ad.action_slot)
+        return list(cb.fcurves) if cb else []
+
+
+# カットの切れ目では補間しない（瞬間移動）。表示の切り替えも CONSTANT
+for o in list(BALLS.values()) + [hinge] + SCALE_PROPS + CUT_PROPS:
+    for fc in fcurves_of(o):
+        for kp in fc.keyframe_points:
+            fr = kp.co[0]
+            if fc.data_path == "hide_render" or (abs(fr - round(fr)) < 1e-6 and int(round(fr)) in CUT_FRAMES):
+                kp.interpolation = "CONSTANT"
+            else:
+                kp.interpolation = "LINEAR"
+
+
+# ---------------------------------------------------------------- カメラ
+def look(cam, loc, target, roll=0.0, up=(0, 0, 1)):
+    cam.location = loc
+    fwd = (Vector(target) - Vector(loc)).normalized()
+    upv = Vector(up)
+    right = fwd.cross(upv).normalized()
+    upc = right.cross(fwd).normalized()
+    m = Matrix((right, upc, -fwd)).transposed()
+    q = m.to_quaternion()
+    if roll:
+        q = q @ Quaternion((0, 0, 1), roll)
+    cam.rotation_mode = "QUATERNION"
+    cam.rotation_quaternion = q
+
+
+def shake(tv, t0, amp, decay=2.2, freq=13.0, seed=0.0):
+    if tv < t0:
+        return Vector((0, 0, 0))
+    e = amp * math.exp(-decay * (tv - t0))
+    p = Vector((tv * freq, seed, 0.0))
+    return Vector((noise.noise(p), noise.noise(p + Vector((17.3, 0, 0))), noise.noise(p + Vector((0, 31.7, 0))))) * e
+
+
+def handheld(tv, amp, freq=0.35, seed=0.0):
+    p = Vector((tv * freq, seed, 3.3))
+    return Vector((noise.noise(p), noise.noise(p + Vector((5.1, 0, 0))), noise.noise(p + Vector((0, 9.7, 0))))) * amp
+
+
+class Damped:
+    def __init__(self, x, tau):
+        self.x, self.v, self.tau = x, 0.0, tau
+
+    def step(self, target, dt):
+        w = 2.0 / self.tau
+        a = w * w * (target - self.x) - 2 * w * self.v
+        self.v += a * dt
+        self.x += self.v * dt
+        return self.x
+
+
+SH = plan.SHOTS
+
+
+def focus_to(loc, p):
+    return (Vector(p) - Vector(loc)).length
+
+
+def ball_loc(k, tv):
+    return Vector(plan.state(tv)["balls"][k][0])
+
+
+B1 = Vector((plan.P0[0], 0, 0))
+START_C = (Vector(plan.state(0.0)["balls"]["R1S"][0]) + Vector(plan.state(0.0)["balls"]["R1H"][0])) / 2
+
+
+def cam_A(tv, u):
+    # 球の後ろ上から、これから転がる坂を見下ろす
+    e = smooth(u)
+    loc = vlerp((-2.38, -0.24, 0.76), (-2.20, -0.17, 0.68), e)
+    tgt = vlerp((-1.35, 0.05, 0.26), (-1.40, 0.05, 0.28), e)
+    return dict(loc=loc + handheld(tv, 0.003), target=tgt, lens=26, focus=focus_to(loc, START_C), fstop=4.0)
+
+
+SC_C = Vector((plan.TABLE["cx"], plan.TABLE["cy"], TZ))
+
+
+def cam_B(tv, u):
+    # 2台のはかりを斜めに見る（手前が赤、奥が青）
+    e = smooth(u)
+    loc = vlerp((-3.01, 0.67, 0.93), (-2.97, 0.71, 0.91), e)
+    tgt = vlerp((-2.55, 1.07, 0.775), (-2.55, 1.07, 0.775), e)
+    return dict(loc=loc + handheld(tv, 0.0015), target=tgt, lens=33, focus=focus_to(loc, SC_C + Vector((0, -0.03, 0.04))), fstop=4.5)
+
+
+def cam_C(tv, u):
+    # 正面から: 手前に切り口2つ（左が赤、右が青）
+    e = smooth(u)
+    cx_, cy_ = plan.TABLE["cx"], plan.TABLE["cy"]
+    loc = vlerp((cx_ - 0.02, cy_ - 0.40, TZ + 0.31), (cx_ - 0.01, cy_ - 0.35, TZ + 0.28), e)
+    tgt = vlerp((cx_, cy_ + 0.02, TZ + 0.015), (cx_, cy_ + 0.02, TZ + 0.02), e)
+    return dict(loc=loc + handheld(tv, 0.0015), target=tgt, lens=36, focus=focus_to(loc, SC_C + Vector((0, -0.03, 0.04))), fstop=5.0)
+
+
+D_STATE = {}
+
+
+def cam_follow_end(tv, st, lead_k, side, rel):
+    """ゴール側の高いところに固定したカメラで、坂を見上げる。先頭の球に向きを合わせ、近づくにつれて広角へ"""
+    lead = ball_loc(lead_k, tv)
+    if "t" not in st:
+        st["t"] = (Damped(lead.x, 0.22), Damped(lead.z, 0.22))
+    xt = st["t"][0].step(min(lead.x, 1.55), 1 / FPS)
+    zt = st["t"][1].step(lead.z, 1 / FPS)
+    loc = Vector((2.32, side * 0.30, 1.15))
+    k = smooth((xt + 1.85) / 2.4)
+    tgt = Vector((xt - lerp(0.0, 0.55, k), 0.0, zt - lerp(0.0, 0.05, k)))
+    lens = lerp(80, 26, k)
+    sh = shake(tv, rel + 2.34, 0.003, decay=4.0)
+    return dict(loc=loc + handheld(tv, 0.004) + sh, target=tgt, lens=lens, focus=focus_to(loc, lead), fstop=lerp(8.0, 5.6, k))
+
+
+def cam_D(tv, u):
+    return cam_follow_end(tv, D_STATE, "R1S", -1, SH["D_race"]["release"])
+
+
+DS_STATE = {}
+
+
+def cam_Dslow(tv, u):
+    # ゴールラインの横、低い位置から（スローモーション）
+    st = DS_STATE.setdefault("x", Damped(0.72, 0.9))
+    lead = ball_loc("R1S", tv)
+    xc = st.step(clamp(lead.x - 0.05, 0.72, 1.6), 1 / FPS)
+    loc = Vector((1.20, -0.42, 0.13)) + Vector((lerp(0, 0.06, u), 0, 0))
+    tgt = Vector((xc, 0.0, 0.075))
+    return dict(loc=loc + handheld(tv, 0.0015), target=tgt, lens=34, focus=focus_to(loc, tgt), fstop=2.8)
+
+
+E_STATE = {}
+
+
+def cam_E(tv, u):
+    # 2つの球の真ん中を、少し上の横から追う（スローモーション）
+    st = E_STATE.setdefault("x", Damped(START_C.x, 0.25))
+    a, b = ball_loc("R1S", tv), ball_loc("R1H", tv)
+    xm = (a.x + b.x) / 2 + 0.05
+    xc = st.step(xm, 1 / FPS)
+    zc = plan.surface_z(xc)
+    loc = Vector((xc - 0.06, -0.62, zc + 0.36))
+    tgt = Vector((xc + 0.03, 0.03, zc + 0.03))
+    return dict(loc=loc + handheld(tv, 0.002), target=tgt, lens=30, focus=focus_to(loc, Vector((xc, 0, zc + 0.04))), fstop=4.0)
+
+
+def cam_F1(tv, u):
+    # ゲートの前から、大きさの違う2つの球（アクリル越し）
+    e = smooth(u)
+    loc = vlerp((-1.42, -0.40, 0.58), (-1.47, -0.33, 0.585), e)
+    tgt = vlerp((-1.83, 0.01, 0.47), (-1.83, 0.0, 0.475), e)
+    fp = ball_loc("R2H", tv)
+    return dict(loc=loc + handheld(tv, 0.0015), target=tgt, lens=36, focus=focus_to(loc, fp), fstop=3.5)
+
+
+F_STATE = {}
+
+
+def cam_F2(tv, u):
+    return cam_follow_end(tv, F_STATE, "R2S", 1, SH["F_race"]["release"])
+
+
+def cam_G(tv, u):
+    # 止まった2つの球から、坂全体が見えるところまで引いていく
+    e = smoother(clamp(u * 1.15))
+    loc = vlerp((1.36, -0.30, 0.16), (2.85, -1.75, 1.32), e)
+    tgt = vlerp((1.68, 0.02, 0.085), (-0.05, 0.1, 0.22), e)
+    fp = vlerp((1.68, 0, 0.09), (0.6, 0, 0.1), e)
+    return dict(loc=loc + handheld(tv, 0.003), target=tgt, lens=lerp(30, 24, e), focus=focus_to(loc, fp), fstop=lerp(3.2, 8.0, e))
+
+
+CAMS = {"A_hook": cam_A, "B_scale": cam_B, "C_cut": cam_C, "D_race": cam_D, "D_slow": cam_Dslow, "E_why": cam_E,
+        "F_intro": cam_F1, "F_race": cam_F2, "G_end": cam_G}
+
+for s in EDIT["shots"]:
+    cd = bpy.data.cameras.new(f"Cam_{s['id']}")
+    cd.sensor_fit = "AUTO"
+    cd.sensor_width = 36
+    cd.dof.use_dof = True
+    cd.dof.aperture_blades = 7
+    cd.dof.aperture_rotation = math.radians(10)
+    cd.clip_start = 0.005
+    cd.clip_end = 100
+    cam = bpy.data.objects.new(f"Cam_{s['id']}", cd)
+    sc.collection.objects.link(cam)
+    f0 = int(round(s["start"] * FPS)) + 1
+    f1 = int(round(s["end"] * FPS))
+    for f in range(f0, f1 + 1):
+        tv = tv_of(f)
+        u = (f - f0) / max(1, f1 - f0)
+        c = CAMS[s["id"]](tv, u)
+        look(cam, c["loc"], c["target"], c.get("roll", 0.0), c.get("up", (0, 0, 1)))
+        cd.lens = c["lens"]
+        cd.dof.focus_distance = c["focus"]
+        cd.dof.aperture_fstop = c["fstop"]
+        cam.keyframe_insert("location", frame=f)
+        cam.keyframe_insert("rotation_quaternion", frame=f)
+        cd.keyframe_insert("lens", frame=f)
+        cd.dof.keyframe_insert("focus_distance", frame=f)
+        cd.dof.keyframe_insert("aperture_fstop", frame=f)
+    m = sc.timeline_markers.new(s["id"], frame=f0)
+    m.camera = cam
+    if f0 == 1:
+        sc.camera = cam
+

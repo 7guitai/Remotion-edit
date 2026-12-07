@@ -1,0 +1,21 @@
+{
+  "name": "domino-short",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blender でレンダリングしたドミノ動画にテロップ・注釈・音声を合成する（Remotion）",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render DominoShort ../out/domino-short.mp4"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-jp": "^5.1.0",
+    "@remotion/cli": "4.0.529",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.529"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}

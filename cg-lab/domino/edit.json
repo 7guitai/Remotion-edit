@@ -1,0 +1,128 @@
+{
+ "fps": 24,
+ "width": 1080,
+ "height": 1920,
+ "duration": 52.5,
+ "chain_offset": 23.25,
+ "shots": [
+  {
+   "id": "A1_tiny",
+   "start": 0.0,
+   "end": 2.0,
+   "sim": "rest"
+  },
+  {
+   "id": "A2_giant",
+   "start": 2.0,
+   "end": 4.5,
+   "sim": "rest"
+  },
+  {
+   "id": "B_dolly",
+   "start": 4.5,
+   "end": 14.0,
+   "sim": "rest"
+  },
+  {
+   "id": "C1_tiny",
+   "start": 14.0,
+   "end": 18.3,
+   "sim": "rest"
+  },
+  {
+   "id": "C2_giant",
+   "start": 18.3,
+   "end": 23.2,
+   "sim": "rest"
+  },
+  {
+   "id": "D_chain",
+   "start": 23.2,
+   "end": 28.3,
+   "sim": "chain"
+  },
+  {
+   "id": "E_final",
+   "start": 28.3,
+   "end": 32.8,
+   "sim": "chain"
+  },
+  {
+   "id": "F_replay",
+   "start": 32.8,
+   "end": 36.0,
+   "sim": "replay",
+   "sim_from": 7.95,
+   "sim_to": 8.95
+  },
+  {
+   "id": "G1_aerial",
+   "start": 36.0,
+   "end": 44.0,
+   "sim": "end"
+  },
+  {
+   "id": "G2_outro",
+   "start": 44.0,
+   "end": 52.5,
+   "sim": "end"
+  }
+ ],
+ "narration": [
+  {
+   "id": "n01",
+   "at": 0.3,
+   "y": 0.3
+  },
+  {
+   "id": "n02",
+   "at": 2.15
+  },
+  {
+   "id": "n03",
+   "at": 4.8
+  },
+  {
+   "id": "n04",
+   "at": 9.9
+  },
+  {
+   "id": "n05",
+   "at": 14.3,
+   "y": 0.26
+  },
+  {
+   "id": "n06",
+   "at": 18.55,
+   "y": 0.66
+  },
+  {
+   "id": "n07",
+   "at": 23.3
+  },
+  {
+   "id": "n08",
+   "at": 25.9
+  },
+  {
+   "id": "n09",
+   "at": 27.3
+  },
+  {
+   "id": "n10",
+   "at": 36.3
+  },
+  {
+   "id": "n11",
+   "at": 40.3
+  },
+  {
+   "id": "n12",
+   "at": 44.2
+  },
+  {
+   "id": "n13",
+   "at": 47.9
+  }
+ ]
+}

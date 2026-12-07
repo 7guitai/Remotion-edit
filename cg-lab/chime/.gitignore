@@ -1,0 +1,9 @@
+assets
+*.blend
+*.blend1
+render/frames
+render/full
+audio/out
+out
+node_modules
+__pycache__
