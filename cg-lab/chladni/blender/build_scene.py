@@ -32,7 +32,7 @@ def arg(name, default):
     return default
 
 
-SPP = int(arg("spp", 64))
+SPP = int(arg("spp", 40))
 E = plan.E
 FPS = plan.FPS
 NFR = plan.NF
@@ -486,7 +486,7 @@ cy_ = sc.cycles
 cy_.device = "CPU"
 cy_.samples = SPP
 cy_.use_adaptive_sampling = True
-cy_.adaptive_threshold = 0.02
+cy_.adaptive_threshold = 0.03
 cy_.use_denoising = True
 cy_.denoiser = "OPENIMAGEDENOISE"
 cy_.denoising_input_passes = "RGB_ALBEDO_NORMAL"

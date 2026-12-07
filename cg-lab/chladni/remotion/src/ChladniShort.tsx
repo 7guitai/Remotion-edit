@@ -53,7 +53,7 @@ const Meter: React.FC<{ t: number; frame: number }> = ({ t, frame }) => {
   const a = edit.tone_on - 0.2, b = edit.tone_off + 1.0;
   if (t < a || t > b) return null;
   // 説明の場面・名前の場面は場所をゆずる
-  const hide = Math.max(d.dk, fade(t, 38.6, 46.0, 0.4));
+  const hide = Math.max(d.dk, fade(t, 38.6, 50.2, 0.4));
   const o = fade(t, a, b, 0.4) * (1 - hide);
   if (o <= 0.01) return null;
   // 波の絵: 音が高いほど細かく（対数で）、音が大きいほど高く
