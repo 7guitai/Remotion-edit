@@ -599,6 +599,7 @@ def trail_group():
 def trail_material():
     """色は頂点の属性 col から（100本で1つの材質）"""
     m, nd, ln = new_mat("Trail")
+    m.cycles.emission_sampling = "NONE"        # 光源として扱わない（100本ぶんの光の計算を省く）
     for n in list(nd):
         nd.remove(n)
     out = nd.new("ShaderNodeOutputMaterial")
