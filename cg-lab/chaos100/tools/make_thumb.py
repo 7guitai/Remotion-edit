@@ -1,4 +1,4 @@
-"""サムネイル（1080×1920）: render/full の1枚に文字を重ねる → out/gauss-thumbnail.jpg
+"""サムネイル（1080×1920）: render/full の1枚に文字を重ねる → out/chaos100-thumbnail.jpg
   python3 tools/make_thumb.py [フレーム番号]"""
 import sys
 from pathlib import Path
@@ -27,10 +27,9 @@ def center(text, y, f, fill, stroke=10):
     d.text(((W - w) / 2, y), text, font=f, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
 
 
-center("磁石と鉄の玉を8組", 110, font(100), (255, 255, 255))
-center("そっと転がすと", 260, font(132), (255, 255, 255))
-center("時速28km！？", 430, font(150), (255, 214, 0))
-center("最初は 時速1km", 1560, font(74), (255, 255, 255), 8)
+center("二重振り子100本", 110, font(104), (255, 255, 255))
+center("違いは0.0001度", 260, font(132), (255, 255, 255))
+center("何秒でバラける？", 430, font(128), (255, 214, 0))
 (R / "out").mkdir(exist_ok=True)
-im.save(R / "out/gauss-thumbnail.jpg", quality=92)
+im.save(R / "out/chaos100-thumbnail.jpg", quality=92)
 print("ok")
