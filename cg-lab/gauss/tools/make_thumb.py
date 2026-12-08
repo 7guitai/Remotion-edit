@@ -1,10 +1,10 @@
-"""サムネイル（1080×1920）: render/full の1枚に文字を重ねる → out/vacuum-thumbnail.jpg
+"""サムネイル（1080×1920）: render/full の1枚に文字を重ねる → out/gauss-thumbnail.jpg
   python3 tools/make_thumb.py [フレーム番号]"""
 import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 R = Path(__file__).resolve().parent.parent
-FR = int(sys.argv[1]) if len(sys.argv) > 1 else 700
+FR = int(sys.argv[1]) if len(sys.argv) > 1 else 860
 FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
 im = Image.open(R / f"render/full/f{FR:04d}.png").convert("RGB")
 W, H = im.size
@@ -27,10 +27,10 @@ def center(text, y, f, fill, stroke=10):
     d.text(((W - w) / 2, y), text, font=f, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
 
 
-center("空気のない筒で", 110, font(104), (255, 255, 255))
-center("羽と鉄の玉を", 260, font(132), (255, 255, 255))
-center("落とすと……！？", 430, font(132), (255, 214, 0))
-center("鉄の玉 263g ／ 羽 0.1g", 1560, font(74), (255, 255, 255), 8)
+center("磁石と鉄の玉を8組", 110, font(100), (255, 255, 255))
+center("そっと転がすと", 260, font(132), (255, 255, 255))
+center("時速28km！？", 430, font(150), (255, 214, 0))
+center("最初は 時速1km", 1560, font(74), (255, 255, 255), 8)
 (R / "out").mkdir(exist_ok=True)
-im.save(R / "out/vacuum-thumbnail.jpg", quality=92)
+im.save(R / "out/gauss-thumbnail.jpg", quality=92)
 print("ok")
