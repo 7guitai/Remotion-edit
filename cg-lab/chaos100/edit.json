@@ -1,0 +1,34 @@
+{
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "duration": 58.5,
+  "shots": [
+    { "id": "A_hook",   "start": 0.0,  "end": 8.6,  "kind": "static" },
+    { "id": "B_turn",   "start": 8.6,  "end": 14.0, "kind": "static" },
+    { "id": "C_sync",   "start": 14.0, "end": 23.0, "kind": "drop", "release": 14.2 },
+    { "id": "D_burst",  "start": 23.0, "end": 26.2, "kind": "drop", "release": 14.2 },
+    { "id": "E_wide",   "start": 26.2, "end": 31.6, "kind": "drop", "release": 14.2 },
+    { "id": "F_slow",   "start": 31.6, "end": 43.0, "kind": "slow", "t0": 8.6, "speed": 0.2632 },
+    { "id": "G_lesson", "start": 43.0, "end": 52.5, "kind": "drop", "release": 25.6 },
+    { "id": "H_end",    "start": 52.5, "end": 58.5, "kind": "drop", "release": 25.6 }
+  ],
+  "narration": [
+    { "id": "n01", "at": 0.3 },
+    { "id": "n02", "at": 4.3 },
+    { "id": "n03", "at": 8.95 },
+    { "id": "n04", "at": 13.0 },
+    { "id": "n05", "at": 15.4 },
+    { "id": "n06", "at": 19.4 },
+    { "id": "n07", "at": 23.9 },
+    { "id": "n08", "at": 26.4 },
+    { "id": "n09", "at": 31.9 },
+    { "id": "n10", "at": 36.3 },
+    { "id": "n11", "at": 42.3 },
+    { "id": "n12", "at": 48.4 },
+    { "id": "n13", "at": 52.8 }
+  ],
+  "timer": { "from": 13.9, "to": 31.5 },
+  "compare": { "from": 36.2, "to": 52.6 },
+  "trail": 0.9
+}
