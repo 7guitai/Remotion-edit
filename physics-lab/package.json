@@ -12,6 +12,7 @@
     "generate": "tsx src/pipeline/generate.ts",
     "audio": "tsx scripts/generate-audio.ts",
     "upload": "tsx scripts/upload-youtube.ts",
+    "analyze": "tsx scripts/analyze-youtube.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
