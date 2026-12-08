@@ -159,9 +159,9 @@ const Explain: React.FC<{ t: number; frame: number }> = ({ t, frame }) => {
   // 勢いが通りぬける光（b0 → 磁石 → b1 → b2 をくり返す）
   const p1 = 17.8, p2 = 22.0;
   const showPulse = t >= p1 && t < p2;
-  const ph = ((t - p1) / 1.3) % 1;
+  const ph = Math.max(0, ((t - p1) / 1.3) % 1);
   const path = [[b0x, b0y], [mx, my], [b1x, b1y], [b2x, b2y]];
-  const seg = ph * 3, si = Math.min(2, Math.floor(seg)), su = seg - si;
+  const seg = ph * 3, si = Math.max(0, Math.min(2, Math.floor(seg))), su = seg - si;
   const px = path[si][0] + (path[si + 1][0] - path[si][0]) * su;
   const py = path[si][1] + (path[si + 1][1] - path[si][1]) * su;
   const gW = interpolate(t, [22.2, 22.8], [0, 1], clamp) * interpolate(t, [26.4, 26.7], [1, 0], clamp);
