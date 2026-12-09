@@ -30,7 +30,7 @@ open("render/bundle/list.txt", "w").write("\n".join(map(str, need)))
 print("need", len(need), "of", len(allf))
 PY
   tar czf render/bundle.tgz -C render bundle
-  colab sessions < /dev/null | grep -q " $SES" || for g in ${GPUS:-L4 A100 T4}; do
+  colab sessions < /dev/null | grep -q "\[$SES\]" || for g in ${GPUS:-L4 A100 T4}; do
     colab new -s $SES --gpu $g < /dev/null && break
   done
   # 1ファイルの上限があるので 20MB ずつ送ってから向こうでつなぐ
