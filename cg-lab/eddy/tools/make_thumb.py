@@ -1,4 +1,4 @@
-"""サムネイル（1080×1920）: render/full の1枚に文字を重ねる → out/resonance-thumbnail.jpg
+"""サムネイル（1080×1920）: render/full の1枚に文字を重ねる → out/eddy-thumbnail.jpg
   python3 tools/make_thumb.py [フレーム番号]"""
 import sys
 from pathlib import Path
@@ -27,9 +27,9 @@ def center(text, y, f, fill, stroke=10):
     d.text(((W - w) / 2, y), text, font=f, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
 
 
-center("音だけで", 110, font(110), (255, 255, 255))
-center("ワイングラスは", 270, font(130), (255, 255, 255))
-center("割れる？", 440, font(170), (255, 214, 0))
+center("磁石を銅のパイプに", 110, font(100), (255, 255, 255))
+center("落とすと……", 260, font(130), (255, 255, 255))
+center("出てこない！？", 430, font(140), (255, 214, 0))
 (R / "out").mkdir(exist_ok=True)
-im.save(R / "out/resonance-thumbnail.jpg", quality=92)
+im.save(R / "out/eddy-thumbnail.jpg", quality=92)
 print("ok")
