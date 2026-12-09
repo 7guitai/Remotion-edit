@@ -226,7 +226,7 @@ const Race: React.FC<{ t: number; frame: number }> = ({ t, frame }) => {
         {bar("ルーロー", ORANGE, d.dist_r)}
         {done && (
           <div style={{ marginTop: 18, textAlign: "center", fontSize: 40, fontWeight: 900, color: GOLD, transform: `scale(${pop(t, edit.race.roll[1] + 0.1)})` }}>
-            {t < 42.7 ? "どちらも 31.4cm" : "まわりの長さ ＝ 3.14 × はば"}
+            {t < 42.4 ? "どちらも 31.4cm" : "まわりの長さ ＝ 3.14 × はば"}
           </div>
         )}
       </div>
