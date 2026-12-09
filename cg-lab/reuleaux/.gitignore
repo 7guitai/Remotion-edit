@@ -1,0 +1,16 @@
+render/frames/
+render/full/
+audio/out/
+out/
+remotion/node_modules
+remotion/public/
+assets
+render/bundle/
+data/*.blend
+data/*.blend1
+data/*.pc2
+render/frames.mp4
+render/*.tgz
+__pycache__/
+render/pv/
+render/pv_list.txt
