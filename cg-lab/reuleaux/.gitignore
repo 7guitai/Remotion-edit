@@ -14,3 +14,4 @@ render/*.tgz
 __pycache__/
 render/pv/
 render/pv_list.txt
+render/jpg/
