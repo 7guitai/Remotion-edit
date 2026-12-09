@@ -3,7 +3,9 @@
  * クラウドの Claude Code セッションからも動くよう、依存パッケージなし（fetch のみ）で書いている。
  *
  * 認証情報はリポジトリに置かず、環境変数から読む（このリポジトリは公開）:
- *   YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN
+ *   YT_CLIENT_ID / YT_CLIENT_SECRET（共通）
+ *   YT_REFRESH_TOKEN（zatsugaku）/ YT_REFRESH_TOKEN_CHOKOTTO / YT_REFRESH_TOKEN_ZUNDAMON
+ *   投稿先は --channel=zatsugaku|chokotto|zundamon（省略時 zatsugaku）
  *
  * 使い方:
  *   npm run upload -- --list
@@ -16,8 +18,31 @@ import { existsSync, readFileSync, statSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 
-const EXPECTED_CHANNEL_ID = "UCwPKeY7iZtT6VY32O0HGEew";
-const DEFAULT_TAGS = ["物理エンジン", "シミュレーション", "雑学", "実験", "Shorts", "今から雑学"];
+/**
+ * 投稿先チャンネル。--channel=<key> で選ぶ（省略時は zatsugaku）。
+ * YT_CLIENT_ID / YT_CLIENT_SECRET は全チャンネル共通、リフレッシュトークンだけチャンネルごとに分ける。
+ */
+const CHANNELS: Record<string, { id: string; name: string; tokenEnv: string; tags: string[] }> = {
+  zatsugaku: {
+    id: "UCwPKeY7iZtT6VY32O0HGEew",
+    name: "今から雑学チャンネル",
+    tokenEnv: "YT_REFRESH_TOKEN",
+    tags: ["物理エンジン", "シミュレーション", "雑学", "実験", "Shorts", "今から雑学"],
+  },
+  chokotto: {
+    id: "UCIx-AuvNuqnkS3Ke4uGIW8Q",
+    name: "ちょこっと日和",
+    tokenEnv: "YT_REFRESH_TOKEN_CHOKOTTO",
+    tags: ["Shorts"],
+  },
+  zundamon: {
+    id: "UCKbSAw7GqfaZL0TxHw6D96A",
+    name: "ずんだもんのAIノート",
+    tokenEnv: "YT_REFRESH_TOKEN_ZUNDAMON",
+    tags: ["ずんだもん", "AI", "Shorts"],
+  },
+};
+type Channel = (typeof CHANNELS)[string];
 const API = "https://www.googleapis.com/youtube/v3";
 const UPLOAD_API = "https://www.googleapis.com/upload/youtube/v3";
 
@@ -45,11 +70,12 @@ function str(args: Args, key: string, fallback = ""): string {
   return typeof v === "string" ? v : fallback;
 }
 
-async function getAccessToken(): Promise<string> {
-  const { YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN } = process.env;
+async function getAccessToken(channel: Channel): Promise<string> {
+  const { YT_CLIENT_ID, YT_CLIENT_SECRET } = process.env;
+  const YT_REFRESH_TOKEN = process.env[channel.tokenEnv];
   if (!YT_CLIENT_ID || !YT_CLIENT_SECRET || !YT_REFRESH_TOKEN) {
     throw new Error(
-      "環境変数 YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN が未設定です。" +
+      `環境変数 YT_CLIENT_ID / YT_CLIENT_SECRET / ${channel.tokenEnv} が未設定です。` +
         "クラウド環境の設定（Environment variables）に登録してください。",
     );
   }
@@ -80,18 +106,20 @@ async function api<T>(token: string, url: string, init: RequestInit = {}): Promi
   return (text ? JSON.parse(text) : {}) as T;
 }
 
-async function getChannel(token: string) {
+async function getChannel(token: string, channel: Channel) {
   const r = await api<{ items: any[] }>(token, `${API}/channels?part=snippet,contentDetails&mine=true`);
   const ch = r.items?.[0];
   if (!ch) throw new Error("チャンネルが見つかりません");
-  if (ch.id !== EXPECTED_CHANNEL_ID) {
-    throw new Error(`想定外のチャンネルです: ${ch.snippet.title} (${ch.id})。zatsugaku のトークンか確認してください。`);
+  if (ch.id !== channel.id) {
+    throw new Error(
+      `想定外のチャンネルです: ${ch.snippet.title} (${ch.id})。${channel.tokenEnv} が ${channel.name} のトークンか確認してください。`,
+    );
   }
   return ch;
 }
 
-async function listRecent(token: string, max = 15) {
-  const ch = await getChannel(token);
+async function listRecent(token: string, channel: Channel, max = 15) {
+  const ch = await getChannel(token, channel);
   console.log(`Channel: ${ch.snippet.title} (${ch.id})`);
   const uploads = ch.contentDetails.relatedPlaylists.uploads;
   const pl = await api<{ items?: any[] }>(
@@ -144,9 +172,12 @@ async function waitForProcessing(token: string, id: string, timeoutMs = 10 * 60_
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
-  const token = await getAccessToken();
+  const key = str(args, "channel", "zatsugaku");
+  const channel = CHANNELS[key];
+  if (!channel) throw new Error(`--channel が不正: ${key}（${Object.keys(CHANNELS).join(" / ")}）`);
+  const token = await getAccessToken(channel);
 
-  if (args.list) return listRecent(token);
+  if (args.list) return listRecent(token, channel);
 
   const videoArg = str(args, "video");
   if (!videoArg) throw new Error("--video が必要です（一覧だけなら --list）");
@@ -164,7 +195,7 @@ async function main() {
   if (!title) throw new Error("タイトルが必要です（--title か --desc-file）");
   title = title.slice(0, 100);
 
-  const tags = (str(args, "tags") || DEFAULT_TAGS.join(","))
+  const tags = (str(args, "tags") || channel.tags.join(","))
     .split(",")
     .map((t) => t.trim())
     .filter(Boolean);
@@ -179,7 +210,7 @@ async function main() {
   const privacy = publishAt ? "private" : str(args, "privacy", "private");
   if (!["private", "unlisted", "public"].includes(privacy)) throw new Error(`--privacy が不正: ${privacy}`);
 
-  await getChannel(token); // 投稿先チャンネルの確認
+  await getChannel(token, channel); // 投稿先チャンネルの確認
 
   const body = {
     snippet: {
@@ -194,7 +225,7 @@ async function main() {
   };
 
   const size = statSync(video).size;
-  console.log(`Uploading to 今から雑学チャンネル (zatsugaku): ${path.basename(video)} (${(size / 1e6).toFixed(1)} MB)`);
+  console.log(`Uploading to ${channel.name} (${key}): ${path.basename(video)} (${(size / 1e6).toFixed(1)} MB)`);
   const init = await fetch(`${UPLOAD_API}/videos?uploadType=resumable&part=snippet,status`, {
     method: "POST",
     headers: {
