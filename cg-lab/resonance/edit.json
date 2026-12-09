@@ -1,0 +1,40 @@
+{
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "duration": 70.0,
+  "f0": 520,
+  "tap": 5.0,
+  "wrong": { "from": 10.4, "to": 15.4, "hz": 400 },
+  "match": { "from": 17.6, "hz": 520, "db0": 78, "db1": 104 },
+  "break": 24.6,
+  "shots": [
+    { "id": "A_hook",  "start": 0.0,  "end": 3.3 },
+    { "id": "B_tap",   "start": 3.3,  "end": 10.2 },
+    { "id": "C_wrong", "start": 10.2, "end": 15.6 },
+    { "id": "D_match", "start": 15.6, "end": 24.6 },
+    { "id": "E_break", "start": 24.6, "end": 27.0, "kind": "drop", "release": 24.6 },
+    { "id": "F_slow",  "start": 27.0, "end": 32.5, "kind": "slow", "t0": -0.04, "speed": 0.0833 },
+    { "id": "G_why",   "start": 32.5, "end": 40.8, "kind": "rest" },
+    { "id": "H_use",   "start": 40.8, "end": 63.8, "kind": "rest", "still": 979 },
+    { "id": "I_end",   "start": 63.8, "end": 70.0, "kind": "rest" }
+  ],
+  "narration": [
+    { "id": "n01", "at": 0.3 },
+    { "id": "n02", "at": 3.4 },
+    { "id": "n03", "at": 5.8 },
+    { "id": "n04", "at": 10.5 },
+    { "id": "n05", "at": 15.7 },
+    { "id": "n06", "at": 19.9 },
+    { "id": "n07", "at": 24.75 },
+    { "id": "n08", "at": 32.7 },
+    { "id": "n09", "at": 38.3 },
+    { "id": "n10", "at": 41.0 },
+    { "id": "n11", "at": 44.4 },
+    { "id": "n12", "at": 51.8 },
+    { "id": "n13", "at": 56.6 },
+    { "id": "n14", "at": 64.0 }
+  ],
+  "strobe_hz": 1.6,
+  "exaggerate": 20
+}
