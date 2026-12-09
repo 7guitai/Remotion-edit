@@ -7,3 +7,7 @@
   ```
 - 1920x1080 / 30fps / H.264 + AAC / 59:11
 - タイトル・概要欄・タグは `sleep-overthinking-60min.meta.json`（mp4Path などのパスは制作環境のもの）
+
+## 続編：人に気を使いすぎて疲れた夜に（58:57）
+- YouTube qoqvhBrkIA8（2026-12-10 20:00 JST 予約公開）
+- 結合: cat sleep-kizukai-60min.mp4.part* > sleep-kizukai-60min.mp4
