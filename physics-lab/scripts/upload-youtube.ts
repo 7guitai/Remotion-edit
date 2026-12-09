@@ -4,8 +4,8 @@
  *
  * 認証情報はリポジトリに置かず、環境変数から読む（このリポジトリは公開）:
  *   YT_CLIENT_ID / YT_CLIENT_SECRET（共通）
- *   YT_REFRESH_TOKEN（zatsugaku）/ YT_REFRESH_TOKEN_CHOKOTTO / YT_REFRESH_TOKEN_ZUNDAMON
- *   投稿先は --channel=zatsugaku|chokotto|zundamon（省略時 zatsugaku）
+ *   YT_REFRESH_TOKEN（zatsugaku）/ YT_REFRESH_TOKEN_MATH / YT_REFRESH_TOKEN_CHOKOTTO / YT_REFRESH_TOKEN_ZUNDAMON
+ *   投稿先は --channel=zatsugaku|math|chokotto|zundamon（省略時 zatsugaku）
  *
  * 使い方:
  *   npm run upload -- --list
@@ -28,6 +28,12 @@ const CHANNELS: Record<string, { id: string; name: string; tokenEnv: string; tag
     name: "今から雑学チャンネル",
     tokenEnv: "YT_REFRESH_TOKEN",
     tags: ["物理エンジン", "シミュレーション", "雑学", "実験", "Shorts", "今から雑学"],
+  },
+  math: {
+    id: "UC1m21DavOnE-FYIDX6UuPlw",
+    name: "直感が裏切る数学",
+    tokenEnv: "YT_REFRESH_TOKEN_MATH",
+    tags: ["数学", "雑学", "Shorts"],
   },
   chokotto: {
     id: "UCIx-AuvNuqnkS3Ke4uGIW8Q",

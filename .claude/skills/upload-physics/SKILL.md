@@ -17,6 +17,7 @@ description: 物理エンジンチャンネル（今から雑学チャンネル 
 | key | チャンネル | トークンの環境変数 |
 |---|---|---|
 | zatsugaku | 今から雑学チャンネル | `YT_REFRESH_TOKEN` |
+| math | 直感が裏切る数学 | `YT_REFRESH_TOKEN_MATH` |
 | chokotto | ちょこっと日和 | `YT_REFRESH_TOKEN_CHOKOTTO` |
 | zundamon | ずんだもんのAIノート | `YT_REFRESH_TOKEN_ZUNDAMON` |
 
