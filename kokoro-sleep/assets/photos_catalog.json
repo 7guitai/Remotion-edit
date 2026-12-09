@@ -1,0 +1,65 @@
+{
+  "license_note": "All entries below are verified Free to use under the Unsplash License (non-Unsplash+).",
+  "photos": [
+    {
+      "id": "rain_window",
+      "slug": "photo-1643287146701-93c795880dda",
+      "fallback": "photo-1588283683604-7f1af9bedf0a",
+      "mood": "rainy night window with warm bokeh lights"
+    },
+    {
+      "id": "rain_bokeh_warm",
+      "slug": "photo-1760895608576-0eba77561d3f",
+      "fallback": "photo-1643287146701-93c795880dda",
+      "mood": "soft bokeh lights on rainy window at night"
+    },
+    {
+      "id": "rain_glass_dark",
+      "slug": "photo-1588283683604-7f1af9bedf0a",
+      "fallback": "photo-1643287146701-93c795880dda",
+      "mood": "water droplets on glass during night time"
+    },
+    {
+      "id": "starry_lake",
+      "slug": "photo-1760373832094-bd374f524817",
+      "fallback": "photo-1755012237895-d86ce5751cf2",
+      "mood": "starry night sky over dark forest and lake"
+    },
+    {
+      "id": "calm_night_sky",
+      "slug": "photo-1755012237895-d86ce5751cf2",
+      "fallback": "photo-1606764765380-105d13e2918b",
+      "mood": "starry night sky over calm lake and trees"
+    },
+    {
+      "id": "dusk_moon_sky",
+      "slug": "photo-1606764765380-105d13e2918b",
+      "fallback": "photo-1755012237895-d86ce5751cf2",
+      "mood": "nostalgic dusk blue sky with crescent moon"
+    },
+    {
+      "id": "night_sky_glow",
+      "slug": "photo-1657260463935-503a412bedf7",
+      "fallback": "photo-1760373832094-bd374f524817",
+      "mood": "calm dark night sky with soft distant light"
+    },
+    {
+      "id": "warm_candle",
+      "slug": "photo-1508093989287-061d64de7324",
+      "fallback": "photo-1769794370990-614f765fa360",
+      "mood": "cozy tealight candle in dark room"
+    },
+    {
+      "id": "candle_desk",
+      "slug": "photo-1769794370990-614f765fa360",
+      "fallback": "photo-1508093989287-061d64de7324",
+      "mood": "warm candle next to notebook at late night"
+    },
+    {
+      "id": "blue_candle_night",
+      "slug": "photo-1774608425880-c0964c0b5116",
+      "fallback": "photo-1508093989287-061d64de7324",
+      "mood": "quiet candle casting soft blue-night shadows"
+    }
+  ]
+}

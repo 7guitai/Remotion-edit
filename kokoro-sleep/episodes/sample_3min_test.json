@@ -1,0 +1,52 @@
+{
+  "id": "kokoro-sleep-psych-test",
+  "channel": "kokoro_story",
+  "title": "【聞き流し・睡眠導入】考えごとが止まらない夜に。頭が静かになっていく心理学の話｜ちょこっと日和（3分テスト版）",
+  "eyebrow": "ちょこっと日和  |  夜の心理学・脳科学",
+  "mainTitle": "考えごとが止まらない夜に。",
+  "subTitle": "頭が静かになっていく心理学の話",
+  "thumbnailPill": "睡眠導入・聞き流し",
+  "thumbnailHeadline": "考えごとが\n止まらない夜に。",
+  "thumbnailPhoto": "starry_lake",
+  "speaker": 13,
+  "bgm": {
+    "opentracks": 21565,
+    "track": 1,
+    "title": "Chill night,fall a sleep",
+    "credit": "蒲鉾さちこ",
+    "file": "chill_night_21565.mp3"
+  },
+  "hashtags": ["睡眠導入", "心理学", "脳科学", "聞き流し", "寝落ち", "ちょこっと日和"],
+  "descriptionIntro": "布団に入ったのに、頭の中だけがまだ動いている夜のための、静かな心理学と脳科学の話です。\n覚えようとしなくて大丈夫です。途中で眠ってしまっても、そのままラジオのように流しておいて構いません。",
+  "photos": [
+    {"id": "rain_window", "slug": "photo-1643287146701-93c795880dda", "fallback": "photo-1588283683604-7f1af9bedf0a"},
+    {"id": "starry_lake", "slug": "photo-1760373832094-bd374f524817", "fallback": "photo-1755012237895-d86ce5751cf2"},
+    {"id": "calm_night_sky", "slug": "photo-1755012237895-d86ce5751cf2", "fallback": "photo-1606764765380-105d13e2918b"},
+    {"id": "warm_candle", "slug": "photo-1508093989287-061d64de7324", "fallback": "photo-1769794370990-614f765fa360"}
+  ],
+  "segments": [
+    {"type": "title_card", "photo": "rain_window", "chapter": "", "duration": 6.5, "title": "考えごとが止まらない夜に。", "subtitle": "頭が静かになっていく心理学の話"},
+    {"type": "narration", "photo": "rain_window", "chapter": "はじめに", "speed": 0.90, "hold": 1.4, "text": "こんばんは。ちょこっと日和です。", "speech": "こんばんは。ちょこっと日和です。"},
+    {"type": "narration", "photo": "rain_window", "chapter": "はじめに", "speed": 0.90, "hold": 1.6, "text": "布団に入ったのに、頭の中だけがまだ動いている。\nそんな夜のための、静かな時間です。", "speech": "布団に入ったのに、頭の中だけがまだ動いている。そんな夜のための、静かな時間です。"},
+    {"type": "narration", "photo": "rain_window", "chapter": "はじめに", "speed": 0.89, "hold": 1.6, "text": "覚えようとしなくて大丈夫です。\n途中で眠ってしまっても、そのままで構いません。", "speech": "覚えようとしなくて大丈夫です。途中で眠ってしまっても、そのままで構いません。"},
+    {"type": "narration", "photo": "rain_window", "chapter": "はじめに", "speed": 0.89, "hold": 2.0, "text": "音量は、少し小さいと感じるくらいで。\nラジオのように、そっと聞き流してみてください。", "speech": "音量は、少し小さいと感じるくらいで。ラジオのように、そっと聞き流してみてください。"},
+    {"type": "chapter_card", "photo": "starry_lake", "chapter": "01  考えごとが勝手に浮かぶ理由", "duration": 4.5, "chapterNum": "第 1 章", "title": "考えごとが勝手に浮かぶのは、\n脳のふつうの動き"},
+    {"type": "narration", "photo": "starry_lake", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.89, "hold": 1.6, "text": "最初のテーマは、\n考えごとが勝手に浮かぶのは脳のふつうの動き、というお話です。", "speech": "最初のテーマは、考えごとが勝手に浮かぶのは脳のふつうの動き、というお話です。"},
+    {"type": "narration", "photo": "starry_lake", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.89, "hold": 1.5, "text": "明かりを消して目を閉じると、\nなぜか急に、いろいろなことが浮かんできます。", "speech": "明かりを消して目を閉じると、なぜか急に、いろいろなことが浮かんできます。"},
+    {"type": "narration", "photo": "starry_lake", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.88, "hold": 1.6, "text": "言いそびれた一言や、明日の予定。\nもう終わったはずの、小さな失敗。", "speech": "言いそびれたひとことや、明日の予定。もう終わったはずの、小さな失敗。"},
+    {"type": "narration", "photo": "starry_lake", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.88, "hold": 1.7, "text": "こんなに頭がうるさいのは、自分が気にしすぎだからだ。\nそう感じてしまう夜もあります。", "speech": "こんなに頭がうるさいのは、自分が気にしすぎだからだ。そう感じてしまう夜もあります。"},
+    {"type": "narration", "photo": "starry_lake", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.88, "hold": 1.7, "text": "けれど心理学の研究では、人の意識は起きている時間の半分近く、\n目の前とは別の場所へ出かけていることがわかっています。", "speech": "けれど心理学の研究では、人の意識は起きている時間の半分近く、目の前とは別の場所へ出かけていることがわかっています。"},
+    {"type": "narration", "photo": "calm_night_sky", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.88, "hold": 1.6, "text": "これを心理学では、\nマインドワンダリングと呼びます。", "speech": "これを心理学では、マインドワンダリングと呼びます。"},
+    {"type": "narration", "photo": "calm_night_sky", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.87, "hold": 1.7, "text": "脳は、何もしていないように見える時間にも、\n記憶を整理したり、明日の下ごしらえをしたりしています。", "speech": "脳は、何もしていないように見える時間にも、記憶を整理したり、明日の下ごしらえをしたりしています。"},
+    {"type": "narration", "photo": "calm_night_sky", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.87, "hold": 1.6, "text": "昼の間は、仕事や会話、画面の光に意識が向いているため、\nその働きは少し後ろに下がっています。", "speech": "昼の間は、仕事や会話、画面の光に意識が向いているため、その働きは少し後ろに下がっています。"},
+    {"type": "narration", "photo": "calm_night_sky", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.87, "hold": 1.7, "text": "けれど夜の布団の中は、\n見るものも、手を動かすこともありません。", "speech": "けれど夜の布団の中は、見るものも、手を動かすこともありません。"},
+    {"type": "narration", "photo": "calm_night_sky", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.87, "hold": 1.8, "text": "だから、手の空いた脳が、\nいつもの整理整頓を前に出てきて始めただけなのです。", "speech": "だから、手の空いた脳が、いつもの整理整頓を前に出てきて始めただけなのです。"},
+    {"type": "narration", "photo": "calm_night_sky", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.86, "hold": 1.8, "text": "考えごとが増えたのではなく、\n周りが静かになったぶん、脳の作業音が聞こえやすくなっただけ。", "speech": "考えごとが増えたのではなく、周りが静かになったぶん、脳の作業音が聞こえやすくなっただけ。"},
+    {"type": "narration", "photo": "warm_candle", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.86, "hold": 1.8, "text": "ですから、浮かんでくる考えを、\n無理に追い払おうとしなくて大丈夫です。", "speech": "ですから、浮かんでくる考えを、無理に追い払おうとしなくて大丈夫です。"},
+    {"type": "narration", "photo": "warm_candle", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.86, "hold": 1.8, "text": "ああ、今日も脳が片づけを始めたなと、\n少し離れたところから眺めるだけで十分です。", "speech": "ああ、今日も脳が片づけを始めたなと、少し離れたところから眺めるだけで十分です。"},
+    {"type": "narration", "photo": "warm_candle", "chapter": "01  考えごとが勝手に浮かぶ理由", "speed": 0.85, "hold": 2.2, "text": "あなたの心が乱れているからではなく、\n人の脳はもともと、静かな夜にこそ動き出すように作られているのです。", "speech": "あなたの心が乱れているからではなく、人の脳はもともと、静かな夜にこそ動き出すように作られているのです。"},
+    {"type": "narration", "photo": "warm_candle", "chapter": "おわりに", "speed": 0.84, "hold": 2.0, "text": "今夜は、答えを出さなくても大丈夫です。", "speech": "今夜は、答えを出さなくても大丈夫です。"},
+    {"type": "narration", "photo": "warm_candle", "chapter": "おわりに", "speed": 0.84, "hold": 2.2, "text": "考えごとは、そのまま枕の横に置いておいて。\nどうか、ゆっくりとお休みください。", "speech": "考えごとは、そのまま枕の横に置いておいて。どうか、ゆっくりとお休みください。"},
+    {"type": "outro_music", "photo": "warm_candle", "chapter": "", "duration": 14.0, "title": "おやすみなさい", "subtitle": "ちょこっと日和  |  夜の心理学・脳科学"}
+  ]
+}

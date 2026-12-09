@@ -1,0 +1,29 @@
+{
+  "guide": "60分本番（15章×約3.5分＋最後5分音楽余韻＝約60分）をClaude Codeで生成するときの設計ブループリント",
+  "targetDurationMinutes": 60,
+  "pacingCurve": {
+    "intro": {"speed": 0.90, "hold": 1.6, "lines": 5},
+    "ch01_04": {"speed": 0.88, "hold": 1.6, "linesPerChapter": 18, "themeArc": "なぜ夜に考えごとや不安が増えるのか（脳の仕組みで自己否定をほどく）"},
+    "ch05_10": {"speed": 0.86, "hold": 1.8, "linesPerChapter": 18, "themeArc": "思考と距離をとる心理学的アプローチ（ラベリング・外在化・セルフコンパッション）"},
+    "ch11_15": {"speed": 0.84, "hold": 2.1, "linesPerChapter": 16, "themeArc": "体の感覚と眠りの入り口へ（呼吸・重み・温もり・入眠期の脳の働き）"},
+    "outroNarration": {"speed": 0.82, "hold": 2.4, "lines": 3},
+    "outroMusicSeconds": 300
+  },
+  "recommended15Chapters": [
+    {"num": 1, "title": "考えごとが勝手に浮かぶのは、脳のふつうの動き", "photo": "rain_window"},
+    {"num": 2, "title": "考えないようにするほど、頭から離れなくなる理由", "photo": "rain_bokeh_warm"},
+    {"num": 3, "title": "夜になると不安が大きく見えるのは、脳の照明が落ちるから", "photo": "starry_lake"},
+    {"num": 4, "title": "嫌な記憶ばかり思い出すのは、心が弱いからではない", "photo": "calm_night_sky"},
+    {"num": 5, "title": "気持ちに名前をつけるだけで、心の警報は小さくなる", "photo": "dusk_moon_sky"},
+    {"num": 6, "title": "心配ごとは、明日の自分に預けてしまっていい", "photo": "rain_glass_dark"},
+    {"num": 7, "title": "親しい友だちにかける言葉を、今夜は自分にもかけてみる", "photo": "warm_candle"},
+    {"num": 8, "title": "答えが出ないまま眠ることも、脳の大切な仕事", "photo": "night_sky_glow"},
+    {"num": 9, "title": "一晩眠ると、悩みの角が少しだけ丸くなる仕組み", "photo": "starry_lake"},
+    {"num": 10, "title": "ため息は、体にブレーキをかける自然なスイッチ", "photo": "calm_night_sky"},
+    {"num": 11, "title": "奥歯の力をそっと抜くと、頭まで静かになっていく", "photo": "candle_desk"},
+    {"num": 12, "title": "布団の重みに包まれると、自律神経が安心する理由", "photo": "warm_candle"},
+    {"num": 13, "title": "目を閉じて横になっているだけでも、脳は休みはじめている", "photo": "blue_candle_night"},
+    {"num": 14, "title": "眠っているあいだ、脳は静かに一日の疲れを洗い流している", "photo": "starry_lake"},
+    {"num": 15, "title": "眠りに落ちる瞬間は、誰も覚えていない", "photo": "warm_candle"}
+  ]
+}
