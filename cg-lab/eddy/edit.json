@@ -1,0 +1,33 @@
+{
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "duration": 77.0,
+  "shots": [
+    { "id": "A_hook",    "start": 0.0,  "end": 11.0, "pipes": { "copper": ["drop", 2.6], "alu": ["top"], "acrylic": ["top"] } },
+    { "id": "B_compare", "start": 11.0, "end": 16.4, "pipes": { "copper": ["rest"], "alu": ["top"], "acrylic": ["top"] } },
+    { "id": "C_race",    "start": 16.4, "end": 30.6, "pipes": { "copper": ["drop", 20.4], "alu": ["drop", 20.4], "acrylic": ["drop", 20.4] } },
+    { "id": "D_check",   "start": 30.6, "end": 34.6, "pipes": { "copper": ["rest"], "alu": ["rest"], "acrylic": ["rest"] } },
+    { "id": "E_inside",  "start": 34.6, "end": 52.6, "pipes": { "copper": ["slow", 1.2, 0.11], "alu": ["rest"], "acrylic": ["rest"] }, "cutaway": true },
+    { "id": "F_use",     "start": 52.6, "end": 71.6, "still": 800, "pipes": { "copper": ["rest"], "alu": ["rest"], "acrylic": ["rest"] } },
+    { "id": "G_end",     "start": 71.6, "end": 77.0, "pipes": { "copper": ["rest"], "alu": ["rest"], "acrylic": ["rest"] } }
+  ],
+  "narration": [
+    { "id": "n01", "at": 0.3 },
+    { "id": "n02", "at": 4.4 },
+    { "id": "n03", "at": 8.0 },
+    { "id": "n04", "at": 11.2 },
+    { "id": "n05", "at": 16.5 },
+    { "id": "n06", "at": 25.7 },
+    { "id": "n07", "at": 30.7 },
+    { "id": "n08", "at": 34.7 },
+    { "id": "n09", "at": 38.0 },
+    { "id": "n10", "at": 42.4 },
+    { "id": "n11", "at": 47.1 },
+    { "id": "n12", "at": 52.7 },
+    { "id": "n13", "at": 55.7 },
+    { "id": "n14", "at": 60.6 },
+    { "id": "n15", "at": 66.1 },
+    { "id": "n16", "at": 71.8 }
+  ]
+}
