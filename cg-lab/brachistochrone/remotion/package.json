@@ -1,0 +1,21 @@
+{
+  "name": "brachistochrone-short",
+  "version": "1.0.0",
+  "private": true,
+  "description": "最速降下曲線（サイクロイド）＋等時性の 8カット 3DCG ショート（Remotion）",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render BrachistochroneShort ../out/brachistochrone-short.mp4"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-jp": "^5.1.0",
+    "@remotion/cli": "4.0.529",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.529"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}

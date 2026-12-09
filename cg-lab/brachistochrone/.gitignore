@@ -1,0 +1,11 @@
+assets/
+audio/out/
+data/brachistochrone.blend
+data/brachistochrone.blend1
+data/sim.json
+out/
+render/
+remotion/node_modules/
+remotion/public/
+__pycache__/
+*.pyc
