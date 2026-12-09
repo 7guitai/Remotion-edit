@@ -8,9 +8,20 @@ description: 物理エンジンチャンネル（今から雑学チャンネル 
 アップローダー: `physics-lab/scripts/upload-youtube.ts`（依存なし、`npm run upload` で実行）
 
 ## 前提
-- 環境変数 `YT_CLIENT_ID` / `YT_CLIENT_SECRET` / `YT_REFRESH_TOKEN` が設定済みであること（クラウド環境の設定で登録）。値を表示・コミット・ログ出力しないこと。このリポジトリは公開。
+- 環境変数 `YT_CLIENT_ID` / `YT_CLIENT_SECRET`（全チャンネル共通）と、投稿先のリフレッシュトークンが設定済みであること（クラウド環境の設定で登録）。値を表示・コミット・ログ出力しないこと。このリポジトリは公開。
 - ネットワークで `oauth2.googleapis.com` と `www.googleapis.com` に届くこと。届かない場合は環境の許可ホストに追加を提案する。
 - 未設定ならユーザーに伝えて止まる。
+
+## 投稿先チャンネル（`--channel=<key>`、省略時は zatsugaku）
+
+| key | チャンネル | トークンの環境変数 |
+|---|---|---|
+| zatsugaku | 今から雑学チャンネル | `YT_REFRESH_TOKEN` |
+| math | 直感が裏切る数学 | `YT_REFRESH_TOKEN_MATH` |
+| chokotto | ちょこっと日和 | `YT_REFRESH_TOKEN_CHOKOTTO` |
+| zundamon | ずんだもんのAIノート | `YT_REFRESH_TOKEN_ZUNDAMON` |
+
+スクリプトは投稿前にチャンネルIDを照合し、違えば止まる。
 
 ## コマンド（`physics-lab/` で実行）
 
@@ -19,6 +30,7 @@ cd physics-lab && npm install   # 初回のみ
 
 # 一覧
 npm run upload -- --list
+npm run upload -- --channel=zundamon --list
 
 # 非公開でアップ（既定）
 npm run upload -- --video=out/last-ball-standing-42.mp4 --title="タイトル #Shorts" --description="概要欄"
