@@ -18,31 +18,13 @@
   "もち子さん"
  ],
  "bgm": {
-  "file": "shumatsu_kyoto.mp3",
-  "title": "週末京都現実逃避",
-  "credit": "しゃろう",
-  "page": "https://opentracks.com/bgm/detail/10943",
-  "opentracks": 10943
- },
- "bgmVolume": 0.13,
- "bgm2": {
   "file": "erica.mp3",
   "title": "Erica",
   "credit": "もっぴーさうんど",
   "page": "https://opentracks.com/bgm/detail/1545",
   "opentracks": 1545
  },
- "bgm2At": 13,
- "bgm2Volume": 0.24,
- "bgm3": {
-  "file": "hoshi_hasen.mp3",
-  "title": "星の破線",
-  "credit": "稿屋 隆",
-  "page": "https://opentracks.com/bgm/detail/119",
-  "opentracks": 119
- },
- "bgm3At": 32,
- "bgm3Volume": 0.22,
+ "bgmVolume": 0.2,
  "seCredit": "効果音ラボ",
  "illustrations": {
   "story": {
@@ -1178,7 +1160,6 @@
    ],
    "intonation": 0.9,
    "speed": 1.05,
-   "bgmMute": true,
    "hold": 0.3,
    "shot": "bust"
   },

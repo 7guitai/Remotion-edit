@@ -19,31 +19,13 @@
   "九州そら"
  ],
  "bgm": {
-  "file": "hirusagari.mp3",
-  "title": "昼下がり気分",
-  "credit": "KK",
-  "page": "https://opentracks.com/bgm/detail/4695",
-  "opentracks": 4695
- },
- "bgmVolume": 0.15,
- "bgm2": {
   "file": "itsukanoyume.mp3",
   "title": "いつかの夢",
   "credit": "稿屋 隆",
   "page": "https://opentracks.com/bgm/detail/78",
   "opentracks": 78
  },
- "bgm2At": 15,
- "bgm2Volume": 0.24,
- "bgm3": {
-  "file": "kuchibue.mp3",
-  "title": "口笛は遠くへ",
-  "credit": "稿屋 隆",
-  "page": "https://opentracks.com/bgm/detail/55",
-  "opentracks": 55
- },
- "bgm3At": 27,
- "bgm3Volume": 0.2,
+ "bgmVolume": 0.2,
  "seCredit": "効果音ラボ",
  "illustrations": {
   "story": {
@@ -1090,7 +1072,6 @@
    },
    "intonation": 0.8,
    "speed": 1.1,
-   "bgmMute": true,
    "shot": "bust"
   },
   {

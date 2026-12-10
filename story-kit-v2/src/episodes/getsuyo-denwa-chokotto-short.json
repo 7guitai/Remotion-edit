@@ -1,0 +1,883 @@
+{
+ "id": "getsuyo-denwa-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "seriesLabel": "感動の名セリフ集",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "毎週月曜9時、電気代だけ聞いてくるおじいさん→怒って切った翌週わかった理由...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "月曜9時の電話"
+ ],
+ "voice": {
+  "speaker": 11,
+  "speed": 1.3,
+  "name": "玄野武宏"
+ },
+ "voiceNames": [
+  "ちび式じい"
+ ],
+ "bgm": {
+  "file": "mata_ashita.mp3",
+  "title": "また、あした",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/62",
+  "opentracks": 62
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "op",
+  "type": "man-30s",
+  "others": [
+   "toku"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 24.0
+ },
+ "description": "電力会社のコールセンターに、毎週月曜の朝9時ちょうど「今週の電気代はいくらかね」と電話してくるおじいさん。しかも聞くのは自分の家ではない、東京のアパートの分――。\n忙しさに追われ、つい冷たく電話を切った翌週、古い受付メモに残っていたのは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "ほっこり",
+  "誤解",
+  "親子",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今週の電気代は\nいくらかね",
+   "speech": "こんしゅうのでんきだいは、いくらかね",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "speaker": 42,
+   "pitch": -0.04,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "op_angry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    },
+    {
+     "src": "toku_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 0.75
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また\nこの人か…",
+   "speech": "またこのひとか…",
+   "seconds": 1.4,
+   "fx": "gloom",
+   "layers": [
+    {
+     "src": "op_angry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 0,
+     "y": 0,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "僕は電力会社の\nオペレーター",
+   "speech": "ぼくはでんりょくがいしゃの、オペレーター",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "layers": [
+    {
+     "src": "op_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎週月曜\n朝9時ちょうど",
+   "speech": "まいしゅうげつよう、あさくじちょうど",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "layers": [
+    {
+     "src": "clock_9.png",
+     "x": 540,
+     "y": 700,
+     "w": 420
+    },
+    {
+     "src": "op_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "必ずかけてくる\nおじいさん",
+   "speech": "かならずかけてくる、おじいさん",
+   "seconds": 1.4,
+   "bg": "bg_living.jpg",
+   "layers": [
+    {
+     "src": "toku_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "先週の使用量を\n教えてくれんか",
+   "speech": "せんしゅうのしようりょうを、おしえてくれんか",
+   "seconds": 1.4,
+   "bg": "bg_living.jpg",
+   "speaker": 42,
+   "pitch": 0.0,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "toku_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "請求書を見れば\n分かるのに",
+   "speech": "せいきゅうしょを見れば、わかるのに",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "layers": [
+    {
+     "src": "op_angry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "しかも住所は\n自分の家じゃない",
+   "speech": "しかもじゅうしょは、じぶんのいえじゃない",
+   "seconds": 1.4,
+   "fx": "shuchu",
+   "layers": [
+    {
+     "src": "op_angry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "fxColor": "#1b1b1b",
+   "marks": [
+    {
+     "type": "question",
+     "x": 0,
+     "y": 0,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "東京の\nアパートの分",
+   "speech": "とうきょうの、アパートのぶん",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "layers": [
+    {
+     "src": "smartmeter.png",
+     "x": 540,
+     "y": 700,
+     "w": 420
+    },
+    {
+     "src": "op_angry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ひまつぶしの\n電話だろうな",
+   "speech": "ひまつぶしの電話だろうな",
+   "seconds": 1.4,
+   "fx": "gloom",
+   "layers": [
+    {
+     "src": "op_angry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "marks": [
+    {
+     "type": "anger",
+     "x": 0,
+     "y": 0,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "後ろには\n待ちの電話が20件",
+   "speech": "うしろには、まちのでんわがにじゅっけん",
+   "seconds": 1.4,
+   "fx": "burstRed",
+   "layers": [
+    {
+     "src": "op_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ある月曜\n僕はつい",
+   "speech": "あるげつよう、ぼくはつい",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "layers": [
+    {
+     "src": "op_angry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "請求書を\nご覧ください！",
+   "speech": "せいきゅうしょを、ごらんください！",
+   "seconds": 1.4,
+   "fx": "burstRed",
+   "layers": [
+    {
+     "src": "op_angry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "camera": "shake",
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そうか…\nすまんかった",
+   "speech": "そうか…すまんかった",
+   "seconds": 1.4,
+   "fx": "gloom",
+   "speaker": 42,
+   "pitch": 0.0,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "toku_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.9
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "電話は\n静かに切れた",
+   "speech": "でんわは、しずかにきれた",
+   "seconds": 1.4,
+   "bg": "bg_living.jpg",
+   "layers": [
+    {
+     "src": "toku_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "次の月曜\n電話は鳴らなかった",
+   "speech": "つぎのげつよう、でんわはならなかった",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "layers": [
+    {
+     "src": "clock_9.png",
+     "x": 540,
+     "y": 700,
+     "w": 420
+    },
+    {
+     "src": "op_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "気になって\n契約を開いた",
+   "speech": "きになって、けいやくをひらいた",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "layers": [
+    {
+     "src": "op_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "古い受付メモが\n残っていた",
+   "speech": "ふるいうけつけメモが、のこっていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "screen_memo.png",
+     "x": 540,
+     "y": 700,
+     "w": 880
+    },
+    {
+     "src": "op_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "bgColor": "#e8eef5"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "娘さんと\n3年話していない",
+   "speech": "むすめさんと、さんねんはなしていない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "screen_memo.png",
+     "x": 540,
+     "y": 700,
+     "w": 880
+    },
+    {
+     "src": "op_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "bgColor": "#e8eef5",
+   "flash": true
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "電気が動けば\n元気な証拠",
+   "speech": "でんきがうごけば、げんきなしょうこ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "screen_memo.png",
+     "x": 540,
+     "y": 700,
+     "w": 880
+    },
+    {
+     "src": "op_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "bgColor": "#e8eef5"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "だから毎週\n使用量を…！",
+   "speech": "だからまいしゅう、しようりょうを…！",
+   "seconds": 1.4,
+   "fx": "shuchu",
+   "layers": [
+    {
+     "src": "op_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "fxColor": "#1a4fd6",
+   "hold": 0.3,
+   "intonation": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "何も知らずに\nあんなことを…",
+   "speech": "なにもしらずに、あんなことを…",
+   "seconds": 1.4,
+   "fx": "gloom",
+   "layers": [
+    {
+     "src": "op_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "次の月曜\n8時59分",
+   "speech": "つぎのげつよう、はちじごじゅうきゅうふん",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "layers": [
+    {
+     "src": "clock_9.png",
+     "x": 540,
+     "y": 700,
+     "w": 420
+    },
+    {
+     "src": "op_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "電話が\n鳴った",
+   "speech": "でんわが、なった",
+   "seconds": 1.4,
+   "fx": "burstYellow",
+   "layers": [
+    {
+     "src": "op_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今週の電気代は\nいくらかね",
+   "speech": "こんしゅうのでんきだいは、いくらかね",
+   "seconds": 1.4,
+   "bg": "bg_living.jpg",
+   "speaker": 42,
+   "pitch": 0.0,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "toku_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "先週は\nすみませんでした",
+   "speech": "せんしゅうは、すみませんでした",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "layers": [
+    {
+     "src": "op_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いや わしこそ\n迷惑かけたな",
+   "speech": "いや、わしこそ、めいわくかけたな",
+   "seconds": 1.4,
+   "bg": "bg_living.jpg",
+   "speaker": 42,
+   "pitch": 0.0,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "toku_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "娘とケンカして\n3年話しとらん",
+   "speech": "むすめとケンカして、さんねんはなしとらん",
+   "seconds": 1.4,
+   "fx": "gloom",
+   "speaker": 42,
+   "pitch": 0.0,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "toku_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "電話をしても\n出てくれんのだ",
+   "speech": "でんわをしても、でてくれんのだ",
+   "seconds": 1.4,
+   "fx": "gloom",
+   "speaker": 42,
+   "pitch": 0.0,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "toku_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "電気が動いとれば\n元気だと分かる",
+   "speech": "でんきがうごいとれば、げんきだとわかる",
+   "seconds": 1.4,
+   "bg": "bg_living.jpg",
+   "speaker": 42,
+   "pitch": 0.0,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "toku_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "先週は先月より\n増えてますよ",
+   "speech": "せんしゅうはせんげつより、ふえてますよ",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "layers": [
+    {
+     "src": "op_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "自炊してる\nみたいですよ",
+   "speech": "じすいしてる、みたいですよ",
+   "seconds": 1.4,
+   "fx": "sparkle",
+   "layers": [
+    {
+     "src": "op_laugh.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そうか…\nそうか…！",
+   "speech": "そうか…そうか…！",
+   "seconds": 1.4,
+   "fx": "sparkle",
+   "speaker": 42,
+   "pitch": 0.0,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "toku_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その日から\n月曜9時は僕の係",
+   "speech": "そのひから、げつようくじは、ぼくのかかり",
+   "seconds": 1.4,
+   "fx": "burstYellow",
+   "layers": [
+    {
+     "src": "op_laugh.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "半年後の\n月曜9時",
+   "speech": "はんとしごの、げつようくじ",
+   "seconds": 1.4,
+   "bg": "bg_office.jpg",
+   "layers": [
+    {
+     "src": "clock_9.png",
+     "x": 540,
+     "y": 700,
+     "w": 420
+    },
+    {
+     "src": "op_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今週の電気代は\nいくらかね",
+   "speech": "こんしゅうのでんきだいは、いくらかね",
+   "seconds": 1.4,
+   "bg": "bg_living.jpg",
+   "speaker": 42,
+   "pitch": 0.0,
+   "speed": 1.0,
+   "layers": [
+    {
+     "src": "toku_laugh.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "娘が帰ってきて\n倍になってな！",
+   "speech": "むすめがかえってきて、ばいになってな！",
+   "seconds": 1.4,
+   "fx": "sparkle",
+   "speaker": 42,
+   "pitch": 0.0,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "op_laugh.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    },
+    {
+     "src": "toku_laugh.png",
+     "x": 540,
+     "y": 900,
+     "w": 700
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.3
+  }
+ ]
+}

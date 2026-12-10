@@ -18,31 +18,13 @@
   "剣崎雌雄"
  ],
  "bgm": {
-  "file": "haru_kitchen.mp3",
-  "title": "春のキッチン",
-  "credit": "もっぴーさうんど",
-  "page": "https://opentracks.com/bgm/detail/2881",
-  "opentracks": 2881
- },
- "bgmVolume": 0.15,
- "bgm2": {
   "file": "tegami_sayonara.mp3",
   "title": "手紙のさよなら",
   "credit": "もっぴーさうんど",
   "page": "https://opentracks.com/bgm/detail/1773",
   "opentracks": 1773
  },
- "bgm2At": 14,
- "bgm2Volume": 0.26,
- "bgm3": {
-  "file": "mata_ashita.mp3",
-  "title": "また、あした",
-  "credit": "稿屋 隆",
-  "page": "https://opentracks.com/bgm/detail/62",
-  "opentracks": 62
- },
- "bgm3At": 29,
- "bgm3Volume": 0.22,
+ "bgmVolume": 0.2,
  "seCredit": "効果音ラボ",
  "illustrations": {
   "story": {
@@ -1108,7 +1090,6 @@
    },
    "intonation": 0.8,
    "speed": 1.1,
-   "bgmMute": true,
    "shot": "bust"
   },
   {
