@@ -96,13 +96,17 @@ def main(eid):
     p = STORY / "hi" / src
     ch = Image.open(p if p.exists() else STORY / src).convert("RGBA")
     ch = ch.crop(ch.getbbox())
-    # 顔のどアップ：上 62% を横幅 1250px に
-    ch = ch.crop((0, 0, ch.width, int(ch.height * 0.70)))
-    ch = ch.resize((1250, int(1250 * ch.height / ch.width)), Image.LANCZOS)
+    # 顔のどアップ：字幕の下から画面の下までを、横幅 1250px の上半身で埋める
+    lines = t["text"].split("\n")
+    cap_bottom = BAND + 40 + len(lines) * min(150, int(1000 / max(len(l) for l in lines))) * 1.15
+    top = int(cap_bottom - 30)
+    scale = 1250 / ch.width
+    keep = min(ch.height, int((H - top) / scale))
+    ch = ch.crop((0, 0, ch.width, keep)).resize((1250, int(keep * scale)), Image.LANCZOS)
     edge = ch.split()[3].filter(ImageFilter.MaxFilter(25))
     white = Image.new("RGBA", ch.size, (255, 255, 255, 255))
     white.putalpha(edge)
-    y0 = H - ch.height + 40
+    y0 = max(top, H - ch.height)
     im.paste(white, ((W - 1250) // 2, y0), white)
     im.paste(ch, ((W - 1250) // 2, y0), ch)
     if t.get("mark", "none") == "anger":

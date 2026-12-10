@@ -102,6 +102,7 @@ ep = {
     "bgm": {"file": "yurikago.mp3", "title": "ゆりかご", "credit": "もっぴーさうんど", "page": "https://opentracks.com/bgm/detail/1374", "opentracks": 1374},
     "bgmVolume": 0.2, "seCredit": "効果音ラボ", "illustrations": {"story": {"credit": "いらすとや"}},
     "cast": {"protagonist": "unten", "type": "man-30s", "others": ["kiku", "otto"], "firstFrame": "two", "thumbAt": 40.0},
+    "thumb": {"char": "kiku_cry.png", "text": "3月18日\n近道。見られず", "cap": "navy", "bg": "blue"},
     "description": "ノルマに追われるタクシー運転手。毎週水曜の昼、病院の前から「川ぞいの道で」と遠回りを頼むおばあさん。ある日、黙って近道をした夜、座席のすき間から出てきたメモ帳には――。\n\n※このお話はオリジナルのフィクションです。",
     "hashtags": ["ちょこっと日和", "泣ける話", "感動", "タクシー", "桜", "Shorts"],
     "slides": slides,

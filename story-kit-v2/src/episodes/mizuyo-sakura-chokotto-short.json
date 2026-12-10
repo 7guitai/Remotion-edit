@@ -1421,5 +1421,11 @@
    "hold": 0.6,
    "shot": "bust"
   }
- ]
+ ],
+ "thumb": {
+  "char": "kiku_cry.png",
+  "text": "3月18日\n近道。見られず",
+  "cap": "navy",
+  "bg": "blue"
+ }
 }
