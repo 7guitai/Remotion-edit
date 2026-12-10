@@ -1,0 +1,1153 @@
+{
+ "id": "mizuyo-toomawari-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "seriesLabel": "感動の名セリフ集",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "毎週わざと遠回りさせる車いすのおばあさん→座席に落ちたメモ帳を開いた結果...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "水曜の遠回り"
+ ],
+ "voice": {
+  "speaker": 21,
+  "speed": 1.3,
+  "name": "剣崎雌雄"
+ },
+ "voiceNames": [
+  "冥鳴ひまり"
+ ],
+ "bgm": {
+  "file": "atelier.mp3",
+  "title": "アトリエと電脳世界",
+  "credit": "しゃろう",
+  "page": "https://opentracks.com/bgm/detail/10000",
+  "opentracks": 10000
+ },
+ "bgmVolume": 0.15,
+ "bgm2": {
+  "file": "lost.mp3",
+  "title": "lost",
+  "credit": "しゃろう",
+  "page": "https://opentracks.com/bgm/detail/2442",
+  "opentracks": 2442
+ },
+ "bgm2At": 18,
+ "bgm2Volume": 0.24,
+ "bgm3": {
+  "file": "yurikago.mp3",
+  "title": "ゆりかご",
+  "credit": "もっぴーさうんど",
+  "page": "https://opentracks.com/bgm/detail/1374",
+  "opentracks": 1374
+ },
+ "bgm3At": 33,
+ "bgm3Volume": 0.22,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "unten",
+  "type": "man-30s",
+  "others": [
+   "kiku"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 26.0
+ },
+ "description": "毎週水曜、病院から乗ってきては「川ぞいを遠回りして」と頼む車いすのおばあさん。稼ぎどきを邪魔されると思った運転手は、ある日だまって近道を走ってしまい――。\n座席に残された小さなメモ帳に書かれていたのは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "ほっこり",
+  "誤解",
+  "タクシー",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "川ぞいを\n遠回りして",
+   "speech": "かわぞいを、とおまわりして",
+   "seconds": 1.4,
+   "bg": "bg_kawazoi.jpg",
+   "speaker": 14,
+   "pitch": -0.05,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "hi/unten_angry.png",
+     "x": 290,
+     "y": 1456,
+     "w": 720,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/kiku_smile.png",
+     "x": 800,
+     "y": 837,
+     "w": 720,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 0.75,
+   "shot": "hook",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 800,
+     "y": 987,
+     "size": 396
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また\n遠回りか…",
+   "speech": "また遠回りか…",
+   "seconds": 1.4,
+   "fx": "gloom",
+   "layers": [
+    {
+     "src": "hi/unten_angry.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 853.6,
+     "y": 1379,
+     "size": 90
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "俺はタクシー\n運転手 38歳",
+   "speech": "おれはタクシー運転手、さんじゅうはっさい",
+   "seconds": 1.4,
+   "bg": "bg_town_evening.jpg",
+   "layers": [
+    {
+     "src": "hi/unten_smile.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎週水曜の昼\n病院から乗る客",
+   "speech": "まいしゅうすいようのひる、病院から乗るきゃく",
+   "seconds": 1.4,
+   "bg": "bg_byoin_soto.jpg",
+   "layers": [
+    {
+     "src": "hi/kiku_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "川ぞいの道で\nお願いね",
+   "speech": "かわぞいの道でおねがいね",
+   "seconds": 1.4,
+   "bg": "bg_kawazoi.jpg",
+   "speaker": 14,
+   "pitch": -0.03,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "hi/kiku_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "まっすぐなら\n家まで10分",
+   "speech": "まっすぐなら、いえまでじゅっぷん",
+   "seconds": 1.4,
+   "bg": "bg_town_evening.jpg",
+   "layers": [
+    {
+     "src": "hi/unten_angry.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "川ぞいだと\n25分かかる",
+   "speech": "かわぞいだと、にじゅうごふんかかる",
+   "seconds": 1.4,
+   "fx": "shuchu",
+   "layers": [
+    {
+     "src": "hi/unten_surprise.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "fxColor": "#1b1b1b",
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1439,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "料金 倍ですよ\nいいんですか",
+   "speech": "りょうきん、ばいですよ。いいんですか",
+   "seconds": 1.4,
+   "bg": "bg_kawazoi.jpg",
+   "layers": [
+    {
+     "src": "hi/unten_angry.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいのよ\nゆっくりで",
+   "speech": "いいのよゆっくりで",
+   "seconds": 1.4,
+   "bg": "bg_kawazoi.jpg",
+   "speaker": 14,
+   "pitch": -0.03,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "hi/kiku_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "窓の外を見て\nずっと黙ってる",
+   "speech": "まどのそとを見て、ずっとだまってる",
+   "seconds": 1.4,
+   "bg": "bg_kawazoi.jpg",
+   "layers": [
+    {
+     "src": "hi/kiku_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "水曜の昼は\n駅が一番混む",
+   "speech": "すいようのひるは、えきがいちばんこむ",
+   "seconds": 1.4,
+   "bg": "bg_town_evening.jpg",
+   "layers": [
+    {
+     "src": "hi/unten_angry.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "暇つぶしに\n付き合わされてる",
+   "speech": "ひまつぶしにつきあわされてる",
+   "seconds": 1.4,
+   "fx": "gloom",
+   "layers": [
+    {
+     "src": "hi/unten_angry.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 1379,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ある水曜\n俺は黙って",
+   "speech": "あるすいよう、おれはだまって",
+   "seconds": 1.4,
+   "bg": "bg_town_evening.jpg",
+   "layers": [
+    {
+     "src": "hi/unten_angry.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "近道を\n走った",
+   "speech": "ちかみちを、はしった",
+   "seconds": 1.4,
+   "fx": "burstRed",
+   "layers": [
+    {
+     "src": "hi/unten_angry.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あら…\n川ぞいは？",
+   "speech": "あら…かわぞいは？",
+   "seconds": 1.4,
+   "bg": "bg_town_evening.jpg",
+   "speaker": 14,
+   "pitch": -0.03,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "hi/kiku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "急いでるんで\nこっちが早いです",
+   "speech": "いそいでるんで、こっちがはやいです",
+   "seconds": 1.4,
+   "fx": "burstRed",
+   "layers": [
+    {
+     "src": "hi/unten_angry.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "camera": "shake",
+   "intonation": 1.3,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そう…\nごめんなさいね",
+   "speech": "そう…ごめんなさいね",
+   "seconds": 1.4,
+   "fx": "gloom",
+   "speaker": 14,
+   "pitch": -0.03,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "hi/kiku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "お金を置いて\n静かに降りた",
+   "speech": "おかねをおいて、しずかにおりた",
+   "seconds": 1.4,
+   "bg": "bg_town_evening.jpg",
+   "layers": [
+    {
+     "src": "hi/kiku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "次の水曜\n呼び出しはなかった",
+   "speech": "つぎのすいよう、よびだしはなかった",
+   "seconds": 1.4,
+   "bg": "bg_byoin_soto.jpg",
+   "layers": [
+    {
+     "src": "hi/unten_cry.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "後ろの座席に\n小さなメモ帳",
+   "speech": "うしろのざせきに、ちいさなメモちょう",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "memo_cover.png",
+     "x": 470,
+     "y": 600,
+     "w": 720,
+     "srcW": 800,
+     "char": false,
+     "outline": true
+    },
+    {
+     "src": "hi/unten_surprise.png",
+     "x": 800,
+     "y": 1559,
+     "w": 560,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "bgColor": "#f3e6cf",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "開くと\n震える字で",
+   "speech": "ひらくと、ふるえる字で",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "memo_open.png",
+     "x": 470,
+     "y": 600,
+     "w": 860,
+     "srcW": 940,
+     "char": false,
+     "outline": true
+    },
+    {
+     "src": "hi/unten_surprise.png",
+     "x": 800,
+     "y": 1559,
+     "w": 560,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bgColor": "#f3e6cf",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "3月4日\nつぼみ 3こ",
+   "speech": "さんがつよっか、つぼみみっつ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "memo_open.png",
+     "x": 470,
+     "y": 600,
+     "w": 860,
+     "srcW": 940,
+     "char": false,
+     "outline": true
+    },
+    {
+     "src": "hi/unten_surprise.png",
+     "x": 800,
+     "y": 1559,
+     "w": 560,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "bgColor": "#f3e6cf",
+   "flash": true,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 800,
+     "y": 1709,
+     "size": 308
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一番上に\n「お父さんへ」",
+   "speech": "いちばんうえに、おとうさんへ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "memo_open.png",
+     "x": 470,
+     "y": 600,
+     "w": 860,
+     "srcW": 940,
+     "char": false,
+     "outline": true
+    },
+    {
+     "src": "hi/unten_cry.png",
+     "x": 800,
+     "y": 1559,
+     "w": 560,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "bgColor": "#f3e6cf",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "これ…\n桜のつぼみ…？",
+   "speech": "これ…さくらのつぼみ…？",
+   "seconds": 1.4,
+   "fx": "shuchu",
+   "layers": [
+    {
+     "src": "hi/unten_surprise.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "fxColor": "#e2307c",
+   "hold": 0.3,
+   "intonation": 1.2,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1439,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "次の水曜\nあの病院へ行った",
+   "speech": "つぎのすいよう、あの病院へいった",
+   "seconds": 1.4,
+   "bg": "bg_byoin_soto.jpg",
+   "layers": [
+    {
+     "src": "hi/unten_cry.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "メモ帳\n忘れてましたよ",
+   "speech": "メモちょう、わすれてましたよ",
+   "seconds": 1.4,
+   "bg": "bg_byoin_soto.jpg",
+   "layers": [
+    {
+     "src": "hi/unten_smile.png",
+     "x": 290,
+     "y": 1456,
+     "w": 720,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/kiku_cry.png",
+     "x": 800,
+     "y": 837,
+     "w": 720,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "memo_cover.png",
+     "x": 290,
+     "y": 620,
+     "w": 300,
+     "srcW": 800,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "見られちゃった\nわね",
+   "speech": "見られちゃったわね",
+   "seconds": 1.4,
+   "bg": "bg_byoin_soto.jpg",
+   "speaker": 14,
+   "pitch": -0.03,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "hi/kiku_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "marks": [
+    {
+     "type": "blush",
+     "x": 853.6,
+     "y": 630,
+     "size": 200
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "うちの人\nもう歩けないの",
+   "speech": "うちのひと、もうあるけないの",
+   "seconds": 1.4,
+   "fx": "gloom",
+   "speaker": 14,
+   "pitch": -0.03,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "hi/kiku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "春の川ぞいが\n大好きな人でね",
+   "speech": "はるのかわぞいが、だいすきなひとでね",
+   "seconds": 1.4,
+   "bg": "bg_kawazoi.jpg",
+   "speaker": 14,
+   "pitch": -0.03,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "hi/kiku_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "past": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "毎週つぼみを\n数えて教えてるの",
+   "speech": "まいしゅうつぼみを、かぞえておしえてるの",
+   "seconds": 1.4,
+   "bg": "bg_kawazoi.jpg",
+   "speaker": 14,
+   "pitch": -0.03,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "hi/kiku_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ぜいたくだと\n思われたくなくて",
+   "speech": "ぜいたくだと、おもわれたくなくて",
+   "seconds": 1.4,
+   "bg": "bg_byoin_soto.jpg",
+   "speaker": 14,
+   "pitch": -0.03,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "hi/kiku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "遠回りの分は\n食費を削っていた",
+   "speech": "とおまわりのぶんは、しょくひをけずっていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kiku_cry.png",
+     "x": 600,
+     "y": 627,
+     "w": 860,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "gamaguchi.png",
+     "x": 290,
+     "y": 620,
+     "w": 420,
+     "srcW": 459,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "bgColor": "#f3e6cf",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "すみません\n俺 何も知らずに",
+   "speech": "すみません、おれ、なにもしらずに",
+   "seconds": 1.4,
+   "fx": "gloom",
+   "layers": [
+    {
+     "src": "hi/unten_cry.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "intonation": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "乗ってください\n川ぞいで",
+   "speech": "のってください、かわぞいで",
+   "seconds": 1.4,
+   "bg": "bg_byoin_soto.jpg",
+   "layers": [
+    {
+     "src": "hi/unten_smile.png",
+     "x": 290,
+     "y": 1456,
+     "w": 720,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/kiku_cry.png",
+     "x": 800,
+     "y": 837,
+     "w": 720,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "メーターは\n近道の分だけ",
+   "speech": "メーターは、ちかみちのぶんだけ",
+   "seconds": 1.4,
+   "fx": "burstYellow",
+   "layers": [
+    {
+     "src": "hi/unten_laugh.png",
+     "x": 540,
+     "y": 1289,
+     "w": 980,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "2週間後\n川ぞいは満開",
+   "speech": "にしゅうかんご、かわぞいはまんかい",
+   "seconds": 1.4,
+   "bg": "bg_sakura_namiki.jpg",
+   "layers": [
+    {
+     "src": "hi/kiku_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "満開よって\n伝えるわね",
+   "speech": "まんかいよって、つたえるわね",
+   "seconds": 1.4,
+   "fx": "sparkle",
+   "speaker": 14,
+   "pitch": -0.03,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "hi/kiku_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "川ぞいを\n遠回りしましょう",
+   "speech": "かわぞいを、とおまわりしましょう",
+   "seconds": 1.4,
+   "bg": "bg_sakura_namiki.jpg",
+   "fx": "sparkle",
+   "layers": [
+    {
+     "src": "hi/unten_laugh.png",
+     "x": 290,
+     "y": 1456,
+     "w": 720,
+     "srcW": 1550,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/kiku_laugh.png",
+     "x": 800,
+     "y": 837,
+     "w": 720,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.3,
+   "speed": 1.0,
+   "shot": "panR"
+  }
+ ]
+}

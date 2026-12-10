@@ -2,7 +2,7 @@
  "id": "saigo-junban-chokotto-short",
  "style": "chokotto",
  "fps": 60,
- "head": "two",
+ "head": "one",
  "capStyle": "outline",
  "title": "予約しても毎回僕だけ「一番最後」に回す町医者→理由を知った結果...",
  "storyTitle": [
@@ -78,18 +78,22 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "isha_think.png",
-     "x": 320,
-     "y": 820,
-     "w": 560,
-     "anim": "none"
+     "src": "hi/isha_think.png",
+     "x": 290,
+     "y": 1024,
+     "w": 720,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
     },
     {
-     "src": "kaku_m_angry.png",
-     "x": 770,
-     "y": 900,
-     "w": 540,
-     "anim": "none"
+     "src": "hi/kaku_m_angry.png",
+     "x": 800,
+     "y": 840,
+     "w": 720,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_shinsatsu.jpg",
@@ -98,9 +102,15 @@
    "marks": [
     {
      "type": "exclaim",
-     "x": 880,
-     "y": 760,
+     "x": 980,
+     "y": 930,
      "size": 180
+    },
+    {
+     "type": "accent",
+     "x": 800,
+     "y": 990,
+     "size": 396
     }
    ],
    "se": {
@@ -108,8 +118,8 @@
     "at": 0,
     "volume": 0.7
    },
-   "zoom": "in",
-   "pitch": -0.03
+   "pitch": -0.03,
+   "shot": "hook"
   },
   {
    "type": "story",
@@ -119,19 +129,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_angry.png",
+     "src": "hi/kaku_m_angry.png",
      "x": 540,
      "y": 540,
-     "w": 1240,
-     "anim": "shake"
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "burstRed",
    "marks": [
     {
      "type": "anger",
-     "x": 860,
-     "y": 800,
+     "x": 853.6,
+     "y": 630,
      "size": 150
     }
    ],
@@ -143,7 +155,8 @@
    "intonation": 1.6,
    "pitch": 0.06,
    "speed": 1.2,
-   "camera": "shake"
+   "camera": "shake",
+   "shot": "anger"
   },
   {
    "type": "story",
@@ -153,10 +166,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_cry.png",
+     "src": "hi/kaku_m_cry.png",
      "x": 540,
-     "y": 640,
-     "w": 1000
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_byoin_soto.jpg",
@@ -164,8 +180,8 @@
    "marks": [
     {
      "type": "word",
-     "x": 830,
-     "y": 1250,
+     "x": 853.6,
+     "y": 630,
      "size": 150,
      "text": "ズキッ",
      "color": "#e02a2a",
@@ -177,7 +193,7 @@
     "at": 0.15,
     "volume": 0.5
    },
-   "zoom": "left"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -187,20 +203,24 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_smile.png",
-     "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "nod"
+     "src": "hi/kaku_m_smile.png",
+     "x": 600,
+     "y": 630,
+     "w": 860,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     },
     {
      "src": "clock.png",
-     "x": 860,
-     "y": 1150,
+     "x": 290,
+     "y": 620,
      "w": 300,
      "outline": false,
      "at": 0.2,
-     "enter": "pop"
+     "enter": "pop",
+     "srcW": 620,
+     "char": false
     }
    ],
    "bg": "bg_byoin_soto.jpg",
@@ -210,7 +230,7 @@
     "at": 0,
     "volume": 0.5
    },
-   "zoom": "right"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -220,10 +240,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_cry.png",
+     "src": "hi/kaku_m_cry.png",
      "x": 540,
      "y": 540,
-     "w": 1240
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "shuchu",
@@ -231,8 +254,8 @@
    "marks": [
     {
      "type": "exclaim",
-     "x": 870,
-     "y": 760,
+     "x": 853.6,
+     "y": 630,
      "size": 150
     }
    ],
@@ -241,7 +264,8 @@
     "at": 0,
     "volume": 0.55
    },
-   "camera": "shake"
+   "camera": "shake",
+   "shot": "anger"
   },
   {
    "type": "story",
@@ -251,11 +275,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kango_shock.png",
+     "src": "hi/kango_shock.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "enter": "slideR"
+     "y": 631,
+     "w": 980,
+     "enter": "none",
+     "srcW": 1452,
+     "char": true
     }
    ],
    "bg": "bg_shinsatsu.jpg",
@@ -266,8 +292,8 @@
    "marks": [
     {
      "type": "sweat",
-     "x": 860,
-     "y": 800,
+     "x": 853.6,
+     "y": 721,
      "size": 110
     }
    ],
@@ -275,7 +301,8 @@
     "file": "don-1.mp3",
     "at": 0,
     "volume": 0.5
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -285,11 +312,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "isha_think.png",
+     "src": "hi/isha_think.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "none"
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_shinsatsu.jpg",
@@ -299,7 +328,7 @@
     "at": 0,
     "volume": 0.45
    },
-   "zoom": "out"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -309,18 +338,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_cry.png",
+     "src": "hi/kaku_m_cry.png",
      "x": 540,
      "y": 540,
-     "w": 1240
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "gloom",
    "marks": [
     {
      "type": "sweat",
-     "x": 860,
-     "y": 820,
+     "x": 853.6,
+     "y": 630,
      "size": 110
     }
    ],
@@ -329,7 +361,8 @@
     "at": 0,
     "volume": 0.4
    },
-   "intonation": 0.85
+   "intonation": 0.85,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -339,21 +372,30 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_cry.png",
+     "src": "hi/kaku_m_cry.png",
      "x": 540,
-     "y": 640,
-     "w": 1000
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "burstYellow",
    "marks": [
     {
      "type": "word",
-     "x": 700,
-     "y": 1250,
+     "x": 853.6,
+     "y": 630,
      "size": 140,
      "text": "あと7日",
      "at": 0.15
+    },
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
     }
    ],
    "se": {
@@ -361,7 +403,8 @@
     "at": 0,
     "volume": 0.55
    },
-   "flash": true
+   "flash": true,
+   "shot": "face"
   },
   {
    "type": "story",
@@ -371,11 +414,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_smile.png",
+     "src": "hi/kaku_m_smile.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "hop"
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_office.jpg",
@@ -383,8 +428,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 230,
-     "y": 760,
+     "x": 853.6,
+     "y": 630,
      "size": 110
     }
    ],
@@ -393,7 +438,7 @@
     "at": 0.1,
     "volume": 0.5
    },
-   "zoom": "right"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -403,19 +448,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_cry.png",
+     "src": "hi/kaku_m_cry.png",
      "x": 540,
      "y": 540,
-     "w": 1240,
-     "anim": "shake"
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "gloom",
    "marks": [
     {
      "type": "word",
-     "x": 830,
-     "y": 1250,
+     "x": 853.6,
+     "y": 630,
      "size": 150,
      "text": "ズキッ",
      "color": "#e02a2a",
@@ -426,7 +473,8 @@
     "file": "shock2.mp3",
     "at": 0.1,
     "volume": 0.5
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -437,11 +485,22 @@
    "layers": [
     {
      "src": "clock.png",
-     "x": 540,
-     "y": 760,
-     "w": 760,
+     "x": 470,
+     "y": 600,
+     "w": 713,
      "outline": false,
-     "enter": "drop"
+     "enter": "drop",
+     "srcW": 620,
+     "char": false
+    },
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 800,
+     "y": 1080,
+     "w": 560,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_byoin_soto.jpg",
@@ -451,7 +510,7 @@
     "at": 0,
     "volume": 0.5
    },
-   "zoom": "in"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -462,19 +521,30 @@
    "layers": [
     {
      "src": "clock.png",
-     "x": 540,
-     "y": 740,
-     "w": 860,
+     "x": 470,
+     "y": 600,
+     "w": 713,
      "outline": false,
-     "anim": "shake"
+     "anim": "shake",
+     "srcW": 620,
+     "char": false
+    },
+    {
+     "src": "hi/kaku_m_angry.png",
+     "x": 800,
+     "y": 1080,
+     "w": 560,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "burstRed",
    "marks": [
     {
      "type": "word",
-     "x": 540,
-     "y": 1420,
+     "x": 979.2,
+     "y": 1170,
      "size": 130,
      "text": "カチ…カチ…",
      "at": 0.1
@@ -484,7 +554,8 @@
     "file": "shock2.mp3",
     "at": 0,
     "volume": 0.5
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -494,19 +565,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_angry.png",
+     "src": "hi/kaku_m_angry.png",
      "x": 540,
      "y": 540,
-     "w": 1240,
-     "anim": "shake"
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "burstRed",
    "marks": [
     {
      "type": "anger",
-     "x": 860,
-     "y": 800,
+     "x": 853.6,
+     "y": 630,
      "size": 160
     }
    ],
@@ -518,7 +591,8 @@
    "intonation": 1.7,
    "pitch": 0.08,
    "speed": 1.2,
-   "camera": "shake"
+   "camera": "shake",
+   "shot": "anger"
   },
   {
    "type": "story",
@@ -528,27 +602,31 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_angry.png",
-     "x": 320,
-     "y": 820,
-     "w": 620,
-     "anim": "shake"
+     "src": "hi/kaku_m_angry.png",
+     "x": 290,
+     "y": 840,
+     "w": 720,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     },
     {
-     "src": "isha_surprise.png",
-     "x": 780,
-     "y": 840,
-     "w": 560,
+     "src": "hi/isha_surprise.png",
+     "x": 800,
+     "y": 1024,
+     "w": 720,
      "at": 0.15,
-     "enter": "pop"
+     "enter": "none",
+     "srcW": 1132,
+     "char": true
     }
    ],
    "bg": "bg_shinsatsu.jpg",
    "marks": [
     {
      "type": "exclaim",
-     "x": 960,
-     "y": 860,
+     "x": 980,
+     "y": 1114,
      "size": 120,
      "at": 0.3
     }
@@ -560,7 +638,8 @@
    },
    "intonation": 1.6,
    "pitch": 0.07,
-   "speed": 1.2
+   "speed": 1.2,
+   "shot": "panR"
   },
   {
    "type": "story",
@@ -570,16 +649,18 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "isha_cry.png",
+     "src": "hi/isha_cry.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "bow"
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_shinsatsu.jpg",
    "bgBlur": true,
-   "zoom": "out"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -589,11 +670,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kango_shock.png",
+     "src": "hi/kango_shock.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "enter": "slideR"
+     "y": 631,
+     "w": 980,
+     "enter": "none",
+     "srcW": 1452,
+     "char": true
     }
    ],
    "speaker": 16,
@@ -604,9 +687,15 @@
    "marks": [
     {
      "type": "exclaim",
-     "x": 870,
-     "y": 760,
+     "x": 853.6,
+     "y": 721,
      "size": 160
+    },
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 781,
+     "size": 539
     }
    ],
    "se": {
@@ -614,7 +703,8 @@
     "at": 0,
     "volume": 0.6
    },
-   "pitch": 0.04
+   "pitch": 0.04,
+   "shot": "face"
   },
   {
    "type": "story",
@@ -625,11 +715,22 @@
    "layers": [
     {
      "src": "note_open.png",
-     "x": 540,
-     "y": 820,
-     "w": 960,
+     "x": 470,
+     "y": 600,
+     "w": 900,
      "outline": false,
-     "enter": "drop"
+     "enter": "drop",
+     "srcW": 1100,
+     "char": false
+    },
+    {
+     "src": "hi/kaku_m_smile.png",
+     "x": 800,
+     "y": 1080,
+     "w": 560,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_shinsatsu.jpg",
@@ -638,7 +739,8 @@
     "file": "text-impact3.mp3",
     "at": 0,
     "volume": 0.55
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -649,10 +751,21 @@
    "layers": [
     {
      "src": "note_open.png",
-     "x": 280,
-     "y": 700,
-     "w": 1500,
-     "outline": false
+     "x": 470,
+     "y": 600,
+     "w": 900,
+     "outline": false,
+     "srcW": 1100,
+     "char": false
+    },
+    {
+     "src": "hi/kaku_m_smile.png",
+     "x": 800,
+     "y": 1080,
+     "w": 560,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bgColor": "#efe4cf",
@@ -660,10 +773,16 @@
    "marks": [
     {
      "type": "exclaim",
-     "x": 900,
-     "y": 760,
+     "x": 979.2,
+     "y": 1170,
      "size": 160,
      "at": 0.2
+    },
+    {
+     "type": "accent",
+     "x": 800,
+     "y": 1230,
+     "size": 308
     }
    ],
    "se": {
@@ -671,7 +790,7 @@
     "at": 0,
     "volume": 0.6
    },
-   "zoom": "in"
+   "shot": "face"
   },
   {
    "type": "story",
@@ -681,10 +800,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kango_think.png",
+     "src": "hi/kango_think.png",
      "x": 540,
-     "y": 640,
-     "w": 1000
+     "y": 631,
+     "w": 980,
+     "srcW": 1452,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_shinsatsu.jpg",
@@ -696,7 +818,8 @@
     "file": "don-1.mp3",
     "at": 0,
     "volume": 0.45
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -707,10 +830,21 @@
    "layers": [
     {
      "src": "clock.png",
-     "x": 540,
-     "y": 760,
-     "w": 720,
-     "outline": false
+     "x": 470,
+     "y": 600,
+     "w": 713,
+     "outline": false,
+     "srcW": 620,
+     "char": false
+    },
+    {
+     "src": "hi/isha_cry.png",
+     "x": 800,
+     "y": 1223,
+     "w": 560,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
     }
    ],
    "speaker": 16,
@@ -720,8 +854,8 @@
    "marks": [
     {
      "type": "sweat",
-     "x": 880,
-     "y": 800,
+     "x": 979.2,
+     "y": 1313,
      "size": 110
     }
    ],
@@ -729,7 +863,8 @@
     "file": "shock2.mp3",
     "at": 0,
     "volume": 0.45
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -739,10 +874,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kango_cry.png",
+     "src": "hi/kango_cry.png",
      "x": 540,
-     "y": 640,
-     "w": 1000
+     "y": 631,
+     "w": 980,
+     "srcW": 1452,
+     "char": true,
+     "enter": "none"
     }
    ],
    "speaker": 16,
@@ -752,8 +890,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 880,
-     "y": 740,
+     "x": 853.6,
+     "y": 721,
      "size": 120
     }
    ],
@@ -761,7 +899,8 @@
     "file": "papa1.mp3",
     "at": 0,
     "volume": 0.45
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -771,10 +910,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_cry.png",
+     "src": "hi/kaku_m_cry.png",
      "x": 540,
      "y": 540,
-     "w": 1240
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "shuchu",
@@ -783,11 +925,17 @@
    "marks": [
     {
      "type": "word",
-     "x": 820,
-     "y": 1250,
+     "x": 853.6,
+     "y": 630,
      "size": 150,
      "text": "ハッ！",
      "at": 0.1
+    },
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
     }
    ],
    "se": {
@@ -795,7 +943,8 @@
     "at": 0,
     "volume": 0.55
    },
-   "intonation": 1.2
+   "intonation": 1.2,
+   "shot": "face"
   },
   {
    "type": "story",
@@ -805,12 +954,23 @@
    "seconds": 1.4,
    "layers": [
     {
+     "src": "hi/kaku_m_cry.png",
+     "x": 600,
+     "y": 630,
+     "w": 860,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
      "src": "onigiri.png",
-     "x": 540,
-     "y": 900,
-     "w": 560,
+     "x": 290,
+     "y": 620,
+     "w": 440,
      "outline": false,
-     "anim": "float"
+     "anim": "float",
+     "srcW": 733,
+     "char": false
     }
    ],
    "bg": "bg_shinsatsu.jpg",
@@ -820,7 +980,7 @@
     "at": 0,
     "volume": 0.45
    },
-   "zoom": "in"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -830,10 +990,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kango_cry.png",
+     "src": "hi/kango_cry.png",
      "x": 540,
-     "y": 640,
-     "w": 1000
+     "y": 631,
+     "w": 980,
+     "srcW": 1452,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_shinsatsu.jpg",
@@ -841,7 +1004,7 @@
    "speed": 1.2,
    "intonation": 1.25,
    "bgBlur": true,
-   "zoom": "left"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -852,11 +1015,22 @@
    "layers": [
     {
      "src": "note_corner.png",
-     "x": 540,
-     "y": 800,
-     "w": 940,
+     "x": 470,
+     "y": 600,
+     "w": 900,
      "outline": false,
-     "enter": "pop"
+     "enter": "pop",
+     "srcW": 900,
+     "char": false
+    },
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 800,
+     "y": 1080,
+     "w": 560,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bgColor": "#efe4cf",
@@ -864,17 +1038,24 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 900,
-     "y": 780,
+     "x": 979.2,
+     "y": 1170,
      "size": 130,
      "at": 0.2
+    },
+    {
+     "type": "accent",
+     "x": 800,
+     "y": 1230,
+     "size": 308
     }
    ],
    "se": {
     "file": "kira2.mp3",
     "at": 0.1,
     "volume": 0.55
-   }
+   },
+   "shot": "face"
   },
   {
    "type": "story",
@@ -884,19 +1065,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_cry.png",
+     "src": "hi/kaku_m_cry.png",
      "x": 540,
      "y": 540,
-     "w": 1240,
-     "anim": "shake"
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "gloom",
    "marks": [
     {
      "type": "gloomLines",
-     "x": 250,
-     "y": 760,
+     "x": 853.6,
+     "y": 630,
      "size": 130
     }
    ],
@@ -907,7 +1090,8 @@
    },
    "intonation": 0.8,
    "speed": 1.1,
-   "bgmMute": true
+   "bgmMute": true,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -917,17 +1101,22 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "isha_think.png",
-     "x": 760,
-     "y": 840,
-     "w": 560
+     "src": "hi/isha_think.png",
+     "x": 290,
+     "y": 1024,
+     "w": 720,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
     },
     {
-     "src": "kaku_m_cry.png",
-     "x": 320,
-     "y": 820,
-     "w": 620,
-     "enter": "slideL"
+     "src": "hi/kaku_m_cry.png",
+     "x": 800,
+     "y": 840,
+     "w": 720,
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
     }
    ],
    "bg": "bg_shinsatsu.jpg",
@@ -935,7 +1124,8 @@
     "file": "papa1.mp3",
     "at": 0,
     "volume": 0.5
-   }
+   },
+   "shot": "panL"
   },
   {
    "type": "story",
@@ -945,11 +1135,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_cry.png",
+     "src": "hi/kaku_m_cry.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "bow"
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_shinsatsu.jpg",
@@ -957,8 +1149,8 @@
    "marks": [
     {
      "type": "sweat",
-     "x": 860,
-     "y": 800,
+     "x": 853.6,
+     "y": 630,
      "size": 110
     }
    ],
@@ -968,7 +1160,8 @@
     "volume": 0.4
    },
    "intonation": 1.0,
-   "speed": 1.1
+   "speed": 1.1,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -978,18 +1171,20 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "isha_smile.png",
+     "src": "hi/isha_smile.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "nod"
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_shinsatsu.jpg",
    "speaker": 11,
    "intonation": 0.95,
    "bgBlur": true,
-   "zoom": "right"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -999,10 +1194,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "isha_smile.png",
+     "src": "hi/isha_smile.png",
      "x": 540,
-     "y": 540,
-     "w": 1240
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
     }
    ],
    "speaker": 11,
@@ -1011,8 +1209,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 880,
-     "y": 740,
+     "x": 853.6,
+     "y": 791,
      "size": 130
     }
    ],
@@ -1020,7 +1218,8 @@
     "file": "correct2.mp3",
     "at": 0,
     "volume": 0.45
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -1030,11 +1229,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "isha_laugh.png",
+     "src": "hi/isha_laugh.png",
      "x": 540,
-     "y": 540,
-     "w": 1240,
-     "anim": "nod"
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
     }
    ],
    "speaker": 11,
@@ -1043,8 +1244,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 880,
-     "y": 740,
+     "x": 853.6,
+     "y": 791,
      "size": 130
     }
    ],
@@ -1052,7 +1253,8 @@
     "file": "correct2.mp3",
     "at": 0,
     "volume": 0.4
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -1062,19 +1264,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_smile.png",
+     "src": "hi/kaku_m_smile.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "hop"
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "sparkle",
    "marks": [
     {
      "type": "blush",
-     "x": 540,
-     "y": 1130,
+     "x": 853.6,
+     "y": 630,
      "size": 340
     }
    ],
@@ -1084,7 +1288,8 @@
     "volume": 0.45
    },
    "intonation": 1.3,
-   "pitch": 0.04
+   "pitch": 0.04,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -1094,11 +1299,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_smile.png",
+     "src": "hi/kaku_m_smile.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "hop"
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "burstYellow",
@@ -1106,18 +1313,25 @@
    "marks": [
     {
      "type": "word",
-     "x": 820,
-     "y": 1260,
+     "x": 853.6,
+     "y": 630,
      "size": 170,
      "text": "合格！",
      "at": 0.15
+    },
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
     }
    ],
    "se": {
     "file": "chan-chan1.mp3",
     "at": 0.1,
     "volume": 0.45
-   }
+   },
+   "shot": "face"
   },
   {
    "type": "story",
@@ -1127,11 +1341,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_smile.png",
-     "x": 320,
-     "y": 840,
-     "w": 560,
-     "enter": "slideL"
+     "src": "hi/kaku_m_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
     }
    ],
    "bg": "bg_byoin_soto.jpg",
@@ -1140,7 +1356,7 @@
     "at": 0,
     "volume": 0.5
    },
-   "zoom": "right"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -1150,10 +1366,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "isha_laugh.png",
+     "src": "hi/isha_laugh.png",
      "x": 540,
-     "y": 540,
-     "w": 1240
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
     }
    ],
    "speaker": 11,
@@ -1163,16 +1382,23 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 880,
-     "y": 740,
+     "x": 853.6,
+     "y": 791,
      "size": 150
+    },
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 851,
+     "size": 539
     }
    ],
    "se": {
     "file": "text-impact3.mp3",
     "at": 0,
     "volume": 0.6
-   }
+   },
+   "shot": "face"
   },
   {
    "type": "story",
@@ -1182,10 +1408,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kaku_m_cry.png",
+     "src": "hi/kaku_m_cry.png",
      "x": 540,
      "y": 540,
-     "w": 1240
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "shuchu",
@@ -1193,9 +1422,15 @@
    "marks": [
     {
      "type": "exclaim",
-     "x": 870,
-     "y": 760,
+     "x": 853.6,
+     "y": 630,
      "size": 150
+    },
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
     }
    ],
    "se": {
@@ -1204,7 +1439,8 @@
     "volume": 0.5
    },
    "intonation": 1.3,
-   "hold": 0.6
+   "hold": 0.6,
+   "shot": "face"
   },
   {
    "type": "story",
@@ -1214,19 +1450,24 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "isha_laugh.png",
-     "x": 330,
-     "y": 740,
-     "w": 700
+     "src": "hi/isha_laugh.png",
+     "x": 600,
+     "y": 850,
+     "w": 860,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
     },
     {
      "src": "coffee.png",
-     "x": 800,
-     "y": 1060,
-     "w": 460,
+     "x": 290,
+     "y": 620,
+     "w": 440,
      "outline": false,
      "at": 0.15,
-     "enter": "pop"
+     "enter": "pop",
+     "srcW": 640,
+     "char": false
     }
    ],
    "bg": "bg_shinsatsu.jpg",
@@ -1236,8 +1477,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 900,
-     "y": 1000,
+     "x": 875.2,
+     "y": 940,
      "size": 120,
      "at": 0.3
     }
@@ -1246,7 +1487,8 @@
     "file": "kira2.mp3",
     "at": 0.2,
     "volume": 0.45
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -1256,26 +1498,31 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "isha_laugh.png",
-     "x": 300,
-     "y": 700,
-     "w": 700
+     "src": "hi/isha_laugh.png",
+     "x": 290,
+     "y": 1024,
+     "w": 720,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
     },
     {
-     "src": "kaku_m_smile.png",
+     "src": "hi/kaku_m_smile.png",
      "x": 800,
-     "y": 720,
-     "w": 680,
+     "y": 840,
+     "w": 720,
      "at": 0.15,
-     "enter": "pop"
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
     }
    ],
    "fx": "sparkle",
    "marks": [
     {
      "type": "sparkle",
-     "x": 540,
-     "y": 760,
+     "x": 980,
+     "y": 930,
      "size": 130,
      "at": 0.3
     }
@@ -1285,7 +1532,10 @@
     "at": 0.4,
     "volume": 0.35
    },
-   "speed": 1.2
+   "speed": 1.2,
+   "shot": "panR"
   }
- ]
+ ],
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集"
 }

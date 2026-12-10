@@ -87,9 +87,14 @@ def main():
             c, e = char_of(l["src"])
             last_expr[c] = e
         if not chars:
-            who = cap2char.get(s.get("cap")) or prot
+            others = ep.get("cast", {}).get("others") or []
+            # ナレーション（navy）と私（pink）は主人公、相手（green など）は相手
+            who = prot if s.get("cap") in ("navy", "pink", None) else (others[0] if others else cap2char.get(s.get("cap")) or prot)
             if who:
-                e = last_expr.get(who, "smile")
+                fx = s.get("fx")
+                e = {"gloom": "cry", "burstRed": "angry", "shuchu": "surprise"}.get(fx, "smile") if fx else last_expr.get(who, "smile")
+                if e == "angry" and fx != "burstRed":
+                    e = "smile"
                 if not (STORY / f"{who}_{e}.png").exists():
                     e = next((x for x in EXPR if (STORY / f"{who}_{x}.png").exists()), None)
                 if e:

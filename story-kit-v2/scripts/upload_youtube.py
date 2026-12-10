@@ -97,7 +97,7 @@ def unschedule(eid: str) -> None:
         sys.exit(f"予約中の記録がありません: {eid}")
     tok = token()
     for e in hits:
-        body = {"id": e["video"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}}
+        body = {"id": e["video"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True, "publicStatsViewable": True}}
         req = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=status", data=json.dumps(body).encode(), method="PUT",
                                      headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8"})
         with urllib.request.urlopen(req, timeout=60) as r:

@@ -21,6 +21,7 @@ import okusekiChokottoShort from "./okuseki-chokotto-short.json";
 import yuhanKikuChokottoShort from "./yuhan-kiku-chokotto-short.json";
 import kinyoKaereChokottoShort from "./kinyo-kaere-chokotto-short.json";
 import yoruEnpitsuStoryShort from "./yoru-enpitsu-story-short.json";
+import mizuyoToomawariChokottoShort from "./mizuyo-toomawari-chokotto-short.json";
 
 // enter＝出方（最初の0.4秒）、anim＝そのあとずっと続く動き。どちらも足もと（下の真ん中）を軸に動く
 export type Layer = {
@@ -114,6 +115,7 @@ export type Episode = {
 };
 
 export const EPISODES: Episode[] = [
+  mizuyoToomawariChokottoShort as Episode,
   basuteiSofuStoryShort,
   bentoMemoStoryShort,
   chichiKageStoryShort,
