@@ -8,7 +8,7 @@ const TAIL = 4.0;
 // 文と文のあいだ（音声ファイル自体にも前後に約0.15秒の無音がある）
 const GAP = 0.45;
 
-export type LongLine = { text: string; pause?: number; chapter?: string; key?: string; speech?: string };
+export type LongLine = { text: string; pause?: number; chapter?: string; key?: string; speech?: string; scene?: unknown };
 
 export type LongProps = {
   id: string;
@@ -18,6 +18,8 @@ export type LongProps = {
   voices: (string | null)[];
   bgm: string | null;
   subtitles: boolean;
+  // 1本にまとめた音声（scripts/build_long_audio.py が作る）。あれば文ごとの音声の代わりに使う
+  narration?: string | null;
 };
 
 const exists = async (path: string) => {
@@ -30,6 +32,22 @@ const exists = async (path: string) => {
 };
 
 export const calculateLongMetadata: CalculateMetadataFunction<LongProps> = async ({ props }) => {
+  // 1時間級：timing.json と narration.wav があればそれを使う（650文の音声を1つずつ読まない）
+  const timingPath = `voice/${props.id}/timing.json`;
+  if (await exists(timingPath)) {
+    const tm = (await (await fetch(staticFile(timingPath))).json()) as { starts: number[]; durs: number[]; total: number };
+    return {
+      durationInFrames: Math.ceil(tm.total * LONG_FPS),
+      props: {
+        ...props,
+        starts: tm.starts,
+        durs: tm.durs,
+        voices: [],
+        narration: `voice/${props.id}/narration.wav`,
+        bgm: props.bgm && (await exists(`bgm/${props.bgm}`)) ? props.bgm : null,
+      },
+    };
+  }
   const voices: (string | null)[] = [];
   const durs: number[] = [];
   for (let i = 0; i < props.lines.length; i++) {
