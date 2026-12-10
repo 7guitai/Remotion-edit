@@ -6,6 +6,7 @@ import { calculateMathMetadata, MATH_FPS } from "./math-shorts/timeline";
 import { MATH_LONGS } from "./math-long";
 import { calculateLongMetadata, LONG_FPS } from "./math-long/timeline";
 import { NapierEThumb } from "./math-long/NapierEThumb";
+import { AiMathThumb } from "./math-long/AiMathThumb";
 import { calculateMetadata, FPS } from "./slides";
 import { Video } from "./Video";
 
@@ -62,6 +63,7 @@ export const RemotionRoot: React.FC = () => {
         />
       ))}
       <Still id="napier-e-long-thumbnail" component={NapierEThumb} width={1280} height={720} />
+      <Still id="ai-math-long-thumbnail" component={AiMathThumb} width={1280} height={720} />
     </>
   );
 };

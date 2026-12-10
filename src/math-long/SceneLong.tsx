@@ -273,19 +273,19 @@ const SceneView: React.FC<{ scene: Scene; t: number }> = ({ scene, t }) => {
       );
     case "timeline": {
       const n = scene.items.length;
-      const gap = 1300 / Math.max(1, n - 1);
+      const gap = 1100 / Math.max(1, n - 1);
       return (
         <svg width={W} height={860} opacity={o}>
           <line x1={310} y1={430} x2={1610} y2={430} stroke="#555" strokeWidth={4} />
           {scene.items.map(([year, label], i) => {
-            const x = n === 1 ? 960 : 310 + i * gap;
+            const x = n === 1 ? 960 : 410 + i * gap;
             const k = fadeIn(t - 0.3 - i * 0.6);
             const up = i % 2 === 0;
             return (
               <g key={i} opacity={k}>
                 <circle cx={x} cy={430} r={16} fill={C.a} />
                 <text x={x} y={up ? 360 : 530} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={56} fill={C.a}>{year}</text>
-                <text x={x} y={up ? 290 : 600} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={38} fill="#ddd">{label}</text>
+                <text x={x} y={up ? 290 : 600} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={label.length > 14 ? 30 : 38} fill="#ddd">{label}</text>
               </g>
             );
           })}
@@ -294,7 +294,7 @@ const SceneView: React.FC<{ scene: Scene; t: number }> = ({ scene, t }) => {
     }
     case "diagram":
       return (
-        <div style={{ position: "absolute", left: 0, top: 0, opacity: o }}>
+        <div style={{ position: "absolute", left: 0, top: scene.name === "lean" ? 40 : 0, opacity: o }}>
           <Diagram name={scene.name} t={t} />
         </div>
       );
