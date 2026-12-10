@@ -68,9 +68,9 @@
     {
      "src": "hi/unten_angry.png",
      "x": 290,
-     "y": 1456,
+     "y": 1164,
      "w": 720,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     },
@@ -111,9 +111,9 @@
     {
      "src": "hi/unten_angry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -127,7 +127,7 @@
     {
      "type": "sweat",
      "x": 853.6,
-     "y": 1379,
+     "y": 981,
      "size": 90
     }
    ],
@@ -144,9 +144,9 @@
     {
      "src": "hi/unten_smile.png",
      "x": 600,
-     "y": 1366,
+     "y": 1017,
      "w": 860,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     },
@@ -178,9 +178,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -198,9 +198,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -224,9 +224,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -244,9 +244,9 @@
     {
      "src": "hi/unten_angry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -289,9 +289,9 @@
     {
      "src": "hi/unten_angry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -386,9 +386,9 @@
     {
      "src": "hi/unten_angry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -397,7 +397,7 @@
     {
      "type": "anger",
      "x": 853.6,
-     "y": 1379,
+     "y": 981,
      "size": 110
     }
    ],
@@ -414,9 +414,9 @@
     {
      "src": "hi/unten_angry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -477,9 +477,9 @@
     {
      "src": "hi/unten_angry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -561,9 +561,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 600,
-     "y": 1366,
+     "y": 1017,
      "w": 860,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     },
@@ -603,9 +603,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 800,
-     "y": 1559,
+     "y": 1332,
      "w": 560,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -637,9 +637,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 800,
-     "y": 1559,
+     "y": 1332,
      "w": 560,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -667,9 +667,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 800,
-     "y": 1559,
+     "y": 1332,
      "w": 560,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -687,7 +687,7 @@
     {
      "type": "accent",
      "x": 800,
-     "y": 1709,
+     "y": 1482,
      "size": 308
     }
    ]
@@ -703,9 +703,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -732,9 +732,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 800,
-     "y": 1559,
+     "y": 1332,
      "w": 560,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -758,9 +758,9 @@
     {
      "src": "hi/unten_smile.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -778,9 +778,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -806,9 +806,9 @@
     {
      "src": "hi/unten_surprise.png",
      "x": 290,
-     "y": 1456,
+     "y": 1164,
      "w": 720,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     },
@@ -891,9 +891,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 600,
-     "y": 1366,
+     "y": 1017,
      "w": 860,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     },
@@ -920,9 +920,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -1000,9 +1000,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 800,
-     "y": 1559,
+     "y": 1332,
      "w": 560,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -1026,9 +1026,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -1039,7 +1039,7 @@
     {
      "type": "accent",
      "x": 540,
-     "y": 1439,
+     "y": 1041,
      "size": 539
     }
    ]
@@ -1063,9 +1063,9 @@
     {
      "src": "hi/unten_smile.png",
      "x": 800,
-     "y": 1559,
+     "y": 1332,
      "w": 560,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -1089,9 +1089,9 @@
     {
      "src": "hi/unten_smile.png",
      "x": 290,
-     "y": 1456,
+     "y": 1164,
      "w": 720,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     },
@@ -1155,9 +1155,9 @@
     {
      "src": "hi/unten_laugh.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -1181,9 +1181,9 @@
     {
      "src": "hi/unten_smile.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -1206,9 +1206,9 @@
     {
      "src": "hi/unten_laugh.png",
      "x": 600,
-     "y": 1366,
+     "y": 1017,
      "w": 860,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     },
@@ -1344,9 +1344,9 @@
     {
      "src": "hi/unten_cry.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -1365,9 +1365,9 @@
     {
      "src": "hi/unten_smile.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -1385,9 +1385,9 @@
     {
      "src": "hi/unten_smile.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }
@@ -1406,9 +1406,9 @@
     {
      "src": "hi/unten_smile.png",
      "x": 540,
-     "y": 1289,
+     "y": 891,
      "w": 980,
-     "srcW": 1550,
+     "srcW": 950,
      "char": true,
      "enter": "none"
     }

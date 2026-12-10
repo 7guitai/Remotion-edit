@@ -105,7 +105,7 @@ def main(eid):
     y0 = H - ch.height + 40
     im.paste(white, ((W - 1250) // 2, y0), white)
     im.paste(ch, ((W - 1250) // 2, y0), ch)
-    if t.get("mark", "anger") == "anger":
+    if t.get("mark", "none") == "anger":
         anger(im, 900, y0 + 120, 300)
         anger(im, 150, y0 + 300, 200)
     d = ImageDraw.Draw(im)
