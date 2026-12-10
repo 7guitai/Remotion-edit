@@ -19,24 +19,22 @@ for l, s in zip(TL["lines"], S["lines"]):
         n = int(0.4 * SR); t = np.arange(n) / SR
         w = bp(rng.standard_normal(n), 900, 6000) * np.sin(math.pi * t / 0.4) ** 2
         i = max(0, int((l["a"] - 0.35) * SR)); w = w[: N - i]; fx[i:i + len(w)] += w / np.abs(w).max() * 0.12
-# BGM: やさしいアルペジオ（4和音を回す）
-mf = lambda m: 440 * 2 ** ((m - 69) / 12)
-chords = [[60, 64, 67, 72], [57, 60, 64, 69], [53, 57, 60, 65], [55, 59, 62, 67]]
-beat = 60 / 92
-def pluck(f, d=0.9):
-    n = int(d * SR); t = np.arange(n) / SR
-    return (np.sin(2 * math.pi * f * t) + 0.25 * np.sin(4 * math.pi * f * t)) * np.exp(-t / 0.35) * (1 - np.exp(-t / 0.005))
-bg = np.zeros(N); k = 0
-while k * beat / 2 < TL["duration"]:
-    ch = chords[(k // 8) % 4]; i = int(k * beat / 2 * SR)
-    s_ = pluck(mf(ch[[0, 2, 1, 3, 2, 1, 3, 2][k % 8]] + 12))[: N - i]; bg[i:i + len(s_)] += s_ * 0.5
-    if k % 8 == 0:
-        s_ = pluck(mf(ch[0] - 12), 2.5)[: N - i] * 0.7; bg[i:i + len(s_)] += s_
-    k += 1
+# BGM: 甘茶の音楽工房「シンプルスタイル」をループ（つなぎ目は2秒クロスフェード）
+import subprocess
+BGM = sys.argv[1] if len(sys.argv) > 1 else str(R / "audio/bgm/simplestyle.mp3")
+raw = subprocess.run(["ffmpeg", "-v", "error", "-i", BGM, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+src = np.frombuffer(raw, np.float32).astype(float)
+xf = int(2 * SR); bg = np.zeros(N + len(src)); i = 0
+ramp = np.linspace(0, 1, xf)
+while i < N:
+    seg = src.copy()
+    if i > 0: seg[:xf] *= ramp; bg[i:i + xf] *= 1 - ramp; bg[i + xf:i + len(seg)] = 0
+    bg[i:i + len(seg)] += seg; i += len(seg) - xf
+bg = bg[:N]
 env = np.convolve((np.abs(vo) > 0.01).astype(float), np.ones(int(0.4 * SR)) / int(0.4 * SR), "same")
 tt = np.arange(N) / SR
 fade = np.minimum(1, np.minimum(tt / 1.0, (TL["duration"] - tt) / 2.0))
-bg = bg / np.abs(bg).max() * 0.09 * (1 - 0.5 * np.clip(env * 3, 0, 1)) * fade
+bg = bg / np.abs(bg).max() * 0.16 * (1 - 0.55 * np.clip(env * 3, 0, 1)) * fade
 mix = vo * 0.9 + bg + fx
 mix = np.stack([mix, mix], 1)
 mix /= max(1, np.abs(mix).max() / 0.95)
