@@ -420,6 +420,13 @@ const jiwatto = (slide: StorySlide, index: number, frame: number, dur: number) =
   const zmax = Math.max(1, Math.min(1.6, room));
   const t = Math.min(1, frame / Math.max(1, dur));
   const shot = slide.shot ?? (index === 0 ? "hook" : slide.camera === "shake" ? "anger" : "bust");
+  // 場面の1枚絵：z＝[はじめ, おわり] の倍率で、focus の点に向かって寄る（2026-12-11）
+  const z = (slide as { z?: [number, number] }).z;
+  if (z && shot !== "anger") {
+    const tt = Math.min(1, frame / Math.max(1, dur));
+    const e = 1 - (1 - tt) ** 2;
+    return { scale: Math.max(1, Math.min(2.2, z[0] + (z[1] - z[0]) * e)), x: 0, y: 0, rot: 0 };
+  }
   const lin = (a: number, b: number) => Math.min(zmax, a + (b - a) * t);
   let scale = 1, x = 0, y = 0, rot = 0;
   const sec = frame / F30;
@@ -484,7 +491,7 @@ export const SukattoPage: React.FC<{ slide: StorySlide; v2?: boolean; index?: nu
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <AbsoluteFill style={{ top: head, overflow: "hidden" }}>
-        <div style={{ position: "absolute", inset: 0, transform: `translate(${shake.x}px, ${shake.y}px) scale(${punch}) rotate(${jw ? jw.rot : 0}deg)`, transformOrigin: "50% 45%", filter: slide.past ? "sepia(0.75) brightness(0.95)" : undefined }}>
+        <div style={{ position: "absolute", inset: 0, transform: `translate(${shake.x}px, ${shake.y}px) scale(${punch}) rotate(${jw ? jw.rot : 0}deg)`, transformOrigin: (slide as { focus?: [number, number] }).focus ? `${(slide as { focus: [number, number] }).focus[0] * 100}% ${(slide as { focus: [number, number] }).focus[1] * 100}%` : "50% 45%", filter: slide.past ? "sepia(0.75) brightness(0.95)" : undefined }}>
           {slide.bg ? (
             <Img src={staticFile(`story/${slide.bg}`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: slide.bgBlur ? "blur(6px)" : undefined }} />
           ) : (

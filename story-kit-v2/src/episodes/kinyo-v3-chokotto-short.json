@@ -41,10 +41,10 @@
    "kacho"
   ],
   "firstFrame": "two",
-  "thumbAt": 40.0
+  "thumbAt": 30.0
  },
  "thumb": {
-  "char": "pc_w_angry.png",
+  "image": "scenes/kinyo/24.jpg",
   "text": "子持ちだから\n外すんですか！",
   "cap": "pink",
   "bg": "red"
@@ -65,29 +65,10 @@
    "text": "金曜は\n君だけ帰れ",
    "speech": "金曜はきみだけ帰れ",
    "seconds": 1.4,
-   "bg": "bg_office.jpg",
+   "bg": "scenes/kinyo/01.jpg",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/pc_w_angry.png",
-     "x": 290,
-     "y": 924,
-     "w": 720,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "hi/kacho_think.png",
-     "x": 800,
-     "y": 1020,
-     "w": 720,
-     "srcW": 1272,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "text-impact3.mp3",
     "at": 0,
@@ -95,13 +76,14 @@
    },
    "intonation": 0.8,
    "shot": "hook",
-   "marks": [
-    {
-     "type": "accent",
-     "x": 800,
-     "y": 1170,
-     "size": 396
-    }
+   "scene": true,
+   "focus": [
+    0.66,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.15
    ]
   },
   {
@@ -110,32 +92,23 @@
    "text": "また私だけ\n外される…",
    "speech": "またわたしだけ外される…",
    "seconds": 1.4,
-   "fx": "gloom",
-   "layers": [
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "tsukkomi-1.mp3",
     "at": 0,
     "volume": 0.6
    },
-   "marks": [
-    {
-     "type": "sweat",
-     "x": 853.6,
-     "y": 655,
-     "size": 90
-    }
+   "shot": "bust",
+   "bg": "scenes/kinyo/01.jpg",
+   "scene": true,
+   "focus": [
+    0.22,
+    0.62
    ],
-   "shot": "bust"
+   "z": [
+    1.6,
+    1.75
+   ]
   },
   {
    "type": "story",
@@ -143,24 +116,23 @@
    "text": "34歳\nシングルマザー",
    "speech": "さんじゅうよんさい。しょうがくせいのむすこを、ひとりでそだてている",
    "seconds": 1.4,
-   "bg": "bg_office.jpg",
-   "layers": [
-    {
-     "src": "hi/pc_w_smile.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "bg": "scenes/kinyo/02.jpg",
+   "layers": [],
    "se": {
     "file": "papa1.mp3",
     "at": 0,
     "volume": 0.5
    },
-   "shot": "bust"
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "z": [
+    1.05,
+    1.2
+   ]
   },
   {
    "type": "story",
@@ -168,28 +140,18 @@
    "text": "金曜の夜は\nサッカーのお迎え",
    "speech": "きんようのよるは、むすこのサッカーのおむかえ",
    "seconds": 1.4,
-   "bg": "bg_town_evening.jpg",
-   "layers": [
-    {
-     "src": "hi/pc_w_smile.png",
-     "x": 600,
-     "y": 731,
-     "w": 860,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "soccer_ball.png",
-     "x": 290,
-     "y": 620,
-     "w": 420,
-     "srcW": 580,
-     "char": false,
-     "outline": true
-    }
+   "bg": "scenes/kinyo/03.jpg",
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.55
    ],
-   "shot": "bust"
+   "z": [
+    1.0,
+    1.12
+   ]
   },
   {
    "type": "story",
@@ -197,33 +159,23 @@
    "text": "引き出しには\n書きかけの退職届",
    "speech": "ひきだしには、かきかけのたいしょくとどけ。りょうりつは、もうげんかいだった",
    "seconds": 1.4,
-   "fx": "gloom",
-   "layers": [
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 600,
-     "y": 731,
-     "w": 860,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "taishoku.png",
-     "x": 290,
-     "y": 620,
-     "w": 420,
-     "srcW": 560,
-     "char": false,
-     "outline": true
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "shock1.mp3",
     "at": 0,
     "volume": 0.45
    },
-   "shot": "bust"
+   "shot": "bust",
+   "bg": "scenes/kinyo/04.jpg",
+   "scene": true,
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "z": [
+    1.0,
+    1.15
+   ]
   },
   {
    "type": "story",
@@ -231,28 +183,18 @@
    "text": "金曜は大きな\n企画の会議",
    "speech": "まいしゅうきんようは、おおきなきかくのかいぎ。みんなよるまでのこる",
    "seconds": 1.4,
-   "bg": "bg_office.jpg",
-   "layers": [
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 600,
-     "y": 731,
-     "w": 860,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "clock_9.png",
-     "x": 290,
-     "y": 620,
-     "w": 420,
-     "srcW": 620,
-     "char": false,
-     "outline": true
-    }
+   "bg": "scenes/kinyo/05.jpg",
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.55
    ],
-   "shot": "bust"
+   "z": [
+    1.05,
+    1.15
+   ]
   },
   {
    "type": "story",
@@ -260,21 +202,20 @@
    "text": "佐藤くんは\n6時で帰りなさい",
    "speech": "さとうくんは、ろくじでかえりなさい",
    "seconds": 1.4,
-   "bg": "bg_office.jpg",
+   "bg": "scenes/kinyo/01.jpg",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/kacho_think.png",
-     "x": 540,
-     "y": 696,
-     "w": 980,
-     "srcW": 1272,
-     "char": true,
-     "enter": "none"
-    }
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.68,
+    0.48
    ],
-   "shot": "bust"
+   "z": [
+    1.7,
+    1.85
+   ]
   },
   {
    "type": "story",
@@ -282,27 +223,18 @@
    "text": "子どもがいるから\n戦力外…？",
    "speech": "こどもがいるから、せんりょくがいってことか…",
    "seconds": 1.4,
-   "fx": "gloom",
-   "layers": [
-    {
-     "src": "hi/pc_w_angry.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
+   "layers": [],
+   "shot": "bust",
+   "bg": "scenes/kinyo/06.jpg",
+   "scene": true,
+   "focus": [
+    0.45,
+    0.45
    ],
-   "marks": [
-    {
-     "type": "anger",
-     "x": 853.6,
-     "y": 655,
-     "size": 110
-    }
-   ],
-   "shot": "bust"
+   "z": [
+    1.0,
+    1.2
+   ]
   },
   {
    "type": "story",
@@ -311,31 +243,23 @@
    "speech": "はっぴょうのまえのしゅう。きんようよるのけんとうメンバーに、わたしのなまえはなかった",
    "seconds": 1.4,
    "fx": "shuchu",
-   "layers": [
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "surprise1.mp3",
     "at": 0,
     "volume": 0.55
    },
    "fxColor": "#1b1b1b",
-   "shot": "face",
-   "marks": [
-    {
-     "type": "accent",
-     "x": 540,
-     "y": 715,
-     "size": 539
-    }
+   "shot": "bust",
+   "bg": "scenes/kinyo/07.jpg",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "z": [
+    1.05,
+    1.25
    ]
   },
   {
@@ -344,18 +268,7 @@
    "text": "私も残ります！\n入れてください！",
    "speech": "わたしものこります！このきかくにいれてください！",
    "seconds": 1.4,
-   "fx": "burstRed",
-   "layers": [
-    {
-     "src": "hi/pc_w_angry.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "tsukkomi-1.mp3",
     "at": 0,
@@ -363,7 +276,17 @@
    },
    "camera": "shake",
    "intonation": 1.5,
-   "shot": "anger"
+   "shot": "anger",
+   "bg": "scenes/kinyo/08.jpg",
+   "scene": true,
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "z": [
+    1.0,
+    1.12
+   ]
   },
   {
    "type": "story",
@@ -371,26 +294,25 @@
    "text": "だめだ\n金曜は帰れ",
    "speech": "だめだ金曜は帰れ",
    "seconds": 1.4,
-   "fx": "burstRed",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/kacho_angry.png",
-     "x": 540,
-     "y": 731,
-     "w": 980,
-     "srcW": 1312,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "don-1.mp3",
     "at": 0,
     "volume": 0.6
    },
-   "shot": "bust"
+   "shot": "bust",
+   "bg": "scenes/kinyo/08.jpg",
+   "scene": true,
+   "focus": [
+    0.75,
+    0.48
+   ],
+   "z": [
+    1.45,
+    1.6
+   ]
   },
   {
    "type": "story",
@@ -398,27 +320,7 @@
    "text": "子持ちだから\n外すんですか！",
    "speech": "子持ちだから外すんですか！",
    "seconds": 1.4,
-   "fx": "burstRed",
-   "layers": [
-    {
-     "src": "hi/pc_w_angry.png",
-     "x": 290,
-     "y": 924,
-     "w": 720,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "hi/kacho_surprise.png",
-     "x": 800,
-     "y": 1021,
-     "w": 720,
-     "srcW": 1275,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "text-impact3.mp3",
     "at": 0,
@@ -427,7 +329,17 @@
    "camera": "shake",
    "intonation": 1.6,
    "pitch": 0.05,
-   "shot": "anger"
+   "shot": "anger",
+   "bg": "scenes/kinyo/09.jpg",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "z": [
+    1.0,
+    1.1
+   ]
   },
   {
    "type": "story",
@@ -435,20 +347,18 @@
    "text": "泣きながら\n会社を出た",
    "speech": "かちょうはだまって、めをそらした。わたしはなきながら、かいしゃをでた",
    "seconds": 1.4,
-   "bg": "bg_town_evening.jpg",
-   "fx": "gloom",
-   "layers": [
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
+   "bg": "scenes/kinyo/10.jpg",
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.28,
+    0.82
    ],
-   "shot": "bust"
+   "z": [
+    1.0,
+    1.5
+   ]
   },
   {
    "type": "story",
@@ -456,28 +366,18 @@
    "text": "夜9時\n練習着を忘れた",
    "speech": "よるくじ。むすこのれんしゅうぎを、かいしゃにわすれたときづいた",
    "seconds": 1.4,
-   "bg": "bg_town_evening.jpg",
-   "layers": [
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 600,
-     "y": 731,
-     "w": 860,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "clock_9.png",
-     "x": 290,
-     "y": 620,
-     "w": 420,
-     "srcW": 620,
-     "char": false,
-     "outline": true
-    }
+   "bg": "scenes/kinyo/11.jpg",
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.55
    ],
-   "shot": "bust"
+   "z": [
+    1.0,
+    1.15
+   ]
   },
   {
    "type": "story",
@@ -485,24 +385,23 @@
    "text": "真っ暗なオフィスに\n明かりがひとつ",
    "speech": "とりにもどると、まっくらなオフィスに、あかりがひとつ",
    "seconds": 1.4,
-   "bg": "bg_office_night.jpg",
-   "layers": [
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "bg": "scenes/kinyo/12.jpg",
+   "layers": [],
    "se": {
     "file": "surprise1.mp3",
     "at": 0,
     "volume": 0.5
    },
-   "shot": "bust"
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.1
+   ]
   },
   {
    "type": "story",
@@ -510,41 +409,23 @@
    "text": "課長の机に\n私の名前の資料",
    "speech": "かちょうのつくえに、わたしのなまえがかかれた、しりょうのやまがあった",
    "seconds": 1.4,
-   "bg": "bg_office_night.jpg",
-   "layers": [
-    {
-     "src": "shiryo_sato.png",
-     "x": 470,
-     "y": 600,
-     "w": 860,
-     "srcW": 900,
-     "char": false,
-     "outline": true
-    },
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 800,
-     "y": 1151,
-     "w": 560,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "bg": "scenes/kinyo/13.jpg",
+   "layers": [],
    "se": {
     "file": "don-1.mp3",
     "at": 0,
     "volume": 0.6
    },
    "flash": true,
-   "shot": "face",
-   "marks": [
-    {
-     "type": "accent",
-     "x": 800,
-     "y": 1301,
-     "size": 308
-    }
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "z": [
+    1.0,
+    1.1
    ]
   },
   {
@@ -553,28 +434,18 @@
    "text": "前にボツになった\n私の企画だった",
    "speech": "まえにわたしがだして、ボツになったきかくだった",
    "seconds": 1.4,
-   "bg": "bg_office_night.jpg",
-   "layers": [
-    {
-     "src": "shiryo_sato.png",
-     "x": 470,
-     "y": 600,
-     "w": 860,
-     "srcW": 900,
-     "char": false,
-     "outline": true
-    },
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 800,
-     "y": 1151,
-     "w": 560,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
+   "bg": "scenes/kinyo/13.jpg",
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.68
    ],
-   "shot": "bust"
+   "z": [
+    1.35,
+    1.5
+   ]
   },
   {
    "type": "story",
@@ -582,26 +453,18 @@
    "text": "付箋には\n「発表者 佐藤」",
    "speech": "ふせんには、はっぴょうしゃ、さとう",
    "seconds": 1.4,
-   "bg": "bg_office_night.jpg",
+   "bg": "scenes/kinyo/13.jpg",
    "fx": "shuchu",
    "layers": [
     {
      "src": "fusen_happyo.png",
-     "x": 470,
-     "y": 600,
-     "w": 760,
-     "srcW": 812,
-     "char": false,
-     "outline": true
-    },
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 800,
-     "y": 1300,
+     "x": 540,
+     "y": 640,
      "w": 560,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
+     "srcW": 820,
+     "char": false,
+     "outline": true,
+     "enter": "pop"
     }
    ],
    "se": {
@@ -610,14 +473,15 @@
     "volume": 0.55
    },
    "fxColor": "#ffffff",
-   "shot": "face",
-   "marks": [
-    {
-     "type": "accent",
-     "x": 800,
-     "y": 1450,
-     "size": 308
-    }
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.64
+   ],
+   "z": [
+    1.6,
+    1.8
    ]
   },
   {
@@ -626,29 +490,19 @@
    "text": "課長…\nどうして…",
    "speech": "かちょう…どうして…",
    "seconds": 1.4,
-   "bg": "bg_office_night.jpg",
-   "layers": [
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 290,
-     "y": 924,
-     "w": 720,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "hi/kacho_think.png",
-     "x": 800,
-     "y": 1020,
-     "w": 720,
-     "srcW": 1272,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "bg": "scenes/kinyo/14.jpg",
+   "layers": [],
    "hold": 0.2,
-   "shot": "panR"
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "z": [
+    1.0,
+    1.1
+   ]
   },
   {
    "type": "story",
@@ -656,21 +510,20 @@
    "text": "金曜は息子さんの\nサッカーだろう",
    "speech": "きんようは、むすこさんのサッカーだろう",
    "seconds": 1.4,
-   "bg": "bg_office_night.jpg",
+   "bg": "scenes/kinyo/14.jpg",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/kacho_smile.png",
-     "x": 540,
-     "y": 696,
-     "w": 980,
-     "srcW": 1272,
-     "char": true,
-     "enter": "none"
-    }
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.38,
+    0.55
    ],
-   "shot": "bust"
+   "z": [
+    1.5,
+    1.6
+   ]
   },
   {
    "type": "story",
@@ -678,21 +531,20 @@
    "text": "金曜の作業は\n私が引き受ける",
    "speech": "もとはきみのきかくだ。きんようのさぎょうぶんは、わたしがひきうける",
    "seconds": 1.4,
-   "bg": "bg_office_night.jpg",
+   "bg": "scenes/kinyo/14.jpg",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/kacho_smile.png",
-     "x": 540,
-     "y": 696,
-     "w": 980,
-     "srcW": 1272,
-     "char": true,
-     "enter": "none"
-    }
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.38,
+    0.55
    ],
-   "shot": "bust"
+   "z": [
+    1.6,
+    1.75
+   ]
   },
   {
    "type": "story",
@@ -700,24 +552,23 @@
    "text": "その時\n部長から電話",
    "speech": "そのとき、かちょうのスマホがなった。ぶちょうからだった",
    "seconds": 1.4,
-   "bg": "bg_office_night.jpg",
-   "layers": [
-    {
-     "src": "hi/kacho_surprise.png",
-     "x": 540,
-     "y": 696,
-     "w": 980,
-     "srcW": 1275,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "bg": "scenes/kinyo/15.jpg",
+   "layers": [],
    "se": {
     "file": "shock2.mp3",
     "at": 0,
     "volume": 0.5
    },
-   "shot": "bust"
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.8,
+    0.6
+   ],
+   "z": [
+    1.2,
+    1.5
+   ]
   },
   {
    "type": "story",
@@ -725,27 +576,26 @@
    "text": "部下を帰すチームに\n大口は任せられん",
    "speech": "きょうのかいぎにも、さとうがいないな。きんようにぶかをかえすチームに、おおぐちはまかせられんぞ",
    "seconds": 1.4,
-   "fx": "burstRed",
    "speaker": 82,
    "speed": 1.15,
-   "layers": [
-    {
-     "src": "hi/kacho_cry.png",
-     "x": 540,
-     "y": 696,
-     "w": 980,
-     "srcW": 1272,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "gogogogo1.mp3",
     "at": 0,
     "volume": 0.5
    },
    "camera": "shake",
-   "shot": "anger"
+   "shot": "anger",
+   "bg": "scenes/kinyo/16.jpg",
+   "scene": true,
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "z": [
+    1.0,
+    1.1
+   ]
   },
   {
    "type": "story",
@@ -756,17 +606,7 @@
    "fx": "shuchu",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/kacho_angry.png",
-     "x": 540,
-     "y": 731,
-     "w": 980,
-     "srcW": 1312,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "don-1.mp3",
     "at": 0,
@@ -774,14 +614,16 @@
    },
    "fxColor": "#1b1b1b",
    "intonation": 1.2,
-   "shot": "face",
-   "marks": [
-    {
-     "type": "accent",
-     "x": 540,
-     "y": 881,
-     "size": 539
-    }
+   "shot": "bust",
+   "bg": "scenes/kinyo/17.jpg",
+   "scene": true,
+   "focus": [
+    0.68,
+    0.55
+   ],
+   "z": [
+    1.3,
+    1.5
    ]
   },
   {
@@ -790,24 +632,23 @@
    "text": "評価をかけて\n私の金曜を",
    "speech": "かちょうは、じぶんのひょうかをかけて、わたしのきんようをまもっていた",
    "seconds": 1.4,
-   "fx": "sparkle",
-   "layers": [
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "kira2.mp3",
     "at": 0,
     "volume": 0.5
    },
-   "shot": "bust"
+   "shot": "bust",
+   "bg": "scenes/kinyo/17.jpg",
+   "scene": true,
+   "focus": [
+    0.25,
+    0.6
+   ],
+   "z": [
+    1.5,
+    1.65
+   ]
   },
   {
    "type": "story",
@@ -815,20 +656,19 @@
    "text": "私 何も\n知らずに…",
    "speech": "わたし、なにもしらずに…",
    "seconds": 1.4,
-   "fx": "gloom",
-   "layers": [
-    {
-     "src": "hi/pc_w_cry.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "hold": 0.3,
-   "shot": "bust"
+   "shot": "bust",
+   "bg": "scenes/kinyo/17.jpg",
+   "scene": true,
+   "focus": [
+    0.25,
+    0.55
+   ],
+   "z": [
+    1.8,
+    2.0
+   ]
   },
   {
    "type": "story",
@@ -836,21 +676,21 @@
    "text": "昔な 息子の試合に\n行けなかった",
    "speech": "むかしな、むすこのしあいに、いちどもいけなかった",
    "seconds": 1.4,
-   "bg": "bg_office_night.jpg",
+   "bg": "scenes/kinyo/18.jpg",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/kacho_cry.png",
-     "x": 540,
-     "y": 696,
-     "w": 980,
-     "srcW": 1272,
-     "char": true,
-     "enter": "none"
-    }
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.45,
+    0.65
    ],
-   "shot": "bust"
+   "z": [
+    1.0,
+    1.15
+   ],
+   "past": true
   },
   {
    "type": "story",
@@ -858,21 +698,21 @@
    "text": "もう何年も\n話していない",
    "speech": "きづいたら、もうなんねんも、ろくにはなしをしていない",
    "seconds": 1.4,
-   "fx": "gloom",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/kacho_cry.png",
-     "x": 540,
-     "y": 696,
-     "w": 980,
-     "srcW": 1272,
-     "char": true,
-     "enter": "none"
-    }
+   "layers": [],
+   "shot": "bust",
+   "bg": "scenes/kinyo/18.jpg",
+   "scene": true,
+   "focus": [
+    0.6,
+    0.58
    ],
-   "shot": "bust"
+   "z": [
+    1.5,
+    1.7
+   ],
+   "past": true
   },
   {
    "type": "story",
@@ -880,21 +720,20 @@
    "text": "部下には\nさせたくなかった",
    "speech": "おなじおもいを、ぶかにはさせたくなかった",
    "seconds": 1.4,
-   "bg": "bg_office_night.jpg",
+   "bg": "scenes/kinyo/14.jpg",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/kacho_smile.png",
-     "x": 540,
-     "y": 696,
-     "w": 980,
-     "srcW": 1272,
-     "char": true,
-     "enter": "none"
-    }
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.4,
+    0.5
    ],
-   "shot": "bust"
+   "z": [
+    1.8,
+    1.95
+   ]
   },
   {
    "type": "story",
@@ -902,33 +741,23 @@
    "text": "家に帰って\n退職届を破った",
    "speech": "いえにかえって、ひきだしのたいしょくとどけを、やぶった",
    "seconds": 1.4,
-   "bg": "bg_town_evening.jpg",
-   "layers": [
-    {
-     "src": "hi/pc_w_smile.png",
-     "x": 600,
-     "y": 731,
-     "w": 860,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "taishoku.png",
-     "x": 290,
-     "y": 620,
-     "w": 420,
-     "srcW": 560,
-     "char": false,
-     "outline": true
-    }
-   ],
+   "bg": "scenes/kinyo/19.jpg",
+   "layers": [],
    "se": {
     "file": "shock1.mp3",
     "at": 0,
     "volume": 0.45
    },
-   "shot": "bust"
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "z": [
+    1.0,
+    1.15
+   ]
   },
   {
    "type": "story",
@@ -936,25 +765,23 @@
    "text": "発表の日\n全力でプレゼン",
    "speech": "はっぴょうのひ。かちょうとねりあげたきかくを、わたしはぜんりょくでプレゼンした",
    "seconds": 1.4,
-   "bg": "bg_office.jpg",
-   "fx": "burstYellow",
-   "layers": [
-    {
-     "src": "hi/pc_w_smile.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "bg": "scenes/kinyo/20.jpg",
+   "layers": [],
    "se": {
     "file": "don-1.mp3",
     "at": 0,
     "volume": 0.55
    },
-   "shot": "bust"
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.1
+   ]
   },
   {
    "type": "story",
@@ -963,27 +790,19 @@
    "speech": "ざんぎょうのながさではなく、このすうじとなかみで、はんだんしてください",
    "seconds": 1.4,
    "fx": "shuchu",
-   "layers": [
-    {
-     "src": "hi/pc_w_angry.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "fxColor": "#1a4fd6",
    "intonation": 1.2,
-   "shot": "face",
-   "marks": [
-    {
-     "type": "accent",
-     "x": 540,
-     "y": 715,
-     "size": 539
-    }
+   "shot": "bust",
+   "bg": "scenes/kinyo/20.jpg",
+   "scene": true,
+   "focus": [
+    0.1,
+    0.5
+   ],
+   "z": [
+    1.9,
+    2.1
    ]
   },
   {
@@ -992,19 +811,18 @@
    "text": "部長は小さく\nうなずいた",
    "speech": "ぶちょうは、しばらくしりょうをみつめたあと、ちいさくうなずいた",
    "seconds": 1.4,
-   "bg": "bg_office.jpg",
-   "layers": [
-    {
-     "src": "hi/pc_w_smile.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
+   "bg": "scenes/kinyo/20.jpg",
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.92,
+    0.55
    ],
-   "shot": "bust"
+   "z": [
+    1.7,
+    1.9
+   ]
   },
   {
    "type": "story",
@@ -1012,32 +830,23 @@
    "text": "企画は通った\n発表者は私",
    "speech": "きかくはとおった。はっぴょうしゃのなまえは、わたしだった",
    "seconds": 1.4,
-   "fx": "burstYellow",
-   "layers": [
-    {
-     "src": "hi/pc_w_smile.png",
-     "x": 540,
-     "y": 565,
-     "w": 980,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "chan-chan1.mp3",
     "at": 0,
     "volume": 0.5
    },
    "flash": true,
-   "shot": "face",
-   "marks": [
-    {
-     "type": "accent",
-     "x": 540,
-     "y": 715,
-     "size": 539
-    }
+   "shot": "bust",
+   "bg": "scenes/kinyo/20.jpg",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.15,
+    1.0
    ]
   },
   {
@@ -1046,28 +855,18 @@
    "text": "次の金曜\n6時",
    "speech": "つぎのきんよう、ろくじ",
    "seconds": 1.4,
-   "bg": "bg_office.jpg",
-   "layers": [
-    {
-     "src": "hi/pc_w_smile.png",
-     "x": 600,
-     "y": 731,
-     "w": 860,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "clock_6.png",
-     "x": 290,
-     "y": 620,
-     "w": 420,
-     "srcW": 620,
-     "char": false,
-     "outline": true
-    }
+   "bg": "scenes/kinyo/21.jpg",
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.5
    ],
-   "shot": "bust"
+   "z": [
+    1.0,
+    1.1
+   ]
   },
   {
    "type": "story",
@@ -1075,21 +874,20 @@
    "text": "金曜は\n君だけ――",
    "speech": "きんようは、きみだけ",
    "seconds": 1.4,
-   "bg": "bg_office.jpg",
+   "bg": "scenes/kinyo/21.jpg",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/kacho_smile.png",
-     "x": 540,
-     "y": 696,
-     "w": 980,
-     "srcW": 1272,
-     "char": true,
-     "enter": "none"
-    }
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.4,
+    0.62
    ],
-   "shot": "bust"
+   "z": [
+    1.5,
+    1.6
+   ]
   },
   {
    "type": "story",
@@ -1097,34 +895,24 @@
    "text": "課長も帰って！\n今日は全員定時",
    "speech": "かちょうもかえってください。きょうは、チームぜんいんていじです",
    "seconds": 1.4,
-   "fx": "sparkle",
-   "layers": [
-    {
-     "src": "hi/pc_w_smile.png",
-     "x": 290,
-     "y": 924,
-     "w": 720,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "hi/kacho_surprise.png",
-     "x": 800,
-     "y": 1021,
-     "w": 720,
-     "srcW": 1275,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "kira2.mp3",
     "at": 0,
     "volume": 0.5
    },
    "intonation": 1.3,
-   "shot": "panL"
+   "shot": "bust",
+   "bg": "scenes/kinyo/21.jpg",
+   "scene": true,
+   "focus": [
+    0.62,
+    0.6
+   ],
+   "z": [
+    1.5,
+    1.65
+   ]
   },
   {
    "type": "story",
@@ -1132,21 +920,20 @@
    "text": "…そうか\n息子に連絡するか",
    "speech": "…そうか。じゃあ、ひさしぶりに、むすこにれんらくしてみるか",
    "seconds": 1.4,
-   "bg": "bg_office.jpg",
+   "bg": "scenes/kinyo/21.jpg",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/kacho_smile.png",
-     "x": 540,
-     "y": 696,
-     "w": 980,
-     "srcW": 1272,
-     "char": true,
-     "enter": "none"
-    }
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.4,
+    0.6
    ],
-   "shot": "bust"
+   "z": [
+    1.7,
+    1.85
+   ]
   },
   {
    "type": "story",
@@ -1154,24 +941,23 @@
    "text": "週末 観客席に\n課長の姿",
    "speech": "そのしゅうまつ、サッカーじょうのかんきゃくせきに、かちょうのすがたがあった",
    "seconds": 1.4,
-   "bg": "bg_soccer.jpg",
-   "layers": [
-    {
-     "src": "hi/kacho_laugh.png",
-     "x": 540,
-     "y": 696,
-     "w": 980,
-     "srcW": 1275,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "bg": "scenes/kinyo/22.jpg",
+   "layers": [],
    "se": {
     "file": "chan-chan1.mp3",
     "at": 0,
     "volume": 0.45
    },
-   "shot": "bust"
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "z": [
+    1.0,
+    1.1
+   ]
   },
   {
    "type": "story",
@@ -1179,28 +965,18 @@
    "text": "隣には照れた顔の\n大人の男の人",
    "speech": "となりには、すこしてれたかおの、おとなのおとこのひと",
    "seconds": 1.4,
-   "bg": "bg_soccer.jpg",
-   "layers": [
-    {
-     "src": "hi/kacho_laugh.png",
-     "x": 290,
-     "y": 1021,
-     "w": 720,
-     "srcW": 1275,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "hi/musuko_laugh.png",
-     "x": 800,
-     "y": 1169,
-     "w": 603,
-     "srcW": 525,
-     "char": true,
-     "enter": "none"
-    }
+   "bg": "scenes/kinyo/22.jpg",
+   "layers": [],
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.85,
+    0.6
    ],
-   "shot": "panR"
+   "z": [
+    1.8,
+    2.0
+   ]
   },
   {
    "type": "story",
@@ -1208,36 +984,25 @@
    "text": "なぜか あいつも\nついてきてな",
    "speech": "ぶかのこのしあいをみにいくといったら、なぜかあいつもついてきてな",
    "seconds": 1.4,
-   "bg": "bg_soccer.jpg",
-   "fx": "sparkle",
+   "bg": "scenes/kinyo/22.jpg",
    "speaker": 53,
    "speed": 1.1,
-   "layers": [
-    {
-     "src": "hi/kacho_laugh.png",
-     "x": 290,
-     "y": 1021,
-     "w": 720,
-     "srcW": 1275,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "hi/musuko_laugh.png",
-     "x": 800,
-     "y": 1169,
-     "w": 603,
-     "srcW": 525,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "heart2.mp3",
     "at": 0,
     "volume": 0.45
    },
-   "shot": "panL"
+   "shot": "bust",
+   "scene": true,
+   "focus": [
+    0.8,
+    0.6
+   ],
+   "z": [
+    2.0,
+    2.15
+   ]
   },
   {
    "type": "story",
@@ -1245,34 +1010,24 @@
    "text": "昔の自分に\n言いたかった言葉",
    "speech": "きんようのかえれは、かちょうがむかしのじぶんに、いいたかったことばだった",
    "seconds": 1.4,
-   "fx": "sparkle",
-   "layers": [
-    {
-     "src": "hi/pc_w_smile.png",
-     "x": 290,
-     "y": 924,
-     "w": 720,
-     "srcW": 1395,
-     "char": true,
-     "enter": "none"
-    },
-    {
-     "src": "hi/kacho_laugh.png",
-     "x": 800,
-     "y": 1021,
-     "w": 720,
-     "srcW": 1275,
-     "char": true,
-     "enter": "none"
-    }
-   ],
+   "layers": [],
    "se": {
     "file": "kira2.mp3",
     "at": 0,
     "volume": 0.45
    },
    "hold": 0.6,
-   "shot": "panR"
+   "shot": "bust",
+   "bg": "scenes/kinyo/23.jpg",
+   "scene": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.15,
+    1.0
+   ]
   }
  ]
 }

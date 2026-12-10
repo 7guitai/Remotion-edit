@@ -92,8 +92,21 @@ def main(eid):
         ch = next((l["src"] for l in s["layers"] if l.get("char")), None)
         t = {"char": ch, "text": s["text"], "cap": s.get("cap", "red"), "bg": "red"}
     im = burst(t.get("bg", "red"))
-    src = t["char"].split("/")[-1]
+    if t.get("image"):  # シーン画像をバンド下いっぱいに（focus で寄せる）
+        sc = Image.open(STORY / t["image"]).convert("RGBA")
+        fx, fy = t.get("focus", [0.5, 0.4])
+        z = t.get("zoom", 1.0)
+        hh = H - BAND
+        s = max(W / sc.width, hh / sc.height) * z
+        sc = sc.resize((int(sc.width * s), int(sc.height * s)), Image.LANCZOS)
+        x0 = int(min(max(fx * sc.width - W / 2, 0), sc.width - W))
+        y0 = int(min(max(fy * sc.height - hh / 2, 0), sc.height - hh))
+        im.paste(sc.crop((x0, y0, x0 + W, y0 + hh)), (0, BAND))
+        t = dict(t, char=None)
+    src = (t["char"] or "").split("/")[-1]
     p = STORY / "hi" / src
+    if not src:
+        return finish(im, ep, t, eid)
     ch = Image.open(p if p.exists() else STORY / src).convert("RGBA")
     ch = ch.crop(ch.getbbox())
     # 顔のどアップ：字幕の下から画面の下までを、横幅 1250px の上半身で埋める
@@ -112,6 +125,10 @@ def main(eid):
     if t.get("mark", "none") == "anger":
         anger(im, 900, y0 + 120, 300)
         anger(im, 150, y0 + 300, 200)
+    finish(im, ep, t, eid)
+
+
+def finish(im, ep, t, eid):
     d = ImageDraw.Draw(im)
     d.rectangle([0, 0, W, BAND], fill="black")
     if ep.get("seriesLabel"):
