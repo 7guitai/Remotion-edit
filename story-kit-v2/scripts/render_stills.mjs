@@ -7,7 +7,7 @@ import fs from "node:fs";
 const [, , id, framesFile, outDir, scale = "0.3"] = process.argv;
 const frames = JSON.parse(fs.readFileSync(framesFile, "utf8"));
 const serveUrl = await bundle({ entryPoint: fileURLToPath(new URL("../src/index.ts", import.meta.url)) });
-const browser = await openBrowser("chrome");
+const browser = await openBrowser("chrome", process.env.BROWSER ? { browserExecutable: process.env.BROWSER } : {});
 const composition = await selectComposition({ serveUrl, id, puppeteerInstance: browser });
 fs.mkdirSync(outDir, { recursive: true });
 for (const f of frames) {

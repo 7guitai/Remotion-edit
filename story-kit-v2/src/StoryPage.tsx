@@ -2,7 +2,7 @@ import React from "react";
 import { loadFont } from "@remotion/fonts";
 import { AbsoluteFill, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Layer, StorySlide } from "./episodes";
-import { fontFamily } from "./theme";
+import { roundFamily as fontFamily } from "./theme";
 
 // 心にしみる話（縦型 1080×1920）：上に作品名の帯、その下いっぱいにいらすとやの場面。字幕は場面の上に大きく（白文字＋ピンクのフチ）。
 // 回想（past）はセピア色。メモ（note）と山のようなメモ（pile）はコードで描く（手書き風の文字）

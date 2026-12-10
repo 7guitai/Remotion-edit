@@ -265,6 +265,19 @@ const MarkView: React.FC<{ m: Mark; frame: number; fps: number; ready?: boolean;
         {m.text ?? ""}
       </text>
     );
+  } else if (m.type === "accent") {
+    // 頭の左右斜め上の黄色い強調線 3 本ずつ。0.2 秒ごとに伸び縮み
+    const k = Math.floor(f / 6) % 2 === 0 ? 1 : 0.72;
+    const side = (dir: number) =>
+      [-28, 0, 28].map((a, i) => (
+        <line key={`${dir}${i}`} x1={0} y1={-z * 0.35} x2={0} y2={-z * 0.35 - z * 0.5 * k} transform={`rotate(${dir * (40 + a)})`} stroke="#ffd400" strokeWidth={z * 0.09} strokeLinecap="round" />
+      ));
+    inner = (
+      <g>
+        <g stroke="#1b1b1b">{side(-1)}{side(1)}</g>
+      </g>
+    );
+    s = 1;
   } else if (m.type === "gloomLines") {
     inner = (
       <g transform={`scale(${z / 100})`}>
@@ -318,6 +331,28 @@ export const SukattoTitle2: React.FC<{ series: string; text: string }> = ({ seri
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: HEAD_TWO, background: "#000", zIndex: 10 }}>
       {line(series, s1, 40, gold)}
       {line(text, s2, 40 + s1 + 34, { color: "#ffffff" })}
+    </div>
+  );
+};
+
+// 1 行の帯（参考：ジワっと）：題だけを金文字で。フチは細め・字間ふつうで潰れないように。seriesLabel は左上に小さく
+export const HEAD_ONE = 300;
+export const SukattoTitle1: React.FC<{ text: string; label?: string }> = ({ text, label }) => {
+  // 上 150px は Shorts の UI がかぶるので、題は y 150〜280 に置く（参考：題 約 80px・y 160〜252）
+  const size = Math.min(104, Math.floor(1000 / Math.max(1, text.length)));
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: HEAD_ONE, background: "#000", zIndex: 10 }}>
+      {label ? (
+        <div style={{ position: "absolute", left: 0, right: 0, top: 96, textAlign: "center" }}>
+          <span style={{ fontFamily, fontWeight: 700, fontSize: 36, lineHeight: 1, color: "#fff", background: "#c8102e", padding: "5px 16px 7px", borderRadius: 8, letterSpacing: "0.06em" }}>{label}</span>
+        </div>
+      ) : null}
+      <div style={{ position: "absolute", left: 0, right: 0, top: 150, height: 140, display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <div style={{ position: "relative", fontFamily, fontWeight: 900, fontSize: size, letterSpacing: "0.02em", lineHeight: 1.1, whiteSpace: "nowrap" }}>
+          <div style={{ position: "absolute", inset: 0, color: "#3a1f00", WebkitTextStroke: `${Math.round(size * 0.12)}px #3a1f00`, filter: "drop-shadow(0 0 10px rgba(255,190,40,0.55))" }}>{text}</div>
+          <div style={{ position: "relative", background: "linear-gradient(180deg, #fffbe0 0%, #ffe36a 35%, #f2b705 62%, #c98a00 100%)", WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent" }}>{text}</div>
+        </div>
+      </div>
     </div>
   );
 };
@@ -376,7 +411,37 @@ const kenBurns = (slide: StorySlide, index: number, frame: number, dur: number, 
   return { scale, x };
 };
 
-export const SukattoPage: React.FC<{ slide: StorySlide; v2?: boolean; index?: number; head?: number; capMode?: "outline" }> = ({ slide, v2 = false, index = 0, head = HEAD_S, capMode }) => {
+// jiwatto カメラ（docs/camera-spec-jiwatto.md）：ハードカット（パンチなし）、1 カット 1 回の等速ズーム、2 人はパン、怒りは画面ごと揺らす。
+// 拡大は人物の元画像の画素（srcW）を超えない（ぼやけ防止）
+const ZMAX_PX = 1.15; // 元画像に対して許す拡大率
+const jiwatto = (slide: StorySlide, index: number, frame: number, dur: number) => {
+  const chars = (slide.layers ?? []).filter((l) => l.char !== false && l.srcW);
+  const room = chars.length ? Math.min(...chars.map((l) => (ZMAX_PX * (l.srcW as number)) / l.w)) : 1.6;
+  const zmax = Math.max(1, Math.min(1.6, room));
+  const t = Math.min(1, frame / Math.max(1, dur));
+  const shot = slide.shot ?? (index === 0 ? "hook" : slide.camera === "shake" ? "anger" : "bust");
+  const lin = (a: number, b: number) => Math.min(zmax, a + (b - a) * t);
+  let scale = 1, x = 0, y = 0, rot = 0;
+  const sec = frame / F30;
+  if (shot === "hook") scale = Math.min(zmax, 1.55, 1 + 0.25 * sec);
+  else if (shot === "bust") scale = lin(1.0, 1.12);
+  else if (shot === "face") scale = lin(1.0, 1.22);
+  else if (shot === "anger") {
+    scale = lin(1.0, 1.1);
+    const ph = (frame / F30 / 0.15) * Math.PI * 2;
+    const k = Math.max(0.35, 1 - frame / 24);
+    x = 24 * Math.sin(ph) * k;
+    y = 10 * Math.cos(ph * 1.3) * k;
+    rot = 3 * Math.sin(ph + 1) * k;
+  } else if (shot === "panR" || shot === "panL") {
+    scale = Math.min(zmax, 1.18);
+    const slack = (W * (scale - 1)) / 2;
+    x = (shot === "panR" ? 1 - 2 * t : -1 + 2 * t) * slack;
+  }
+  return { scale: Math.max(1, scale), x, y, rot };
+};
+
+export const SukattoPage: React.FC<{ slide: StorySlide; v2?: boolean; index?: number; head?: number; capMode?: "outline"; cam?: "jiwatto" }> = ({ slide, v2 = false, index = 0, head = HEAD_S, capMode, cam }) => {
   // 動きはすべて 30fps 換算のフレームで計算する（60fps で書き出しても速さは同じで、なめらかになる）
   const { fps: realFps, durationInFrames: realDur } = useVideoConfig();
   const frame = (useCurrentFrame() * F30) / realFps;
@@ -385,10 +450,12 @@ export const SukattoPage: React.FC<{ slide: StorySlide; v2?: boolean; index?: nu
   void realFps;
   const first = v2 && index === 0;
   // パンチイン（1.12 → 1.0）→ ゆっくりズーム。v2 はケンバーンズ
-  const kb = v2 ? kenBurns(slide, index, frame, durationInFrames, first) : null;
+  const jw = cam === "jiwatto" ? jiwatto(slide, index, frame, durationInFrames) : null;
+  const kb = jw ? { scale: jw.scale, x: jw.x } : v2 ? kenBurns(slide, index, frame, durationInFrames, first) : null;
   const punch = kb ? kb.scale : frame < 6 ? 1.12 - 0.12 * (1 - (1 - frame / 6) ** 3) : 1 + 0.04 * ((frame - 6) / Math.max(1, durationInFrames - 6));
-  const shake = slide.camera === "shake" && frame < 12 ? { x: Math.sin(frame * 2.7) * 14 * (1 - frame / 12), y: Math.cos(frame * 3.3) * 10 * (1 - frame / 12) } : { x: 0, y: 0 };
+  const shake = !jw && slide.camera === "shake" && frame < 12 ? { x: Math.sin(frame * 2.7) * 14 * (1 - frame / 12), y: Math.cos(frame * 3.3) * 10 * (1 - frame / 12) } : { x: 0, y: 0 };
   if (kb) shake.x += kb.x;
+  if (jw) shake.y += jw.y;
 
   const text = slide.text;
   const longest = Math.max(...text.split("\n").map((l) => l.length));
@@ -417,7 +484,7 @@ export const SukattoPage: React.FC<{ slide: StorySlide; v2?: boolean; index?: nu
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <AbsoluteFill style={{ top: head, overflow: "hidden" }}>
-        <div style={{ position: "absolute", inset: 0, transform: `translate(${shake.x}px, ${shake.y}px) scale(${punch})`, transformOrigin: "50% 45%", filter: slide.past ? "sepia(0.75) brightness(0.95)" : undefined }}>
+        <div style={{ position: "absolute", inset: 0, transform: `translate(${shake.x}px, ${shake.y}px) scale(${punch}) rotate(${jw ? jw.rot : 0}deg)`, transformOrigin: "50% 45%", filter: slide.past ? "sepia(0.75) brightness(0.95)" : undefined }}>
           {slide.bg ? (
             <Img src={staticFile(`story/${slide.bg}`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: slide.bgBlur ? "blur(6px)" : undefined }} />
           ) : (
@@ -458,8 +525,8 @@ export const SukattoPage: React.FC<{ slide: StorySlide; v2?: boolean; index?: nu
       <div style={{ position: "absolute", left: 20, right: 20, top: capTop, height: size * 3.6, transform: `scale(${capScale})`, transformOrigin: "50% 30%" }}>
         {outline ? (
           <>
-            <div style={{ ...capStyle, color: "#fff", WebkitTextStroke: `${Math.round(size * 0.42)}px #ffffff`, filter: "drop-shadow(0 5px 6px rgba(0,0,0,0.45))" }}>{text}</div>
-            <div style={{ ...capStyle, color: CAP[slide.cap ?? "navy"], WebkitTextStroke: `${Math.round(size * 0.26)}px ${CAP[slide.cap ?? "navy"]}` }}>{text}</div>
+            <div style={{ ...capStyle, color: "#fff", WebkitTextStroke: `${Math.round(size * (cam ? 0.34 : 0.42))}px #ffffff`, filter: "drop-shadow(0 5px 6px rgba(0,0,0,0.45))" }}>{text}</div>
+            <div style={{ ...capStyle, color: CAP[slide.cap ?? "navy"], WebkitTextStroke: `${Math.round(size * (cam ? 0.2 : 0.26))}px ${CAP[slide.cap ?? "navy"]}` }}>{text}</div>
             <div style={{ ...capStyle, color: "#fff" }}>{text}</div>
           </>
         ) : (

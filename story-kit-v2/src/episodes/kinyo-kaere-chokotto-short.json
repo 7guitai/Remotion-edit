@@ -2,7 +2,7 @@
  "id": "kinyo-kaere-chokotto-short",
  "style": "chokotto",
  "fps": 60,
- "head": "two",
+ "head": "one",
  "capStyle": "outline",
  "title": "毎週金曜、私だけ定時で帰らせる課長→夜のオフィスで理由を知った結果...",
  "storyTitle": [
@@ -76,18 +76,22 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_cry.png",
-     "x": 330,
-     "y": 900,
-     "w": 540,
-     "anim": "none"
+     "src": "hi/pc_w_cry.png",
+     "x": 290,
+     "y": 924,
+     "w": 720,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     },
     {
-     "src": "kacho_angry.png",
-     "x": 780,
-     "y": 820,
-     "w": 520,
-     "anim": "none"
+     "src": "hi/kacho_angry.png",
+     "x": 800,
+     "y": 1046,
+     "w": 720,
+     "srcW": 1312,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_office.jpg",
@@ -96,9 +100,15 @@
    "marks": [
     {
      "type": "exclaim",
-     "x": 880,
-     "y": 760,
+     "x": 980,
+     "y": 1136,
      "size": 180
+    },
+    {
+     "type": "accent",
+     "x": 800,
+     "y": 1196,
+     "size": 396
     }
    ],
    "se": {
@@ -106,9 +116,9 @@
     "at": 0,
     "volume": 0.7
    },
-   "zoom": "in",
    "pitch": -0.04,
-   "speed": 1.15
+   "speed": 1.15,
+   "shot": "hook"
   },
   {
    "type": "story",
@@ -118,19 +128,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_cry.png",
+     "src": "hi/pc_w_cry.png",
      "x": 540,
-     "y": 540,
-     "w": 1240,
-     "anim": "shake"
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "burstRed",
    "marks": [
     {
      "type": "sweat",
-     "x": 860,
-     "y": 800,
+     "x": 853.6,
+     "y": 655,
      "size": 140
     }
    ],
@@ -141,7 +153,8 @@
    },
    "intonation": 1.4,
    "pitch": 0.04,
-   "camera": "shake"
+   "camera": "shake",
+   "shot": "anger"
   },
   {
    "type": "story",
@@ -151,19 +164,23 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_think.png",
-     "x": 320,
-     "y": 820,
-     "w": 560,
-     "anim": "none"
+     "src": "hi/kacho_think.png",
+     "x": 290,
+     "y": 1020,
+     "w": 720,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     },
     {
-     "src": "pc_w_smile.png",
-     "x": 780,
-     "y": 820,
-     "w": 600,
+     "src": "hi/pc_w_smile.png",
+     "x": 800,
+     "y": 924,
+     "w": 720,
      "at": 0.15,
-     "enter": "slideR"
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
     }
    ],
    "bg": "bg_office.jpg",
@@ -172,7 +189,7 @@
     "at": 0,
     "volume": 0.5
    },
-   "zoom": "left"
+   "shot": "panR"
   },
   {
    "type": "story",
@@ -182,11 +199,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_think.png",
+     "src": "hi/kacho_think.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "none"
+     "y": 696,
+     "w": 980,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_office_night.jpg",
@@ -195,7 +214,8 @@
     "file": "gogogogo1.mp3",
     "at": 0,
     "volume": 0.45
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -205,19 +225,24 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_think.png",
-     "x": 540,
-     "y": 640,
-     "w": 1180
+     "src": "hi/kacho_think.png",
+     "x": 600,
+     "y": 846,
+     "w": 860,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     },
     {
      "src": "clock_6.png",
-     "x": 860,
-     "y": 1250,
+     "x": 290,
+     "y": 620,
      "w": 300,
      "outline": false,
      "at": 0.2,
-     "enter": "pop"
+     "enter": "pop",
+     "srcW": 620,
+     "char": false
     }
    ],
    "speaker": 21,
@@ -228,7 +253,16 @@
     "file": "don-1.mp3",
     "at": 0,
     "volume": 0.55
-   }
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 600,
+     "y": 996,
+     "size": 473
+    }
+   ]
   },
   {
    "type": "story",
@@ -238,11 +272,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_angry.png",
+     "src": "hi/pc_w_angry.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "shake"
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_office.jpg",
@@ -250,8 +286,8 @@
    "marks": [
     {
      "type": "anger",
-     "x": 860,
-     "y": 800,
+     "x": 853.6,
+     "y": 655,
      "size": 140
     }
    ],
@@ -260,7 +296,7 @@
     "at": 0,
     "volume": 0.6
    },
-   "zoom": "right"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -270,12 +306,23 @@
    "seconds": 1.4,
    "layers": [
     {
+     "src": "hi/kacho_think.png",
+     "x": 600,
+     "y": 846,
+     "w": 860,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
+    },
+    {
      "src": "soccer_ball.png",
-     "x": 540,
-     "y": 860,
-     "w": 600,
+     "x": 290,
+     "y": 620,
+     "w": 440,
      "outline": false,
-     "anim": "float"
+     "anim": "float",
+     "srcW": 580,
+     "char": false
     }
    ],
    "bg": "bg_town_evening.jpg",
@@ -283,8 +330,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 860,
-     "y": 860,
+     "x": 875.2,
+     "y": 936,
      "size": 120,
      "at": 0.2
     }
@@ -293,7 +340,8 @@
     "file": "kira2.mp3",
     "at": 0.1,
     "volume": 0.5
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -303,20 +351,24 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_smile.png",
-     "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "nod"
+     "src": "hi/pc_w_smile.png",
+     "x": 600,
+     "y": 731,
+     "w": 860,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     },
     {
      "src": "soccer_ball.png",
-     "x": 860,
-     "y": 1250,
+     "x": 290,
+     "y": 620,
      "w": 300,
      "outline": false,
      "at": 0.2,
-     "enter": "pop"
+     "enter": "pop",
+     "srcW": 580,
+     "char": false
     }
    ],
    "bg": "bg_town_evening.jpg",
@@ -326,7 +378,7 @@
     "at": 0,
     "volume": 0.5
    },
-   "zoom": "left"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -336,18 +388,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_cry.png",
+     "src": "hi/pc_w_cry.png",
      "x": 540,
-     "y": 540,
-     "w": 1240
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "gloom",
    "marks": [
     {
      "type": "gloomLines",
-     "x": 250,
-     "y": 760,
+     "x": 853.6,
+     "y": 655,
      "size": 130
     }
    ],
@@ -356,7 +411,8 @@
     "at": 0,
     "volume": 0.45
    },
-   "intonation": 0.85
+   "intonation": 0.85,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -366,10 +422,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_cry.png",
+     "src": "hi/pc_w_cry.png",
      "x": 540,
-     "y": 540,
-     "w": 1240
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "burstYellow",
@@ -377,16 +436,23 @@
    "marks": [
     {
      "type": "exclaim",
-     "x": 880,
-     "y": 760,
+     "x": 853.6,
+     "y": 655,
      "size": 150
+    },
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 715,
+     "size": 539
     }
    ],
    "se": {
     "file": "don-1.mp3",
     "at": 0,
     "volume": 0.6
-   }
+   },
+   "shot": "face"
   },
   {
    "type": "story",
@@ -396,19 +462,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_angry.png",
+     "src": "hi/pc_w_angry.png",
      "x": 540,
-     "y": 540,
-     "w": 1240,
-     "anim": "shake"
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "burstRed",
    "marks": [
     {
      "type": "anger",
-     "x": 860,
-     "y": 800,
+     "x": 853.6,
+     "y": 655,
      "size": 150
     }
    ],
@@ -419,7 +487,8 @@
    },
    "intonation": 1.5,
    "pitch": 0.05,
-   "speed": 1.2
+   "speed": 1.2,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -429,27 +498,31 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_angry.png",
-     "x": 320,
-     "y": 820,
-     "w": 620,
-     "anim": "shake"
+     "src": "hi/pc_w_angry.png",
+     "x": 290,
+     "y": 924,
+     "w": 720,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     },
     {
-     "src": "kacho_surprise.png",
-     "x": 780,
-     "y": 840,
-     "w": 560,
+     "src": "hi/kacho_surprise.png",
+     "x": 800,
+     "y": 1021,
+     "w": 720,
      "at": 0.15,
-     "enter": "pop"
+     "enter": "none",
+     "srcW": 1275,
+     "char": true
     }
    ],
    "bg": "bg_office.jpg",
    "marks": [
     {
      "type": "exclaim",
-     "x": 960,
-     "y": 860,
+     "x": 980,
+     "y": 1111,
      "size": 120,
      "at": 0.3
     }
@@ -461,7 +534,8 @@
    },
    "intonation": 1.5,
    "pitch": 0.05,
-   "speed": 1.2
+   "speed": 1.2,
+   "shot": "panL"
   },
   {
    "type": "story",
@@ -471,10 +545,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_angry.png",
+     "src": "hi/kacho_angry.png",
      "x": 540,
-     "y": 640,
-     "w": 1180
+     "y": 731,
+     "w": 980,
+     "srcW": 1312,
+     "char": true,
+     "enter": "none"
     }
    ],
    "speaker": 21,
@@ -486,7 +563,8 @@
     "at": 0,
     "volume": 0.6
    },
-   "camera": "shake"
+   "camera": "shake",
+   "shot": "anger"
   },
   {
    "type": "story",
@@ -496,19 +574,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_angry.png",
+     "src": "hi/pc_w_angry.png",
      "x": 540,
-     "y": 540,
-     "w": 1240,
-     "anim": "shake"
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "burstRed",
    "marks": [
     {
      "type": "anger",
-     "x": 860,
-     "y": 800,
+     "x": 853.6,
+     "y": 655,
      "size": 160
     }
    ],
@@ -520,7 +600,8 @@
    "intonation": 1.7,
    "pitch": 0.08,
    "speed": 1.2,
-   "camera": "shake"
+   "camera": "shake",
+   "shot": "anger"
   },
   {
    "type": "story",
@@ -530,16 +611,18 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_think.png",
+     "src": "hi/kacho_think.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "none"
+     "y": 696,
+     "w": 980,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_office.jpg",
    "bgBlur": true,
-   "zoom": "out"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -549,10 +632,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_cry.png",
+     "src": "hi/pc_w_cry.png",
      "x": 540,
-     "y": 640,
-     "w": 1000
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_town_evening.jpg",
@@ -562,7 +648,7 @@
     "at": 0,
     "volume": 0.45
    },
-   "zoom": "in"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -573,11 +659,22 @@
    "layers": [
     {
      "src": "clock_9.png",
-     "x": 540,
-     "y": 760,
-     "w": 720,
+     "x": 470,
+     "y": 600,
+     "w": 713,
      "outline": false,
-     "enter": "drop"
+     "enter": "drop",
+     "srcW": 620,
+     "char": false
+    },
+    {
+     "src": "hi/kacho_think.png",
+     "x": 800,
+     "y": 1220,
+     "w": 560,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_town_evening.jpg",
@@ -585,8 +682,8 @@
    "marks": [
     {
      "type": "word",
-     "x": 800,
-     "y": 1350,
+     "x": 979.2,
+     "y": 1310,
      "size": 150,
      "text": "ハッ",
      "at": 0.2
@@ -596,7 +693,8 @@
     "file": "surprise1.mp3",
     "at": 0.2,
     "volume": 0.5
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -606,11 +704,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_think.png",
-     "x": 700,
-     "y": 1000,
-     "w": 380,
-     "anim": "none"
+     "src": "hi/kacho_think.png",
+     "x": 540,
+     "y": 696,
+     "w": 980,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_office_night.jpg",
@@ -619,7 +719,7 @@
     "at": 0,
     "volume": 0.45
    },
-   "zoom": "in"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -630,11 +730,22 @@
    "layers": [
     {
      "src": "shiryo_sato.png",
-     "x": 540,
-     "y": 820,
-     "w": 920,
+     "x": 470,
+     "y": 600,
+     "w": 900,
      "outline": false,
-     "enter": "drop"
+     "enter": "drop",
+     "srcW": 900,
+     "char": false
+    },
+    {
+     "src": "hi/kacho_think.png",
+     "x": 800,
+     "y": 1220,
+     "w": 560,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_office_night.jpg",
@@ -643,17 +754,24 @@
    "marks": [
     {
      "type": "exclaim",
-     "x": 900,
-     "y": 800,
+     "x": 979.2,
+     "y": 1310,
      "size": 150,
      "at": 0.2
+    },
+    {
+     "type": "accent",
+     "x": 800,
+     "y": 1370,
+     "size": 308
     }
    ],
    "se": {
     "file": "text-impact3.mp3",
     "at": 0,
     "volume": 0.6
-   }
+   },
+   "shot": "face"
   },
   {
    "type": "story",
@@ -663,20 +781,24 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_think.png",
-     "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "none"
+     "src": "hi/kacho_think.png",
+     "x": 600,
+     "y": 846,
+     "w": 860,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     },
     {
      "src": "shiryo_sato.png",
-     "x": 820,
-     "y": 1250,
+     "x": 290,
+     "y": 620,
      "w": 380,
      "outline": false,
      "at": 0.15,
-     "enter": "pop"
+     "enter": "pop",
+     "srcW": 900,
+     "char": false
     }
    ],
    "bg": "bg_office_night.jpg",
@@ -686,7 +808,7 @@
     "at": 0,
     "volume": 0.5
    },
-   "zoom": "right"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -697,19 +819,30 @@
    "layers": [
     {
      "src": "fusen_kinyo.png",
-     "x": 540,
-     "y": 800,
+     "x": 470,
+     "y": 600,
      "w": 820,
      "outline": false,
-     "enter": "pop"
+     "enter": "pop",
+     "srcW": 812,
+     "char": false
+    },
+    {
+     "src": "hi/kacho_think.png",
+     "x": 800,
+     "y": 1220,
+     "w": 560,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bgColor": "#efe4cf",
    "marks": [
     {
      "type": "sparkle",
-     "x": 900,
-     "y": 800,
+     "x": 979.2,
+     "y": 1310,
      "size": 130,
      "at": 0.2
     }
@@ -719,8 +852,8 @@
     "at": 0.1,
     "volume": 0.55
    },
-   "zoom": "in",
-   "hold": 0.4
+   "hold": 0.4,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -730,10 +863,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_cry.png",
+     "src": "hi/pc_w_cry.png",
      "x": 540,
-     "y": 540,
-     "w": 1240
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "shuchu",
@@ -743,7 +879,16 @@
     "at": 0,
     "volume": 0.5
    },
-   "intonation": 1.1
+   "intonation": 1.1,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 715,
+     "size": 539
+    }
+   ]
   },
   {
    "type": "story",
@@ -753,26 +898,31 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_smile.png",
-     "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "nod"
+     "src": "hi/kacho_smile.png",
+     "x": 600,
+     "y": 846,
+     "w": 860,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     },
     {
      "src": "soccer_ball.png",
-     "x": 860,
-     "y": 1250,
+     "x": 290,
+     "y": 620,
      "w": 280,
      "outline": false,
      "at": 0.2,
-     "enter": "pop"
+     "enter": "pop",
+     "srcW": 580,
+     "char": false
     }
    ],
    "bg": "bg_office_night.jpg",
    "speaker": 21,
    "intonation": 1.0,
-   "bgBlur": true
+   "bgBlur": true,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -782,18 +932,20 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_think.png",
+     "src": "hi/kacho_think.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "none"
+     "y": 696,
+     "w": 980,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_office_night.jpg",
    "speaker": 21,
    "intonation": 1.15,
    "bgBlur": true,
-   "zoom": "left"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -803,10 +955,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_cry.png",
+     "src": "hi/kacho_cry.png",
      "x": 540,
-     "y": 640,
-     "w": 1180
+     "y": 696,
+     "w": 980,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     }
    ],
    "speaker": 21,
@@ -815,8 +970,8 @@
    "marks": [
     {
      "type": "gloomLines",
-     "x": 250,
-     "y": 760,
+     "x": 853.6,
+     "y": 786,
      "size": 120
     }
    ],
@@ -826,7 +981,8 @@
     "volume": 0.4
    },
    "speed": 1.1,
-   "hold": 0.4
+   "hold": 0.4,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -836,10 +992,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_smile.png",
+     "src": "hi/kacho_smile.png",
      "x": 540,
-     "y": 640,
-     "w": 1180
+     "y": 696,
+     "w": 980,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     }
    ],
    "speaker": 21,
@@ -848,8 +1007,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 880,
-     "y": 740,
+     "x": 853.6,
+     "y": 786,
      "size": 130
     }
    ],
@@ -857,7 +1016,8 @@
     "file": "correct2.mp3",
     "at": 0,
     "volume": 0.45
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -867,20 +1027,24 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_think.png",
-     "x": 320,
-     "y": 820,
-     "w": 560,
-     "anim": "none"
+     "src": "hi/kacho_think.png",
+     "x": 600,
+     "y": 846,
+     "w": 860,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     },
     {
      "src": "clock_9.png",
-     "x": 800,
-     "y": 1000,
+     "x": 290,
+     "y": 620,
      "w": 380,
      "outline": false,
      "at": 0.15,
-     "enter": "pop"
+     "enter": "pop",
+     "srcW": 620,
+     "char": false
     }
    ],
    "bg": "bg_office_night.jpg",
@@ -888,7 +1052,8 @@
     "file": "papa1.mp3",
     "at": 0,
     "volume": 0.45
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -898,14 +1063,17 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_cry.png",
+     "src": "hi/pc_w_cry.png",
      "x": 540,
-     "y": 540,
-     "w": 1240
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "gloom",
-   "zoom": "in"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -915,19 +1083,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_cry.png",
+     "src": "hi/pc_w_cry.png",
      "x": 540,
-     "y": 540,
-     "w": 1240,
-     "anim": "shake"
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "gloom",
    "marks": [
     {
      "type": "gloomLines",
-     "x": 250,
-     "y": 760,
+     "x": 853.6,
+     "y": 655,
      "size": 130
     }
    ],
@@ -938,7 +1108,8 @@
    },
    "intonation": 0.8,
    "speed": 1.1,
-   "bgmMute": true
+   "bgmMute": true,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -948,11 +1119,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_cry.png",
+     "src": "hi/pc_w_cry.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "bow"
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_office_night.jpg",
@@ -960,8 +1133,8 @@
    "marks": [
     {
      "type": "sweat",
-     "x": 860,
-     "y": 800,
+     "x": 853.6,
+     "y": 655,
      "size": 110
     }
    ],
@@ -972,7 +1145,8 @@
    },
    "intonation": 1.0,
    "speed": 1.05,
-   "hold": 0.3
+   "hold": 0.3,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -982,18 +1156,20 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_smile.png",
+     "src": "hi/kacho_smile.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "nod"
+     "y": 696,
+     "w": 980,
+     "srcW": 1272,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_office_night.jpg",
    "speaker": 21,
    "intonation": 1.15,
    "bgBlur": true,
-   "zoom": "right"
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -1003,10 +1179,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_laugh.png",
+     "src": "hi/kacho_laugh.png",
      "x": 540,
-     "y": 640,
-     "w": 1180
+     "y": 696,
+     "w": 980,
+     "srcW": 1275,
+     "char": true,
+     "enter": "none"
     }
    ],
    "speaker": 21,
@@ -1015,8 +1194,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 880,
-     "y": 740,
+     "x": 853.6,
+     "y": 786,
      "size": 130
     }
    ],
@@ -1024,7 +1203,8 @@
     "file": "correct2.mp3",
     "at": 0,
     "volume": 0.45
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -1034,11 +1214,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_smile.png",
+     "src": "hi/pc_w_smile.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "hop"
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "burstYellow",
@@ -1046,18 +1228,25 @@
    "marks": [
     {
      "type": "word",
-     "x": 820,
-     "y": 1260,
+     "x": 853.6,
+     "y": 655,
      "size": 170,
      "text": "採用！",
      "at": 0.15
+    },
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 715,
+     "size": 539
     }
    ],
    "se": {
     "file": "chan-chan1.mp3",
     "at": 0.1,
     "volume": 0.45
-   }
+   },
+   "shot": "face"
   },
   {
    "type": "story",
@@ -1068,11 +1257,22 @@
    "layers": [
     {
      "src": "shiryo_sato.png",
-     "x": 540,
-     "y": 820,
+     "x": 470,
+     "y": 600,
      "w": 900,
      "outline": false,
-     "anim": "float"
+     "anim": "float",
+     "srcW": 900,
+     "char": false
+    },
+    {
+     "src": "hi/kacho_laugh.png",
+     "x": 800,
+     "y": 1221,
+     "w": 560,
+     "srcW": 1275,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "bg_office.jpg",
@@ -1080,8 +1280,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 900,
-     "y": 820,
+     "x": 979.2,
+     "y": 1311,
      "size": 130,
      "at": 0.2
     }
@@ -1090,7 +1290,8 @@
     "file": "kira2.mp3",
     "at": 0.1,
     "volume": 0.5
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -1101,20 +1302,33 @@
    "layers": [
     {
      "src": "fusen_thanks.png",
-     "x": 420,
-     "y": 780,
+     "x": 470,
+     "y": 600,
      "w": 680,
      "outline": false,
-     "enter": "pop"
+     "enter": "pop",
+     "srcW": 812,
+     "char": false
+    },
+    {
+     "src": "hi/kacho_laugh.png",
+     "x": 800,
+     "y": 1221,
+     "w": 560,
+     "srcW": 1275,
+     "char": true,
+     "enter": "none"
     },
     {
      "src": "coffee.png",
-     "x": 850,
-     "y": 1150,
+     "x": 290,
+     "y": 620,
      "w": 380,
      "outline": false,
      "at": 0.2,
-     "enter": "pop"
+     "enter": "pop",
+     "srcW": 640,
+     "char": false
     }
    ],
    "bg": "bg_office.jpg",
@@ -1123,7 +1337,8 @@
     "file": "kira2.mp3",
     "at": 0,
     "volume": 0.5
-   }
+   },
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -1133,10 +1348,13 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_laugh.png",
+     "src": "hi/kacho_laugh.png",
      "x": 540,
-     "y": 640,
-     "w": 1180
+     "y": 696,
+     "w": 980,
+     "srcW": 1275,
+     "char": true,
+     "enter": "none"
     }
    ],
    "speaker": 21,
@@ -1146,9 +1364,15 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 880,
-     "y": 740,
+     "x": 853.6,
+     "y": 786,
      "size": 150
+    },
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 846,
+     "size": 539
     }
    ],
    "se": {
@@ -1158,7 +1382,8 @@
    },
    "pitch": 0.02,
    "speed": 1.0,
-   "hold": 0.3
+   "hold": 0.3,
+   "shot": "face"
   },
   {
    "type": "story",
@@ -1168,19 +1393,21 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pc_w_smile.png",
+     "src": "hi/pc_w_smile.png",
      "x": 540,
-     "y": 640,
-     "w": 1000,
-     "anim": "hop"
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
     }
    ],
    "fx": "burstYellow",
    "marks": [
     {
      "type": "blush",
-     "x": 540,
-     "y": 1130,
+     "x": 853.6,
+     "y": 655,
      "size": 340
     }
    ],
@@ -1190,7 +1417,8 @@
     "volume": 0.45
    },
    "intonation": 1.3,
-   "pitch": 0.04
+   "pitch": 0.04,
+   "shot": "bust"
   },
   {
    "type": "story",
@@ -1200,26 +1428,31 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kacho_laugh.png",
-     "x": 300,
-     "y": 700,
-     "w": 700
+     "src": "hi/kacho_laugh.png",
+     "x": 290,
+     "y": 1021,
+     "w": 720,
+     "srcW": 1275,
+     "char": true,
+     "enter": "none"
     },
     {
-     "src": "pc_w_smile.png",
+     "src": "hi/pc_w_smile.png",
      "x": 800,
-     "y": 720,
-     "w": 680,
+     "y": 924,
+     "w": 720,
      "at": 0.15,
-     "enter": "pop"
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
     }
    ],
    "fx": "sparkle",
    "marks": [
     {
      "type": "sparkle",
-     "x": 540,
-     "y": 760,
+     "x": 980,
+     "y": 1014,
      "size": 130,
      "at": 0.3
     }
@@ -1229,7 +1462,10 @@
     "at": 0.4,
     "volume": 0.35
    },
-   "speed": 1.2
+   "speed": 1.2,
+   "shot": "panR"
   }
- ]
+ ],
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集"
 }

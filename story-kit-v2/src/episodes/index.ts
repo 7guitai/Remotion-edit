@@ -34,11 +34,13 @@ export type Layer = {
   enter?: "pop" | "slideL" | "slideR" | "rise" | "drop" | "fade" | "none";
   anim?: "breathe" | "bob" | "sway" | "shake" | "hop" | "float" | "nod" | "bow" | "none";
   outline?: boolean; // sukatto 形式：白いフチ（既定 true。物は false にしてもよい）
+  srcW?: number; // 元画像の横の画素数（jiwatto カメラはこれ以上に引き伸ばさない。scripts/jiwatto.py が入れる）
+  char?: boolean; // 人物（ズーム上限の計算に使う）
 };
 
 // sukatto 形式（2ch スカッと風）だけで使う演出
 export type Mark = {
-  type: "anger" | "sweat" | "shock" | "exclaim" | "question" | "sparkle" | "gloomLines" | "blush" | "heart" | "word";
+  type: "accent" | "anger" | "sweat" | "shock" | "exclaim" | "question" | "sparkle" | "gloomLines" | "blush" | "heart" | "word";
   text?: string; // word：書き文字（「ハッ！」など）
   color?: string; // word の色
   rot?: number; // word の傾き
@@ -79,6 +81,7 @@ export type StorySlide = {
   speaker?: number; // このカットだけ声を変える（VOICEVOX）
   speed?: number;
   zoom?: "in" | "out" | "left" | "right"; // chokotto：ケンバーンズの向き（省略でカット番号から自動）
+  shot?: "hook" | "bust" | "face" | "anger" | "panR" | "panL" | "still"; // camera jiwatto のショットの型
 };
 
 export type Episode = {
@@ -99,7 +102,9 @@ export type Episode = {
   bgm3At?: number;
   bgm3Volume?: number;
   fps?: number; // 書き出しのフレームレート（既定 30。chokotto は 60 にできる）
-  head?: "two"; // 上の帯を 2 行（storyTitle[0] シリーズ名＋[1] 題）にする
+  head?: "two" | "one"; // two＝2 行の帯。one＝題（storyTitle[1]）だけを金文字 1 行で
+  seriesLabel?: string; // head one：帯の左上に小さく出すシリーズ名（例「感動の名セリフ集」）
+  camera?: "jiwatto"; // カメラの型：jiwatto＝ハードカット・1カット1回の等速ズーム・パン・怒りの揺れ（docs/camera-spec-jiwatto.md）
   capStyle?: "outline"; // 字幕を「白い文字＋話し手の色のフチ」にする（参考動画の型）
   voiceNames?: string[];
   description?: string;

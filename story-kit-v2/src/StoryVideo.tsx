@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, interpolate, Sequence, Series, staticFile, useVideoConfig } from "remotion";
 import { StoryPage } from "./StoryPage";
-import { HEAD_S, HEAD_TWO, SukattoPage, SukattoTitle, SukattoTitle2 } from "./SukattoPage";
+import { HEAD_ONE, HEAD_S, HEAD_TWO, SukattoPage, SukattoTitle, SukattoTitle1, SukattoTitle2 } from "./SukattoPage";
 import { getEpisode } from "./episodes";
 import { isV2, leadIn } from "./timing";
 import type { StoryProps } from "./timing";
@@ -27,13 +27,13 @@ export const StoryVideo: React.FC<StoryProps> = ({ episodeId, cuts, muteBgm }) =
   // bgmMute のカットは BGM を止める（3 フレームで下げ、次のカットで戻す）。f は全体のフレーム
   const muted = cuts.map((c, i) => (c.slide.bgmMute ? [starts[i], starts[i + 1]] : null)).filter((x): x is number[] => !!x);
   const duck = (f: number) => muted.reduce((k, [a, b]) => Math.min(k, interpolate(f, [a - 3, a, b, b + 3], [1, 0, 0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })), 1);
-  const head = ep.head === "two" ? HEAD_TWO : HEAD_S;
+  const head = ep.head === "two" ? HEAD_TWO : ep.head === "one" ? HEAD_ONE : HEAD_S;
   return (
     <AbsoluteFill style={{ background: "#120b08" }}>
       <Series>
         {cuts.map((c, i) => (
           <Series.Sequence key={i} durationInFrames={c.durationInFrames}>
-            {sukatto ? <SukattoPage slide={c.slide} v2={v2} index={i} head={head} capMode={ep.capStyle} /> : <StoryPage slide={c.slide} title={title} />}
+            {sukatto ? <SukattoPage slide={c.slide} v2={v2} index={i} head={head} capMode={ep.capStyle} cam={ep.camera} /> : <StoryPage slide={c.slide} title={title} />}
             {(c.slide.se ? (Array.isArray(c.slide.se) ? c.slide.se : [c.slide.se]) : []).map((se, k) => (
               <Sequence key={`se${k}`} from={Math.round((se.at ?? 0) * fps)}>
                 <Audio src={staticFile(`se/${se.file}`)} volume={se.volume ?? 0.6} />
@@ -47,7 +47,7 @@ export const StoryVideo: React.FC<StoryProps> = ({ episodeId, cuts, muteBgm }) =
           </Series.Sequence>
         ))}
       </Series>
-      {sukatto ? ep.head === "two" ? <SukattoTitle2 series={title[0]} text={title[1]} /> : <SukattoTitle text={title[1]} /> : null}
+      {sukatto ? ep.head === "one" ? <SukattoTitle1 text={title[1]} label={ep.seriesLabel} /> : ep.head === "two" ? <SukattoTitle2 series={title[0]} text={title[1]} /> : <SukattoTitle text={title[1]} /> : null}
       {v2 && ep.bgm && level > 0 ? (
         <Sequence durationInFrames={sw}>
           <Audio

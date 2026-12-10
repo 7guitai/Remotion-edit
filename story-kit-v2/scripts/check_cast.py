@@ -70,7 +70,7 @@ def check(eid, date):
         errs.append('エピソードに "cast" がない（scripts/check_cast.py の説明を見て書く）')
     if me.get("type") not in TYPES:
         errs.append(f"type が一覧にない: {me.get('type')}  候補: {', '.join(TYPES)}")
-    used = json.dumps(ep(eid)["slides"], ensure_ascii=False)
+    used = json.dumps(ep(eid)["slides"], ensure_ascii=False).replace("\"hi/", "\"")
     if f'"{me["protagonist"]}_' not in used:
         errs.append(f"主人公の絵 {me['protagonist']}_*.png がスライドで使われていない")
     if not me.get("thumbAt"):
