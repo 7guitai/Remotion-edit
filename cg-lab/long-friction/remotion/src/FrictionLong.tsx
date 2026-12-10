@@ -293,7 +293,7 @@ const Summary: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => (
   </div>
 );
 
-const SlideView: React.FC<{ s: Slide | null; lt: number }> = ({ s, lt }) => {
+export const SlideView: React.FC<{ s: Slide | null; lt: number }> = ({ s, lt }) => {
   if (!s) return null;
   const M: Record<string, React.FC<{ s: Slide; lt: number }>> = { title: Title, question: Question, big: Big, chapter: Chapter, formula: Formula, twobox: TwoBox,
     teeth: Teeth, graph: Graph, area: Area, table: Table, bars: Bars, wheel: Wheel, polys: Polys, tip: Tip, egg: Egg, summary: Summary };
