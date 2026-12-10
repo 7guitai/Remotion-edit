@@ -13,7 +13,7 @@ def put(buf, x, t, g=1.0):
     if i >= N: return
     x = x[: N - i]; buf[i:i + len(x)] += x * g
 vo = np.zeros(N); se = np.zeros(N)
-SEG = {"drumroll": 0.17, "quiz_q": 0.45, "switch": 0.5, "jajan": 0.55, "chanchan": 0.55, "kirakira": 0.35, "shock": 0.45}
+SEG = {"drumroll": 0.08, "quiz_q": 0.45, "switch": 0.5, "jajan": 0.55, "chanchan": 0.55, "kirakira": 0.35, "shock": 0.45}
 SEV = {}
 for k, (l, s) in enumerate(zip(TL["lines"], S["lines"])):
     put(vo, load(R / f"audio/voice2/{l['id']}.wav"), l["a"])
@@ -23,11 +23,11 @@ for k, (l, s) in enumerate(zip(TL["lines"], S["lines"])):
         x = load(R / f"assets/se/{name}.mp3"); x = x / (np.abs(x).max() + 1e-9)
         t0 = (l["b"] + 0.05) if end else (l["a"] - (0.35 if name in ("switch",) else 0.45 if name in ("shock", "odoroku") else 0.08))
         if name == "drumroll":  # 次の行の頭で切る
-            n = int(max(0.3, nxt - t0) * SR); x = x[:n].copy(); f = min(len(x), int(0.08 * SR)); x[-f:] *= np.linspace(1, 0, f)
+            n = int(min(1.8, max(0.3, nxt - t0)) * SR); x = x[:n].copy(); f = min(len(x), int(0.08 * SR)); x[-f:] *= np.linspace(1, 0, f)
         put(se, x, max(0, t0), SEG.get(name, 0.42))
         SEV.setdefault(l["id"], []).append([name, round(max(0, t0), 3)])
 # BGM: 章ごとに定番曲を切りかえる（OpenTracks）。章の頭で0.6秒クロスフェード。ツッコミ（fx "stop"）の瞬間は0.8秒止める
-CH_BGM = {"オープニング": "nandeshou", "01": "kaeru", "02": "nandeshou", "03": "honwaka", "04": "oikake", "05": "honwaka", "まとめ": "kaeru"}
+CH_BGM = {"オープニング": "nandeshou", "01": "kaeru", "02": "nandeshou", "03": "honwaka", "04": "nandeshou", "05": "honwaka", "まとめ": "kaeru"}
 LEV = {"nandeshou": 1.0, "kaeru": 1.0, "honwaka": 0.85, "oikake": 0.5}
 segs = []
 for l, s_ in zip(TL["lines"], S["lines"]):

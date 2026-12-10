@@ -169,7 +169,7 @@ export const Comic: React.FC = () => {
   // スライド（後出しの場合は、出るまで前のスライドを見せる）
   const showPrev = res.slide && res.slide.at === "end" && t < res.slideA;
   const slide = showPrev ? res.prev.slide : res.slide;
-  const slideLt = t - (showPrev ? res.prev.slideA : res.slideA);
+  const slideLt = t - (showPrev ? res.prev.slideA : res.slideA) + 0.2;
   const slideKey = `${showPrev ? "p" : "c"}-${k}-${slide?.type}`;
   const demo = res.demo;
   const demoLt = t - res.demoA;
@@ -180,7 +180,7 @@ export const Comic: React.FC = () => {
   const col = line.who === "z" ? ZC : MC;
   const rows = breakJP(line.text, 22);
   const subSize = Math.min(rows.length > 2 ? 50 : 64, Math.floor(1180 / Math.max(...rows.map((r) => r.length))));
-  const popS = line.pop ? spring({ frame: fL - 2, fps, config: { damping: 7, stiffness: 220 } }) : 0;
+  const popS = line.pop ? spring({ frame: fL - 2, fps, config: { damping: 14, stiffness: 220 } }) : 0;
   const fadeOut = interpolate(frame, [durationInFrames - 30, durationInFrames - 1], [1, 0], clamp);
   const df = demo ? frameOf(demo, demoLt) : 1;
   return (
@@ -202,7 +202,7 @@ export const Comic: React.FC = () => {
             <div style={{ position: "absolute", left: 1030, top: 150, width: 506, height: 900, borderRadius: 26, overflow: "hidden", border: `7px solid #fff`,
               boxShadow: "0 18px 40px rgba(0,0,0,0.45)", transform: `scale(${(0.75 + 0.25 * dIn) * zs}) rotate(${(1 - dIn) * 5}deg)` }}>
               <Img src={staticFile(`${demo.src}/f${pad(df)}.png`)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-              <div style={{ position: "absolute", bottom: 14, left: 14, fontSize: 30, fontWeight: 900, color: "#fff", background: "#e03131", padding: "4px 16px", borderRadius: 10 }}>
+              <div style={{ position: "absolute", top: 14, right: 14, fontSize: 30, fontWeight: 900, color: "#fff", background: "#e03131", padding: "4px 16px", borderRadius: 10 }}>
                 {(demo.rate ?? 1) < 1 ? "スロー" : "実験映像"}
               </div>
             </div>
@@ -226,9 +226,9 @@ export const Comic: React.FC = () => {
         {line.who === "m" && line.se.includes("tsukkomi") ? <Mark kind="sweat" x={290} y={330} lt={lt} /> : null}
         {line.who === "z" && line.emo === "alert" ? <Mark kind="bang" x={30} y={330} lt={lt} /> : null}
         {line.pop ? (
-          <div style={{ position: "absolute", left: 0, right: 0, top: 22, display: "flex", justifyContent: "center", zIndex: 6 }}>
-            <div style={{ transform: `scale(${popS}) rotate(${line.who === "z" ? -4 : 4}deg)` }}>
-              <Outline text={line.pop} size={Math.min(96, Math.floor(1000 / line.pop.length))} color="#ffe066" stroke={line.who === "z" ? ZC : MC} sw={16} outer="#1b1b1b" />
+          <div style={{ position: "absolute", left: 0, right: 0, top: 34, display: "flex", justifyContent: "center", zIndex: 6 }}>
+            <div style={{ transform: `scale(${popS}) rotate(${line.who === "z" ? -2 : 2}deg)` }}>
+              <Outline text={line.pop} size={Math.min(82, Math.floor(860 / line.pop.length))} color="#ffe066" stroke={line.who === "z" ? ZC : MC} sw={16} outer="#1b1b1b" />
             </div>
           </div>
         ) : null}

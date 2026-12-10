@@ -180,7 +180,7 @@ const Bars: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => {
   );
 };
 const Wheel: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => {
-  const R = 150, x = 200 + ((lt * 70) % 260), ang = ((x - 250) / R) * 57.3;
+  const R = 150, x = 200 + 260 * (1 - Math.abs((((lt * 70) / 260) % 2) - 1)), ang = ((x - 250) / R) * 57.3;
   return (
     <div style={{ textAlign: "center", opacity: ease(lt) }}>
       <svg width={900} height={430} viewBox="0 0 900 430">
@@ -221,7 +221,7 @@ const Polys: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => {
           <div key={i} style={{ width: 220, padding: "14px 0", borderRadius: 22, background: PAPER, border: `4px solid ${shown ? col : "#e4dccd"}`, textAlign: "center",
             opacity: shown ? ease(lt - 0.12 * i) : 0.5 }}>
             <PolyIcon n={n} col={col} />
-            <div style={{ fontSize: 48, fontWeight: 900, color: col }}>{n === 0 ? "円" : `${n}角形`} {shown ? (rolls ? "○" : "×") : ""}</div>
+            <div style={{ fontSize: 44, fontWeight: 900, color: col }}>{n === 0 ? "円" : `${n}角形`} {shown ? (rolls ? "○" : "×") : ""}</div>
           </div>
         );
       })}
@@ -252,7 +252,7 @@ const Tip: React.FC<{ s: Slide; lt: number }> = ({ lt }) => {
         </g>
         <line x1={cx} y1={cy - 160} x2={cx} y2={cy + 200} stroke={BLUE} strokeWidth={6} strokeDasharray="14 10" />
         <text x={cx - 20} y={cy - 170} textAnchor="end" fontSize={34} fontWeight={900} fill={BLUE}>重心の真下</text>
-        <text x={cx + 120} y={cy + 150} fontSize={34} fontWeight={900} fill={GREEN}>下の角（支点）</text>
+        
       </svg>
       <div style={{ fontSize: 46, fontWeight: 900, color: INK }}>重心の真下が、<span style={{ color: GREEN }}>下の角</span>より坂の下に出ると転がる</div>
     </div>
@@ -275,8 +275,8 @@ const Egg: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => {
         </g>
         {s.brake ? <text x={0} y={10} textAnchor="middle" fontSize={56} fontWeight={900} fill={RED}>ブレーキ</text> : null}
       </svg>
-      <div style={{ fontSize: 50, fontWeight: 900, color: s.raw ? RED : GREEN }}>
-        {s.inner ? "殻が止まっても、中身はまだ回っている" : s.raw ? "生卵：殻だけ回る・中身は遅れる" : "ゆで卵：全部いっしょに回る"}
+      <div style={{ fontSize: 56, fontWeight: 900, color: s.raw ? RED : GREEN, whiteSpace: "pre-line", lineHeight: 1.3 }}>
+        {s.inner ? "殻が止まっても、\n中身はまだ回っている" : s.raw ? "生卵：殻だけ回る・中身は遅れる" : "ゆで卵：全部いっしょに回る"}
       </div>
     </div>
   );
