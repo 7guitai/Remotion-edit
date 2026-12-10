@@ -1,177 +1,220 @@
 import "@fontsource/noto-sans-jp/700.css";
 import "@fontsource/noto-sans-jp/900.css";
-import React from "react";
-import { AbsoluteFill, Audio, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing } from "remotion";
+import React, { useLayoutEffect, useRef } from "react";
+import { AbsoluteFill, Audio, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import script from "../../script2.json";
 import tl from "../../data/timeline2.json";
 import { SlideView } from "./FrictionLong";
 
 const FONT = "'Noto Sans JP', sans-serif";
 const INK = "#26231f";
-const ZC = "#2f9e44", MC = "#d6336c";
+const ZC = "#2b8a3e", MC = "#c2255c";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-type Demo = { src: string; from: number; to: number };
+type Demo = { src: string; from: number; to: number; rate?: number };
 type Line = { id: string; who: "z" | "m"; emo: string; text: string; slide: any; demo: Demo | "keep" | null; se: string[]; fx: string[]; pop: string | null; chapter: string };
 const LINES = script.lines as unknown as Line[];
 const T = tl.lines as { id: string; a: number; b: number; mouth: string }[];
-const FPS = 24;
 const SRC_N: Record<string, number> = { coins: 1313, polygon: 480, eggspin: 1030 };
-const slideScale = (s: any, demo: boolean) => {
-  const ty = s?.type ?? "";
-  if (ty === "summary") return 0.95;
-  if (ty === "title") return 0.95;
-  if (ty === "big" && String(s.value).length > 4) return demo ? 0.62 : 1.0;
-  if (ty === "formula" && String(s.f).length > 14) return demo ? 0.72 : 1.0;
-  if (["table", "bars", "polys"].includes(ty)) return demo ? 0.8 : 1.1;
-  if (["teeth", "graph", "wheel", "tip", "area", "egg", "twobox"].includes(ty)) return demo ? 0.85 : 1.2;
-  return demo ? 0.95 : 1.35;
-};
 const pad = (n: number) => String(n).padStart(4, "0");
 
-// スライドと実験映像は、指定がない行では前の行のものを続ける（アニメは最初の行から数える）
+// スライド・実験映像の解決（指定がない行は前を続ける。"at":"end" のスライドは行の終わりに出す＝答えの後出し）
 const RES = (() => {
   let slide: any = null, slideA = 0, demo: Demo | null = null, demoA = 0;
   return LINES.map((l, i) => {
-    if (l.slide) { slide = l.slide; slideA = T[i].a; if (l.demo !== "keep" && !l.demo) demo = null; }
-    if (l.demo === "keep") { /* そのまま */ } else if (l.demo) { demo = l.demo; demoA = T[i].a; }
-    return { slide, slideA, demo, demoA };
+    const prev = { slide, slideA };
+    if (l.slide) {
+      slide = l.slide; slideA = l.slide.at === "end" ? T[i].b - 0.5 : T[i].a;
+      if (l.demo !== "keep" && !l.demo) demo = null;
+    }
+    if (l.demo === "keep") { /* 続ける */ } else if (l.demo) { demo = l.demo; demoA = T[i].a; }
+    return { slide, slideA, prev, demo, demoA };
   });
 })();
+const CHSTART = new Set(LINES.map((l, i) => (i > 0 && l.chapter !== LINES[i - 1].chapter ? i : -1)).filter((i) => i >= 0));
 
 const ZEMO: Record<string, string> = { normal: "normal", question: "question", wink: "wink", alert: "alert", happy: "happy", hirameki: "happy", think: "question" };
 const MEMO: Record<string, string> = { normal: "normal", happy: "happy", think: "think", question: "think", alert: "happy", wink: "happy", hirameki: "happy" };
 
-const talkingAt = (who: "z" | "m", t: number) => {
-  for (let i = 0; i < T.length; i++) {
-    if (LINES[i].who !== who) continue;
-    if (t >= T[i].a && t <= T[i].b) { const k = Math.floor((t - T[i].a) * FPS); return T[i].mouth[k] === "1"; }
-  }
-  return false;
+// 中身の大きさを測って、枠に収まるように縮める（見切れ防止）
+const FitBox: React.FC<{ maxW: number; maxH: number; cap: number; children: React.ReactNode }> = ({ maxW, maxH, cap, children }) => {
+  const ref = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    el.style.transform = "none";
+    const w = el.offsetWidth, h = el.offsetHeight;
+    const s = Math.min(cap, maxW / Math.max(1, w), maxH / Math.max(1, h));
+    el.style.transform = `scale(${s})`;
+  });
+  return <div ref={ref} style={{ display: "inline-block", width: "max-content", flexShrink: 0, whiteSpace: "nowrap", transformOrigin: "center center" }}>{children}</div>;
 };
-const lastLineOf = (who: "z" | "m", k: number) => { for (let i = k; i >= 0; i--) if (LINES[i].who === who) return i; return -1; };
 
-const Char: React.FC<{ who: "z" | "m"; t: number; k: number }> = ({ who, t, k }) => {
-  const frame = Math.round(t * FPS);
+// 字幕の改行：句読点の位置で、なるべく半分に分ける
+const breakJP = (s: string, max: number): string[] => {
+  if (s.length <= max) return [s];
+  const cands: number[] = [];
+  for (let i = 1; i < s.length - 1; i++) if ("、。！？…」".includes(s[i]) && !"、。！？…」".includes(s[i + 1])) cands.push(i + 1);
+  const mid = s.length / 2;
+  const ok = cands.filter((c) => c <= max && s.length - c <= max).sort((a, b) => Math.abs(a - mid) - Math.abs(b - mid));
+  if (ok.length) return [s.slice(0, ok[0]), s.slice(ok[0])];
+  let c = Math.ceil(mid);
+  while (c < s.length - 1 && "ぁぃぅぇぉゃゅょっーァィゥェォャュョッ、。！？".includes(s[c])) c++;
+  return [s.slice(0, c), s.slice(c)];
+};
+
+const Char: React.FC<{ who: "z" | "m"; t: number; k: number; fps: number }> = ({ who, t, k, fps }) => {
+  const frame = Math.round(t * fps);
   const speaking = LINES[k].who === who;
-  const li = lastLineOf(who, k);
+  let li = -1;
+  for (let i = k; i >= 0; i--) if (LINES[i].who === who) { li = i; break; }
   const emo = li >= 0 ? (who === "z" ? ZEMO : MEMO)[LINES[li].emo] ?? "normal" : "normal";
-  const mouth = speaking && talkingAt(who, t) && Math.floor(frame / 3) % 2 === 0;
+  let open = false;
+  if (speaking && t >= T[k].a && t <= T[k].b) {
+    const m = T[k].mouth[Math.floor((t - T[k].a) * 24)] === "1";
+    open = m && Math.floor(frame / 3) % 2 === 0;
+  }
   const dir = who === "z" ? "zundamon-ahiru" : "metan-ahiru";
-  const startF = Math.round((T[k].a - 0.1) * FPS);
-  const hop = speaking ? spring({ frame: frame - startF, fps: FPS, config: { damping: 9, stiffness: 180 } }) : 1;
-  const jump = speaking ? (1 - hop) * 40 : 0;
-  const bob = speaking ? Math.sin(t * 9) * 4 : Math.sin(t * 2 + (who === "z" ? 0 : 1.5)) * 3;
-  const big = ["alert"].includes(LINES[li]?.emo) && speaking ? 1.05 : 1;
-  const h = who === "z" ? 600 : 650;
+  const startF = Math.round((T[k].a - 0.08) * fps);
+  const hop = speaking ? spring({ frame: frame - startF, fps, config: { damping: 9, stiffness: 200 } }) : 1;
+  const jump = speaking ? (1 - hop) * 50 : 0;
+  const bob = speaking ? Math.sin(t * 10) * 5 : Math.sin(t * 2 + (who === "z" ? 0 : 1.5)) * 3;
+  const h = who === "z" ? 820 : 900;
+  const surprise = speaking && LINES[k].emo === "alert" ? 1.06 : 1;
   return (
-    <div style={{ position: "absolute", bottom: who === "z" ? -70 : -90, [who === "z" ? "left" : "right"]: who === "z" ? -20 : -30, height: h,
-      transform: `translateY(${-jump + bob}px) scale(${big})`, transformOrigin: "bottom center", filter: speaking ? "none" : "brightness(0.9) saturate(0.85)" }}>
-      <Img src={staticFile(`chars/${dir}/${emo}${mouth ? "_talk" : ""}.png`)} style={{ height: h, transform: who === "m" ? "none" : "none", filter: "drop-shadow(0 8px 10px rgba(0,0,0,0.25))" }} />
+    <div style={{ position: "absolute", bottom: who === "z" ? -280 : -330, [who === "z" ? "left" : "right"]: who === "z" ? -40 : -60, height: h,
+      transform: `translateY(${-jump + bob}px) scale(${surprise})`, transformOrigin: "bottom center", filter: speaking ? "none" : "brightness(0.8)" }}>
+      <Img src={staticFile(`chars/${dir}/${emo}${open ? "_talk" : ""}.png`)} style={{ height: h, filter: "drop-shadow(0 10px 12px rgba(0,0,0,0.3))" }} />
     </div>
   );
 };
 
 const Stripes: React.FC<{ t: number }> = ({ t }) => (
-  <AbsoluteFill style={{ background: "#fff6d6" }}>
-    <AbsoluteFill style={{ backgroundImage: "repeating-linear-gradient(135deg, rgba(255,200,80,0.18) 0 40px, transparent 40px 80px)",
+  <AbsoluteFill style={{ background: "#fff3c4" }}>
+    <AbsoluteFill style={{ backgroundImage: "repeating-linear-gradient(135deg, rgba(255,190,60,0.22) 0 40px, transparent 40px 80px)",
       backgroundPosition: `${(t * 30) % 113}px 0`, backgroundSize: "113px 113px" }} />
   </AbsoluteFill>
 );
 
 const SpeedLines: React.FC<{ seed: number; o: number }> = ({ seed, o }) => {
-  const N = 70;
+  const N = 80;
   return (
     <svg width={1920} height={1080} style={{ position: "absolute", inset: 0, opacity: o }}>
       {Array.from({ length: N }, (_, i) => {
-        const a = (i / N) * Math.PI * 2 + ((seed * 13 + i * 7) % 10) * 0.004;
-        const r1 = 430 + ((i * 37 + seed * 11) % 120), r2 = 1300, w = 4 + ((i * 17 + seed) % 9);
-        const cx = 960, cy = 540;
-        const p = (r: number, d: number) => `${cx + Math.cos(a + d) * r},${cy + Math.sin(a + d) * r}`;
-        return <polygon key={i} points={`${p(r1, 0)} ${p(r2, w / 1300)} ${p(r2, -w / 1300)}`} fill="#222" />;
+        const a = (i / N) * Math.PI * 2 + (((seed * 13 + i * 7) % 10) - 5) * 0.006;
+        const r1 = 470 + ((i * 37 + seed * 11) % 140), r2 = 1400, w = 5 + ((i * 17 + seed) % 10);
+        const p = (r: number, d: number) => `${960 + Math.cos(a + d) * r},${540 + Math.sin(a + d) * r}`;
+        return <polygon key={i} points={`${p(r1, 0)} ${p(r2, w / 1400)} ${p(r2, -w / 1400)}`} fill="#1b1b1b" />;
       })}
     </svg>
   );
 };
 
-const Outline: React.FC<{ text: string; size: number; color: string; stroke: string; sw: number; style?: React.CSSProperties }> = ({ text, size, color, stroke, sw, style }) => (
-  <div style={{ fontSize: size, fontWeight: 900, color, WebkitTextStroke: `${sw}px ${stroke}`, paintOrder: "stroke fill", lineHeight: 1.25, ...style } as React.CSSProperties}>{text}</div>
+const Outline: React.FC<{ text: string; size: number; color: string; stroke: string; sw: number; outer?: string }> = ({ text, size, color, stroke, sw, outer }) => (
+  <div style={{ position: "relative", fontSize: size, fontWeight: 900, lineHeight: 1.22, whiteSpace: "nowrap" }}>
+    {outer ? <div style={{ position: "absolute", inset: 0, color: outer, WebkitTextStroke: `${sw + 10}px ${outer}` } as React.CSSProperties}>{text}</div> : null}
+    <div style={{ position: "absolute", inset: 0, color: stroke, WebkitTextStroke: `${sw}px ${stroke}` } as React.CSSProperties}>{text}</div>
+    <div style={{ position: "relative", color }}>{text}</div>
+  </div>
 );
 
-const DemoPanel: React.FC<{ d: Demo; lt: number }> = ({ d, lt }) => {
-  const st = Math.min(d.to, d.from + lt);
-  const f = Math.max(1, Math.min(SRC_N[d.src], Math.floor(st * 24) + 1));
-  const s = spring({ frame: Math.round(lt * FPS), fps: FPS, config: { damping: 12 } });
-  return (
-    <div style={{ position: "absolute", right: 34, top: 30, width: 370, height: 658, borderRadius: 22, overflow: "hidden", border: `6px solid ${INK}`,
-      transform: `scale(${0.6 + 0.4 * s}) rotate(${(1 - s) * 6}deg)`, opacity: Math.min(1, s * 2), background: "#000" }}>
-      <Img src={staticFile(`${d.src}/f${pad(f)}.png`)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-      <div style={{ position: "absolute", top: 12, left: 12, fontSize: 28, fontWeight: 900, color: "#fff", background: "#e03131", padding: "4px 14px", borderRadius: 10 }}>実験映像</div>
-    </div>
-  );
+const frameOf = (d: Demo, lt: number) => {
+  const st = Math.min(d.to, d.from + lt * (d.rate ?? 1));
+  return Math.max(1, Math.min(SRC_N[d.src], Math.floor(st * 24) + 1));
 };
 
 export const Comic: React.FC = () => {
   const frame = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
-  const t = frame / FPS;
+  const { fps, durationInFrames } = useVideoConfig();
+  const t = frame / fps;
   let k = 0;
-  for (let i = 0; i < T.length; i++) if (t >= T[i].a - 0.12) k = i;
+  for (let i = 0; i < T.length; i++) if (t >= T[i].a - 0.1) k = i;
   const line = LINES[k], tm = T[k], res = RES[k];
   const lt = t - tm.a;
   const fx = line.fx;
-  const fL = Math.round(lt * FPS);
-  // ボードのズーム（行の頭でポンと寄る）
-  const zs = fx.includes("zoom") ? 1 + 0.06 * spring({ frame: fL, fps: FPS, config: { damping: 10, stiffness: 160 } }) : 1;
-  const shake = fx.includes("shake") && lt < 0.45 ? [Math.sin(frame * 2.3) * 14 * (1 - lt / 0.45), Math.cos(frame * 3.1) * 10 * (1 - lt / 0.45)] : [0, 0];
+  const fL = Math.round(lt * fps);
+  const zs = fx.includes("zoom") ? 1 + 0.05 * spring({ frame: fL, fps, config: { damping: 10, stiffness: 160 } }) : 1;
+  const sh = fx.includes("shake") && lt < 0.45 ? 1 - lt / 0.45 : 0;
+  const shake = [Math.sin(frame * 2.3) * 16 * sh, Math.cos(frame * 3.1) * 12 * sh];
   const linesO = fx.includes("lines") ? interpolate(lt, [0, 0.05, 0.9, 1.2], [0, 0.85, 0.85, 0], clamp) : 0;
   const flash = fx.includes("flash") ? interpolate(lt, [0, 0.05, 0.35], [0, 0.9, 0], clamp) : 0;
-  const isChapter = line.slide && line.slide.type === "chapter";
-  const wipe = isChapter ? interpolate(lt, [-0.12, 0.25, 0.55], [-1, 0, 1], clamp) : 2;
-  const hasDemo = !!res.demo;
-  const slideLt = t - res.slideA;
+  const wipeOn = CHSTART.has(k);
+  const wipe = wipeOn ? interpolate(lt, [-0.1, 0.18, 0.45], [-1, 0, 1], clamp) : 2;
+  // スライド（後出しの場合は、出るまで前のスライドを見せる）
+  const showPrev = res.slide && res.slide.at === "end" && t < res.slideA;
+  const slide = showPrev ? res.prev.slide : res.slide;
+  const slideLt = t - (showPrev ? res.prev.slideA : res.slideA);
+  const slideKey = `${showPrev ? "p" : "c"}-${k}-${slide?.type}`;
+  const demo = res.demo;
+  const demoLt = t - res.demoA;
+  const dIn = demo ? spring({ frame: Math.round(demoLt * fps), fps, config: { damping: 13 } }) : 0;
   // 字幕
-  const subEnd = Math.min(tm.b + 0.35, T[k + 1] ? T[k + 1].a - 0.1 : 1e9);
-  const subO = Math.min(interpolate(lt, [-0.12, 0.0], [0, 1], clamp), interpolate(subEnd - t, [0, 0.1], [0, 1], clamp));
+  const subEnd = Math.min(tm.b + 0.3, T[k + 1] ? T[k + 1].a - 0.1 : 1e9);
+  const subO = Math.min(interpolate(lt, [-0.1, 0.0], [0, 1], clamp), interpolate(subEnd - t, [0, 0.08], [0, 1], clamp));
   const col = line.who === "z" ? ZC : MC;
-  const subSize = line.text.length > 34 ? 50 : line.text.length > 24 ? 56 : 62;
-  // 反応の大文字
-  const popS = line.pop ? spring({ frame: fL - 2, fps: FPS, config: { damping: 7, stiffness: 200 } }) : 0;
-  const fadeIn = interpolate(frame, [0, 10], [0, 1], clamp), fadeOut = interpolate(frame, [durationInFrames - 30, durationInFrames - 1], [1, 0], clamp);
+  const rows = breakJP(line.text, 22);
+  const subSize = Math.min(64, Math.floor(1180 / Math.max(...rows.map((r) => r.length))));
+  const popS = line.pop ? spring({ frame: fL - 2, fps, config: { damping: 7, stiffness: 220 } }) : 0;
+  const fadeOut = interpolate(frame, [durationInFrames - 30, durationInFrames - 1], [1, 0], clamp);
+  const df = demo ? frameOf(demo, demoLt) : 1;
   return (
-    <AbsoluteFill style={{ fontFamily: FONT, opacity: Math.min(fadeIn, fadeOut), overflow: "hidden" }}>
+    <AbsoluteFill style={{ fontFamily: FONT, opacity: fadeOut, overflow: "hidden" }}>
       <Stripes t={t} />
+      {demo ? (
+        <AbsoluteFill style={{ opacity: Math.min(1, dIn * 1.5) }}>
+          <Img src={staticFile(`${demo.src}/f${pad(df)}.png`)} style={{ position: "absolute", left: -100, top: -600, width: 2120, height: 2400, objectFit: "cover", filter: "blur(28px) brightness(0.75)" }} />
+        </AbsoluteFill>
+      ) : null}
       <AbsoluteFill style={{ transform: `translate(${shake[0]}px, ${shake[1]}px)` }}>
-        {/* 章ラベル */}
-        <div style={{ position: "absolute", top: 18, left: 30, display: "flex", alignItems: "center", gap: 12, background: INK, color: "#fff",
-          fontSize: 30, fontWeight: 900, padding: "8px 24px", borderRadius: 30 }}>
+        <div style={{ position: "absolute", top: 18, left: 26, display: "flex", alignItems: "center", gap: 12, background: INK, color: "#fff",
+          fontSize: 30, fontWeight: 900, padding: "8px 24px", borderRadius: 30, zIndex: 5 }}>
           <span style={{ color: "#ffd43b" }}>●</span>{line.chapter}
         </div>
-        {/* ボード */}
-        <div style={{ position: "absolute", left: 300, top: 78, width: 1320, height: 724, background: "#fff", borderRadius: 34, border: `7px solid ${INK}`,
-          boxShadow: "12px 14px 0 rgba(38,35,31,0.85)", transform: `scale(${zs})`, overflow: "hidden" }}>
-          <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, right: hasDemo ? 420 : 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
-            <div style={{ whiteSpace: "nowrap", transform: `scale(${slideScale(res.slide, hasDemo)})` }}><SlideView s={res.slide} lt={slideLt} /></div>
+        {demo ? (
+          <>
+            {/* 実験映像を主役に：縦の映像を画面の高さいっぱいに */}
+            <div style={{ position: "absolute", left: 1010, top: 30, width: 562, height: 1000, borderRadius: 26, overflow: "hidden", border: `7px solid #fff`,
+              boxShadow: "0 18px 40px rgba(0,0,0,0.45)", transform: `scale(${(0.75 + 0.25 * dIn) * zs}) rotate(${(1 - dIn) * 5}deg)` }}>
+              <Img src={staticFile(`${demo.src}/f${pad(df)}.png`)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+              <div style={{ position: "absolute", top: 14, left: 14, fontSize: 30, fontWeight: 900, color: "#fff", background: "#e03131", padding: "4px 16px", borderRadius: 10 }}>
+                {(demo.rate ?? 1) < 1 ? "スロー" : "実験映像"}
+              </div>
+            </div>
+            {slide ? (
+              <div style={{ position: "absolute", left: 360, top: 120, width: 610, height: 560, background: "rgba(255,255,255,0.96)", borderRadius: 30, border: `6px solid ${INK}`,
+                boxShadow: "10px 12px 0 rgba(38,35,31,0.85)", display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
+                <FitBox key={slideKey} maxW={560} maxH={500} cap={1.0}><SlideView s={slide} lt={slideLt} /></FitBox>
+              </div>
+            ) : null}
+          </>
+        ) : (
+          <div style={{ position: "absolute", left: 340, top: 120, width: 1240, height: 680, background: "#fff", borderRadius: 34, border: `7px solid ${INK}`,
+            boxShadow: "12px 14px 0 rgba(38,35,31,0.85)", transform: `scale(${zs})`, display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
+            <FitBox key={slideKey} maxW={1160} maxH={610} cap={1.35}><SlideView s={slide} lt={slideLt} /></FitBox>
           </div>
-          {hasDemo ? <DemoPanel d={res.demo!} lt={t - res.demoA} /> : null}
-        </div>
+        )}
         <SpeedLines seed={k} o={linesO} />
-        {/* キャラ */}
-        <Char who="z" t={t} k={k} />
-        <Char who="m" t={t} k={k} />
-        {/* 反応の大文字 */}
+        <Char who="z" t={t} k={k} fps={fps} />
+        <Char who="m" t={t} k={k} fps={fps} />
         {line.pop ? (
-          <div style={{ position: "absolute", left: line.who === "z" ? 300 : undefined, right: line.who === "m" ? 300 : undefined, top: 640,
-            transform: `scale(${popS}) rotate(${line.who === "z" ? -7 : 7}deg)`, transformOrigin: "center" }}>
-            <Outline text={line.pop} size={104} color="#ffe066" stroke={INK} sw={18} />
+          <div style={{ position: "absolute", left: 0, right: 0, top: 6, display: "flex", justifyContent: "center", zIndex: 6 }}>
+            <div style={{ transform: `scale(${popS}) rotate(${line.who === "z" ? -4 : 4}deg)` }}>
+              <Outline text={line.pop} size={110} color="#ffe066" stroke={line.who === "z" ? ZC : MC} sw={16} outer="#1b1b1b" />
+            </div>
           </div>
         ) : null}
-        {/* 字幕 */}
-        <div style={{ position: "absolute", left: 330, right: 330, bottom: 22, minHeight: 200, display: "flex", alignItems: "center", justifyContent: "center", opacity: subO }}>
-          <Outline text={line.text} size={subSize} color="#fff" stroke={col} sw={9} style={{ textAlign: "center", textShadow: "0 4px 0 rgba(0,0,0,0.35)" }} />
+        <div style={{ position: "absolute", left: 300, right: 300, bottom: 26, display: "flex", flexDirection: "column", alignItems: "center", opacity: subO }}>
+          <div style={{ background: "rgba(255,255,255,0.9)", border: `6px solid ${col}`, borderRadius: 26, padding: "12px 34px", boxShadow: "0 8px 0 rgba(0,0,0,0.25)" }}>
+            {rows.map((r, i) => (
+              <div key={i} style={{ fontSize: subSize, fontWeight: 900, color: INK, lineHeight: 1.3, textAlign: "center", whiteSpace: "nowrap" }}>{r}</div>
+            ))}
+          </div>
         </div>
       </AbsoluteFill>
-      {/* 章の切りかえワイプ */}
-      {isChapter && wipe > -1 && wipe < 1 ? <div style={{ position: "absolute", inset: -200, background: "#ffd43b", transform: `translateX(${wipe * 2400}px) skewX(-15deg)` }} /> : null}
+      {wipeOn && wipe > -1 && wipe < 1 ? (
+        <div style={{ position: "absolute", inset: -300, background: "#ffd43b", transform: `translateX(${wipe * 2600}px) skewX(-15deg)`, display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <div style={{ fontSize: 120, fontWeight: 900, color: INK }}>{line.chapter.replace(/^\d+ /, "")}</div>
+        </div>
+      ) : null}
       <AbsoluteFill style={{ background: "#fff", opacity: flash }} />
       <Audio src={staticFile("audio/mix2.wav")} />
     </AbsoluteFill>

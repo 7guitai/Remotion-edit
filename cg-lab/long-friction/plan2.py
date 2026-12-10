@@ -6,13 +6,15 @@ ROOT = Path(__file__).resolve().parent
 S = json.load(open(ROOT / "script2.json"))
 D = json.load(open(ROOT / "audio/voice2/durations.json"))
 FPS = 24
-t = 0.4
+t = 0.15
 L = []
 for i, l in enumerate(S["lines"]):
     nxt = S["lines"][i + 1] if i + 1 < len(S["lines"]) else None
-    gap = 0.22
-    if any(s.startswith("@end:") for s in l["se"]): gap = 0.75
-    if l["pop"]: gap = max(gap, 0.45)
+    gap = 0.18
+    if any(s.startswith("@end:") for s in l["se"]): gap = 0.7
+    if l["pop"]: gap = max(gap, 0.4)
+    if nxt and nxt["who"] == "z" and nxt["emo"] == "wink": gap = max(gap, 0.45)   # ボケの前の間
+    if nxt and "tsukkomi" in nxt["se"]: gap = 0.12                                # ツッコミは食い気味に
     if nxt and nxt["slide"] and nxt["slide"]["type"] in ("chapter", "title"): gap = 0.9
     x, sr = sf.read(ROOT / f"audio/voice2/{l['id']}.wav"); x = x if x.ndim == 1 else x.mean(1)
     hop = sr // FPS

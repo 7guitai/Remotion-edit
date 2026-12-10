@@ -178,7 +178,7 @@ const Bars: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => {
   );
 };
 const Wheel: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => {
-  const R = 150, x = 250 + ((lt * 70) % 400), ang = ((x - 250) / R) * 57.3;
+  const R = 150, x = 200 + ((lt * 70) % 260), ang = ((x - 250) / R) * 57.3;
   return (
     <div style={{ textAlign: "center", opacity: ease(lt) }}>
       <svg width={900} height={430} viewBox="0 0 900 430">

@@ -13,7 +13,7 @@ def put(buf, x, t, g=1.0):
     if i >= N: return
     x = x[: N - i]; buf[i:i + len(x)] += x * g
 vo = np.zeros(N); se = np.zeros(N)
-SEG = {"drumroll": 0.55, "quiz_q": 0.6, "switch": 0.7, "jajan": 0.7, "chanchan": 0.7, "pafu": 0.6}
+SEG = {"drumroll": 0.3, "quiz_q": 0.45, "switch": 0.5, "jajan": 0.55, "chanchan": 0.55, "kirakira": 0.35, "shock": 0.45}
 SEV = {}
 for k, (l, s) in enumerate(zip(TL["lines"], S["lines"])):
     put(vo, load(R / f"audio/voice2/{l['id']}.wav"), l["a"])
@@ -24,21 +24,35 @@ for k, (l, s) in enumerate(zip(TL["lines"], S["lines"])):
         t0 = (l["b"] + 0.05) if end else (l["a"] - (0.35 if name in ("switch",) else 0.08))
         if name == "drumroll":  # 次の行の頭で切る
             n = int(max(0.3, nxt - t0) * SR); x = x[:n].copy(); f = min(len(x), int(0.08 * SR)); x[-f:] *= np.linspace(1, 0, f)
-        put(se, x, max(0, t0), SEG.get(name, 0.5))
+        put(se, x, max(0, t0), SEG.get(name, 0.42))
         SEV.setdefault(l["id"], []).append([name, round(max(0, t0), 3)])
-# BGM（ループ・2秒クロスフェード）
-src = load(R / "assets/bgm/nandeshou.mp3"); xf = int(2 * SR); bg = np.zeros(N + len(src)); i = 0; ramp = np.linspace(0, 1, xf)
-while i < N:
-    seg = src.copy()
-    if i > 0: seg[:xf] *= ramp; bg[i:i + xf] *= 1 - ramp; bg[i + xf:i + len(seg)] = 0
-    bg[i:i + len(seg)] += seg; i += len(seg) - xf
-bg = bg[:N]
+# BGM: 章ごとに定番曲を切りかえる（OpenTracks）。章の頭で0.6秒クロスフェード。ツッコミ（fx "stop"）の瞬間は0.8秒止める
+CH_BGM = {"オープニング": "nandeshou", "01": "kaeru", "02": "nandeshou", "03": "honwaka", "04": "oikake", "05": "honwaka", "まとめ": "kaeru"}
+LEV = {"nandeshou": 1.0, "kaeru": 1.0, "honwaka": 0.9, "oikake": 0.8}
+segs = []
+for l, s_ in zip(TL["lines"], S["lines"]):
+    key = s_["chapter"].split(" ")[0]
+    if not segs or segs[-1][0] != key: segs.append([key, l["a"] - (0.4 if segs else 0)])
+bg = np.zeros(N); cache = {}
+for j, (key, t0) in enumerate(segs):
+    t1 = segs[j + 1][1] if j + 1 < len(segs) else TL["duration"]
+    name = CH_BGM[key]
+    if name not in cache:
+        x = load(R / f"assets/bgm/{name}.mp3"); cache[name] = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * LEV[name] * 0.055
+    src = cache[name]; n = int((t1 - t0 + 0.6) * SR); rep = np.tile(src, n // len(src) + 1)[:n].copy()
+    f = int(0.6 * SR); rep[:f] *= np.linspace(0, 1, f); rep[-f:] *= np.linspace(1, 0, f)
+    i0 = int(t0 * SR); rep = rep[: N - i0]; bg[i0:i0 + len(rep)] += rep
+for l, s_ in zip(TL["lines"], S["lines"]):
+    if "stop" in s_["fx"]:
+        i0, i1 = int((l["a"] - 0.05) * SR), int((l["a"] + 0.8) * SR)
+        g = np.ones(i1 - i0); f = int(0.05 * SR); g[:f] = np.linspace(1, 0, f); g[f:-int(0.3 * SR)] = 0; g[-int(0.3 * SR):] = np.linspace(0, 1, int(0.3 * SR))
+        bg[i0:i1] *= g[: len(bg[i0:i1])]
 env = np.convolve((np.abs(vo) > 0.01).astype(float), np.ones(int(0.3 * SR)) / int(0.3 * SR), "same")
 tt = np.arange(N) / SR
 fade = np.minimum(1, np.minimum(tt / 0.8, (TL["duration"] - tt) / 2.5))
-bg = bg / np.abs(bg).max() * 0.20 * (1 - 0.45 * np.clip(env * 3, 0, 1)) * fade
+bg = bg * 0.9 * (1 - 0.45 * np.clip(env * 3, 0, 1)) * fade
 vo = vo / np.abs(vo).max() * 0.85
-mix = vo + bg + se * 0.55
+mix = vo + bg + se * 0.5
 mix /= max(1, np.abs(mix).max() / 0.95)
 (R / "audio/out").mkdir(parents=True, exist_ok=True)
 sf.write(R / "audio/out/mix2.wav", np.stack([mix, mix], 1), SR)
