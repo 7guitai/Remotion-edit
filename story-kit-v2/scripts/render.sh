@@ -10,7 +10,7 @@ if grep -q '"style": *"chokotto"' "src/episodes/$ID.json" && [ "${SKIP_CAST:-0}"
   .venv/bin/python scripts/check_cast.py "$ID" ${DATE:+--date "$DATE"} || { echo "配役チェックで止めました（AGENTS.md「配役の幅」）"; exit 1; }
 fi
 FF="$(command -v ffmpeg || ls node_modules/@remotion/compositor-*/ffmpeg 2>/dev/null | head -1)"
-npx remotion render "$ID" "out/$ID.mp4" --log=error --concurrency=4
+npx remotion render "$ID" "out/$ID.mp4" --log=error --concurrency=4 ${BROWSER:+--browser-executable="$BROWSER"}
 # chokotto（v2）は 2 パス loudnorm で -14 LUFS。BGM なし版は VOICEONLY=1 のときだけ
 if grep -q '"style": *"chokotto"' "src/episodes/$ID.json"; then
   bash scripts/loudnorm.sh "out/$ID.mp4" "out/$ID-share.mp4" -14
