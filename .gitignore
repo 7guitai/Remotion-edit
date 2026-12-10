@@ -7,3 +7,6 @@ public/illustrations/*
 # フリーBGMも再配布禁止のためコミットしない（npm run assets で取得）
 public/bgm/
 __pycache__/
+
+# 1時間級ロングの音声は大きすぎる（300MB超、narration.wav は100MB超）のでコミットしない。台本JSONから作り直せる
+public/voice/ai-math-long/*.wav
