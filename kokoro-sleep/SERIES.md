@@ -10,7 +10,7 @@
 |---|----|-------|---------|------|
 | 1 | sleep-overthinking-60min | 考えごとが止まらない夜に | 3d1k7Ag_8UI | 12/9 |
 | 2 | sleep-kizukai-60min | 人に気を使いすぎて疲れた夜に | qoqvhBrkIA8 | 12/10 (木) 20:00 |
-| 3 | sleep-isshukan-60min | がんばりすぎた一週間の終わりに | (下記参照) | 12/12 (土) 20:00 |
+| 3 | sleep-isshukan-60min | がんばりすぎた一週間の終わりに | 71VB8DpkLys | 12/12 (土) 20:00 |
 
 テーマ候補（未使用）: 寂しさが消えない夜に / 自分を責めてしまう夜に / 将来が不安な夜に / 人間関係に疲れた日曜の夜に / 誰にも言えない悩みがある夜に / 家族のことで心がざわつく夜に / 失敗を引きずっている夜に / がんばる理由がわからなくなった夜に。過去回と章の中身（研究・比喩）が重ならないようにする。
 
@@ -22,3 +22,4 @@
 5. `nohup python3 scripts/build_sleep_video.py --script episodes/<id>.json &`（約40分）→ サムネとコンタクトシート確認、`ffmpeg -v error -i out/<id>/<id>.mp4 -f null -`
 6. アップ: デフォルトブランチの `physics-lab/scripts/upload-youtube.ts` を取り出して `node --experimental-strip-types upload-youtube.ts --channel=chokotto --video=... --desc-file=(1行目タイトル+概要欄) --tags=... --category-id=22 --thumb=...png --publish-at=YYYY-MM-DDT20:00:00+09:00`
 7. 再生リストに追加、mp4 を video-files ブランチに分割保存、この表を更新してコミット。
+- 概要欄の目次の直前に再生リストへのリンク（▼ 夜の心理学シリーズ…）を入れる。
