@@ -103,6 +103,13 @@ def unschedule(eid: str) -> None:
         with urllib.request.urlopen(req, timeout=60) as r:
             st = json.load(r)["status"]
         if st.get("publishAt"):
+            # PUT の返事は古い値のことがある。少し待って読み直す
+            import time
+            time.sleep(5)
+            req = urllib.request.Request(f"https://www.googleapis.com/youtube/v3/videos?part=status&id={e['video']}", headers={"Authorization": f"Bearer {tok}"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                st = json.load(r)["items"][0]["status"]
+        if st.get("publishAt"):
             sys.exit(f"予約が残っています: {e['video']} {st}")
         e["unscheduled"] = dt.datetime.now(JST).isoformat(timespec="seconds")
         print("予約を取り消し（非公開のまま）:", e["url"])
