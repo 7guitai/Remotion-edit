@@ -193,9 +193,9 @@ const Wheel: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => {
         {s.dent ? <ellipse cx={x} cy={362} rx={70} ry={10} fill="#7a4f2a" /> : null}
         <circle cx={x} cy={360} r={14} fill={GREEN} stroke="#fff" strokeWidth={4} />
         <text x={x} y={418} textAnchor="middle" fontSize={34} fontWeight={900} fill="#fff">{s.dent ? "わずかにへこむ" : "ここは止まっている"}</text>
-        <line x1={x} y1={360 - 2 * R} x2={x + 130} y2={360 - 2 * R} stroke={BLUE} strokeWidth={8} />
+        {s.dent ? null : <g><line x1={x} y1={360 - 2 * R} x2={x + 130} y2={360 - 2 * R} stroke={BLUE} strokeWidth={8} />
         <polygon points={`${x + 130},${360 - 2 * R - 16} ${x + 130},${360 - 2 * R + 16} ${x + 160},${360 - 2 * R}`} fill={BLUE} />
-        <text x={x + 170} y={360 - 2 * R + 12} fontSize={32} fontWeight={700} fill={BLUE}>上は2倍の速さ</text>
+        <text x={x + 170} y={360 - 2 * R + 12} fontSize={32} fontWeight={700} fill={BLUE}>上は2倍の速さ</text></g>}
       </svg>
     </div>
   );
@@ -214,12 +214,12 @@ const Polys: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => {
   return (
     <div style={{ display: "flex", flexWrap: "wrap", gap: 18, justifyContent: "center", width: 1000, margin: "0 auto" }}>
       {ns.map((n, i) => {
-        const shown = (n === 0 ? 99 : n) <= lim;
+        const shown = (n === 0 ? 99 : n) <= lim && (!s.step || lt > s.step * i);
         const rolls = n === 0 || n >= 16;
         const col = !shown ? "#c9c1b3" : rolls ? GREEN : RED;
         return (
           <div key={i} style={{ width: 220, padding: "14px 0", borderRadius: 22, background: PAPER, border: `4px solid ${shown ? col : "#e4dccd"}`, textAlign: "center",
-            opacity: shown ? ease(lt - 0.12 * i) : 0.5 }}>
+            opacity: shown ? (s.step ? 1 : ease(lt - 0.12 * i)) : 0.5 }}>
             <PolyIcon n={n} col={col} />
             <div style={{ fontSize: 44, fontWeight: 900, color: col }}>{n === 0 ? "円" : `${n}角形`} {shown ? (rolls ? "○" : "×") : ""}</div>
           </div>
@@ -239,6 +239,7 @@ const Tip: React.FC<{ s: Slide; lt: number }> = ({ lt }) => {
   });
   const piv = [Math.cos(Math.PI / 2 - Math.PI / n) * r, Math.sin(Math.PI / 2 - Math.PI / n) * r];
   const extra = 30 * tilt;
+  const gx = cx + r * Math.cos(Math.PI / n) * Math.sin((slope * Math.PI) / 180);
   return (
     <div style={{ textAlign: "center", opacity: ease(lt) }}>
       <svg width={900} height={470} viewBox="0 0 900 470">
@@ -250,8 +251,8 @@ const Tip: React.FC<{ s: Slide; lt: number }> = ({ lt }) => {
             <circle cx={piv[0]} cy={piv[1]} r={12} fill={GREEN} />
           </g>
         </g>
-        <line x1={cx} y1={cy - 160} x2={cx} y2={cy + 200} stroke={BLUE} strokeWidth={6} strokeDasharray="14 10" />
-        <text x={cx - 20} y={cy - 170} textAnchor="end" fontSize={34} fontWeight={900} fill={BLUE}>重心の真下</text>
+        <line x1={gx} y1={cy - 160} x2={gx} y2={cy + 200} stroke={BLUE} strokeWidth={6} strokeDasharray="14 10" />
+        <text x={gx - 20} y={cy - 170} textAnchor="end" fontSize={34} fontWeight={900} fill={BLUE}>重心の真下</text>
         
       </svg>
       <div style={{ fontSize: 46, fontWeight: 900, color: INK }}>重心の真下が、<span style={{ color: GREEN }}>下の角</span>より坂の下に出ると転がる</div>

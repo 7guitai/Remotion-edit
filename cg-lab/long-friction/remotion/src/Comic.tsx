@@ -154,18 +154,21 @@ export const Comic: React.FC = () => {
   const { fps, durationInFrames } = useVideoConfig();
   const t = frame / fps;
   let k = 0;
-  for (let i = 0; i < T.length; i++) if (t >= T[i].a - 0.1) k = i;
+  for (let i = 0; i < T.length; i++) if (t >= T[i].a - (CHSTART.has(i) ? 0 : 0.1)) k = i;
   const line = LINES[k], tm = T[k], res = RES[k];
   const lt = t - tm.a;
   const fx = line.fx;
+  const flt = lt - ((line as any).fxat ?? 0);
   const fL = Math.round(lt * fps);
   const zs = fx.includes("zoom") ? 1 + 0.05 * spring({ frame: fL, fps, config: { damping: 10, stiffness: 160 } }) : 1;
-  const sh = fx.includes("shake") && lt < 0.45 ? 1 - lt / 0.45 : 0;
+  const sh = fx.includes("shake") && flt >= 0 && flt < 0.45 ? 1 - flt / 0.45 : 0;
   const shake = [Math.sin(frame * 2.3) * 16 * sh, Math.cos(frame * 3.1) * 12 * sh];
-  const linesO = fx.includes("lines") ? interpolate(lt, [0, 0.05, 0.9, 1.2], [0, 0.85, 0.85, 0], clamp) : 0;
+  const linesO = fx.includes("lines") ? interpolate(flt, [0, 0.05, 0.9, 1.2], [0, 0.85, 0.85, 0], clamp) : 0;
   const flash = fx.includes("flash") ? interpolate(lt, [0, 0.05, 0.35], [0, 0.9, 0], clamp) : 0;
-  const wipeOn = CHSTART.has(k);
-  const wipe = wipeOn ? interpolate(lt, [-0.1, 0.18, 0.45], [-1, 0, 1], clamp) : 2;
+  let wj = -1;
+  CHSTART.forEach((j) => { if (Math.abs(t - T[j].a) < 0.4) wj = j; });
+  const wipeOn = wj >= 0;
+  const wipe = wipeOn ? interpolate(t - T[wj].a, [-0.35, -0.07, 0.07, 0.35], [-1, 0, 0, 1], clamp) : 2;
   // スライド（後出しの場合は、出るまで前のスライドを見せる）
   const showPrev = res.slide && res.slide.at === "end" && t < res.slideA;
   const slide = showPrev ? res.prev.slide : res.slide;
@@ -180,7 +183,7 @@ export const Comic: React.FC = () => {
   const col = line.who === "z" ? ZC : MC;
   const rows = breakJP(line.text, 22);
   const subSize = Math.min(rows.length > 2 ? 50 : 64, Math.floor(1180 / Math.max(...rows.map((r) => r.length))));
-  const popS = line.pop ? spring({ frame: fL - 2, fps, config: { damping: 14, stiffness: 220 } }) : 0;
+  const popS = line.pop ? spring({ frame: Math.round(flt * fps) - 2, fps, config: { damping: 14, stiffness: 220 } }) : 0;
   const fadeOut = interpolate(frame, [durationInFrames - 30, durationInFrames - 1], [1, 0], clamp);
   const df = demo ? frameOf(demo, demoLt) : 1;
   return (
@@ -199,7 +202,7 @@ export const Comic: React.FC = () => {
         {demo ? (
           <>
             {/* 実験映像を主役に：縦の映像を画面の高さいっぱいに */}
-            <div style={{ position: "absolute", left: 1030, top: 150, width: 506, height: 900, borderRadius: 26, overflow: "hidden", border: `7px solid #fff`,
+            <div style={{ position: "absolute", left: 1030, top: 172, width: 494, height: 878, borderRadius: 26, overflow: "hidden", border: `7px solid #fff`,
               boxShadow: "0 18px 40px rgba(0,0,0,0.45)", transform: `scale(${(0.75 + 0.25 * dIn) * zs}) rotate(${(1 - dIn) * 5}deg)` }}>
               <Img src={staticFile(`${demo.src}/f${pad(df)}.png`)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
               <div style={{ position: "absolute", top: 14, right: 14, fontSize: 30, fontWeight: 900, color: "#fff", background: "#e03131", padding: "4px 16px", borderRadius: 10 }}>
@@ -242,7 +245,7 @@ export const Comic: React.FC = () => {
       </AbsoluteFill>
       {wipeOn && wipe > -1 && wipe < 1 ? (
         <div style={{ position: "absolute", inset: -300, background: "#ffd43b", transform: `translateX(${wipe * 2600}px) skewX(-15deg)`, display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <div style={{ fontSize: 120, fontWeight: 900, color: INK }}>{line.chapter.replace(/^\d+ /, "")}</div>
+          <div style={{ fontSize: 120, fontWeight: 900, color: INK }}>{LINES[wj >= 0 ? wj : k].chapter.replace(/^\d+ /, "")}</div>
         </div>
       ) : null}
       <AbsoluteFill style={{ background: "#fff", opacity: flash }} />

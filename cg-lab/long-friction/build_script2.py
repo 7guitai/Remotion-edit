@@ -11,12 +11,12 @@ CH = None
 SAME = object()
 
 
-def ln(who, text, emo="normal", slide=None, demo=None, se=(), fx=(), pop=None, chapter=None, speech=None):
+def ln(who, text, emo="normal", slide=None, demo=None, se=(), fx=(), pop=None, chapter=None, speech=None, fxat=0.0):
     global CH
     if chapter:
         CH = chapter
     L.append({"id": f"c{len(L)+1:02d}", "who": who, "emo": emo, "text": text, "speech": speech or text.replace("\n", ""),
-              "slide": slide, "demo": demo, "se": list(se), "fx": list(fx), "pop": pop, "chapter": CH})
+              "slide": slide, "demo": demo, "se": list(se), "fx": list(fx), "pop": pop, "fxat": fxat, "chapter": CH})
 
 
 def Z(*a, **k): ln("z", *a, **k)
@@ -39,7 +39,7 @@ M("でもね、同じ本を車輪の上にのせると……\nたった4枚で�
 Z("ええっ、70枚が4枚に！？ 意味がわからないのだ！", "question", demo="keep", se=["me_ten"], pop="なんで！？")
 M("ほかにも、角ばった形は何角形から転がるのか。", "think", speech="ほかにも、かくばった形は、なんかくけいから、転がるのか。", slide= {"type": "question", "q": "何角形から\n転がる？"}, demo=D("polygon", 0.0, 12.0), se=["pa"])
 M("ゆで卵と生卵、長く回るのはどっちか。", "think", {"type": "question", "q": "ゆで卵と生卵\n長く回るのは？"}, D("eggspin", 11.4, 19.5), se=["pa"])
-M("今日は、摩擦と回転のふしぎを、3DCGの実験で暴いていくわよ。", "happy", TITLE, None, se=["jajan"], fx=["flash"],
+M("今日は、摩擦と回転のふしぎを、3DCGの実験で暴いていくわよ。", "happy", TITLE, None, se=["jajan"],
   speech="今日は、摩擦と回転のふしぎを、3DCGの実験で、暴いていくわよ。")
 Z("おもしろそうなのだ！ よろしくなのだ！", "happy", se=["kira"])
 
@@ -71,7 +71,7 @@ Z("えーと、0.35かける0.9は……3.15kgなのだ！", "wink", se=["piko"]
 M("桁がずれてる！ 0.32kgよ！", "think", se=["tsukkomi"], fx=["shake", "stop"], slide={"type": "formula", "f": "0.35 × 0.9kg ≒ 0.32kg", "note": "本と机（μ ≒ 0.35）"}, pop="桁ちがい！", speech="けたがずれてる！ 0.32キロよ！")
 M("気を取り直して。10円玉1枚は4.5g。320gを割ると……", "normal", {"type": "formula", "f": "320g ÷ 4.5g ＝ ？", "note": "10円玉1枚 ＝ 4.5g"},
   D("coins", 20.0, 27.4), se=["drumroll"], speech="気を取り直して。10円玉1枚は、4.5グラム。320グラムを割ると、")
-M("ちょうど70枚！ 計算どおりね！", slide={"type": "formula", "f": "320g ÷ 4.5g ≒ 70枚", "note": "これが「70枚」の正体"}, emo="happy", demo="keep", se=["rollend"], fx=["zoom", "lines"], pop="ピッタリ70枚！")
+M("約70枚！ 計算どおりね！", slide={"type": "formula", "f": "320g ÷ 4.5g ≒ 70枚", "note": "これが「70枚」の正体"}, emo="happy", demo="keep", se=["rollend"], fx=["zoom", "lines"], pop="約70枚！")
 M("おもしろいのは、面積が関係ないこと。\n本を立てても寝かせても、\n摩擦はほぼ同じなの。", "normal", {"type": "area"}, None,
   speech="おもしろいのは、面積が、関係ないこと。本を立てても、寝かせても、摩擦は、ほぼ同じなの。")
 Z("え、広いほうがこすれて重そうなのだ……", "question", se=["me_ten"])
@@ -107,7 +107,7 @@ Z("車輪って、なんで丸いのだ？ 四角じゃダメなのだ？", "que
 M("じゃあ実験。傾き12度の坂に、\n真ちゅうの正多角形を、3角形から\n順に置いてみるわ。", "normal",
   {"type": "question", "q": "傾き12°の坂\n何角形から転がる？"}, D("polygon", 0.0, 5.2), se=["quiz_q"],
   speech="じゃあ、実験。傾き12度の坂に、真ちゅうの、せいたかくけいを、さんかくけいから、順に置いてみるわ。")
-Z("3角形、4角形、6角形、8角形、12角形……びくともしないのだ。", "question", {"type": "polys", "upto": 12}, D("polygon", 1.5, 9.2),
+Z("3角形、4角形、6角形、8角形、12角形……びくともしないのだ。", "question", {"type": "polys", "upto": 12, "step": 1.2}, D("polygon", 1.5, 9.2),
   se=["pokupoku"], speech="さんかくけい、しかくけい、ろっかくけい、はっかくけい、じゅうにかくけい、、びくともしないのだ。")
 M("そして16角形で……", "think", demo=D("polygon", 9.0, 12.3, 0.6), se=["drumroll"], speech="そして、じゅうろっかくけいで、")
 Z("転がったのだー！！", "alert", slide={"type": "polys", "upto": 16, "cont": True}, demo="keep", se=["rollend", "@end:kirakira"], fx=["zoom", "lines"], pop="転がった！！")
@@ -130,9 +130,9 @@ M("最後は回転。見た目がそっくりな、ゆで卵と生卵を、同�
   D("eggspin", 10.0, 13.5), se=["switch"], chapter="05 ゆで卵と生卵",
   speech="最後は、回転。見た目がそっくりな、ゆで卵と生卵を、同時に、回すわよ。")
 Z("どっちも卵なのだ。同じに決まってるのだ。", "wink", demo="keep", se=["piko"])
-M("それが……", "think", demo=D("eggspin", 15.8, 21.0), se=["drumroll"])
+M("それが……", "think", demo=D("eggspin", 15.8, 20.6), se=["drumroll"])
 Z("生卵だけ、すぐ止まったのだ！ ゆで卵は立ち上がったのだ！？", "alert", slide={"type": "big", "value": "ゆで卵の勝ち", "note": "生卵はすぐ止まる"}, demo="keep", se=["rollend"], fx=["zoom", "lines"],
-  pop="立った！？")
+  pop="立った！？", fxat=2.0)
 M("回っている物は、回り続けようとするの。これを「回転の慣性」というわ。", "normal",
   {"type": "formula", "f": "回っている物は、回り続けようとする", "note": "回転の慣性"}, None, se=["shakin"],
   speech="回っている物は、回り続けようとするの。これを、回転の慣性というわ。")
@@ -156,7 +156,7 @@ SUM = ["摩擦力 ＝ μ × 押しつける力（面積は関係ない）", "転
 M("まとめ！ 摩擦は、ミューかける押しつける力。転がれば、ほとんどこすれない。", "happy", {"type": "summary", "items": SUM, "n": 2}, None,
   se=["switch"], chapter="まとめ", speech="まとめ！ 摩擦は、ミューかける、押しつける力。転がれば、ほとんど、こすれない。")
 Z("多角形は坂しだい、生卵は中身がブレーキ、なのだ！", "happy", {"type": "summary", "items": SUM, "n": 4, "cont": True}, None, se=["pa"], speech="たかくけいは坂しだい、生卵は中身がブレーキ、なのだ！")
-Z("身の回りで「これ実は転がってる！」ってもの、コメントで教えてほしいのだ！", "wink", TITLE, None, se=["kira"])
+Z("身の回りで「これ実は転がってる！」ってもの、コメントで教えてほしいのだ！", "wink", {"type": "question", "q": "身の回りの\n「実は転がってる」もの\nコメント欄で教えて！"}, None, se=["kira"])
 M("ご視聴ありがとう。チャンネル登録もよろしくね。", "happy", se=["@end:chanchan"])
 
 out = {"title": "すべる・転がる・回るの物理（コミカル版）",

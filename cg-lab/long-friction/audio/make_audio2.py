@@ -22,6 +22,7 @@ for k, (l, s) in enumerate(zip(TL["lines"], S["lines"])):
         end = name.startswith("@end:"); name = name.replace("@end:", "")
         x = load(R / f"assets/se/{name}.mp3"); x = x / (np.abs(x).max() + 1e-9)
         t0 = (l["b"] + 0.05) if end else (l["a"] - (0.35 if name in ("switch",) else 0.45 if name in ("shock", "odoroku") else 0.08))
+        if name == "drumroll": t0 = max(t0, l["b"] - 1.6)   # 溜めは行の終わりの1.6秒だけ
         if name == "drumroll":  # 次の行の頭で切る
             n = int(min(1.8, max(0.3, nxt - t0)) * SR); x = x[:n].copy(); f = min(len(x), int(0.08 * SR)); x[-f:] *= np.linspace(1, 0, f)
         put(se, x, max(0, t0), SEG.get(name, 0.42))
