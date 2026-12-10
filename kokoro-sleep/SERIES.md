@@ -1,0 +1,23 @@
+# 夜の心理学シリーズ（ちょこっと日和・60分睡眠動画）運用メモ
+
+- 公開: 毎週 月・水・土 20:00 JST（予約公開）。制作は前日（日・火・金）にクラウドで行う。
+- 再生リスト: PLIumCLX7PpmE「【睡眠導入・聞き流し60分】夜の心理学シリーズ」（公開）。新作は必ず追加。
+- 20時枠は Zenbook の自動投稿（Drive `動画制作/v2アップ待ち` の横動画）と同じ枠。アップ前に、同じ日の 20:00 JST に予約済み動画がないか、v2アップ待ち直下に横動画が待っていないか確認する。
+
+## 公開済み・予約済み
+| # | id | テーマ | YouTube | 公開 |
+|---|----|-------|---------|------|
+| 1 | sleep-overthinking-60min | 考えごとが止まらない夜に | 3d1k7Ag_8UI | 12/9 |
+| 2 | sleep-kizukai-60min | 人に気を使いすぎて疲れた夜に | qoqvhBrkIA8 | 12/10 (木) 20:00 |
+| 3 | sleep-isshukan-60min | がんばりすぎた一週間の終わりに | (下記参照) | 12/12 (土) 20:00 |
+
+テーマ候補（未使用）: 寂しさが消えない夜に / 自分を責めてしまう夜に / 将来が不安な夜に / 人間関係に疲れた日曜の夜に / 誰にも言えない悩みがある夜に / 家族のことで心がざわつく夜に / 失敗を引きずっている夜に / がんばる理由がわからなくなった夜に。過去回と章の中身（研究・比喩）が重ならないようにする。
+
+## クラウドでの作り方（1本 約1.5時間、うちレンダリング約40分）
+1. `sudo dockerd &` → `sudo docker run -d --network host voicevox/voicevox_engine:cpu-latest`（`curl localhost:50021/version` で確認。エンジン無しだと web API に落ちて遅く、声も変わるので必ず確認）
+2. 台本は `episodes/<id>.txt` に書く（書式は `scripts/txt_to_episode.py` 冒頭）。20章、1章 18〜25行、合計 約11,000字が目安。字幕1行28字以内。
+3. `python3 -I scripts/txt_to_episode.py episodes/<id>.txt episodes/sleep-overthinking-60min.json episodes/<id>.json`
+4. `python3 scripts/fetch_and_voice.py --script episodes/<id>.json` → 合計 57〜60分か確認。足りなければ行を足すか `!outroSeconds`（音楽だけの時間、360〜480）で調整し、概要文の「最後のN分間」も合わせる。
+5. `nohup python3 scripts/build_sleep_video.py --script episodes/<id>.json &`（約40分）→ サムネとコンタクトシート確認、`ffmpeg -v error -i out/<id>/<id>.mp4 -f null -`
+6. アップ: デフォルトブランチの `physics-lab/scripts/upload-youtube.ts` を取り出して `node --experimental-strip-types upload-youtube.ts --channel=chokotto --video=... --desc-file=(1行目タイトル+概要欄) --tags=... --category-id=22 --thumb=...png --publish-at=YYYY-MM-DDT20:00:00+09:00`
+7. 再生リストに追加、mp4 を video-files ブランチに分割保存、この表を更新してコミット。
