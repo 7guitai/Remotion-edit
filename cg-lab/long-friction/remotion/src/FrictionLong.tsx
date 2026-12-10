@@ -99,18 +99,20 @@ const Graph: React.FC<{ s: Slide; lt: number }> = ({ lt }) => {
       <svg width={900} height={460} viewBox="0 0 900 460">
         <line x1={80} y1={380} x2={860} y2={380} stroke={INK} strokeWidth={5} />
         <line x1={80} y1={380} x2={80} y2={40} stroke={INK} strokeWidth={5} />
-        <text x={860} y={425} textAnchor="end" fontSize={34} fontWeight={700} fill={SUB}>引く力 →</text>
-        <text x={95} y={40} fontSize={34} fontWeight={700} fill={SUB}>摩擦力</text>
+        <text x={860} y={425} textAnchor="end" fontSize={42} fontWeight={900} fill={SUB}>引く力 →</text>
+        <text x={95} y={40} fontSize={42} fontWeight={900} fill={SUB}>摩擦力</text>
         <polyline points={pts.map((q) => q.join(",")).join(" ")} fill="none" stroke={ORANGE} strokeWidth={9} strokeLinejoin="round" />
-        {p > 0.47 ? <text x={420} y={75} fontSize={38} fontWeight={900} fill={ORANGE}>静止摩擦（最大）</text> : null}
-        {p > 0.7 ? <text x={600} y={150} fontSize={38} fontWeight={900} fill={BLUE}>動摩擦</text> : null}
-        {p > 0.47 ? <text x={400} y={350} fontSize={34} fontWeight={700} fill={INK}>動き出す！</text> : null}
+        {p > 0.47 ? <text x={420} y={75} fontSize={46} fontWeight={900} fill={ORANGE}>静止摩擦（最大）</text> : null}
+        {p > 0.7 ? <text x={600} y={150} fontSize={46} fontWeight={900} fill={BLUE}>動摩擦</text> : null}
+        {p > 0.47 ? <text x={400} y={350} fontSize={42} fontWeight={900} fill={INK}>動き出す！</text> : null}
       </svg>
     </div>
   );
 };
 const Area: React.FC<{ s: Slide; lt: number }> = ({ lt }) => (
-  <div style={{ display: "flex", gap: 70, justifyContent: "center", alignItems: "flex-end", opacity: ease(lt) }}>
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", opacity: ease(lt) }}>
+  <div style={{ fontSize: 58, fontWeight: 900, color: ORANGE, marginBottom: 20, opacity: ease(lt - 1.0) }}>摩擦の合計は ほぼ同じ</div>
+  <div style={{ display: "flex", gap: 70, justifyContent: "center", alignItems: "flex-end" }}>
     {[0, 1].map((i) => (
       <div key={i} style={{ textAlign: "center" }}>
         <svg width={380} height={340} viewBox="0 0 380 340">
@@ -125,7 +127,7 @@ const Area: React.FC<{ s: Slide; lt: number }> = ({ lt }) => (
         <div style={{ fontSize: 42, fontWeight: 900, color: INK }}>{i === 0 ? "寝かせる：広く・弱く" : "立てる：せまく・強く"}</div>
       </div>
     ))}
-    <div style={{ position: "absolute", top: 40, left: 0, right: 0, textAlign: "center", fontSize: 58, fontWeight: 900, color: ORANGE, opacity: ease(lt - 1.0) }}>摩擦の合計は ほぼ同じ</div>
+  </div>
   </div>
 );
 const Table: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => {
@@ -219,7 +221,7 @@ const Polys: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => {
           <div key={i} style={{ width: 220, padding: "14px 0", borderRadius: 22, background: PAPER, border: `4px solid ${shown ? col : "#e4dccd"}`, textAlign: "center",
             opacity: shown ? ease(lt - 0.12 * i) : 0.5 }}>
             <PolyIcon n={n} col={col} />
-            <div style={{ fontSize: 40, fontWeight: 900, color: col }}>{n === 0 ? "円" : `${n}角形`} {shown ? (rolls ? "○" : "×") : ""}</div>
+            <div style={{ fontSize: 48, fontWeight: 900, color: col }}>{n === 0 ? "円" : `${n}角形`} {shown ? (rolls ? "○" : "×") : ""}</div>
           </div>
         );
       })}
@@ -250,7 +252,7 @@ const Tip: React.FC<{ s: Slide; lt: number }> = ({ lt }) => {
         </g>
         <line x1={cx} y1={cy - 160} x2={cx} y2={cy + 200} stroke={BLUE} strokeWidth={6} strokeDasharray="14 10" />
         <text x={cx - 20} y={cy - 170} textAnchor="end" fontSize={34} fontWeight={900} fill={BLUE}>重心の真下</text>
-        <text x={cx + 150} y={cy + 190} fontSize={34} fontWeight={900} fill={GREEN}>下の角（支点）</text>
+        <text x={cx + 120} y={cy + 150} fontSize={34} fontWeight={900} fill={GREEN}>下の角（支点）</text>
       </svg>
       <div style={{ fontSize: 46, fontWeight: 900, color: INK }}>重心の真下が、<span style={{ color: GREEN }}>下の角</span>より坂の下に出ると転がる</div>
     </div>

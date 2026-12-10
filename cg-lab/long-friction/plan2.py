@@ -15,6 +15,7 @@ for i, l in enumerate(S["lines"]):
     if l["pop"]: gap = max(gap, 0.4)
     if nxt and nxt["who"] == "z" and nxt["emo"] == "wink": gap = max(gap, 0.45)   # ボケの前の間
     if nxt and "tsukkomi" in nxt["se"]: gap = 0.12                                # ツッコミは食い気味に
+    if nxt and ("shock" in nxt["se"] or "odoroku" in nxt["se"]): gap = max(gap, 0.5)  # 驚きの効果音を声の前に置く
     if nxt and nxt["slide"] and nxt["slide"]["type"] in ("chapter", "title"): gap = 0.9
     x, sr = sf.read(ROOT / f"audio/voice2/{l['id']}.wav"); x = x if x.ndim == 1 else x.mean(1)
     hop = sr // FPS
