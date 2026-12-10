@@ -1,0 +1,9 @@
+node_modules/
+out/
+public/voice/
+public/bgm/
+.stills/
+.venv/
+.stills/
+out/
+.DS_Store

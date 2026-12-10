@@ -1,0 +1,140 @@
+// 1ファイル＝1本の動画。新しい話を作ったら、ここに import を1行と EPISODES に1行足す
+import basuteiSofuStoryShort from "./basutei-sofu-story-short.json";
+import bentoMemoStoryShort from "./bento-memo-story-short.json";
+import chichiKageStoryShort from "./chichi-kage-story-short.json";
+import hashiraSekurabeStoryShort from "./hashira-sekurabe-story-short.json";
+import karaageOmakeStoryShort from "./karaage-omake-story-short.json";
+import kiiroiKasaStoryShort from "./kiiroi-kasa-story-short.json";
+import kippuSofuStoryShort from "./kippu-sofu-story-short.json";
+import machigaiDenwaStoryShort from "./machigai-denwa-story-short.json";
+import magattaYasaiStoryShort from "./magatta-yasai-story-short.json";
+import otsukaiPurinStoryShort from "./otsukai-purin-story-short.json";
+import sakaOjisanStoryShort from "./saka-ojisan-story-short.json";
+import tokuninashiNikkiStoryShort from "./tokuninashi-nikki-story-short.json";
+import toomawariHahaStoryShort from "./toomawari-haha-story-short.json";
+import tegaraDorobouSukattoShort from "./tegara-dorobou-sukatto-short.json";
+import tanaKuzushiChokottoShort from "./tana-kuzushi-chokotto-short.json";
+import tanaKuzushiV2ChokottoShort from "./tana-kuzushi-v2-chokotto-short.json";
+import yudoinTomaruChokottoShort from "./yudoin-tomaru-chokotto-short.json";
+import saigoJunbanChokottoShort from "./saigo-junban-chokotto-short.json";
+import okusekiChokottoShort from "./okuseki-chokotto-short.json";
+import yuhanKikuChokottoShort from "./yuhan-kiku-chokotto-short.json";
+import kinyoKaereChokottoShort from "./kinyo-kaere-chokotto-short.json";
+import yoruEnpitsuStoryShort from "./yoru-enpitsu-story-short.json";
+
+// enter＝出方（最初の0.4秒）、anim＝そのあとずっと続く動き。どちらも足もと（下の真ん中）を軸に動く
+export type Layer = {
+  src: string; // public/story/ のファイル名
+  x: number; // 中心の x（画面 1080×1920 の座標）
+  y: number; // 上端の y（画面 1080×1920 の座標。上の帯 300px の下から場面）
+  w: number; // 幅
+  flip?: boolean; // 左右反転
+  rot?: number; // 傾き（度）
+  at?: number; // 出てくる秒（カットの頭から）
+  enter?: "pop" | "slideL" | "slideR" | "rise" | "drop" | "fade" | "none";
+  anim?: "breathe" | "bob" | "sway" | "shake" | "hop" | "float" | "nod" | "bow" | "none";
+  outline?: boolean; // sukatto 形式：白いフチ（既定 true。物は false にしてもよい）
+};
+
+// sukatto 形式（2ch スカッと風）だけで使う演出
+export type Mark = {
+  type: "anger" | "sweat" | "shock" | "exclaim" | "question" | "sparkle" | "gloomLines" | "blush" | "heart" | "word";
+  text?: string; // word：書き文字（「ハッ！」など）
+  color?: string; // word の色
+  rot?: number; // word の傾き
+  x: number;
+  y: number;
+  size: number;
+  at?: number; // 出る秒
+};
+export type Se = { file: string; at?: number; volume?: number }; // public/se/ の効果音
+
+export type StorySlide = {
+  type: "story";
+  text: string; // 字幕（\n で改行。1行10文字前後・2〜3行）
+  speech?: string; // 読み上げ用（「、」で間。誤読はひらがなで）
+  seconds: number; // カットの長さ。読み上げがあれば「読み上げ＋0.8秒」より短くならない
+  textSize?: number; // 字幕の大きさ（省略で自動：一番長い行が横幅に収まる大きさ、最大92px）
+  bg?: string; // public/story/ の背景
+  bgColor?: string; // 背景なしのときの色
+  bgBlur?: boolean;
+  layers?: Layer[];
+  past?: boolean; // 回想（セピア）
+  note?: { text: string; x: number; y: number; w: number; rot?: number; at?: number; color?: string }; // 手書き風のメモ（at はフレーム）
+  pile?: boolean; // 山のようなメモ（弁当のメモの話専用。最後の1枚は「今日も\nがんばれ」）
+  endCard?: boolean; // 最後の言葉だけの暗い画面
+  // ↓ sukatto 形式
+  cap?: "red" | "blue" | "green" | "orange" | "black" | "navy" | "pink"; // 字幕の色（話し手の色分け。capStyle outline ではフチの色）
+  flash?: boolean; // カットの頭で白く光る
+  bgmMute?: boolean; // このカットだけ BGM を止める（決めの一言）
+  hold?: number; // v2：読み上げのあとに足す間（秒）
+  pitch?: number; // VOICEVOX pitchScale（感情の強いセリフだけ +0.03〜0.06）
+  intonation?: number; // VOICEVOX intonationScale（既定 1.0、強い感情は 1.2〜1.4）
+  who?: string; // v2：字幕の上に出す話し手の名札（例「田村先輩」）
+  fx?: "shuchu" | "burstRed" | "burstYellow" | "gloom" | "sparkle"; // 背景の上・人物の下の演出
+  fxColor?: string;
+  marks?: Mark[];
+  camera?: "shake";
+  se?: Se | Se[];
+  speaker?: number; // このカットだけ声を変える（VOICEVOX）
+  speed?: number;
+  zoom?: "in" | "out" | "left" | "right"; // chokotto：ケンバーンズの向き（省略でカット番号から自動）
+};
+
+export type Episode = {
+  id: string;
+  style?: "story" | "sukatto" | "chokotto"; // sukatto＝2ch スカッと風（SukattoPage）、chokotto＝v2（SukattoPage＋0秒目完成画面・ループ終わり・ケンバーンズ）
+  seCredit?: string;
+  title: string;
+  storyTitle: string[]; // 上の帯 [シリーズ名, 作品名]
+  voice?: { speaker: number; speed: number; name: string };
+  bgm?: { file: string; title: string; credit: string; page?: string; opentracks?: number; track?: number };
+  bgmVolume?: number;
+  // chokotto：真相のカットで BGM を切り替える。bgm2 は slides[bgm2At] の頭から流れる
+  bgm2?: { file: string; title: string; credit: string; page?: string; opentracks?: number; track?: number };
+  bgm2At?: number;
+  bgm2Volume?: number;
+  // 3 曲目（真相〜後日談）。bgm3 は slides[bgm3At] の頭から流れる
+  bgm3?: { file: string; title: string; credit: string; page?: string; opentracks?: number; track?: number };
+  bgm3At?: number;
+  bgm3Volume?: number;
+  fps?: number; // 書き出しのフレームレート（既定 30。chokotto は 60 にできる）
+  head?: "two"; // 上の帯を 2 行（storyTitle[0] シリーズ名＋[1] 題）にする
+  capStyle?: "outline"; // 字幕を「白い文字＋話し手の色のフチ」にする（参考動画の型）
+  voiceNames?: string[];
+  description?: string;
+  hashtags?: string[];
+  illustrations?: Record<string, { credit?: string }>;
+  slides: StorySlide[];
+};
+
+export const EPISODES: Episode[] = [
+  basuteiSofuStoryShort,
+  bentoMemoStoryShort,
+  chichiKageStoryShort,
+  hashiraSekurabeStoryShort,
+  karaageOmakeStoryShort,
+  kiiroiKasaStoryShort,
+  kippuSofuStoryShort,
+  machigaiDenwaStoryShort,
+  magattaYasaiStoryShort,
+  otsukaiPurinStoryShort,
+  sakaOjisanStoryShort,
+  tokuninashiNikkiStoryShort,
+  tegaraDorobouSukattoShort,
+  tanaKuzushiChokottoShort,
+  tanaKuzushiV2ChokottoShort,
+  toomawariHahaStoryShort,
+  yoruEnpitsuStoryShort,
+  yudoinTomaruChokottoShort,
+  saigoJunbanChokottoShort,
+  kinyoKaereChokottoShort,
+  yuhanKikuChokottoShort,
+  okusekiChokottoShort,
+] as unknown as Episode[];
+
+export const getEpisode = (id: string): Episode => {
+  const ep = EPISODES.find((e) => e.id === id);
+  if (!ep) throw new Error(`エピソードがありません: ${id}`);
+  return ep;
+};

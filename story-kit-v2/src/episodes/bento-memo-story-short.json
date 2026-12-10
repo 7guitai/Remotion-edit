@@ -1,0 +1,306 @@
+{
+  "id": "bento-memo-story-short",
+  "title": "母の弁当に入っていたメモ【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "母の弁当のメモ"
+  ],
+  "bgm": {
+    "file": "10do.mp3",
+    "title": "10℃",
+    "credit": "しゃろう",
+    "page": "https://opentracks.com/bgm/detail/12420",
+    "opentracks": 12420
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "🍱",
+      "irasutoya": "いらすとや（背景・人物・お弁当）",
+      "credit": "いらすとや"
+    }
+  },
+  "slides": [
+    {
+      "type": "story",
+      "text": "高校生のころ\n母の弁当が恥ずかしかった",
+      "seconds": 3.38,
+      "past": true,
+      "bg": "bg_classroom2.png",
+      "layers": [
+        {
+          "src": "plain_bento.png",
+          "x": 540,
+          "y": 980,
+          "w": 560,
+          "rot": -6,
+          "enter": "drop",
+          "anim": "float"
+        }
+      ],
+      "speech": "高校生のころ、母の弁当が、恥ずかしかった。"
+    },
+    {
+      "type": "story",
+      "text": "いつも白いごはんと\n茶色いおかずだけ",
+      "seconds": 3.27,
+      "past": true,
+      "bgColor": "#f4ead6",
+      "layers": [
+        {
+          "src": "plain_bento.png",
+          "x": 540,
+          "y": 760,
+          "w": 720,
+          "rot": -4,
+          "enter": "pop",
+          "anim": "float"
+        }
+      ],
+      "speech": "いつも白いごはんと、茶色いおかずだけ。"
+    },
+    {
+      "type": "story",
+      "text": "友だちのお弁当は\nみんなかわいかった",
+      "seconds": 3.27,
+      "past": true,
+      "bgColor": "#fde7ef",
+      "layers": [
+        {
+          "src": "kyaraben.png",
+          "x": 540,
+          "y": 760,
+          "w": 820,
+          "rot": 3,
+          "enter": "pop",
+          "anim": "bob"
+        }
+      ],
+      "speech": "友だちのお弁当は、みんなかわいかった。"
+    },
+    {
+      "type": "story",
+      "text": "「もっとかわいいのにしてよ！」\nって言ってしまった",
+      "seconds": 4.04,
+      "past": true,
+      "bg": "bg_kitchen.png",
+      "layers": [
+        {
+          "src": "mom_cry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "breathe"
+        }
+      ],
+      "speech": "もっとかわいいのにしてよ！って、言ってしまった。"
+    },
+    {
+      "type": "story",
+      "text": "次の日から\nお弁当に小さなメモが\n入るようになった",
+      "seconds": 3.93,
+      "past": true,
+      "bgColor": "#f4ead6",
+      "layers": [
+        {
+          "src": "plain_bento.png",
+          "x": 540,
+          "y": 900,
+          "w": 620,
+          "rot": -4,
+          "enter": "drop",
+          "anim": "breathe"
+        }
+      ],
+      "note": {
+        "text": "今日も\nがんばれ",
+        "x": 690,
+        "y": 700,
+        "w": 480,
+        "rot": 8,
+        "at": 14
+      },
+      "speech": "次の日から、お弁当に、小さなメモが入るようになった。"
+    },
+    {
+      "type": "story",
+      "text": "私は恥ずかしくて\n読まずに捨てていた",
+      "seconds": 3.27,
+      "past": true,
+      "bg": "bg_classroom.png",
+      "layers": [
+        {
+          "src": "trash.png",
+          "x": 540,
+          "y": 900,
+          "w": 700,
+          "enter": "drop",
+          "anim": "none"
+        }
+      ],
+      "speech": "私は恥ずかしくて、読まずに捨てていた。"
+    },
+    {
+      "type": "story",
+      "text": "社会人になった年の冬\n母が倒れた",
+      "seconds": 2.8,
+      "bg": "bg_hospital.png",
+      "layers": [],
+      "speech": "社会人になった年の冬、母が倒れた。"
+    },
+    {
+      "type": "story",
+      "text": "「お弁当、作れなくて\nごめんね」と笑った",
+      "seconds": 3.49,
+      "bg": "bg_hospital.png",
+      "layers": [
+        {
+          "src": "mom_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "fade",
+          "anim": "nod"
+        }
+      ],
+      "speech": "お弁当、作れなくてごめんね。と、母は笑った。"
+    },
+    {
+      "type": "story",
+      "text": "家に帰って\n母の机の引き出しを開けると",
+      "seconds": 3.38,
+      "bg": "bg_kitchen.png",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "desk.png",
+          "x": 540,
+          "y": 720,
+          "w": 860,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ],
+      "speech": "家に帰って、母の机の引き出しを開けると。"
+    },
+    {
+      "type": "story",
+      "text": "書いたメモの下書きが\n山のように残っていた",
+      "seconds": 4.2,
+      "bgColor": "#e9dcc3",
+      "pile": true,
+      "speech": "書いたメモの下書きが、山のように残っていた。"
+    },
+    {
+      "type": "story",
+      "text": "いちばん下の1枚には\nこう書いてあった",
+      "seconds": 4.4,
+      "bgColor": "#e9dcc3",
+      "note": {
+        "text": "読まなくていいよ。\nお母さんが\n書きたいだけだから",
+        "x": 540,
+        "y": 720,
+        "w": 860,
+        "rot": -3,
+        "at": 10
+      },
+      "speech": "いちばん下の1枚には、こう書いてあった。読まなくていいよ。お母さんが、書きたいだけだから。"
+    },
+    {
+      "type": "story",
+      "text": "涙が止まらなかった",
+      "seconds": 2.8,
+      "bg": "bg_kitchen.png",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "dau_cry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "shake"
+        }
+      ],
+      "speech": "涙が、止まらなかった。"
+    },
+    {
+      "type": "story",
+      "text": "今は私が\n母のお弁当を作っている",
+      "seconds": 3.05,
+      "bg": "bg_kitchen.png",
+      "layers": [
+        {
+          "src": "mom_laugh.png",
+          "x": 760,
+          "y": 880,
+          "w": 600,
+          "enter": "slideR",
+          "anim": "hop"
+        },
+        {
+          "src": "dau_smile.png",
+          "x": 320,
+          "y": 880,
+          "w": 600,
+          "enter": "slideL",
+          "anim": "hop",
+          "at": 0.3
+        }
+      ],
+      "speech": "今は私が、母のお弁当を作っている。"
+    },
+    {
+      "type": "story",
+      "text": "メモを1枚\nそえて",
+      "seconds": 2.8,
+      "bgColor": "#f4ead6",
+      "layers": [
+        {
+          "src": "plain_bento.png",
+          "x": 540,
+          "y": 900,
+          "w": 620,
+          "rot": 4,
+          "enter": "drop",
+          "anim": "breathe"
+        }
+      ],
+      "note": {
+        "text": "いつも\nありがとう",
+        "x": 380,
+        "y": 700,
+        "w": 480,
+        "rot": -7,
+        "at": 12
+      },
+      "speech": "メモを1枚、そえて。"
+    },
+    {
+      "type": "story",
+      "endCard": true,
+      "seconds": 4.5,
+      "text": "あなたの「当たり前」は\n誰かが毎日\n続けてくれている\nことかもしれない",
+      "speech": "あなたの当たり前は、誰かが毎日、続けてくれていることかもしれない。"
+    }
+  ],
+  "description": "母の弁当が恥ずかしかった私。毎日入っていた小さなメモの意味を知ったのは、ずっとあとのことでした。\n※この話はフィクションです。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "母の愛",
+    "お弁当",
+    "Shorts"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  }
+}

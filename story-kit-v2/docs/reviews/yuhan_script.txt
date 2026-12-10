@@ -1,0 +1,40 @@
+【泣ける話】毎晩7時、夕飯のメニューだけ聞いて切る娘→理由を知った結果...
+帯: ['ちょこっと日和', '夕飯だけ聞く娘']
+主人公: 70代の一人暮らしの父（いらすとや：電話をしている高齢男性の表情）、娘（電話をする会社員女性・茶髪ベージュに塗り替え）
+01 [娘] お父さん 晩ごはん何食べた？   〔絵: jii_angry.png, cupmen.png / 背景 bg_washitsu.jpg〕
+02 [父] またそれか… カップめんだ   〔絵: jii_angry.png / gloom〕
+03 [娘] そう じゃあね   〔絵: musume_smile.png / 背景 bg_kitchen_yoru.jpg〕
+04 [ナレ(父の心の声)] 電話はそれだけで 切れた   〔絵: cupmen.png / 背景 bg_washitsu.jpg〕
+05 [ナレ(父の心の声)] 妻が亡くなって 3年   〔絵: jii_cry.png / 背景 bg_washitsu.jpg〕
+06 [ナレ(父の心の声)] 娘は毎晩7時に 電話をよこす   〔絵: musume_smile.png, jii_smile.png〕
+07 [ナレ(父の心の声)] 世間話もせず 聞くのは夕飯だけ   〔絵: jii_angry.png / 背景 bg_washitsu.jpg〕
+08 [父] ボケてないか 試してるのか…   〔絵: jii_angry.png / shuchu〕
+09 [ナレ(父の心の声)] その晩も 7時ちょうど   〔絵: cupmen.png / 背景 bg_washitsu.jpg〕
+10 [娘] お父さん 今日は何食べた？   〔絵: musume_smile.png / 背景 bg_kitchen_yoru.jpg〕
+11 [父] いい加減に しろ！   〔絵: jii_angry.png / burstRed〕
+12 [父] 見張るなら もう電話するな！   〔絵: jii_angry.png / burstRed〕
+13 [娘] …ごめん   〔絵: musume_cry.png / gloom〕
+14 [ナレ(父の心の声)] その晩から 電話は鳴らない   〔絵: jii_cry.png / 背景 bg_washitsu.jpg〕
+15 [ナレ(父の心の声)] 三日後 娘から荷物が届いた   〔絵: gen_box.png / 背景 bg_genkan.png〕
+16 [ナレ(父の心の声)] 手作りのおかずが ぎっしり   〔絵: gen_box.png / 背景 bg_genkan.png〕
+17 [ナレ(父の心の声)] 肉じゃが 煮魚 卵焼き…   〔絵: nikujaga.png / 背景 bg_genkan.png〕
+18 [ナレ(父の心の声)] すき間に 一枚のメモ   〔絵: gen_box.png, ring_red.png / 背景 bg_genkan.png〕
+19 [ナレ(父の心の声)] 俺が毎晩答えた 夕飯だった   〔絵: memo_kondate.png / 背景 bg_genkan.png〕
+20 [ナレ(父の心の声)] 赤い字で 野菜ゼロ！   〔絵: memo_kondate.png〕
+21 [ナレ(父の心の声)] その下に 23時から作りおき   〔絵: memo_kondate.png〕
+22 [父] あいつ… 仕事のあとに…   〔絵: jii_cry.png / shuchu〕
+23 [ナレ(父の心の声)] 夜11時 ひとりで台所に   〔絵: gen_sakuoki.png〕
+24 [ナレ(父の心の声)] 毎晩聞いてたのは 献立のためだった   〔絵: gen_sakuoki.png, memo_kondate.png〕
+25 [ナレ(父の心の声)] 初めて俺から 電話をかけた   〔絵: jii_cry.png / 背景 bg_washitsu.jpg〕
+26 [娘] 心配って言うと 強がるでしょ   〔絵: musume_cry.png / 背景 bg_kitchen_yoru.jpg〕
+27 [娘] 食べてるって 嘘つくから   〔絵: musume_cry.png / gloom〕
+28 [娘] お母さんのとき 気づけなかったから   〔絵: musume_cry.png / gloom〕
+29 [父] すまなかった 本当に…   〔絵: jii_cry.png / 背景 bg_washitsu.jpg〕
+30 [娘] 明日も7時に 電話していい？   〔絵: musume_smile.png / 背景 bg_kitchen_yoru.jpg〕
+31 [父] ああ 待ってる   〔絵: jii_smile.png / 背景 bg_washitsu.jpg〕
+32 [ナレ(父の心の声)] 次の晩 7時ちょうど   〔絵: nikujaga.png / 背景 bg_washitsu.jpg〕
+33 [娘] お父さん 晩ごはん何食べた？   〔絵: musume_laugh.png / 背景 bg_kitchen_yoru.jpg〕
+34 [父] お前の 肉じゃがだ   〔絵: jii_laugh.png, nikujaga.png / 背景 bg_washitsu.jpg〕
+35 [父] うまかったぞ   〔絵: jii_laugh.png / burstYellow〕
+36 [娘] …うん！   〔絵: musume_laugh.png / sparkle〕
+37 [ナレ(父の心の声)] 「何食べた？」は 「元気？」だった   〔絵: jii_laugh.png, musume_laugh.png / sparkle〕

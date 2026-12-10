@@ -1,0 +1,300 @@
+{
+  "id": "machigai-denwa-story-short",
+  "title": "毎週日曜、祖母からかかってくる間違い電話【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "祖母の間違い電話"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "wasurenagusa.mp3",
+    "title": "ワスレナグサ",
+    "credit": "まんぼう二等兵",
+    "page": "https://opentracks.com/bgm/detail/9562",
+    "opentracks": 9562
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "📞",
+      "irasutoya": "いらすとや（背景・人物・家）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "一人暮らしを始めてから、毎週日曜の夜七時に祖母から電話が鳴る。決まって「あら、間違えちゃった」。ある日曜、その電話が鳴らなかった――。\n\n※このお話はオリジナルのフィクションです。\n※スマホの画面とメモはコードで描いています。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "祖母",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "一人暮らしを始めて\n毎週日曜の夜七時\nスマホが鳴る",
+      "speech": "一人暮らしを始めて、毎週日曜の夜七時、スマホが鳴る。",
+      "bg": "bg_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "phone_vib.png",
+          "x": 540,
+          "y": 860,
+          "w": 600,
+          "enter": "drop",
+          "anim": "shake",
+          "rot": -6
+        }
+      ],
+      "seconds": 3.93
+    },
+    {
+      "type": "story",
+      "text": "かけてくるのは\n田舎に住む祖母",
+      "speech": "かけてくるのは、田舎に住む祖母。",
+      "bg": "bg_tanbo.jpg",
+      "layers": [
+        {
+          "src": "denwa_oba_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 800,
+          "enter": "rise",
+          "anim": "breathe"
+        }
+      ],
+      "seconds": 2.94
+    },
+    {
+      "type": "story",
+      "text": "「あら\n間違えちゃった」",
+      "speech": "あら、間違えちゃった。",
+      "bgColor": "#fbe9d2",
+      "layers": [
+        {
+          "src": "denwa_oba_laugh.png",
+          "x": 540,
+          "y": 760,
+          "w": 800,
+          "enter": "pop",
+          "anim": "hop"
+        }
+      ],
+      "seconds": 2.61
+    },
+    {
+      "type": "story",
+      "text": "「間違えたついでに\n少し話そうかね」",
+      "speech": "間違えたついでに、少し、話そうかね。",
+      "bg": "bg_tanbo.jpg",
+      "layers": [
+        {
+          "src": "denwa_oba_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 800,
+          "enter": "fade",
+          "anim": "nod"
+        }
+      ],
+      "seconds": 3.27
+    },
+    {
+      "type": "story",
+      "text": "天気のこと\nごはんのこと\n十分ほど話して切れる",
+      "speech": "天気のこと、ごはんのこと。十分ほど話して、切れる。",
+      "bg": "bg_living.jpg",
+      "layers": [
+        {
+          "src": "denwa_me_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 800,
+          "enter": "rise",
+          "anim": "nod"
+        }
+      ],
+      "seconds": 3.71
+    },
+    {
+      "type": "story",
+      "text": "次の日曜も\nその次の日曜も\n「あら、間違えた」",
+      "speech": "次の日曜も、その次の日曜も、あら、間違えた。",
+      "bgColor": "#fbe9d2",
+      "layers": [
+        {
+          "src": "denwa_oba_laugh.png",
+          "x": 540,
+          "y": 760,
+          "w": 800,
+          "enter": "pop",
+          "anim": "hop"
+        }
+      ],
+      "seconds": 3.71
+    },
+    {
+      "type": "story",
+      "text": "正直\n少しめんどうだった",
+      "speech": "正直、少し、めんどうだった。",
+      "bg": "bg_living.jpg",
+      "layers": [
+        {
+          "src": "denwa_me_angry.png",
+          "x": 540,
+          "y": 760,
+          "w": 800,
+          "enter": "pop",
+          "anim": "shake"
+        }
+      ],
+      "seconds": 2.61
+    },
+    {
+      "type": "story",
+      "text": "ある日曜\n八時を過ぎても\nスマホは鳴らなかった",
+      "speech": "ある日曜。八時を過ぎても、スマホは、鳴らなかった。",
+      "bg": "bg_jutaku_yoru.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "sumaho_lock.png",
+          "x": 540,
+          "y": 700,
+          "w": 560,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ],
+      "seconds": 3.71
+    },
+    {
+      "type": "story",
+      "text": "胸がざわついて\n初めて\n私からかけた",
+      "speech": "胸がざわついて、初めて、私からかけた。",
+      "bgColor": "#1f2c3a",
+      "layers": [
+        {
+          "src": "sumaho_call.png",
+          "x": 540,
+          "y": 700,
+          "w": 560,
+          "enter": "rise",
+          "anim": "float"
+        }
+      ],
+      "seconds": 3.16
+    },
+    {
+      "type": "story",
+      "text": "「……あら\nあんたも\n間違えたの？」",
+      "speech": "あら。あんたも、間違えたの？",
+      "bg": "bg_tanbo.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "denwa_oba_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 800,
+          "enter": "fade",
+          "anim": "breathe"
+        }
+      ],
+      "seconds": 3.16
+    },
+    {
+      "type": "story",
+      "text": "寝込んでいた祖母は\n「用事もないのに\nかけたら悪いでしょ」",
+      "speech": "寝込んでいた祖母は、用事もないのに、かけたら悪いでしょ。",
+      "bg": "bg_tanbo.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "denwa_oba_cry.png",
+          "x": 540,
+          "y": 760,
+          "w": 800,
+          "enter": "fade",
+          "anim": "breathe"
+        }
+      ],
+      "seconds": 4.37
+    },
+    {
+      "type": "story",
+      "text": "お正月に帰ると\n電話の横に\nメモが貼ってあった",
+      "speech": "お正月に帰ると、電話の横に、メモが貼ってあった。",
+      "seconds": 3.71,
+      "bgColor": "#e9dcc3",
+      "note": {
+        "text": "日曜　夜七時\n孫に\nまちがい電話",
+        "x": 540,
+        "y": 800,
+        "w": 860,
+        "rot": -3,
+        "at": 24
+      }
+    },
+    {
+      "type": "story",
+      "text": "今は日曜の夜七時\n私からかける",
+      "speech": "今は日曜の夜七時、私から、かける。",
+      "bg": "bg_living.jpg",
+      "layers": [
+        {
+          "src": "denwa_me_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 800,
+          "enter": "slideL",
+          "anim": "breathe"
+        }
+      ],
+      "seconds": 2.94
+    },
+    {
+      "type": "story",
+      "text": "「もしもし\n間違えちゃった」\n祖母が笑った",
+      "speech": "もしもし、間違えちゃった。祖母が、笑った。",
+      "bgColor": "#fbe9d2",
+      "layers": [
+        {
+          "src": "denwa_me_laugh.png",
+          "x": 310,
+          "y": 880,
+          "w": 600,
+          "enter": "slideL",
+          "anim": "hop"
+        },
+        {
+          "src": "denwa_oba_laugh.png",
+          "x": 770,
+          "y": 880,
+          "w": 600,
+          "enter": "slideR",
+          "anim": "hop",
+          "at": 0.4,
+          "flip": true
+        }
+      ],
+      "seconds": 3.49
+    },
+    {
+      "type": "story",
+      "endCard": true,
+      "seconds": 4.5,
+      "text": "「間違えた」は\n「声が聞きたい」の\n照れかくしだった",
+      "speech": "間違えたは、声が聞きたいの、照れかくしだった。"
+    }
+  ]
+}

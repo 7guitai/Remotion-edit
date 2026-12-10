@@ -1,0 +1,332 @@
+{
+  "id": "magatta-yasai-story-short",
+  "title": "父が送ってくる曲がった野菜【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "父の曲がった野菜"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "komorebi.mp3",
+    "title": "木漏れ日",
+    "credit": "もっぴーさうんど",
+    "page": "https://opentracks.com/bgm/detail/2690",
+    "opentracks": 2690
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "🥒",
+      "irasutoya": "いらすとや（背景・人物・野菜）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "農家の父から毎月届く段ボールには、曲がったキュウリとひびの入ったトマトばかり。「売れ残りでしょ」と言ってしまった私が、三年ぶりに帰った夏、畑のすみで見たものは――。\n\n※このお話はオリジナルのフィクションです。\n※曲がったキュウリ・ひびの入ったトマト・虫食いのキャベツ・段ボールの絵は、いらすとやの絵をもとにコードで加工しています。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "父",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "実家の父から\n毎月 段ボールが\n届く",
+      "speech": "実家の父から、毎月段ボールが届く。",
+      "bgColor": "#f4ead6",
+      "layers": [
+        {
+          "src": "yasai_box.png",
+          "x": 540,
+          "y": 900,
+          "w": 760,
+          "enter": "drop",
+          "anim": "float",
+          "rot": -3
+        }
+      ],
+      "seconds": 3.05
+    },
+    {
+      "type": "story",
+      "text": "中身はいつも\n曲がったキュウリと\nひびの入ったトマト",
+      "speech": "中身はいつも、曲がったキュウリと、ひびの入ったトマト。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "kyuuri_magari.png",
+          "x": 360,
+          "y": 860,
+          "w": 560,
+          "enter": "pop",
+          "anim": "float",
+          "rot": -8
+        },
+        {
+          "src": "tomato_ware.png",
+          "x": 760,
+          "y": 900,
+          "w": 440,
+          "enter": "pop",
+          "anim": "float",
+          "at": 0.5
+        }
+      ],
+      "seconds": 4.04
+    },
+    {
+      "type": "story",
+      "text": "父は農家だ\nいい野菜は\n市場に出す",
+      "speech": "父は農家だ。いい野菜は、いちばに出す。",
+      "bg": "bg_hatake.jpg",
+      "layers": [
+        {
+          "src": "chichi_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "breathe"
+        }
+      ],
+      "seconds": 3.05
+    },
+    {
+      "type": "story",
+      "text": "「売れ残りを\n送ってるんでしょ」\n電話で 言ってしまった",
+      "speech": "売れ残りを送ってるんでしょ。電話で、言ってしまった。",
+      "bg": "bg_town_night.jpg",
+      "layers": [
+        {
+          "src": "dau_angry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "pop",
+          "anim": "shake"
+        }
+      ],
+      "seconds": 4.15
+    },
+    {
+      "type": "story",
+      "text": "父は\n「そうだ」とだけ\n言った",
+      "speech": "父は、そうだとだけ、言った。",
+      "bg": "bg_tanbo.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "chichi_angry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "fade",
+          "anim": "nod"
+        }
+      ],
+      "seconds": 2.83
+    },
+    {
+      "type": "story",
+      "text": "それから三年\n実家には\n帰らなかった",
+      "speech": "それから三年、実家には帰らなかった。",
+      "bg": "bg_town_night.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "yasai_box.png",
+          "x": 540,
+          "y": 940,
+          "w": 600,
+          "enter": "fade",
+          "anim": "none",
+          "rot": 4
+        }
+      ],
+      "seconds": 3.16
+    },
+    {
+      "type": "story",
+      "text": "三年ぶりに帰った夏\n畑のすみの一列だけ\n虫食いだらけだった",
+      "speech": "三年ぶりに帰った夏。畑のすみの一列だけ、虫食いだらけだった。",
+      "bg": "bg_hatake.jpg",
+      "layers": [
+        {
+          "src": "cabbage_mushi_b.png",
+          "x": 540,
+          "y": 900,
+          "w": 700,
+          "enter": "pop",
+          "anim": "sway"
+        }
+      ],
+      "seconds": 4.37
+    },
+    {
+      "type": "story",
+      "text": "母が笑った\n「あれは\nあんたの分」",
+      "speech": "母が笑った。あれは、あんたの分。",
+      "bg": "bg_hatake.jpg",
+      "layers": [
+        {
+          "src": "haha_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "nod"
+        }
+      ],
+      "seconds": 3.05
+    },
+    {
+      "type": "story",
+      "text": "「農薬を使わないから\n虫に食われて\n形が悪くなるの」",
+      "speech": "農薬を使わないから、虫に食われて、形が悪くなるの。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "cabbage_mushi.png",
+          "x": 380,
+          "y": 900,
+          "w": 520,
+          "enter": "pop",
+          "anim": "float",
+          "rot": -6
+        },
+        {
+          "src": "kyuuri_magari.png",
+          "x": 740,
+          "y": 820,
+          "w": 440,
+          "enter": "pop",
+          "anim": "float",
+          "rot": 10,
+          "at": 0.4
+        },
+        {
+          "src": "tomato_ware.png",
+          "x": 720,
+          "y": 1080,
+          "w": 340,
+          "enter": "pop",
+          "anim": "float",
+          "at": 0.8
+        }
+      ],
+      "seconds": 4.04
+    },
+    {
+      "type": "story",
+      "text": "「あんたが小さいころ\nよく お腹を\nこわしたでしょ」",
+      "speech": "あんたが小さいころ、よく、お腹をこわしたでしょ。",
+      "bg": "bg_hatake.jpg",
+      "past": true,
+      "layers": [
+        {
+          "src": "chichi_cry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "fade",
+          "anim": "breathe"
+        }
+      ],
+      "seconds": 3.93
+    },
+    {
+      "type": "story",
+      "text": "「お父さん それから\n二十年 ずっと\nあの一列を作ってるの」",
+      "speech": "お父さん、それから二十年ずっと、あの一列を作ってるの。",
+      "bg": "bg_hatake.jpg",
+      "layers": [
+        {
+          "src": "haha_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "pop",
+          "anim": "breathe"
+        }
+      ],
+      "seconds": 4.26
+    },
+    {
+      "type": "story",
+      "text": "父は ぶっきらぼうに\n「虫が\n食っただけだ」",
+      "speech": "父はぶっきらぼうに、虫が食っただけだ。",
+      "bg": "bg_hatake.jpg",
+      "layers": [
+        {
+          "src": "chichi_angry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "nod"
+        }
+      ],
+      "seconds": 3.49
+    },
+    {
+      "type": "story",
+      "text": "帰りの電車で\n曲がったキュウリを\nかじって泣いた",
+      "speech": "帰りの電車で、曲がったキュウリをかじって泣いた。",
+      "bg": "bg_train.jpg",
+      "layers": [
+        {
+          "src": "dau_cry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "shake"
+        }
+      ],
+      "seconds": 3.82
+    },
+    {
+      "type": "story",
+      "text": "その夜 父に電話した\n「おいしかったよ」",
+      "speech": "その夜、父に電話した。おいしかったよ。",
+      "layers": [
+        {
+          "src": "chichi_laugh.png",
+          "x": 760,
+          "y": 880,
+          "w": 600,
+          "enter": "slideR",
+          "anim": "hop"
+        },
+        {
+          "src": "dau_smile.png",
+          "x": 320,
+          "y": 880,
+          "w": 600,
+          "enter": "slideL",
+          "anim": "hop",
+          "at": 0.3
+        }
+      ],
+      "seconds": 3.38,
+      "bgColor": "#f6e7cf"
+    },
+    {
+      "type": "story",
+      "endCard": true,
+      "seconds": 4.5,
+      "text": "形の悪い野菜は\nいちばん手間を\nかけた野菜だった",
+      "speech": "形の悪い野菜は、いちばん手間をかけた野菜だった。"
+    }
+  ]
+}

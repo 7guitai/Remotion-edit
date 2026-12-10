@@ -1,0 +1,300 @@
+{
+  "id": "hashira-sekurabe-story-short",
+  "title": "会えなかった年も、祖母の家の柱には線が増えていた【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "柱の背くらべ"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "tsuioku.mp3",
+    "title": "追憶",
+    "credit": "しゃろう",
+    "page": "https://opentracks.com/bgm/detail/2631",
+    "opentracks": 2631
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "📏",
+      "irasutoya": "いらすとや（背景・人物・家・スマホ）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "子どものころ、夏休みのたびに祖母の家の柱で背くらべをした。中学に上がると足が遠のき、九年ぶりにたずねた夏――柱には、会えなかった年の線まで引いてあった。\n\n※このお話はオリジナルのフィクションです。\n※背くらべの線が入った柱と、いなかの家の空・地面はコードで描いています（家・和室・人物の絵はいらすとや）。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "おばあちゃん",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "子どものころ\n夏休みは毎年\n祖母の家ですごした",
+      "seconds": 3.71,
+      "speech": "子どものころ、夏休みは毎年、祖母の家ですごした。",
+      "past": true,
+      "bg": "bg_himawari.jpg",
+      "layers": [
+        {
+          "src": "girl_laugh.png",
+          "x": 540,
+          "y": 1070,
+          "w": 840,
+          "enter": "rise",
+          "anim": "hop"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "着くとまず\n柱の前に\n立たされた",
+      "seconds": 2.94,
+      "speech": "着くと、まず、柱の前に、立たされた。",
+      "past": true,
+      "bg": "bg_washitsu.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "hashira_kids.png",
+          "x": 330,
+          "y": 300,
+          "w": 690,
+          "enter": "fade",
+          "anim": "none"
+        },
+        {
+          "src": "girl_smile.png",
+          "x": 800,
+          "y": 1110,
+          "w": 560,
+          "enter": "slideR",
+          "anim": "breathe",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「また大きくなったね」\n祖母は笑って\n線を引いた",
+      "seconds": 3.82,
+      "speech": "また、大きくなったね。祖母は笑って、線を引いた。",
+      "past": true,
+      "bg": "bg_washitsu.jpg",
+      "layers": [
+        {
+          "src": "oba_laugh.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "pop",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "中学生になると\n祖母の電話にも\n「たぶんね」ばかり",
+      "seconds": 3.93,
+      "speech": "中学生になると、祖母の電話にも、たぶんね、ばかり。",
+      "past": true,
+      "bgColor": "#e9eef5",
+      "layers": [
+        {
+          "src": "phone_vib.png",
+          "x": 540,
+          "y": 820,
+          "w": 640,
+          "enter": "pop",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "そのまま\n一度も行かずに\n九年がたった",
+      "seconds": 3.27,
+      "speech": "そのまま、一度も行かずに、九年がたった。",
+      "bg": "bg_kominka.jpg",
+      "bgBlur": true,
+      "layers": []
+    },
+    {
+      "type": "story",
+      "text": "就職した夏\nやっと祖母の家を\nたずねた",
+      "seconds": 3.27,
+      "speech": "就職した夏、やっと祖母の家を、たずねた。",
+      "bg": "bg_kominka.jpg",
+      "layers": [
+        {
+          "src": "dau_smile.png",
+          "x": 540,
+          "y": 880,
+          "w": 700,
+          "enter": "slideL",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「おかえり」\n祖母は少し\n小さくなっていた",
+      "seconds": 3.49,
+      "speech": "おかえり。祖母は少し、小さくなっていた。",
+      "bg": "bg_washitsu.jpg",
+      "layers": [
+        {
+          "src": "oba_smile.png",
+          "x": 540,
+          "y": 860,
+          "w": 680,
+          "enter": "fade",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "ふと柱を見て\n息をのんだ",
+      "seconds": 2.61,
+      "speech": "ふと、柱を見て、息をのんだ。",
+      "bg": "bg_washitsu.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "hashira_full.png",
+          "x": 540,
+          "y": 300,
+          "w": 690,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "来なかった年にも\n線が引いてあった",
+      "seconds": 3.16,
+      "speech": "来なかった年にも、線が、引いてあった。",
+      "bg": "bg_washitsu.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "hashira_close.png",
+          "x": 540,
+          "y": 700,
+          "w": 1000,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "いちばん上には\n「たぶん もう\nこのくらい」",
+      "seconds": 3.6,
+      "speech": "いちばんうえには、たぶん、もう、このくらい。",
+      "bg": "bg_washitsu.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "hashira_close.png",
+          "x": 600,
+          "y": 680,
+          "w": 1300,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「会えなくてもね\n毎年 背くらべ\nしてたのよ」",
+      "seconds": 3.71,
+      "speech": "会えなくてもね、毎年、せいくらべ、してたのよ。",
+      "bg": "bg_washitsu.jpg",
+      "layers": [
+        {
+          "src": "oba_laugh.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "fade",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "柱の前に立つと\n最後の線と\nぴったり同じだった",
+      "seconds": 3.71,
+      "speech": "柱の前に立つと、最後の線と、ぴったり同じだった。",
+      "bg": "bg_washitsu.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "hashira_full.png",
+          "x": 330,
+          "y": 300,
+          "w": 690,
+          "enter": "fade",
+          "anim": "none"
+        },
+        {
+          "src": "dau_cry.png",
+          "x": 800,
+          "y": 980,
+          "w": 600,
+          "enter": "rise",
+          "anim": "breathe",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "祖母はうれしそうに\n赤い線を引いた\n「これは本物」",
+      "seconds": 3.93,
+      "speech": "祖母はうれしそうに、赤い線を引いた。これは、ほんもの。",
+      "bg": "bg_washitsu.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "hashira_new.png",
+          "x": 540,
+          "y": 700,
+          "w": 1000,
+          "enter": "fade",
+          "anim": "none"
+        },
+        {
+          "src": "oba_laugh.png",
+          "x": 860,
+          "y": 1260,
+          "w": 420,
+          "enter": "pop",
+          "anim": "hop",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "endCard": true,
+      "seconds": 4.5,
+      "text": "会えなかった年も\n祖母は毎年\n私の背をはかっていた",
+      "speech": "会えなかった年も、祖母は毎年、私の背を、はかっていた。"
+    }
+  ]
+}

@@ -1,0 +1,1480 @@
+{
+ "id": "yudoin-tomaru-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "two",
+ "capStyle": "outline",
+ "title": "【泣ける話】毎朝、私だけ止める工事現場の誘導員→理由を知った結果...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "私だけ止める男"
+ ],
+ "voice": {
+  "speaker": 14,
+  "speed": 1.3,
+  "name": "冥鳴ひまり"
+ },
+ "voiceNames": [
+  "青山龍星",
+  "春日部つむぎ"
+ ],
+ "bgm": {
+  "file": "shuffle_shuffle.mp3",
+  "title": "shuffle shuffle",
+  "credit": "KK",
+  "page": "https://opentracks.com/bgm/detail/5598",
+  "opentracks": 5598
+ },
+ "bgmVolume": 0.16,
+ "bgm2": {
+  "file": "jinrou_komoriuta.mp3",
+  "title": "人狼の為の子守唄",
+  "credit": "しゃろう",
+  "page": "https://opentracks.com/bgm/detail/2853",
+  "opentracks": 2853
+ },
+ "bgm2At": 16,
+ "bgm2Volume": 0.24,
+ "bgm3": {
+  "file": "hirahira.mp3",
+  "title": "HIRAHIRA",
+  "credit": "もっぴーさうんど",
+  "page": "https://opentracks.com/bgm/detail/2307",
+  "opentracks": 2307
+ },
+ "bgm3At": 32,
+ "bgm3Volume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "description": "毎朝、通勤路の工事現場で、なぜか私だけを止める無愛想な誘導員。大事なプレゼンの朝、ついに怒りをぶつけてしまい――。\nその夕方、足元で見つけた「細いすき間」の意味とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "ほっこり",
+  "誤解",
+  "通勤",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そこの人！\n止まって！",
+   "speech": "そこの人！止まって！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kouji_genba.png",
+     "x": 820,
+     "y": 560,
+     "w": 520,
+     "outline": false
+    },
+    {
+     "src": "road_strip.png",
+     "x": 540,
+     "y": 1230,
+     "w": 1080,
+     "outline": false
+    },
+    {
+     "src": "yudo_angry.png",
+     "x": 470,
+     "y": 640,
+     "w": 900,
+     "anim": "shake"
+    },
+    {
+     "src": "yudoubou.png",
+     "x": 860,
+     "y": 980,
+     "w": 330,
+     "outline": false,
+     "rot": 28
+    }
+   ],
+   "bg": "bg_jutaku_hiru.jpg",
+   "speaker": 13,
+   "fx": "shuchu",
+   "fxColor": "#ffffff",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 180
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "zoom": "in",
+   "intonation": 1.5,
+   "pitch": 0.04,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n私だけ！？",
+   "speech": "えっ…また私だけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dau_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 860,
+     "y": 800,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.06,
+   "speed": 1.2,
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎朝通る\n駅までの近道",
+   "speech": "毎朝通る駅までの近道",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kouji_genba.png",
+     "x": 820,
+     "y": 560,
+     "w": 520,
+     "outline": false
+    },
+    {
+     "src": "road_strip.png",
+     "x": 540,
+     "y": 1230,
+     "w": 1080,
+     "outline": false
+    },
+    {
+     "src": "yudo_angry.png",
+     "x": 700,
+     "y": 900,
+     "w": 420,
+     "anim": "none"
+    },
+    {
+     "src": "dau_smile.png",
+     "x": 290,
+     "y": 880,
+     "w": 470,
+     "enter": "slideL"
+    }
+   ],
+   "bg": "bg_jutaku_hiru.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "工事中の歩道で\n誘導員さんが",
+   "speech": "工事中の歩道でゆうどういんさんが",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_angry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "none"
+    },
+    {
+     "src": "yudoubou.png",
+     "x": 880,
+     "y": 1050,
+     "w": 340,
+     "outline": false,
+     "rot": 30
+    }
+   ],
+   "bg": "bg_jutaku_hiru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ほかの人は\n笑顔で通すのに",
+   "speech": "ほかの人は笑顔で通すのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_jutaku_hiru.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 900,
+     "y": 720,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私の番だけ\nピタッと止める",
+   "speech": "私の番だけピタッと止める",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "marks": [
+    {
+     "type": "word",
+     "x": 830,
+     "y": 1350,
+     "size": 150,
+     "text": "ピタッ",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.2,
+    "volume": 0.6
+   },
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "反対側を\n回ってください",
+   "speech": "はんたいがわを回ってください",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_jutaku_hiru.jpg",
+   "speaker": 13,
+   "bgBlur": true,
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "zoom": "out",
+   "intonation": 0.9
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "遠回りで\n毎朝３分のロス",
+   "speech": "遠回りで毎朝さんぷんのロス",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dau_shock.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 820,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "声も顔も\nぶっきらぼう",
+   "speech": "声も顔もぶっきらぼう",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_think.png",
+     "x": 320,
+     "y": 820,
+     "w": 640,
+     "anim": "none"
+    },
+    {
+     "src": "dau_angry.png",
+     "x": 780,
+     "y": 820,
+     "w": 600,
+     "flip": true,
+     "at": 0.15,
+     "enter": "slideR"
+    }
+   ],
+   "bg": "bg_jutaku_hiru.jpg",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 930,
+     "y": 880,
+     "size": 120,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.15,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私 何か\nしましたっけ…",
+   "speech": "私 何かしましたっけ…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dau_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 250,
+     "y": 760,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "intonation": 0.85
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして\n大事なプレゼンの朝",
+   "speech": "そして大事なプレゼンの朝",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pumps.png",
+     "x": 540,
+     "y": 900,
+     "w": 760,
+     "outline": false,
+     "enter": "drop",
+     "anim": "float"
+    }
+   ],
+   "bg": "bg_genkan.png",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 840,
+     "y": 900,
+     "size": 120,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "flash": true
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "おろしたての\nパンプスで出た",
+   "speech": "おろしたてのパンプスで出た",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dau_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "hop"
+    },
+    {
+     "src": "pumps.png",
+     "x": 830,
+     "y": 1300,
+     "w": 340,
+     "outline": false,
+     "at": 0.2,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_genkan.png",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 230,
+     "y": 760,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.2,
+    "volume": 0.5
+   },
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "時間はギリギリ\n急いで現場へ",
+   "speech": "時間はギリギリ急いで現場へ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dau_shock.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#ffffff",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 880,
+     "y": 760,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "flee1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに\nまた私だけ…！",
+   "speech": "なのにまた私だけ…！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "none"
+    },
+    {
+     "src": "yudoubou.png",
+     "x": 860,
+     "y": 980,
+     "w": 330,
+     "outline": false,
+     "rot": 28
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#e8121e",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 170
+    }
+   ],
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "いい加減に\nしてください！",
+   "speech": "いい加減にしてください！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dau_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "camera": "shake",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 870,
+     "y": 780,
+     "size": 160
+    },
+    {
+     "type": "anger",
+     "x": 220,
+     "y": 900,
+     "size": 110,
+     "at": 0.25
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.7,
+   "pitch": 0.08,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "嫌がらせ\nですか！？",
+   "speech": "嫌がらせですか！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_think.png",
+     "x": 790,
+     "y": 860,
+     "w": 560,
+     "anim": "none"
+    },
+    {
+     "src": "dau_angry.png",
+     "x": 330,
+     "y": 760,
+     "w": 700,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#e8121e",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.7,
+   "pitch": 0.08,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "彼は黙って\n頭を下げた",
+   "speech": "彼は黙って頭を下げた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "bow"
+    }
+   ],
+   "bg": "bg_jutaku_hiru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "zoom": "out"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私は返事も待たず\n走り去った",
+   "speech": "私は返事も待たず走り去った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dau_cry.png",
+     "x": 540,
+     "y": 700,
+     "w": 820,
+     "enter": "slideR"
+    }
+   ],
+   "bg": "bg_jutaku_hiru.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 780,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "flee1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その日は一日\n胸が重かった",
+   "speech": "その日は一日胸が重かった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dau_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "fx": "gloom",
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その帰り道\n現場を通ると",
+   "speech": "その帰り道現場を通ると",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kouji_genba.png",
+     "x": 820,
+     "y": 560,
+     "w": 520,
+     "outline": false
+    },
+    {
+     "src": "road_strip.png",
+     "x": 540,
+     "y": 1230,
+     "w": 1080,
+     "outline": false
+    },
+    {
+     "src": "dau_cry.png",
+     "x": 300,
+     "y": 900,
+     "w": 440,
+     "enter": "slideL"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "あっ！\n今朝のお姉さん！",
+   "speech": "あっ！けさのお姉さん！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sagyo_w_idea_h.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "hop"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "speaker": 8,
+   "bgBlur": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.25
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "作業員の女性が\n駆け寄ってきた",
+   "speech": "作業員の女性がかけよってきた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sagyo_w_smile_h.png",
+     "x": 300,
+     "y": 800,
+     "w": 620,
+     "enter": "slideL"
+    },
+    {
+     "src": "dau_surprise.png",
+     "x": 790,
+     "y": 820,
+     "w": 600
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "ちょっと\n足元を見て",
+   "speech": "ちょっとあしもとを見て",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sagyo_w_smile_h.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000
+    }
+   ],
+   "speaker": 8,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 760,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "鉄板の継ぎ目に\n細いすき間",
+   "speech": "鉄板のつぎめに細いすき間",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tetsuban_gap.png",
+     "x": 540,
+     "y": 760,
+     "w": 1000,
+     "outline": false
+    },
+    {
+     "src": "ring_red.png",
+     "x": 540,
+     "y": 830,
+     "w": 460,
+     "outline": false,
+     "at": 0.35,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.35,
+    "volume": 0.6
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "ヒールだと\n挟まっちゃうの",
+   "speech": "ヒールだとはさまっちゃうの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tetsuban_gap.png",
+     "x": 540,
+     "y": 760,
+     "w": 1000,
+     "outline": false
+    },
+    {
+     "src": "pumps.png",
+     "x": 560,
+     "y": 720,
+     "w": 520,
+     "outline": false,
+     "rot": -28,
+     "at": 0.1,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "speaker": 8,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "shock",
+     "x": 560,
+     "y": 740,
+     "size": 150,
+     "at": 0.35
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.35,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "前の人の足元は\nスニーカー",
+   "speech": "前の人のあしもとはスニーカー",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sneaker.png",
+     "x": 540,
+     "y": 840,
+     "w": 900,
+     "outline": false,
+     "anim": "float"
+    }
+   ],
+   "fx": "burstYellow",
+   "flash": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 160,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私だけ\nパンプスだった",
+   "speech": "私だけパンプスだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pumps.png",
+     "x": 540,
+     "y": 760,
+     "w": 820,
+     "outline": false,
+     "anim": "float"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#ffffff",
+   "bgColor": "#ffe9a8",
+   "marks": [
+    {
+     "type": "word",
+     "x": 830,
+     "y": 720,
+     "size": 150,
+     "text": "ハッ！",
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0.1,
+    "volume": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "先週 ヒールで\n転んだ人がいてね",
+   "speech": "先週 ヒールで転んだ人がいてね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sagyo_w_idea_h.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "none"
+    }
+   ],
+   "speaker": 8,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 820,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.95
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "マットが届くまで\n止めてたのよ",
+   "speech": "マットが届くまで止めてたのよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tetsuban_mat.png",
+     "x": 540,
+     "y": 800,
+     "w": 1000,
+     "outline": false,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "speaker": 8,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 760,
+     "size": 120,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.2,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "あの人 口下手で\n言えなくてね",
+   "speech": "あの人 くちべたで言えなくてね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sagyo_w_smile_h.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "speaker": 8,
+   "bgBlur": true,
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "嫌がらせじゃ\nなかった…",
+   "speech": "嫌がらせじゃなかった…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dau_surprise.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1d3aa6",
+   "flash": true,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.8,
+   "speed": 1.1
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎朝 私の足を\n守ってくれてた",
+   "speech": "毎朝 私の足を守ってくれてた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dau_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "none"
+    }
+   ],
+   "fx": "sparkle",
+   "bgmMute": true,
+   "zoom": "in",
+   "intonation": 0.9,
+   "speed": 1.15
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "片づけ中の彼に\n駆け寄った",
+   "speech": "かたづけちゅうの彼にかけよった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_think.png",
+     "x": 770,
+     "y": 840,
+     "w": 600,
+     "anim": "none"
+    },
+    {
+     "src": "dau_cry.png",
+     "x": 300,
+     "y": 820,
+     "w": 600,
+     "enter": "slideL"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "se": {
+    "file": "flee1.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "今朝は本当に\nすみません！",
+   "speech": "けさは本当にすみません！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dau_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "bow"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 800,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.1,
+   "speed": 1.12
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いや…\n言わない俺が悪い",
+   "speech": "いや…言わない俺が悪い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "speaker": 13,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "blush",
+     "x": 540,
+     "y": 1150,
+     "size": 300,
+     "at": 0.3
+    }
+   ],
+   "intonation": 0.9,
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "転ばなくて\nよかった",
+   "speech": "転ばなくてよかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "speaker": 13,
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "blush",
+     "x": 540,
+     "y": 1150,
+     "size": 360,
+     "at": 0.2
+    },
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 740,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.1
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "怖いと思ってた目は\nすごく優しかった",
+   "speech": "怖いと思ってた目はすごく優しかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 760,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.2,
+    "volume": 0.45
+   },
+   "zoom": "out"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌朝\nいつもの現場へ",
+   "speech": "よくあさいつもの現場へ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kouji_genba.png",
+     "x": 820,
+     "y": 560,
+     "w": 520,
+     "outline": false
+    },
+    {
+     "src": "tetsuban_mat.png",
+     "x": 540,
+     "y": 1220,
+     "w": 760,
+     "outline": false
+    },
+    {
+     "src": "cone.png",
+     "x": 90,
+     "y": 1300,
+     "w": 150,
+     "outline": false
+    },
+    {
+     "src": "cone.png",
+     "x": 990,
+     "y": 1300,
+     "w": 150,
+     "outline": false
+    },
+    {
+     "src": "dau_smile.png",
+     "x": 300,
+     "y": 820,
+     "w": 480,
+     "enter": "slideL"
+    }
+   ],
+   "bg": "bg_jutaku_hiru.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そこの人！",
+   "speech": "そこの人！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_laugh.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000
+    },
+    {
+     "src": "yudoubou.png",
+     "x": 860,
+     "y": 980,
+     "w": 330,
+     "outline": false,
+     "rot": 28
+    }
+   ],
+   "speaker": 13,
+   "fx": "shuchu",
+   "fxColor": "#ffffff",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 170
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.3,
+   "pitch": 0.03
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "どうぞ！\n今日から通れますよ",
+   "speech": "どうぞ！今日から通れますよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "speaker": 13,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 870,
+     "y": 740,
+     "size": 130
+    },
+    {
+     "type": "blush",
+     "x": 540,
+     "y": 1150,
+     "size": 360,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "黒いマットの上を\nまっすぐ歩いた",
+   "speech": "黒いマットの上をまっすぐ歩いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tetsuban_mat.png",
+     "x": 540,
+     "y": 860,
+     "w": 1000,
+     "outline": false
+    },
+    {
+     "src": "pumps.png",
+     "x": 560,
+     "y": 800,
+     "w": 460,
+     "outline": false,
+     "at": 0.15,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_jutaku_hiru.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 820,
+     "size": 120,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.3,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "あの「止まって」は\n「気をつけて」だった",
+   "speech": "あの「止まって」は「気をつけて」だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yudo_laugh.png",
+     "x": 300,
+     "y": 700,
+     "w": 720
+    },
+    {
+     "src": "dau_smile.png",
+     "x": 800,
+     "y": 720,
+     "w": 680,
+     "at": 0.15,
+     "enter": "pop"
+    }
+   ],
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 540,
+     "y": 760,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.4,
+    "volume": 0.35
+   },
+   "speed": 1.2
+  }
+ ]
+}

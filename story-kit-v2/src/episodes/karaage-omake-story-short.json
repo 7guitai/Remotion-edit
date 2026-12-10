@@ -1,0 +1,286 @@
+{
+  "id": "karaage-omake-story-short",
+  "title": "唐揚げ屋の「揚げすぎた」【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "唐揚げのおまけ"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "nagareboshi.mp3",
+    "title": "ながれぼし",
+    "credit": "もっぴーさうんど",
+    "page": "https://opentracks.com/bgm/detail/2620",
+    "opentracks": 2620
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "🍗",
+      "irasutoya": "いらすとや（背景・人物・唐揚げ・唐揚げ屋）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "お金のない大学生だった私に、帰り道の唐揚げ屋の店主は、いつも「揚げすぎた」とおまけをくれた。あの言葉の本当の意味は――。\n\n※このお話はオリジナルのフィクションです。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "唐揚げ",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "大学一年の冬\nお金がなかった",
+      "seconds": 2.83,
+      "speech": "大学一年の冬、お金が、なかった。",
+      "past": true,
+      "bg": "bg_jutaku_yoru.jpg",
+      "layers": []
+    },
+    {
+      "type": "story",
+      "text": "帰り道の唐揚げ屋で\nいちばん小さい袋を\n買うのが楽しみだった",
+      "seconds": 4.48,
+      "speech": "帰り道の唐揚げ屋で、いちばん小さい袋を、買うのが、楽しみだった。",
+      "past": true,
+      "bg": "bg_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "karaage_shop.png",
+          "x": 540,
+          "y": 700,
+          "w": 880,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "店主はいつも\n「揚げすぎた」と",
+      "seconds": 2.94,
+      "speech": "店主はいつも、揚げすぎた、と。",
+      "past": true,
+      "bgColor": "#e9dcc3",
+      "layers": [
+        {
+          "src": "ten_smile.png",
+          "x": 540,
+          "y": 980,
+          "w": 780,
+          "enter": "rise",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "ひとつかみ\n多く入れてくれた",
+      "seconds": 2.83,
+      "speech": "ひとつかみ、多く、入れてくれた。",
+      "past": true,
+      "bgColor": "#e9dcc3",
+      "layers": [
+        {
+          "src": "karaage_omake.png",
+          "x": 540,
+          "y": 740,
+          "w": 760,
+          "enter": "pop",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "次の日も\nその次の日も\n「揚げすぎた」",
+      "seconds": 3.27,
+      "speech": "次の日も、その次の日も、揚げすぎた。",
+      "past": true,
+      "bg": "bg_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "karaage_bag_s.png",
+          "x": 540,
+          "y": 860,
+          "w": 520,
+          "enter": "drop",
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「おじさん\n揚げすぎだよ」\nと笑った",
+      "seconds": 3.16,
+      "speech": "おじさん、揚げすぎだよ、と笑った。",
+      "past": true,
+      "bg": "bg_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "ten_laugh.png",
+          "x": 540,
+          "y": 980,
+          "w": 780,
+          "enter": "pop",
+          "anim": "hop"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "ある夜 バイトが長引いて\n閉店まぎわに\n店へ走った",
+      "seconds": 3.93,
+      "speech": "ある夜、バイトが長引いて、閉店まぎわに、店へ走った。",
+      "bg": "bg_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "karaage_shop.png",
+          "x": 540,
+          "y": 700,
+          "w": 880,
+          "enter": "pop",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "店の奥で 店主が\nひとつかみだけ\n揚げていた",
+      "seconds": 3.6,
+      "speech": "店の奥で、店主が、ひとつかみだけ、揚げていた。",
+      "bgColor": "#3a2a20",
+      "layers": [
+        {
+          "src": "karaage_omake.png",
+          "x": 540,
+          "y": 740,
+          "w": 700,
+          "enter": "fade",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「そろそろ\nあの学生が\n来るころだ」",
+      "seconds": 3.16,
+      "speech": "そろそろ、あの学生が、来るころだ。",
+      "bgColor": "#3a2a20",
+      "layers": [
+        {
+          "src": "ten_smile.png",
+          "x": 540,
+          "y": 980,
+          "w": 780,
+          "enter": "fade",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "揚げすぎなんかじゃ\nなかったんだ",
+      "seconds": 3.05,
+      "speech": "揚げすぎなんかじゃ、なかったんだ。",
+      "bg": "bg_jutaku_yoru.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "karaage_bag_s.png",
+          "x": 540,
+          "y": 860,
+          "w": 480,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "就職して\nはじめての給料日",
+      "seconds": 2.72,
+      "speech": "就職して、はじめての、給料日。",
+      "bg": "bg_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "karaage_shop.png",
+          "x": 540,
+          "y": 700,
+          "w": 880,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "いちばん大きい袋を\n二つ買って\n一つを差し出した",
+      "seconds": 3.82,
+      "speech": "いちばん大きい袋を、二つ買って、一つを、差し出した。",
+      "bgColor": "#e9dcc3",
+      "layers": [
+        {
+          "src": "karaage_bag_l.png",
+          "x": 540,
+          "y": 780,
+          "w": 620,
+          "enter": "drop",
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「今日は\n私が買いすぎました」",
+      "seconds": 2.94,
+      "speech": "今日は、私が、買いすぎました。",
+      "bgColor": "#e9dcc3",
+      "layers": [
+        {
+          "src": "ten_cry.png",
+          "x": 540,
+          "y": 980,
+          "w": 780,
+          "enter": "rise",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "店主は 泣きながら\n笑ってくれた",
+      "seconds": 3.05,
+      "speech": "店主は、泣きながら、笑ってくれた。",
+      "bg": "bg_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "ten_laugh.png",
+          "x": 540,
+          "y": 980,
+          "w": 780,
+          "enter": "pop",
+          "anim": "hop"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「揚げすぎた」は\nいちばんやさしい\nうそだった",
+      "endCard": true,
+      "seconds": 5.0,
+      "speech": "揚げすぎた、は、いちばんやさしい、うそだった。"
+    }
+  ]
+}

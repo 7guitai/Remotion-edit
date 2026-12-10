@@ -1,0 +1,317 @@
+{
+  "id": "tokuninashi-nikki-story-short",
+  "title": "「とくになし」と書き続けた日記【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "とくになしの日記"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "escort.mp3",
+    "title": "Escort",
+    "credit": "もっぴーさうんど",
+    "page": "https://opentracks.com/bgm/detail/12633",
+    "opentracks": 12633
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "📓",
+      "irasutoya": "いらすとや（背景・人物・小物）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "書くことがなくて、毎日「とくになし」と書いていた小学四年の日記。先生はそれでも毎日、赤ペンで返事をくれた。一年後に返ってきた日記の、最後のページには――。\n\n※このお話はオリジナルのフィクションです。\n※日記帳とページの絵はコードで描いています。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "先生",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "小学四年のとき\n毎日 日記の\n宿題があった",
+      "seconds": 3.49,
+      "speech": "小学四年のとき、毎日、日記の宿題があった。",
+      "bg": "bg_classroom.png",
+      "layers": [
+        {
+          "src": "nikki_cover.png",
+          "x": 540,
+          "y": 820,
+          "w": 600,
+          "enter": "drop",
+          "anim": "float",
+          "rot": -5
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "書くことがなくて\nいつも「とくになし」",
+      "seconds": 3.38,
+      "speech": "書くことがなくて、いつも、とくになし。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "nikki_page.png",
+          "x": 540,
+          "y": 740,
+          "w": 760,
+          "enter": "pop",
+          "anim": "float",
+          "rot": 3
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "それでも先生は\n毎日 赤ペンで\n返事をくれた",
+      "seconds": 3.6,
+      "speech": "それでも先生は、毎日赤ペンで、返事をくれた。",
+      "bg": "bg_classroom2.png",
+      "layers": [
+        {
+          "src": "sensei_smile.png",
+          "x": 540,
+          "y": 740,
+          "w": 620,
+          "enter": "rise",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「明日は\nなにが あるかな？」",
+      "seconds": 2.94,
+      "speech": "明日は、なにが、あるかな。",
+      "bgColor": "#e9dcc3",
+      "note": {
+        "text": "明日は\nなにが\nあるかな？",
+        "x": 540,
+        "y": 820,
+        "w": 760,
+        "rot": -3,
+        "at": 8,
+        "color": "#c8202e"
+      }
+    },
+    {
+      "type": "story",
+      "text": "「とくになしって\n書いてるのに」\nちょっと うっとうしかった",
+      "seconds": 4.48,
+      "speech": "とくになしって、書いてるのに。ちょっと、うっとうしかった。",
+      "bg": "bg_classroom.png",
+      "layers": [
+        {
+          "src": "girl_angry.png",
+          "x": 540,
+          "y": 800,
+          "w": 760,
+          "enter": "pop",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "それから一年\nずっと「とくになし」\nと書き続けた",
+      "seconds": 3.82,
+      "speech": "それから一年、ずっと、とくになしと書き続けた。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "nikki_cover.png",
+          "x": 380,
+          "y": 860,
+          "w": 480,
+          "enter": "drop",
+          "anim": "none",
+          "rot": -10
+        },
+        {
+          "src": "nikki_cover.png",
+          "x": 700,
+          "y": 820,
+          "w": 480,
+          "enter": "drop",
+          "anim": "none",
+          "rot": 8,
+          "at": 0.35
+        },
+        {
+          "src": "nikki_cover.png",
+          "x": 540,
+          "y": 960,
+          "w": 520,
+          "enter": "drop",
+          "anim": "none",
+          "rot": -2,
+          "at": 0.7
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "終業式の日\n先生が 日記を\n返してくれた",
+      "seconds": 3.38,
+      "speech": "終業式の日、先生が日記を、返してくれた。",
+      "bg": "bg_classroom2.png",
+      "layers": [
+        {
+          "src": "sensei_laugh.png",
+          "x": 540,
+          "y": 740,
+          "w": 620,
+          "enter": "rise",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "最後のページを\nひらくと 先生の\n赤い字が びっしり",
+      "seconds": 4.04,
+      "speech": "最後のページをひらくと、先生の赤い字が、びっしり。",
+      "bgColor": "#e9dcc3",
+      "layers": [
+        {
+          "src": "nikki_back.png",
+          "x": 540,
+          "y": 720,
+          "w": 780,
+          "enter": "pop",
+          "anim": "none",
+          "rot": -2
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「4月12日\n教室の花に\n水をあげていた」",
+      "seconds": 3.49,
+      "speech": "四月十二日。教室の花に、水をあげていた。",
+      "bg": "bg_classroom.png",
+      "past": true,
+      "layers": [
+        {
+          "src": "jouro.png",
+          "x": 540,
+          "y": 880,
+          "w": 640,
+          "enter": "pop",
+          "anim": "float",
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「6月3日 転んだ子に\nばんそうこうを\nあげていた」",
+      "seconds": 4.04,
+      "speech": "六月三日。転んだ子に、ばんそうこうをあげていた。",
+      "bg": "bg_koutei.jpg",
+      "past": true,
+      "layers": [
+        {
+          "src": "bansoukou.png",
+          "x": 540,
+          "y": 940,
+          "w": 600,
+          "enter": "pop",
+          "anim": "float",
+          "rot": 10
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "ぜんぶ 私が\n「とくになし」と\n書いた日だった",
+      "seconds": 3.71,
+      "speech": "ぜんぶ、私が、とくになしと、書いた日だった。",
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "girl_cry.png",
+          "x": 540,
+          "y": 800,
+          "w": 760,
+          "enter": "rise",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "最後の行には\nこう書いてあった",
+      "seconds": 2.94,
+      "speech": "最後のぎょうには、こう書いてあった。",
+      "bgColor": "#e9dcc3",
+      "note": {
+        "text": "あなたの毎日は\nとくになし\nなんかじゃないよ",
+        "x": 540,
+        "y": 780,
+        "w": 860,
+        "rot": -3,
+        "at": 10,
+        "color": "#c8202e"
+      }
+    },
+    {
+      "type": "story",
+      "text": "大人になった今も\n日記をつけている",
+      "seconds": 3.16,
+      "speech": "大人になった今も、日記をつけている。",
+      "bg": "bg_living.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "nikki_otona.png",
+          "x": 540,
+          "y": 820,
+          "w": 560,
+          "enter": "drop",
+          "anim": "float",
+          "rot": -4
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "一行目は いつも\n「今日のいいこと」",
+      "seconds": 3.27,
+      "speech": "いちぎょうめは、いつも、今日のいいこと。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "nikki_ima.png",
+          "x": 540,
+          "y": 740,
+          "w": 780,
+          "enter": "pop",
+          "anim": "float",
+          "rot": 2
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「とくになし」の日なんて\n一日も\nなかった",
+      "seconds": 4.5,
+      "speech": "とくになしの日なんて、一日も、なかった。",
+      "endCard": true
+    }
+  ]
+}

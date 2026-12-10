@@ -1,0 +1,975 @@
+{
+ "id": "tana-kuzushi-chokotto-short",
+ "style": "chokotto",
+ "title": "【誤解】毎朝、私の棚だけ崩していく先輩",
+ "storyTitle": [
+  "ちょこっと日和",
+  "毎朝、棚を崩す先輩"
+ ],
+ "voice": {
+  "speaker": 14,
+  "speed": 1.25,
+  "name": "冥鳴ひまり"
+ },
+ "voiceNames": [
+  "青山龍星",
+  "麒ヶ島宗麟"
+ ],
+ "bgm": {
+  "file": "oyaoya.mp3",
+  "title": "おやおや？",
+  "credit": "KK",
+  "page": "https://opentracks.com/bgm/detail/4639",
+  "opentracks": 4639
+ },
+ "bgmVolume": 0.16,
+ "bgm2": {
+  "file": "taainonaihanashi.mp3",
+  "title": "他愛のない話",
+  "credit": "KK",
+  "page": "https://opentracks.com/bgm/detail/6596",
+  "opentracks": 6596
+ },
+ "bgm2At": 13,
+ "bgm2Volume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "description": "新商品の棚を任された私。なのに毎朝、無愛想な先輩が真ん中から箱を抜いていく。\nある朝、店長に呼ばれて見たものは――。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "職場",
+  "誤解",
+  "いい話",
+  "スーパー",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "先輩！また\n棚を崩したでしょ！",
+   "speech": "せんぱい！また、たなをくずしたでしょ！",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "misaki_angry.png",
+     "x": 540,
+     "y": 600,
+     "w": 1060,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#e8121e",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 860,
+     "y": 760,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "新商品の棚は\n私が任されてるのに",
+   "speech": "新商品のたなは、わたしが任されてるのに。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tokusetsu_full.png",
+     "x": 540,
+     "y": 820,
+     "w": 980,
+     "outline": false
+    },
+    {
+     "src": "misaki_smile.png",
+     "x": 250,
+     "y": 1150,
+     "w": 560,
+     "at": 0.3,
+     "enter": "rise"
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "毎朝ピシッと\n角までそろえてる",
+   "speech": "毎朝ピシッと、かどまでそろえてる。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "misaki_laugh.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "hop"
+    }
+   ],
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 200,
+     "y": 760,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "なのに無愛想な\n田村先輩が",
+   "speech": "なのに、ぶあいそうな、たむら先輩が。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tamura_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1040,
+     "enter": "slideR",
+     "anim": "none"
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "真ん中から\n２個だけ抜いていく",
+   "speech": "まんなかから、にこだけ、ぬいていく。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tokusetsu_gap.png",
+     "x": 540,
+     "y": 820,
+     "w": 980,
+     "outline": false
+    },
+    {
+     "src": "box_pair.png",
+     "x": 320,
+     "y": 700,
+     "w": 320,
+     "at": 0.2,
+     "enter": "slideL",
+     "anim": "float",
+     "outline": true
+    }
+   ],
+   "bgBlur": true,
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.2,
+    "volume": 0.7
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "しかも\nこれで３日連続！",
+   "speech": "しかも、これで、みっか連続！",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "misaki_angry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "camera": "shake",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 850,
+     "y": 780,
+     "size": 140
+    },
+    {
+     "type": "anger",
+     "x": 230,
+     "y": 900,
+     "size": 100,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "もう我慢できない！",
+   "speech": "もう、がまんできない！",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "misaki_angry.png",
+     "x": 700,
+     "y": 640,
+     "w": 900,
+     "flip": true
+    },
+    {
+     "src": "tamura_think.png",
+     "x": 240,
+     "y": 900,
+     "w": 620,
+     "anim": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#2b2b2b",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "私の並べ方\nダメなんですか！？",
+   "speech": "わたしのならべかた、だめなんですか！？",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "misaki_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "shake"
+    }
+   ],
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 170
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "…いや\n別に",
+   "speech": "いや、べつに。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tamura_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1060,
+     "anim": "none"
+    }
+   ],
+   "speaker": 82,
+   "bgBlur": true,
+   "se": {
+    "file": "flee1.mp3",
+    "at": 0.4,
+    "volume": 0.5
+   },
+   "zoom": "out"
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "なにそれ！\n嫌がらせ！？",
+   "speech": "なにそれ！いやがらせ！？",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "misaki_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "shake"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 270,
+     "y": 820,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ミサキさん\nちょっと来てごらん",
+   "speech": "ミサキさん、ちょっと来てごらん。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tencho.png",
+     "x": 540,
+     "y": 560,
+     "w": 640,
+     "enter": "slideL",
+     "anim": "bob"
+    }
+   ],
+   "speaker": 53,
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0,
+    "volume": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "え…お客さんが\nあの隙間から！",
+   "speech": "え、お客さんが、あのすきまから！",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tokusetsu_gap.png",
+     "x": 600,
+     "y": 820,
+     "w": 900,
+     "outline": false
+    },
+    {
+     "src": "kyaku_woman.png",
+     "x": 230,
+     "y": 700,
+     "w": 560,
+     "enter": "slideL",
+     "anim": "bob"
+    },
+    {
+     "src": "misaki_surprise.png",
+     "x": 860,
+     "y": 1180,
+     "w": 480,
+     "at": 0.4,
+     "enter": "pop"
+    }
+   ],
+   "marks": [
+    {
+     "type": "shock",
+     "x": 860,
+     "y": 1160,
+     "size": 110,
+     "at": 0.5
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.4,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "次々とカゴに\n入れていく！",
+   "speech": "つぎつぎと、カゴに入れていく！",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "kyaku_woman.png",
+     "x": 540,
+     "y": 560,
+     "w": 780,
+     "anim": "hop",
+     "flip": true
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "棚が完璧すぎるとね",
+   "speech": "たなが、かんぺきすぎるとね。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tencho.png",
+     "x": 540,
+     "y": 560,
+     "w": 700,
+     "anim": "nod"
+    }
+   ],
+   "speaker": 53,
+   "fx": "sparkle",
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お客さんは\n手を出しにくいんだ",
+   "speech": "お客さんは、手を出しにくいんだ。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tokusetsu_full.png",
+     "x": 540,
+     "y": 820,
+     "w": 980,
+     "outline": false
+    },
+    {
+     "src": "kyaku_woman.png",
+     "x": 860,
+     "y": 1000,
+     "w": 420,
+     "anim": "sway"
+    }
+   ],
+   "speaker": 53,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 920,
+     "y": 1040,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "だから毎朝\nわざと抜いてたんだ",
+   "speech": "だから毎朝、わざとぬいてたんだ。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tamura_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1040,
+     "anim": "breathe"
+    }
+   ],
+   "speaker": 53,
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 800,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "最初の１個を\n取りやすくね",
+   "speech": "さいしょのいっこを、取りやすくね。",
+   "seconds": 1.5,
+   "layers": [
+    {
+     "src": "tokusetsu_gap.png",
+     "x": 540,
+     "y": 820,
+     "w": 980,
+     "outline": false
+    },
+    {
+     "src": "box_pair.png",
+     "x": 540,
+     "y": 640,
+     "w": 300,
+     "anim": "float"
+    }
+   ],
+   "speaker": 53,
+   "bgColor": "#fff3d6"
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "えっ…\n私のために！？",
+   "speech": "えっ、わたしのために！？",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "misaki_surprise.png",
+     "x": 540,
+     "y": 640,
+     "w": 1060
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1a4fd6",
+   "camera": "shake",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 640,
+     "size": 160
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "初日は１個も\n売れなかったっけ…",
+   "speech": "しょにちは、いっこも、売れなかったっけ。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tokusetsu_full.png",
+     "x": 540,
+     "y": 820,
+     "w": 900,
+     "outline": false
+    },
+    {
+     "src": "misaki_cry.png",
+     "x": 240,
+     "y": 1180,
+     "w": 480
+    }
+   ],
+   "past": true
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "私、なんてことを\n言ったの…！",
+   "speech": "わたし、なんてことを、言ったの！",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "misaki_aseri.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "shake"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 870,
+     "y": 820,
+     "size": 110
+    },
+    {
+     "type": "blush",
+     "x": 540,
+     "y": 1110,
+     "size": 300
+    }
+   ],
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "先輩！さっきは\nごめんなさい！",
+   "speech": "せんぱい！さっきは、ごめんなさい！",
+   "seconds": 1.5,
+   "bg": "bg_backyard.jpg",
+   "layers": [
+    {
+     "src": "misaki_cry.png",
+     "x": 330,
+     "y": 780,
+     "w": 760,
+     "rot": -8
+    },
+    {
+     "src": "tamura_question.png",
+     "x": 820,
+     "y": 820,
+     "w": 620,
+     "at": 0.3,
+     "enter": "slideR"
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "…別に\n気にしてない",
+   "speech": "べつに、きにしてない。",
+   "seconds": 1.5,
+   "bg": "bg_backyard.jpg",
+   "layers": [
+    {
+     "src": "tamura_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1040,
+     "anim": "none"
+    }
+   ],
+   "speaker": 13,
+   "marks": [
+    {
+     "type": "blush",
+     "x": 540,
+     "y": 1120,
+     "size": 330,
+     "at": 0.5
+    }
+   ],
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "お前の棚\nきれいすぎるんだよ",
+   "speech": "おまえのたな、きれいすぎるんだよ。",
+   "seconds": 1.5,
+   "bg": "bg_backyard.jpg",
+   "layers": [
+    {
+     "src": "tamura_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1040
+    }
+   ],
+   "speaker": 13,
+   "bgBlur": true,
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.2,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "誰かが最初に\n崩してやらないと",
+   "speech": "誰かが最初に、くずしてやらないと。",
+   "seconds": 1.5,
+   "bg": "bg_backyard.jpg",
+   "layers": [
+    {
+     "src": "tamura_think.png",
+     "x": 380,
+     "y": 640,
+     "w": 860,
+     "anim": "none"
+    },
+    {
+     "src": "tokusetsu_full.png",
+     "x": 820,
+     "y": 1150,
+     "w": 520,
+     "outline": false
+    }
+   ],
+   "speaker": 13
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "頑張りが\nもったいないだろ",
+   "speech": "がんばりが、もったいないだろ。",
+   "seconds": 1.5,
+   "bg": "bg_backyard.jpg",
+   "layers": [
+    {
+     "src": "tamura_smile.png",
+     "x": 330,
+     "y": 640,
+     "w": 760
+    },
+    {
+     "src": "misaki_laugh.png",
+     "x": 800,
+     "y": 760,
+     "w": 640,
+     "at": 0.4,
+     "anim": "hop"
+    }
+   ],
+   "speaker": 13,
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.4,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ね？口下手な\nだけなんだよ",
+   "speech": "ね？くちべたな、だけなんだよ。",
+   "seconds": 1.5,
+   "bg": "bg_backyard.jpg",
+   "layers": [
+    {
+     "src": "tencho.png",
+     "x": 800,
+     "y": 620,
+     "w": 520,
+     "enter": "slideR",
+     "anim": "bob"
+    },
+    {
+     "src": "tamura_think.png",
+     "x": 300,
+     "y": 820,
+     "w": 620,
+     "anim": "none"
+    }
+   ],
+   "speaker": 53,
+   "marks": [
+    {
+     "type": "blush",
+     "x": 300,
+     "y": 1170,
+     "size": 200,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0,
+    "volume": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "…店長\n余計なことを",
+   "speech": "てんちょう、よけいなことを。",
+   "seconds": 1.5,
+   "bg": "bg_backyard.jpg",
+   "layers": [
+    {
+     "src": "tamura_tehe.png",
+     "x": 540,
+     "y": 640,
+     "w": 1040
+    }
+   ],
+   "speaker": 13,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 870,
+     "y": 820,
+     "size": 100
+    }
+   ],
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0,
+    "volume": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "先輩…ありがとう\nございます！",
+   "speech": "せんぱい、ありがとうございます！",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "misaki_laugh.png",
+     "x": 540,
+     "y": 640,
+     "w": 1040,
+     "anim": "hop"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 180,
+     "y": 760,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "次の朝も\nピシッと並べた棚に",
+   "speech": "つぎの朝も、ピシッとならべた、たなに。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tokusetsu_full.png",
+     "x": 540,
+     "y": 820,
+     "w": 980,
+     "outline": false
+    },
+    {
+     "src": "misaki_smile.png",
+     "x": 240,
+     "y": 1150,
+     "w": 540,
+     "at": 0.2
+    }
+   ],
+   "zoom": "out"
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "先輩がすっと\n手を伸ばす",
+   "speech": "先輩がすっと、手をのばす。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tokusetsu_gap.png",
+     "x": 600,
+     "y": 820,
+     "w": 980,
+     "outline": false
+    },
+    {
+     "src": "tamura_think.png",
+     "x": 230,
+     "y": 1100,
+     "w": 560,
+     "enter": "slideL",
+     "anim": "none"
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.3,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ほら今日も\n２個抜いといたぞ",
+   "speech": "ほら、きょうも、にこぬいといたぞ。",
+   "seconds": 1.5,
+   "bg": "bg_super.jpg",
+   "layers": [
+    {
+     "src": "tamura_tehe.png",
+     "x": 540,
+     "y": 640,
+     "w": 1040
+    },
+    {
+     "src": "box_pair.png",
+     "x": 800,
+     "y": 1380,
+     "w": 330,
+     "anim": "float",
+     "outline": true
+    }
+   ],
+   "speaker": 13
+  }
+ ]
+}

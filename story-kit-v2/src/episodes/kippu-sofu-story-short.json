@@ -1,0 +1,294 @@
+{
+  "id": "kippu-sofu-story-short",
+  "title": "祖父がくれた古い切符【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "祖父がくれた切符"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "223am.mp3",
+    "title": "2:23 AM",
+    "credit": "しゃろう",
+    "page": "https://opentracks.com/bgm/detail/13494",
+    "opentracks": 13494
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "🎫",
+      "irasutoya": "いらすとや（背景・人物・切符）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "上京する朝、口うるさい祖父がくれたのは古い切符が一枚だけ。仕事で失敗した夜、その裏に書かれた言葉に気づいて――。\n\n※このお話はオリジナルのフィクションです。\n※駅名「ひなた野」は架空です。切符の絵はコードで描いています。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "祖父",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "上京する朝\n祖父が封筒をくれた",
+      "seconds": 2.94,
+      "speech": "上京する朝、祖父が、封筒をくれた。",
+      "bg": "bg_station.jpg",
+      "layers": [
+        {
+          "src": "envelope.png",
+          "x": 540,
+          "y": 900,
+          "w": 620,
+          "rot": -6,
+          "enter": "drop",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "中には\n古い切符が一枚だけ",
+      "seconds": 2.72,
+      "speech": "中には、古い切符が、一枚だけ。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "kippu.png",
+          "x": 540,
+          "y": 820,
+          "w": 920,
+          "rot": 4,
+          "enter": "pop",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「お守りだ\n使わなくていい」",
+      "seconds": 2.83,
+      "speech": "お守りだ。使わなくていい。",
+      "bg": "bg_station.jpg",
+      "layers": [
+        {
+          "src": "gpa_laugh.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "祖父は昔から\n口うるさい人だった",
+      "seconds": 3.05,
+      "speech": "祖父は昔から、口うるさい人だった。",
+      "past": true,
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "gpa_angry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "pop",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "電話のたびに\n「ちゃんと食べてるか」",
+      "seconds": 3.27,
+      "speech": "電話のたびに、ちゃんと食べてるか。",
+      "bgColor": "#e6edf3",
+      "layers": [
+        {
+          "src": "phone_vib.png",
+          "x": 540,
+          "y": 820,
+          "w": 640,
+          "enter": "pop",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "忙しくなって\n電話に出なくなった",
+      "seconds": 3.05,
+      "speech": "忙しくなって、電話に、出なくなった。",
+      "bg": "bg_city_rain.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "phone_vib.png",
+          "x": 540,
+          "y": 900,
+          "w": 480,
+          "rot": -8,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "仕事で大きな\n失敗をした夜",
+      "seconds": 2.72,
+      "speech": "仕事で、大きな失敗をした夜。",
+      "bg": "bg_city_rain.jpg",
+      "layers": [
+        {
+          "src": "dau_cry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "財布の奥から\nあの切符が出てきた",
+      "seconds": 3.05,
+      "speech": "財布の奥から、あの切符が、出てきた。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "kippu.png",
+          "x": 540,
+          "y": 820,
+          "w": 920,
+          "rot": -5,
+          "enter": "rise",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "裏を見ると\n小さな字があった",
+      "seconds": 2.83,
+      "speech": "裏を見ると、小さな字が、あった。",
+      "bgColor": "#e9dcc3",
+      "note": {
+        "text": "帰りたくなったら\nいつでも帰ってこい\nじいちゃん",
+        "x": 540,
+        "y": 780,
+        "w": 860,
+        "rot": -3,
+        "at": 10
+      }
+    },
+    {
+      "type": "story",
+      "text": "行き先は\nふるさとの駅だった",
+      "seconds": 2.83,
+      "speech": "行き先は、ふるさとの駅だった。",
+      "bg": "bg_station.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "kippu.png",
+          "x": 540,
+          "y": 880,
+          "w": 560,
+          "rot": 3,
+          "enter": "fade",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "声を出して泣いた",
+      "seconds": 2.28,
+      "speech": "声を出して、泣いた。",
+      "bg": "bg_town_night.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "dau_cry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "次の朝\n始発の電車に乗った",
+      "seconds": 2.72,
+      "speech": "次の朝、始発の電車に、乗った。",
+      "bg": "bg_station.jpg",
+      "layers": []
+    },
+    {
+      "type": "story",
+      "text": "改札の外で\n祖父が待っていた",
+      "seconds": 2.83,
+      "speech": "改札の外で、祖父が、待っていた。",
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "gpa_cry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "fade",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「ちゃんと食べてるか」\nその言葉が\n今はうれしかった",
+      "seconds": 4.04,
+      "speech": "ちゃんと食べてるか。その言葉が、今は、うれしかった。",
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "gpa_smile.png",
+          "x": 760,
+          "y": 880,
+          "w": 600,
+          "enter": "slideR",
+          "anim": "hop"
+        },
+        {
+          "src": "dau_smile.png",
+          "x": 320,
+          "y": 880,
+          "w": 600,
+          "enter": "slideL",
+          "anim": "hop",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "endCard": true,
+      "seconds": 4.5,
+      "text": "うるさいくらいの心配は\n「大好き」の\nかわりだった"
+    }
+  ]
+}

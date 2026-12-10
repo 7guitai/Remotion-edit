@@ -1,0 +1,39 @@
+タイトル: 毎週、ベビーカーの僕だけ一番奥の席に通す店長→窓ぎわを頼んで怒鳴った結果...
+帯: ちょこっと日和 / 僕だけ奥の席
+00 [店長] ベビーカーの方は 一番奥へどうぞ 〔bg_cafe_v.jpg; papa_smile,master_smile〕
+01 [僕] また一番奥の 角の席… 〔色; papa_cry〕
+02 [ナレ] 育休中の僕の 息抜きはこの店 〔bg_cafe_v.jpg; papa_smile〕
+03 [ナレ] 娘はなぜか この店だとよく寝る 〔bg_cafe_v.jpg; papa_laugh〕
+04 [ナレ] 窓ぎわは 明るい人気の席 〔bg_cafe_v.jpg; gen_madogiwa〕
+05 [ナレ] なのに僕だけ 毎回 一番奥 〔bg_cafe_v.jpg; gen_okuseki_top〕
+06 [ナレ] 支援センターでも 僕だけひとり 〔bg_cafe_v.jpg; papa_cry〕
+07 [僕] 子連れの男は じゃまなのかな… 〔色; papa_cry〕
+08 [ナレ] ある土曜の昼 窓ぎわが空いた 〔bg_cafe_v.jpg; gen_madogiwa〕
+09 [僕] あの窓ぎわに 移れますか？ 〔bg_cafe_v.jpg; papa_smile〕
+10 [店長] すみません そちらはちょっと 〔bg_cafe_v.jpg; master_angry〕
+11 [僕] 空いてますよね？ 僕だけダメですか 〔色; papa_angry〕
+12 [僕] 子連れの男は 迷惑ですよね！ 〔色; gen_madogiwa,ring_red〕
+13 [僕] もう 来ません 〔色; papa_cry〕
+14 [ナレ] 店長は黙って 頭を下げた 〔bg_cafe_v.jpg; master_cry〕
+15 [ナレ] 店を出てすぐ 忘れ物に気づいた 〔bg_jutaku_hiru.jpg; papa_angry〕
+16 [ナレ] おしゃぶりを 置いてきた… 〔bg_cafe_v.jpg; oshaburi〕
+17 [ナレ] 気まずくて閉店前に そっと戻ると 〔bg_cafe_v.jpg; papa_cry〕
+18 [ナレ] 奥の席の足元に 小さなストーブ 〔bg_cafe_v.jpg; gen_okuseki; flash〕
+19 [ナレ] ベビーカーの陰で 見えなかった 〔bg_cafe_v.jpg; gen_okuseki〕
+20 [僕] だからいつも すぐ寝たのか…！ 〔色; papa_cry; flash〕
+21 [ナレ] 「予約席」の札を そっと裏返すと 〔bg_cafe_v.jpg; yoyaku_omote〕
+22 [ナレ] 土曜昼 ベビーカー優先 〔bg_cafe_v.jpg; yoyaku_ura; flash〕
+23 [店長] 窓ぎわは すき間風が寒いの 〔bg_cafe_v.jpg; gen_madogiwa,master_smile〕
+24 [店長] ドアのベルでも 起きちゃうでしょ 〔bg_cafe_v.jpg; gen_madogiwa,ring_red〕
+25 [ナレ] 混む土曜の昼も 他を断り空けてた 〔bg_cafe_v.jpg; gen_okuseki〕
+26 [僕] なんで 黙ってたんですか 〔色; papa_cry〕
+27 [店長] 予約って言ったら 気をつかうでしょ 〔bg_cafe_v.jpg; master_smile〕
+28 [店長] 私も昔ね 赤ちゃん連れで 〔bg_city_rain.jpg; master_cry; 回想〕
+29 [店長] お店を 追い出されたの 〔色; master_cry〕
+30 [僕] ひどいこと言って すみませんでした 〔bg_cafe_v.jpg; papa_cry〕
+31 [店長] また来てね 席 空けとくから 〔bg_cafe_v.jpg; master_laugh〕
+32 [ナレ] 翌週 土曜の昼 〔bg_cafe_v.jpg; papa_smile〕
+33 [店長] ベビーカーの方は 一番奥へどうぞ 〔bg_cafe_v.jpg; master_laugh〕
+34 [僕] はい！ いつもの席で 〔色; papa_laugh〕
+35 [ナレ] ストーブの前で 娘がすやすや 〔bg_cafe_v.jpg; papa_laugh,stove〕
+36 [ナレ] 奥の席は 一番あったかかった 〔bg_cafe_v.jpg; papa_laugh,master_laugh〕

@@ -1,0 +1,297 @@
+{
+  "id": "chichi-kage-story-short",
+  "title": "父が一枚も写っていないアルバム【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "写真に写らない父"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "you_and_me.mp3",
+    "title": "You and Me",
+    "credit": "しゃろう",
+    "page": "https://opentracks.com/bgm/detail/13787",
+    "opentracks": 13787
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "📷",
+      "irasutoya": "いらすとや（背景・人物・カメラ・アルバム）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "実家で見つけた古いアルバム。写っているのは僕ばかりで、父の写真は一枚もなかった。でも、どの写真のすみにも――。\n\n※このお話はオリジナルのフィクションです。\n※写真とアルバムの絵は、いらすとやの素材を組み合わせてコードで描いています。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "父",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "実家の片づけで\n古いアルバムが\n出てきた",
+      "seconds": 3.38,
+      "speech": "実家の片づけで、古いアルバムが、出てきた。",
+      "bg": "bg_living.jpg",
+      "layers": [
+        {
+          "src": "album_closed.png",
+          "x": 540,
+          "y": 820,
+          "w": 860,
+          "enter": "drop",
+          "anim": "float",
+          "rot": -4
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "どのページも\n写っているのは\n僕ばかり",
+      "seconds": 3.27,
+      "speech": "どのページも、写っているのは、僕ばかり。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "album_open.png",
+          "x": 540,
+          "y": 800,
+          "w": 1000,
+          "enter": "pop",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "運動会も\n誕生日も\n父が撮ってくれた",
+      "seconds": 3.16,
+      "speech": "運動会も、誕生日も、父が、撮ってくれた。",
+      "past": true,
+      "bg": "bg_koutei.jpg",
+      "layers": [
+        {
+          "src": "camera.png",
+          "x": 540,
+          "y": 900,
+          "w": 640,
+          "enter": "pop",
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「もう撮らないでよ！」\n何度もそう言った",
+      "seconds": 3.49,
+      "speech": "もう、撮らないでよ。何度も、そう言った。",
+      "past": true,
+      "bgColor": "#e9dcc3",
+      "layers": [
+        {
+          "src": "photo_angry.png",
+          "x": 540,
+          "y": 760,
+          "w": 960,
+          "enter": "drop",
+          "anim": "shake",
+          "rot": -3
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "それでも父は笑って\nシャッターを押した",
+      "seconds": 3.38,
+      "speech": "それでも父は笑って、シャッターを、押した。",
+      "past": true,
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "dad_laugh.png",
+          "x": 540,
+          "y": 980,
+          "w": 780,
+          "enter": "rise",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "でも ふと気づいた\n父の写真が\n一枚もない",
+      "seconds": 3.49,
+      "speech": "でも、ふと気づいた。父の写真が、一枚もない。",
+      "bg": "bg_living.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "album_open.png",
+          "x": 540,
+          "y": 820,
+          "w": 960,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "よく見ると\nどの写真のすみにも",
+      "seconds": 2.94,
+      "speech": "よく見ると、どの写真のすみにも、",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "photo_undoukai.png",
+          "x": 540,
+          "y": 760,
+          "w": 960,
+          "enter": "pop",
+          "anim": "float",
+          "rot": 2
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "カメラを構えた\n父の影が\n写っていた",
+      "seconds": 3.16,
+      "speech": "カメラを構えた、父の影が、写っていた。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "photo_undoukai.png",
+          "x": 173,
+          "y": 300,
+          "w": 1700,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "父はずっと\nそこにいたんだ",
+      "seconds": 2.72,
+      "speech": "父は、ずっと、そこにいたんだ。",
+      "bg": "bg_living.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "camera.png",
+          "x": 540,
+          "y": 920,
+          "w": 560,
+          "enter": "fade",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "次の日\n今度は僕が\nカメラを父に向けた",
+      "seconds": 3.27,
+      "speech": "次の日、今度は僕が、カメラを、父に向けた。",
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "camera.png",
+          "x": 540,
+          "y": 880,
+          "w": 640,
+          "enter": "rise",
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「おれはいいよ」\nと照れる父",
+      "seconds": 2.83,
+      "speech": "おれはいいよ、と照れる父。",
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "dad_smile.png",
+          "x": 540,
+          "y": 980,
+          "w": 780,
+          "enter": "pop",
+          "anim": "sway"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「いいから 笑って」\nシャッターを押した",
+      "seconds": 3.49,
+      "speech": "いいから、わらって。シャッターを、押した。",
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "dad_laugh.png",
+          "x": 540,
+          "y": 980,
+          "w": 780,
+          "enter": "pop",
+          "anim": "hop"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "はじめて撮った\n父の写真",
+      "seconds": 2.61,
+      "speech": "はじめて撮った、父の写真。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "photo_father.png",
+          "x": 540,
+          "y": 760,
+          "w": 960,
+          "enter": "drop",
+          "anim": "float",
+          "rot": -2
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "そのすみには\n僕の影が\n写っていた",
+      "seconds": 3.05,
+      "speech": "そのすみには、僕の影が、写っていた。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "photo_father.png",
+          "x": 914,
+          "y": 300,
+          "w": 1700,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "写っていないのは\nいなかったから\nじゃない\nいちばん近くで\n見ていたからだ",
+      "endCard": true,
+      "seconds": 5.5,
+      "speech": "写っていないのは、いなかったからじゃない。いちばん近くで、見ていたからだ。"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+毎週、ベビーカーの僕だけ一番奥の席に通す店長→窓ぎわを頼んで怒鳴った結果...
+帯: ['ちょこっと日和', '僕だけ奥の席']
+主人公: 育休中の30代の父（いらすとや：ベビーカーを押すお父さんの全身・表情4種）、店長（居酒屋の店員女性の表情：バンダナ・黒Tシャツ）。背景はいらすとやの喫茶店。窓ぎわ・奥の席の絵は画像生成。
+01 [店長] ベビーカーの方は 一番奥へどうぞ   〔絵: papa_smile.png, master_smile.png / 背景 bg_cafe.jpg〕
+02 [父] えっ… また奥…？   〔絵: papa_angry.png / gloom〕
+03 [ナレ(父の心の声)] 育休中の僕の 息抜きはこの店   〔絵: papa_smile.png / 背景 bg_cafe.jpg〕
+04 [ナレ(父の心の声)] 窓ぎわは 明るい人気の席   〔絵: gen_madogiwa.png / 背景 bg_cafe.jpg〕
+05 [ナレ(父の心の声)] なのに僕だけ 毎回 一番奥   〔絵: master_smile.png / 背景 bg_cafe.jpg〕
+06 [ナレ(父の心の声)] いつも せまい角の席   〔絵: papa_cry.png / 背景 bg_cafe.jpg〕
+07 [父] 子連れの男は じゃまってこと…？   〔絵: papa_cry.png / gloom〕
+08 [ナレ(父の心の声)] ある土曜の昼   〔絵: gen_madogiwa.png / 背景 bg_cafe.jpg〕
+09 [ナレ(父の心の声)] 窓ぎわが ひとつ空いていた   〔絵: gen_madogiwa.png / 背景 bg_cafe.jpg〕
+10 [父] 今日は窓ぎわで いいですか？   〔絵: papa_smile.png / 背景 bg_cafe.jpg〕
+11 [店長] ごめんなさい 奥へどうぞ   〔絵: master_smile.png / 背景 bg_cafe.jpg〕
+12 [父] 窓ぎわ 空いてますよね！？   〔絵: papa_angry.png / burstRed〕
+13 [父] ベビーカーが 目ざわりですか！   〔絵: papa_angry.png / burstRed〕
+14 [父] もう 来ません！   〔絵: papa_angry.png / burstRed〕
+15 [ナレ(父の心の声)] 店長は黙って うつむいた   〔絵: master_cry.png / 背景 bg_cafe.jpg〕
+16 [ナレ(父の心の声)] 家に帰って 気づいた   〔絵: papa_cry.png / 背景 bg_jutaku_yoru.jpg〕
+17 [ナレ(父の心の声)] おしゃぶりを 忘れてきた   〔絵: oshaburi.png / 背景 bg_jutaku_yoru.jpg〕
+18 [ナレ(父の心の声)] 閉店前の店に そっと戻ると   〔絵: papa_cry.png / 背景 bg_cafe.jpg〕
+19 [ナレ(父の心の声)] 奥の席の下に 小さなストーブ   〔絵: gen_okuseki.png / 背景 bg_cafe.jpg〕
+20 [ナレ(父の心の声)] いすには 赤ちゃんの毛布   〔絵: gen_okuseki.png / 背景 bg_cafe.jpg〕
+21 [父] えっ…！？   〔絵: papa_cry.png / shuchu〕
+22 [ナレ(父の心の声)] テーブルの札を 裏返すと   〔絵: yoyaku_omote.png / 背景 bg_cafe.jpg〕
+23 [ナレ(父の心の声)] ベビーカーの方 優先   〔絵: yoyaku_ura.png / 背景 bg_cafe.jpg〕
+24 [店長] 窓ぎわは 風が直撃するの   〔絵: gen_madogiwa.png, master_smile.png / 背景 bg_cafe.jpg〕
+25 [店長] ドアのベルでも 起きちゃうでしょ   〔絵: master_smile.png / 背景 bg_cafe.jpg〕
+26 [ナレ(父の心の声)] 一番混む昼も 席を空けてくれてた   〔絵: gen_okuseki.png / 背景 bg_cafe.jpg〕
+27 [父] なんで 黙ってたんですか   〔絵: papa_cry.png / gloom〕
+28 [店長] 特別って言うと 来づらいでしょ   〔絵: master_cry.png / 背景 bg_cafe.jpg〕
+29 [店長] 私も昔ね 赤ちゃん連れで   〔絵: master_cry.png / gloom〕
+30 [店長] お店を 追い出されたの   〔絵: master_cry.png / gloom〕
+31 [父] ひどいこと言って すみませんでした   〔絵: papa_cry.png / 背景 bg_cafe.jpg〕
+32 [店長] また来てね 席 空けとくから   〔絵: master_laugh.png / 背景 bg_cafe.jpg〕
+33 [ナレ(父の心の声)] 翌週 土曜の昼   〔絵: papa_smile.png / 背景 bg_cafe.jpg〕
+34 [店長] ベビーカーの方は 一番奥へどうぞ   〔絵: master_laugh.png / 背景 bg_cafe.jpg〕
+35 [父] はい！ いつもの席で   〔絵: papa_laugh.png / burstYellow〕
+36 [ナレ(父の心の声)] 娘はストーブの前で すやすや眠った   〔絵: gen_okuseki.png / 背景 bg_cafe.jpg〕
+37 [ナレ(父の心の声)] 奥の席は 一番あったかかった   〔絵: papa_laugh.png, master_laugh.png / 背景 bg_cafe.jpg / sparkle〕

@@ -1,0 +1,1320 @@
+{
+ "id": "yuhan-kiku-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "two",
+ "capStyle": "outline",
+ "title": "毎晩7時、夕飯だけ聞いてすぐ切る娘→怒鳴った3日後に届いた箱の中身...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "夕飯だけ聞く娘"
+ ],
+ "voice": {
+  "speaker": 53,
+  "speed": 1.3,
+  "name": "麒ヶ島宗麟"
+ },
+ "voiceNames": [
+  "冥鳴ひまり"
+ ],
+ "bgm": {
+  "file": "honwaka_puppu.mp3",
+  "title": "ほんわかぷっぷー",
+  "credit": "もっぴーさうんど",
+  "page": "https://opentracks.com/bgm/detail/1854",
+  "opentracks": 1854
+ },
+ "bgmVolume": 0.14,
+ "bgm2": {
+  "file": "lost_sharou.mp3",
+  "title": "lost",
+  "credit": "しゃろう",
+  "page": "https://opentracks.com/bgm/detail/2442",
+  "opentracks": 2442
+ },
+ "bgm2At": 14,
+ "bgm2Volume": 0.24,
+ "bgm3": {
+  "file": "manabiya.mp3",
+  "title": "学び舎の風景",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/204",
+  "opentracks": 204
+ },
+ "bgm3At": 35,
+ "bgm3Volume": 0.22,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや（一部の背景・物は画像生成AIで作成）"
+  }
+ },
+ "cast": {
+  "protagonist": "jii",
+  "type": "elderly-man",
+  "others": [
+   "musume"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 29.5,
+  "generated": [
+   "gen_box.png",
+   "gen_sakuoki.png"
+  ]
+ },
+ "description": "妻を亡くして一人暮らしの父に、娘は毎晩7時に電話をかけてくる。でも聞くのは「晩ごはん何食べた？」だけ。見張られている気がして、ついに怒鳴ってしまい――。\n三日後に届いた荷物のすき間に、一枚のメモがはさまっていた。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "ほっこり",
+  "親子",
+  "一人暮らし",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お父さん\n晩ごはん何食べた？",
+   "speech": "お父さんばんごはんなにたべた？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_smile.png",
+     "x": 290,
+     "y": 820,
+     "w": 560,
+     "anim": "none"
+    },
+    {
+     "src": "jii_angry.png",
+     "x": 770,
+     "y": 760,
+     "w": 640,
+     "anim": "none"
+    },
+    {
+     "src": "cupmen.png",
+     "x": 560,
+     "y": 1260,
+     "w": 300,
+     "outline": false,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "speaker": 14,
+   "intonation": 0.8,
+   "marks": [
+    {
+     "type": "anger",
+     "x": 900,
+     "y": 820,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "zoom": "in",
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "またそれか…\nカップめんだ",
+   "speech": "またそれか…カップめんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_angry.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 250,
+     "y": 760,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "intonation": 0.8
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そう\nじゃあね",
+   "speech": "そうじゃあね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_smile.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "speaker": 14,
+   "intonation": 0.8,
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "電話はそれだけで\n切れた",
+   "speech": "電話はそれだけで切れた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cupmen.png",
+     "x": 540,
+     "y": 860,
+     "w": 560,
+     "outline": false,
+     "anim": "float"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 860,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "妻が亡くなって\n3年",
+   "speech": "つまが亡くなってさんねん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "butsudan.png",
+     "x": 540,
+     "y": 800,
+     "w": 620,
+     "outline": false,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "bgBlur": true,
+   "zoom": "out"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "娘は毎晩7時に\n電話をよこす",
+   "speech": "むすめは毎晩しちじに電話をよこす",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_smile.png",
+     "x": 300,
+     "y": 860,
+     "w": 560,
+     "enter": "slideL"
+    },
+    {
+     "src": "jii_angry.png",
+     "x": 790,
+     "y": 860,
+     "w": 560,
+     "at": 0.15,
+     "enter": "slideR"
+    }
+   ],
+   "bgColor": "#f3e6cf",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.15,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "世間話もせず\n聞くのは夕飯だけ",
+   "speech": "世間話もせず聞くのは夕飯だけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_angry.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "bgBlur": true,
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "たまには話したい\n俺の気持ちも知らず",
+   "speech": "たまには話したいおれの気持ちも知らず",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_cry.png",
+     "x": 540,
+     "y": 880,
+     "w": 660,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ボケてないか\n試してるのか…",
+   "speech": "ボケてないか試してるのか…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_angry.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 880,
+     "y": 760,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 0.9
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その晩も\n7時ちょうど",
+   "speech": "その晩もしちじちょうど",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cupmen.png",
+     "x": 540,
+     "y": 860,
+     "w": 520,
+     "outline": false,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 860,
+     "y": 860,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お父さん\n今日は何食べた？",
+   "speech": "お父さん今日はなにたべた？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_smile.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "speaker": 14,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "いい加減に\nしろ！",
+   "speech": "いい加減にしろ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_angry.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 880,
+     "y": 760,
+     "size": 170
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.04,
+   "speed": 1.2,
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "見張るなら\nもう電話するな！",
+   "speech": "見張るならもう電話するな！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_angry.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 880,
+     "y": 760,
+     "size": 170
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.7,
+   "pitch": 0.06,
+   "speed": 1.2,
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "…ごめん",
+   "speech": "…ごめん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_cry.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180
+    }
+   ],
+   "speaker": 14,
+   "intonation": 0.7,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 250,
+     "y": 760,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その晩から\n電話は鳴らない",
+   "speech": "その晩から電話は鳴らない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_cry.png",
+     "x": 540,
+     "y": 880,
+     "w": 660,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "三日後\n娘から荷物が届いた",
+   "speech": "みっかご、むすめから荷物が届いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_box.png",
+     "x": 540,
+     "y": 820,
+     "w": 900,
+     "outline": false,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_genkan.png",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "手作りのおかずが\nぎっしり",
+   "speech": "手作りのおかずがぎっしり",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_box.png",
+     "x": 540,
+     "y": 780,
+     "w": 1000,
+     "outline": false
+    }
+   ],
+   "bg": "bg_genkan.png",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 820,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.55
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "肉じゃが 煮魚\n卵焼き…",
+   "speech": "にくじゃが、にざかな、たまごやき",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "nikujaga.png",
+     "x": 540,
+     "y": 880,
+     "w": 720,
+     "outline": false,
+     "enter": "pop",
+     "anim": "float"
+    }
+   ],
+   "bg": "bg_genkan.png",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "温め方のメモの\n裏を見ると…",
+   "speech": "あたためかたのメモの裏を見ると…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_box.png",
+     "x": 540,
+     "y": 780,
+     "w": 1000,
+     "outline": false
+    },
+    {
+     "src": "ring_red.png",
+     "x": 640,
+     "y": 980,
+     "w": 300,
+     "outline": false,
+     "at": 0.25,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_genkan.png",
+   "bgBlur": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.2,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "俺が毎晩答えた\n夕飯だった",
+   "speech": "おれが毎晩答えた夕飯だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "memo_kondate.png",
+     "x": 540,
+     "y": 760,
+     "w": 860,
+     "outline": false,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_genkan.png",
+   "bgBlur": true,
+   "flash": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 920,
+     "y": 780,
+     "size": 150,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…！？",
+   "speech": "えっ…！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_cry.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.3,
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "赤い字で\n野菜ゼロ！",
+   "speech": "赤い字で野菜ゼロ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "memo_kondate.png",
+     "x": 640,
+     "y": 560,
+     "w": 1500,
+     "outline": false
+    }
+   ],
+   "bg": "bg_genkan.png",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 900,
+     "y": 1720,
+     "size": 150,
+     "text": "ハッ",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その下に\n届いたおかずの名前",
+   "speech": "その下に届いたおかずの名前",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "memo_kondate.png",
+     "x": 540,
+     "y": 420,
+     "w": 1150,
+     "outline": false
+    }
+   ],
+   "bg": "bg_genkan.png",
+   "bgBlur": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "out",
+   "hold": 0.2
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "あいつ…\nこのために…",
+   "speech": "あいつ…このために…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_cry.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#ffffff",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.0
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "足りない栄養を\n補うためだった",
+   "speech": "足りない栄養をおぎなうためだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "memo_kondate.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "anim": "float"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "bgBlur": true,
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "初めて俺から\n電話をかけた",
+   "speech": "初めておれから電話をかけた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_cry.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "いつ作ったんだ\nこんなに",
+   "speech": "いつ作ったんだこんなに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_cry.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180
+    }
+   ],
+   "fx": "gloom",
+   "intonation": 1.0
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "仕事のあと\n夜にちょっとね",
+   "speech": "仕事のあと夜にちょっとね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_smile.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_kitchen_yoru.jpg",
+   "speaker": 14,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "夜中の台所が\n目に浮かんだ",
+   "speech": "夜中の台所が目に浮かんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_sakuoki.png",
+     "x": 540,
+     "y": 700,
+     "w": 960,
+     "outline": false,
+     "enter": "fade"
+    }
+   ],
+   "bg": "bg_kitchen_yoru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "残業前の1分しか\n電話できなくて",
+   "speech": "ざんぎょうまえのいっぷんしか電話できなくて",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "clock_7.png",
+     "x": 540,
+     "y": 760,
+     "w": 640,
+     "outline": false,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "speaker": 14,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 820,
+     "size": 120,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "心配って言うと\n怒るでしょ",
+   "speech": "心配って言うと怒るでしょ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_cry.png",
+     "x": 560,
+     "y": 700,
+     "w": 960
+    }
+   ],
+   "bg": "bg_kitchen_yoru.jpg",
+   "speaker": 14,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "だから夕飯だけ\n聞いてたの",
+   "speech": "だから夕飯だけ聞いてたの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "memo_kondate.png",
+     "x": 540,
+     "y": 800,
+     "w": 720,
+     "outline": false,
+     "anim": "float"
+    }
+   ],
+   "bg": "bg_kitchen_yoru.jpg",
+   "speaker": 14,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お母さん倒れるまで\n平気って隠してた",
+   "speech": "お母さんたおれるまで、へいきって隠してた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "butsudan.png",
+     "x": 540,
+     "y": 800,
+     "w": 620,
+     "outline": false,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "speaker": 14,
+   "intonation": 0.95,
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.15,
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "私…\n気づけなかったから",
+   "speech": "私…気づけなかったから",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_cry.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180,
+     "anim": "shake"
+    }
+   ],
+   "speaker": 14,
+   "intonation": 0.9,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 250,
+     "y": 760,
+     "size": 120
+    }
+   ],
+   "speed": 1.1,
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "すまなかった\n本当に…",
+   "speech": "すまなかった本当に…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_cry.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "bow"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 820,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "speed": 1.05,
+   "bgmMute": true,
+   "hold": 0.3
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "明日も7時に\n電話していい？",
+   "speech": "明日もしちじに電話していい？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_smile.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_kitchen_yoru.jpg",
+   "speaker": 14,
+   "intonation": 1.25,
+   "bgBlur": true
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ああ\n待ってる",
+   "speech": "ああ待ってる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_smile.png",
+     "x": 300,
+     "y": 860,
+     "w": 560
+    },
+    {
+     "src": "jii_smile.png",
+     "x": 790,
+     "y": 860,
+     "w": 560,
+     "anim": "nod"
+    }
+   ],
+   "bgColor": "#f3e6cf",
+   "marks": [
+    {
+     "type": "blush",
+     "x": 790,
+     "y": 1180,
+     "size": 220
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "次の晩\n7時ちょうど",
+   "speech": "次の晩しちじちょうど",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_smile.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "hop"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 880,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お父さん\n晩ごはん何食べた？",
+   "speech": "お父さんばんごはんなにたべた？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_laugh.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_kitchen_yoru.jpg",
+   "speaker": 14,
+   "intonation": 1.35,
+   "bgBlur": true,
+   "pitch": 0.02,
+   "speed": 1.05,
+   "hold": 0.2
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "お前の\n肉じゃがだ",
+   "speech": "お前のにくじゃがだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_laugh.png",
+     "x": 650,
+     "y": 760,
+     "w": 780
+    },
+    {
+     "src": "nikujaga.png",
+     "x": 260,
+     "y": 1180,
+     "w": 380,
+     "outline": false,
+     "at": 0.15,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "毎日ちゃんと\n食べてるぞ",
+   "speech": "まいにち、ちゃんと食べてるぞ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "nikujaga.png",
+     "x": 540,
+     "y": 860,
+     "w": 760,
+     "outline": false,
+     "anim": "float"
+    }
+   ],
+   "bg": "bg_washitsu.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 860,
+     "size": 130,
+     "at": 0.1
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "うまかったぞ",
+   "speech": "うまかったぞ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_laugh.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180,
+     "anim": "hop"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 740,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.35,
+   "hold": 0.2
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "…うん！",
+   "speech": "…うん！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "musume_laugh.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180,
+     "anim": "hop"
+    }
+   ],
+   "speaker": 14,
+   "intonation": 1.4,
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "blush",
+     "x": 560,
+     "y": 1040,
+     "size": 320
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.1,
+    "volume": 0.4
+   },
+   "pitch": 0.04,
+   "hold": 0.3
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "「何食べた？」は\n「元気？」だった",
+   "speech": "なにたべたは、げんき、だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "jii_laugh.png",
+     "x": 300,
+     "y": 740,
+     "w": 640,
+     "enter": "fade"
+    },
+    {
+     "src": "musume_laugh.png",
+     "x": 790,
+     "y": 740,
+     "w": 640,
+     "enter": "fade"
+    }
+   ],
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 540,
+     "y": 760,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2
+  }
+ ]
+}

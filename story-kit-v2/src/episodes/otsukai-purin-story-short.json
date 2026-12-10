@@ -1,0 +1,335 @@
+{
+  "id": "otsukai-purin-story-short",
+  "title": "入院中の祖母が毎日たのんだプリン【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "祖母のおつかいプリン"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "hirahirari.mp3",
+    "title": "ひらひらり",
+    "credit": "もっぴーさうんど",
+    "page": "https://opentracks.com/bgm/detail/1570",
+    "opentracks": 1570
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "🍮",
+      "irasutoya": "いらすとや（背景・人物・プリン）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "入院した祖母は、見舞いのたびに「明日も駅前のプリンをお願いね」。夕方には売り切れる店へ毎日走った私が、ひと月後、病室の冷蔵庫の中で見たものは――。\n\n※このお話はオリジナルのフィクションです。\n※冷蔵庫の絵はコードで描いています。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "祖母",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "入院した祖母は\n見舞いのたびに\n同じことを言った",
+      "speech": "入院した祖母は、見舞いのたびに同じことを言った。",
+      "bg": "bg_byoushitsu.jpg",
+      "layers": [
+        {
+          "src": "nyuin_oba_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 820,
+          "enter": "rise",
+          "anim": "breathe"
+        }
+      ],
+      "seconds": 3.82
+    },
+    {
+      "type": "story",
+      "text": "「明日も\n駅前のプリンを\nお願いね」",
+      "speech": "明日も、駅前のプリンを、お願いね。",
+      "bgColor": "#fff3df",
+      "layers": [
+        {
+          "src": "purin_cup.png",
+          "x": 540,
+          "y": 880,
+          "w": 540,
+          "enter": "pop",
+          "anim": "float"
+        }
+      ],
+      "seconds": 3.16
+    },
+    {
+      "type": "story",
+      "text": "その店のプリンは\n夕方には\nいつも売り切れる",
+      "speech": "その店のプリンは、夕方には、いつも売り切れる。",
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "rejibukuro_empty.png",
+          "x": 540,
+          "y": 960,
+          "w": 460,
+          "enter": "drop",
+          "anim": "sway"
+        }
+      ],
+      "seconds": 3.6
+    },
+    {
+      "type": "story",
+      "text": "仕事を抜け出して\n毎日 走って\n買いに行った",
+      "speech": "仕事を抜け出して、毎日走って買いに行った。",
+      "bg": "bg_town_night.jpg",
+      "layers": [
+        {
+          "src": "purin_cup.png",
+          "x": 540,
+          "y": 900,
+          "w": 440,
+          "enter": "pop",
+          "anim": "hop"
+        }
+      ],
+      "seconds": 3.49
+    },
+    {
+      "type": "story",
+      "text": "「売店のプリンじゃ\nだめなの？」\nつい 口に出た",
+      "speech": "売店のプリンじゃ、だめなの？つい、口に出た。",
+      "bg": "bg_byoushitsu.jpg",
+      "layers": [
+        {
+          "src": "dau_angry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "shake"
+        }
+      ],
+      "seconds": 3.71
+    },
+    {
+      "type": "story",
+      "text": "祖母は笑って\n首をふった",
+      "speech": "祖母は笑って、首をふった。",
+      "bg": "bg_byoushitsu.jpg",
+      "layers": [
+        {
+          "src": "nyuin_oba_laugh.png",
+          "x": 540,
+          "y": 760,
+          "w": 820,
+          "enter": "pop",
+          "anim": "nod"
+        }
+      ],
+      "seconds": 2.61
+    },
+    {
+      "type": "story",
+      "text": "ひと月たったころ\n看護師さんが\n冷蔵庫を開けてくれた",
+      "speech": "ひと月たったころ、看護師さんが冷蔵庫を開けてくれた。",
+      "bg": "bg_byoushitsu.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "reizou_close.png",
+          "x": 540,
+          "y": 860,
+          "w": 560,
+          "enter": "pop",
+          "anim": "none"
+        }
+      ],
+      "seconds": 4.04
+    },
+    {
+      "type": "story",
+      "text": "中には\nプリンが\nぎっしり並んでいた",
+      "speech": "中には、プリンがぎっしり並んでいた。",
+      "bgColor": "#e8eef3",
+      "layers": [
+        {
+          "src": "reizou_purin.png",
+          "x": 520,
+          "y": 820,
+          "w": 1000,
+          "enter": "pop",
+          "anim": "none"
+        }
+      ],
+      "seconds": 3.16
+    },
+    {
+      "type": "story",
+      "text": "祖母は\nひとつも\n食べていなかった",
+      "speech": "祖母は、ひとつも、食べていなかった。",
+      "bg": "bg_byoushitsu.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "purin_cup.png",
+          "x": 540,
+          "y": 900,
+          "w": 420,
+          "enter": "fade",
+          "anim": "float"
+        }
+      ],
+      "seconds": 3.05
+    },
+    {
+      "type": "story",
+      "text": "「プリンがあれば\nお孫さんが\n毎日来てくれるって」",
+      "speech": "プリンがあれば、お孫さんが、毎日来てくれるって。",
+      "bg": "bg_byoushitsu.jpg",
+      "layers": [
+        {
+          "src": "nyuin_oba_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 820,
+          "enter": "fade",
+          "anim": "breathe"
+        }
+      ],
+      "seconds": 3.93
+    },
+    {
+      "type": "story",
+      "text": "用事がないと\n私が来ないことを\n祖母は知っていた",
+      "speech": "用事がないと私が来ないことを、祖母は知っていた。",
+      "bg": "bg_town_night.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "dau_cry.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "shake"
+        }
+      ],
+      "seconds": 3.82
+    },
+    {
+      "type": "story",
+      "text": "次の日\nプリンを持たずに\n病院へ行った",
+      "speech": "次の日、プリンを持たずに、病院へ行った。",
+      "bg": "bg_byouin.jpg",
+      "layers": [
+        {
+          "src": "dau_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "rise",
+          "anim": "breathe"
+        }
+      ],
+      "seconds": 3.27
+    },
+    {
+      "type": "story",
+      "text": "「プリンは？」\n祖母が\n口をとがらせた",
+      "speech": "プリンは？祖母が、口をとがらせた。",
+      "bg": "bg_byoushitsu.jpg",
+      "layers": [
+        {
+          "src": "nyuin_oba_angry.png",
+          "x": 540,
+          "y": 760,
+          "w": 820,
+          "enter": "pop",
+          "anim": "shake"
+        }
+      ],
+      "seconds": 3.27
+    },
+    {
+      "type": "story",
+      "text": "「用事がなくても\n毎日来るよ」",
+      "speech": "用事がなくても、毎日来るよ。",
+      "bg": "bg_byoushitsu.jpg",
+      "layers": [
+        {
+          "src": "nyuin_oba_cry.png",
+          "x": 730,
+          "y": 860,
+          "w": 700,
+          "enter": "slideR",
+          "anim": "breathe"
+        },
+        {
+          "src": "dau_smile.png",
+          "x": 300,
+          "y": 880,
+          "w": 560,
+          "enter": "slideL",
+          "anim": "nod",
+          "at": 0.3
+        }
+      ],
+      "seconds": 2.94
+    },
+    {
+      "type": "story",
+      "text": "その日 ふたりで\n冷蔵庫のプリンを\nひとつずつ食べた",
+      "speech": "その日、ふたりで、冷蔵庫のプリンを、ひとつずつ食べた。",
+      "bgColor": "#fff3df",
+      "layers": [
+        {
+          "src": "nyuin_oba_laugh.png",
+          "x": 540,
+          "y": 720,
+          "w": 760,
+          "enter": "rise",
+          "anim": "hop"
+        },
+        {
+          "src": "purin_cup.png",
+          "x": 230,
+          "y": 1240,
+          "w": 260,
+          "enter": "pop",
+          "anim": "float",
+          "at": 0.4
+        },
+        {
+          "src": "purin_cup.png",
+          "x": 850,
+          "y": 1240,
+          "w": 260,
+          "enter": "pop",
+          "anim": "float",
+          "at": 0.6
+        }
+      ],
+      "seconds": 3.93
+    },
+    {
+      "type": "story",
+      "endCard": true,
+      "seconds": 4.5,
+      "text": "毎日のおつかいは\n祖母の\n「会いに来て」だった",
+      "speech": "毎日のおつかいは、祖母の、会いに来て、だった。"
+    }
+  ]
+}

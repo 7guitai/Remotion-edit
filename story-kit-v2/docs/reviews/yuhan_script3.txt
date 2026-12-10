@@ -1,0 +1,45 @@
+タイトル: 毎晩7時、夕飯だけ聞いてすぐ切る娘→怒鳴った3日後に届いた箱の中身...
+00 [娘] お父さん 晩ごはん何食べた？ 〔bg_washitsu.jpg; musume_smile.png,jii_angry.png,cupmen.png〕
+01 [父] またそれか… カップめんだ 〔色; jii_angry.png〕
+02 [娘] そう じゃあね 〔bg_office_night.jpg; musume_smile.png〕
+03 [ナレ] 電話はそれだけで 切れた 〔bg_washitsu.jpg; cupmen.png〕
+04 [ナレ] 妻が亡くなって 3年 〔bg_washitsu.jpg; butsudan.png〕
+05 [ナレ] 娘は毎晩7時に 電話をよこす 〔色; musume_smile.png,jii_angry.png〕
+06 [ナレ] 世間話もせず 聞くのは夕飯だけ 〔bg_washitsu.jpg; jii_angry.png〕
+07 [ナレ] たまには話したい 俺の気持ちも知らず 〔bg_washitsu.jpg; jii_cry.png〕
+08 [父] ボケてないか 試してるのか… 〔色; jii_angry.png〕
+09 [ナレ] その晩も 7時ちょうど 〔bg_washitsu.jpg; cupmen.png〕
+10 [娘] お父さん 今日は何食べた？ 〔bg_office_night.jpg; musume_smile.png〕
+11 [父] いい加減に しろ！ 〔色; jii_angry.png〕
+12 [父] 見張るなら もう電話するな！ 〔色; jii_angry.png〕
+13 [娘] …ごめん 〔色; musume_cry.png〕
+14 [ナレ] その晩から 電話は鳴らない 〔bg_washitsu.jpg; jii_cry.png〕
+15 [ナレ] 三日後 娘から荷物が届いた 〔bg_genkan.png; gen_box.png〕
+16 [ナレ] 手作りのおかずが ぎっしり 〔bg_genkan.png; gen_box.png〕
+17 [ナレ] 肉じゃが 煮魚 卵焼き… 〔bg_genkan.png; nikujaga.png〕
+18 [ナレ] 温め方のメモの 裏を見ると… 〔bg_genkan.png; gen_box.png,ring_red.png〕
+19 [ナレ] 俺が毎晩答えた 夕飯だった 〔bg_genkan.png; memo_kondate.png〕
+20 [父] えっ…！？ 〔色; jii_cry.png〕
+21 [ナレ] 赤い字で 野菜ゼロ！ 〔bg_genkan.png; memo_kondate.png〕
+22 [ナレ] その下に 届いたおかずの名前 〔bg_genkan.png; memo_kondate.png〕
+23 [父] あいつ… このために… 〔色; jii_cry.png〕
+24 [ナレ] 足りない栄養を 補うためだった 〔bg_washitsu.jpg; memo_kondate.png〕
+25 [ナレ] 初めて俺から 電話をかけた 〔bg_washitsu.jpg; jii_cry.png〕
+26 [父] いつ作ったんだ こんなに 〔色; jii_cry.png〕
+27 [娘] 仕事のあと 夜にちょっとね 〔bg_kitchen_yoru.jpg; musume_smile.png〕
+28 [ナレ] 夜中の台所が 目に浮かんだ 〔bg_kitchen_yoru.jpg; gen_sakuoki.png〕
+29 [娘] 残業前の1分しか 電話できなくて 〔bg_office_night.jpg; clock_7.png〕
+30 [娘] 心配って言うと 怒るでしょ 〔bg_kitchen_yoru.jpg; musume_cry.png〕
+31 [娘] だから夕飯だけ 聞いてたの 〔bg_kitchen_yoru.jpg; memo_kondate.png〕
+32 [娘] お母さん倒れるまで 平気って隠してた 〔bg_washitsu.jpg; butsudan.png〕
+33 [娘] 私… 気づけなかったから 〔色; musume_cry.png〕
+34 [父] すまなかった 本当に… 〔bg_washitsu.jpg; jii_cry.png〕
+35 [娘] 明日も7時に 電話していい？ 〔bg_kitchen_yoru.jpg; musume_smile.png〕
+36 [父] ああ 待ってる 〔色; musume_smile.png,jii_smile.png〕
+37 [ナレ] 次の晩 7時ちょうど 〔bg_washitsu.jpg; jii_smile.png〕
+38 [娘] お父さん 晩ごはん何食べた？ 〔bg_kitchen_yoru.jpg; musume_laugh.png〕
+39 [父] お前の 肉じゃがだ 〔bg_washitsu.jpg; jii_laugh.png,nikujaga.png〕
+40 [父] 毎日ちゃんと 食べてるぞ 〔bg_washitsu.jpg; nikujaga.png〕
+41 [父] うまかったぞ 〔色; jii_laugh.png〕
+42 [娘] …うん！ 〔色; musume_laugh.png〕
+43 [ナレ] 「何食べた？」は 「元気？」だった 〔色; jii_laugh.png,musume_laugh.png〕

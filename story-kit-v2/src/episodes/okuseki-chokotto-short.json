@@ -1,0 +1,1150 @@
+{
+ "id": "okuseki-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "two",
+ "capStyle": "outline",
+ "title": "毎週、ベビーカーの僕だけ一番奥の席に通す店長→窓ぎわを頼んで怒鳴った結果...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "僕だけ奥の席"
+ ],
+ "voice": {
+  "speaker": 52,
+  "speed": 1.3,
+  "name": "雀松朱司"
+ },
+ "voiceNames": [
+  "もち子さん"
+ ],
+ "bgm": {
+  "file": "shumatsu_kyoto.mp3",
+  "title": "週末京都現実逃避",
+  "credit": "しゃろう",
+  "page": "https://opentracks.com/bgm/detail/10943",
+  "opentracks": 10943
+ },
+ "bgmVolume": 0.13,
+ "bgm2": {
+  "file": "erica.mp3",
+  "title": "Erica",
+  "credit": "もっぴーさうんど",
+  "page": "https://opentracks.com/bgm/detail/1545",
+  "opentracks": 1545
+ },
+ "bgm2At": 13,
+ "bgm2Volume": 0.24,
+ "bgm3": {
+  "file": "hoshi_hasen.mp3",
+  "title": "星の破線",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/119",
+  "opentracks": 119
+ },
+ "bgm3At": 32,
+ "bgm3Volume": 0.22,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや（一部の背景は画像生成AIで作成）"
+  }
+ },
+ "cast": {
+  "protagonist": "papa",
+  "type": "father-30s",
+  "others": [
+   "master"
+  ],
+  "firstFrame": "scene",
+  "thumbAt": 35.9,
+  "generated": [
+   "gen_okuseki.png",
+   "gen_madogiwa.png"
+  ]
+ },
+ "description": "育休中、ベビーカーで通う近所の喫茶店。なぜか僕だけ、毎回いちばん奥の角の席に通される。窓ぎわが空いた日、移りたいと頼んでも断られ、ついに声を荒げてしまい――。\n忘れ物を取りに戻った閉店前、奥の席の足元で見たものとは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "ほっこり",
+  "育休",
+  "パパ",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ベビーカーの方は\n一番奥へどうぞ",
+   "speech": "ベビーカーの方はいちばんおくへどうぞ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_cry.png",
+     "x": 330,
+     "y": 700,
+     "w": 500,
+     "anim": "none"
+    },
+    {
+     "src": "master_smile.png",
+     "x": 800,
+     "y": 880,
+     "w": 520,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "speaker": 20,
+   "intonation": 0.7,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 470,
+     "y": 760,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "in",
+   "pitch": -0.03
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また一番奥の\n角の席…",
+   "speech": "またいちばんおくの角のせき…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_cry.png",
+     "x": 540,
+     "y": 560,
+     "w": 1500
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 780,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "intonation": 0.85
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "育休中の僕の\n息抜きはこの店",
+   "speech": "いくきゅうちゅうのぼくの息抜きはこの店",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 520,
+     "anim": "hop"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 840,
+     "y": 900,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "娘はなぜか\nこの店だとよく寝る",
+   "speech": "むすめはなぜかこの店だとよく寝る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_laugh.png",
+     "x": 540,
+     "y": 760,
+     "w": 480,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 830,
+     "y": 1250,
+     "size": 130,
+     "text": "すやぁ",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.1,
+    "volume": 0.4
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "窓ぎわは\n明るい人気の席",
+   "speech": "まどぎわは明るい人気のせき",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_madogiwa.png",
+     "x": 540,
+     "y": 690,
+     "w": 900,
+     "outline": false,
+     "enter": "fade"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに僕だけ\n毎回 一番奥",
+   "speech": "なのにぼくだけ毎回 いちばんおく",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_okuseki_top.png",
+     "x": 540,
+     "y": 760,
+     "w": 900,
+     "outline": false,
+     "enter": "pop"
+    },
+    {
+     "src": "yoyaku_omote.png",
+     "x": 560,
+     "y": 1100,
+     "w": 400,
+     "outline": false,
+     "at": 0.2,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ママばかりの店で\n僕はじゃまかな…",
+   "speech": "ママばかりの店でぼくはじゃまかな…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_cry.png",
+     "x": 540,
+     "y": 560,
+     "w": 1500
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 250,
+     "y": 760,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ある土曜の昼\n窓ぎわが空いた",
+   "speech": "あるどようの昼まどぎわが空いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_madogiwa.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "outline": false
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 820,
+     "size": 150,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.15,
+    "volume": 0.5
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "あの窓ぎわに\n移れますか？",
+   "speech": "あのまどぎわに移れますか？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 520,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "intonation": 1.15
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "すみません\n窓ぎわはちょっと…",
+   "speech": "すみません、まどぎわはちょっと…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "master_cry.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "speaker": 20,
+   "intonation": 0.8,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 820,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "speed": 1.35
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "空いてますよね？\n僕だけダメですか",
+   "speech": "空いてますよね？ぼくだけダメですか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_angry.png",
+     "x": 540,
+     "y": 560,
+     "w": 1500,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 880,
+     "y": 760,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.45,
+   "pitch": 0.04,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "子連れの男は\n迷惑ですよね！",
+   "speech": "子連れの男は迷惑ですよね！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_angry.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.05,
+   "speed": 1.2,
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう\n来ません",
+   "speech": "もう来ません",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_cry.png",
+     "x": 540,
+     "y": 700,
+     "w": 520,
+     "anim": "shake"
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 0.8,
+   "speed": 1.1
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店長は黙って\n頭を下げた",
+   "speech": "てんちょうは黙って頭を下げた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "master_cry.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "bow"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "zoom": "out"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "夜 家に着いて\n忘れ物に気づいた",
+   "speech": "夜 家に着いて忘れ物に気づいた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_angry.png",
+     "x": 540,
+     "y": 760,
+     "w": 480,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 820,
+     "y": 1250,
+     "size": 150,
+     "text": "あっ",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.15,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "娘のお気に入りの\nおしゃぶり…",
+   "speech": "むすめのお気に入りのおしゃぶり…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "oshaburi.png",
+     "x": 540,
+     "y": 820,
+     "w": 460,
+     "outline": false,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "気まずくて閉店前に\nそっと戻ると",
+   "speech": "気まずくてへいてんまえにそっと戻ると",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_cry.png",
+     "x": 780,
+     "y": 880,
+     "w": 380,
+     "anim": "none",
+     "enter": "slideL"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "奥の席の足元に\n小さなストーブ",
+   "speech": "奥のせきの足元に小さなストーブ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_okuseki.png",
+     "x": 540,
+     "y": 690,
+     "w": 900,
+     "outline": false,
+     "enter": "fade"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ベビーカーの陰で\n見えなかった",
+   "speech": "ベビーカーのかげで見えなかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_okuseki.png",
+     "x": 520,
+     "y": 120,
+     "w": 1700,
+     "outline": false
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 760,
+     "y": 1500,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "だからいつも\nすぐ寝たのか…！",
+   "speech": "だからいつもすぐ寝たのか…！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_cry.png",
+     "x": 540,
+     "y": 560,
+     "w": 1500
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.3,
+   "hold": 0.5
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "あの「予約席」の\n札を裏返すと",
+   "speech": "あのよやくせきの札を裏返すと",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yoyaku_omote.png",
+     "x": 540,
+     "y": 800,
+     "w": 760,
+     "outline": false,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "土曜昼\nベビーカー優先",
+   "speech": "どようひる、ベビーカーゆうせん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yoyaku_ura.png",
+     "x": 540,
+     "y": 780,
+     "w": 960,
+     "outline": false,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "flash": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 930,
+     "y": 780,
+     "size": 150,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "hold": 0.2
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…！？",
+   "speech": "えっ…！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_cry.png",
+     "x": 540,
+     "y": 560,
+     "w": 1500
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.3,
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "窓ぎわは\nすき間風が寒いの",
+   "speech": "まどぎわはすき間風が寒いの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_madogiwa.png",
+     "x": 540,
+     "y": 690,
+     "w": 900,
+     "outline": false
+    },
+    {
+     "src": "master_smile.png",
+     "x": 820,
+     "y": 1140,
+     "w": 380,
+     "at": 0.2,
+     "enter": "slideR"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "speaker": 20,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ドアのベルでも\n起きちゃうでしょ",
+   "speech": "ドアのベルでも起きちゃうでしょ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_madogiwa.png",
+     "x": 200,
+     "y": 300,
+     "w": 1700,
+     "outline": false
+    },
+    {
+     "src": "ring_red.png",
+     "x": 600,
+     "y": 820,
+     "w": 260,
+     "outline": false,
+     "at": 0.2,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "speaker": 20,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "混む土曜の昼も\n他を断り空けてた",
+   "speech": "こむどようの昼もほかをことわり空けてた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gen_okuseki.png",
+     "x": 540,
+     "y": 760,
+     "w": 800,
+     "outline": false
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お昼は一番の\nかせぎどきだけどね",
+   "speech": "お昼は一番のかせぎどきだけどね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "master_laugh.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "speaker": 20,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "なんで\n黙ってたんですか",
+   "speech": "なんで黙ってたんですか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_cry.png",
+     "x": 540,
+     "y": 560,
+     "w": 1500
+    }
+   ],
+   "fx": "gloom",
+   "intonation": 1.0
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "特別扱いって\n思われたら嫌でしょ",
+   "speech": "とくべつあつかいって思われたら嫌でしょ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "master_smile.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "speaker": 20,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "私も昔ね\n赤ちゃん連れで",
+   "speech": "私もむかしね赤ちゃん連れで",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "master_cry.png",
+     "x": 560,
+     "y": 700,
+     "w": 960
+    }
+   ],
+   "bg": "bg_city_rain.jpg",
+   "speaker": 20,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "past": true,
+   "speed": 1.15
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お店を\n追い出されたの",
+   "speech": "お店を追い出されたの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "master_cry.png",
+     "x": 560,
+     "y": 600,
+     "w": 1180,
+     "anim": "shake"
+    }
+   ],
+   "speaker": 20,
+   "intonation": 0.9,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 250,
+     "y": 760,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.1,
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ひどいこと言って\nすみませんでした",
+   "speech": "ひどいこと言ってすみません、でした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_cry.png",
+     "x": 540,
+     "y": 700,
+     "w": 520,
+     "anim": "bow"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 760,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "speed": 1.05,
+   "bgmMute": true,
+   "hold": 0.3
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "また来てね\n席 空けとくから",
+   "speech": "また来てね、せき、あけとくから",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "master_laugh.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "speaker": 20,
+   "intonation": 1.3,
+   "bgBlur": true
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌週\n土曜の昼",
+   "speech": "よくしゅう、どようの昼",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 520,
+     "anim": "hop"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 880,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ベビーカーの方は\n一番奥へどうぞ",
+   "speech": "ベビーカーの方はいちばんおくへどうぞ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "master_laugh.png",
+     "x": 560,
+     "y": 700,
+     "w": 960,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "speaker": 20,
+   "intonation": 1.35,
+   "bgBlur": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "pitch": 0.02,
+   "speed": 1.05,
+   "hold": 0.2
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "はい！\nいつもの席で",
+   "speech": "はい！いつものせきで",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_laugh.png",
+     "x": 540,
+     "y": 560,
+     "w": 1500,
+     "anim": "hop"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "blush",
+     "x": 560,
+     "y": 1000,
+     "size": 300
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.35
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ストーブの前で\n娘がすやすや",
+   "speech": "ストーブの前でむすめがすやすや",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_laugh.png",
+     "x": 420,
+     "y": 700,
+     "w": 500,
+     "anim": "none"
+    },
+    {
+     "src": "stove.png",
+     "x": 820,
+     "y": 1260,
+     "w": 300,
+     "outline": false,
+     "at": 0.15,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 820,
+     "y": 1100,
+     "size": 120,
+     "text": "すやぁ",
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.1,
+    "volume": 0.4
+   },
+   "hold": 0.3
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "奥の席は\n一番あったかかった",
+   "speech": "奥のせきは一番あったかかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "papa_laugh.png",
+     "x": 330,
+     "y": 700,
+     "w": 500
+    },
+    {
+     "src": "master_laugh.png",
+     "x": 790,
+     "y": 880,
+     "w": 520,
+     "at": 0.15,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 540,
+     "y": 760,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2
+  }
+ ]
+}

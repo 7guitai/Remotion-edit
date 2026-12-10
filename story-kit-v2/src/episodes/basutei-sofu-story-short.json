@@ -1,0 +1,308 @@
+{
+  "id": "basutei-sofu-story-short",
+  "title": "車椅子の祖父が、駅前のバス停でバスを見送っていた理由【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "祖父と駅前のバス停"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "nichiyou_gogo.mp3",
+    "title": "日曜の午後",
+    "credit": "KK",
+    "page": "https://opentracks.com/bgm/detail/4658",
+    "opentracks": 4658
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "🚌",
+      "irasutoya": "いらすとや（背景・人物・バス）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "日曜日、車椅子の祖父が行きたがるのは、いつも駅前のバス停だった。乗りもしないバスを見送る祖父の口ぐせは――。\n\n※このお話はオリジナルのフィクションです。\n※古い写真はいらすとやのバスをもとにコードで加工しています。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "祖父",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "学生のころ\n日曜は 祖父の車椅子を\n押す係だった",
+      "seconds": 3.2,
+      "speech": "学生のころ、日曜は、祖父の車椅子を、押す係だった。",
+      "bg": "bg_jutaku_hiru.jpg",
+      "layers": [
+        {
+          "src": "kuru_smile.png",
+          "x": 730,
+          "y": 830,
+          "w": 480,
+          "enter": "slideR",
+          "anim": "breathe"
+        },
+        {
+          "src": "sei_smile.png",
+          "x": 320,
+          "y": 960,
+          "w": 560,
+          "enter": "slideL",
+          "anim": "breathe",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "行き先は いつも同じ\n駅前のバス停",
+      "seconds": 2.9,
+      "speech": "行き先は、いつも同じ。駅前の、バス停。",
+      "bg": "bg_buildings.jpg",
+      "layers": [
+        {
+          "src": "bus_stand.png",
+          "x": 540,
+          "y": 700,
+          "w": 470,
+          "enter": "drop",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "祖父は そこで\nバスを 何台も\n見送っていた",
+      "seconds": 3.0,
+      "speech": "祖父はそこで、バスを何台も、見送っていた。",
+      "bg": "bg_buildings.jpg",
+      "layers": [
+        {
+          "src": "car_bus.png",
+          "x": 540,
+          "y": 880,
+          "w": 940,
+          "enter": "slideR",
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「乗らないの？」\n「見てるだけで いい」",
+      "seconds": 2.9,
+      "speech": "乗らないの？　見てるだけで、いい。",
+      "bg": "bg_buildings.jpg",
+      "layers": [
+        {
+          "src": "kuru_smile.png",
+          "x": 540,
+          "y": 740,
+          "w": 540,
+          "enter": "rise",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "正直 退屈で\n僕は スマホばかり\n見ていた",
+      "seconds": 3.0,
+      "speech": "正直、退屈で、僕は、スマホばかり見ていた。",
+      "bg": "bg_buildings.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "sei_angry.png",
+          "x": 540,
+          "y": 900,
+          "w": 700,
+          "enter": "pop",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "祖父は昔\nこの町のバスの\n運転手だった",
+      "seconds": 3.0,
+      "speech": "祖父は昔、この町のバスの、運転手だった。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "bus_photo.png",
+          "x": 540,
+          "y": 760,
+          "w": 940,
+          "rot": -3,
+          "enter": "drop",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "乗ってくる人に\nいつも こう言っていた\nらしい",
+      "seconds": 3.2,
+      "speech": "乗ってくる人に、いつも、こう言っていたらしい。",
+      "bgColor": "#e9dcc3",
+      "note": {
+        "text": "急がなくて\nいいですよ",
+        "x": 540,
+        "y": 780,
+        "w": 820,
+        "rot": -3,
+        "at": 10
+      }
+    },
+    {
+      "type": "story",
+      "text": "「この足じゃ\nみんなを 待たせる」\nそう言って 笑っていた",
+      "seconds": 3.6,
+      "speech": "この足じゃ、みんなを待たせる。そう言って、笑っていた。",
+      "bg": "bg_buildings.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "kuru_sad.png",
+          "x": 540,
+          "y": 740,
+          "w": 540,
+          "enter": "fade",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "それから僕は\n二種免許を取って\nバスの運転手になった",
+      "seconds": 3.4,
+      "speech": "それから僕は、二種免許を取って、バスの運転手になった。",
+      "bg": "bg_buildings.jpg",
+      "layers": [
+        {
+          "src": "sei_smile.png",
+          "x": 540,
+          "y": 900,
+          "w": 700,
+          "enter": "rise",
+          "anim": "hop"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "はじめて ひとりで\n駅前を走る朝",
+      "seconds": 2.8,
+      "speech": "はじめて、ひとりで、駅前を走る朝。",
+      "bg": "bg_buildings.jpg",
+      "layers": [
+        {
+          "src": "car_bus.png",
+          "x": 560,
+          "y": 880,
+          "w": 940,
+          "enter": "slideR",
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "いつものバス停に\n車椅子が見えた",
+      "seconds": 2.8,
+      "speech": "いつものバス停に、車椅子が、見えた。",
+      "bg": "bg_buildings.jpg",
+      "layers": [
+        {
+          "src": "bus_stand.png",
+          "x": 300,
+          "y": 760,
+          "w": 380,
+          "enter": "fade",
+          "anim": "none"
+        },
+        {
+          "src": "kuru_smile.png",
+          "x": 700,
+          "y": 880,
+          "w": 440,
+          "enter": "fade",
+          "anim": "breathe",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "スロープを下ろして\n僕は言った",
+      "seconds": 2.7,
+      "speech": "スロープを下ろして、僕は、言った。",
+      "bg": "bg_buildings.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "sei_smile.png",
+          "x": 540,
+          "y": 900,
+          "w": 700,
+          "enter": "pop",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「急がなくて\nいいですよ」",
+      "seconds": 2.6,
+      "speech": "急がなくて、いいですよ。",
+      "bg": "bg_buildings.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "kuru_sad.png",
+          "x": 540,
+          "y": 740,
+          "w": 540,
+          "enter": "fade",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "降りるとき\n祖父が小さく言った\n「いい運転だった」",
+      "seconds": 3.6,
+      "speech": "降りるとき、祖父が、小さく言った。いい運転だった。",
+      "bg": "bg_jutaku_hiru.jpg",
+      "layers": [
+        {
+          "src": "kuru_laugh.png",
+          "x": 540,
+          "y": 740,
+          "w": 540,
+          "enter": "rise",
+          "anim": "hop"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "endCard": true,
+      "seconds": 4.5,
+      "text": "祖父の口ぐせは\nいま 僕の\n口ぐせになった"
+    }
+  ]
+}

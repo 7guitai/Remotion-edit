@@ -1,0 +1,293 @@
+{
+  "id": "saka-ojisan-story-short",
+  "title": "坂の上のこわいおじさん【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "坂の上のおじさん"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "kamikakushi.mp3",
+    "title": "神隠しの真相",
+    "credit": "しゃろう",
+    "page": "https://opentracks.com/bgm/detail/7674",
+    "opentracks": 7674
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "⛄",
+      "irasutoya": "いらすとや（背景・人物・スコップ）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "通学路の坂の上には、毎朝「走るな！」と怒鳴るこわいおじさんがいた。冬のある朝、まだ暗い坂で聞こえたのは――。\n\n※このお話はオリジナルのフィクションです。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "近所の人",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "通学路の坂の上に\nこわいおじさんが\n住んでいた",
+      "seconds": 3.71,
+      "speech": "通学路の、坂の上に、こわいおじさんが、住んでいた。",
+      "past": true,
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "oji_angry.png",
+          "x": 540,
+          "y": 1010,
+          "w": 820,
+          "enter": "rise",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「走るな！」\n毎朝 怒鳴られた",
+      "seconds": 2.94,
+      "speech": "走るな。毎朝、怒鳴られた。",
+      "past": true,
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "oji_angry.png",
+          "x": 540,
+          "y": 1010,
+          "w": 820,
+          "enter": "pop",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "みんな あのおじさんが\n苦手だった",
+      "seconds": 3.16,
+      "speech": "みんな、あのおじさんが、苦手だった。",
+      "past": true,
+      "bg": "bg_town_evening.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "oji_angry.png",
+          "x": 540,
+          "y": 1010,
+          "w": 820,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "冬になると\n坂は雪で\nつるつるになった",
+      "seconds": 3.27,
+      "speech": "冬になると、坂は雪で、つるつるになった。",
+      "past": true,
+      "bg": "bg_snow_jutaku.jpg",
+      "layers": []
+    },
+    {
+      "type": "story",
+      "text": "でも朝には いつも\n坂の雪が\nどけてあった",
+      "seconds": 3.49,
+      "speech": "でも朝には、いつも、坂の雪が、どけてあった。",
+      "past": true,
+      "bg": "bg_snow_jutaku.jpg",
+      "layers": [
+        {
+          "src": "shovel.png",
+          "x": 540,
+          "y": 860,
+          "w": 520,
+          "enter": "drop",
+          "anim": "none",
+          "rot": -12
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「町の人が\nやってるんだろう」\nそう思っていた",
+      "seconds": 3.71,
+      "speech": "町の人が、やってるんだろう。そう、思っていた。",
+      "past": true,
+      "bgColor": "#e9dcc3",
+      "layers": [
+        {
+          "src": "shovel.png",
+          "x": 540,
+          "y": 820,
+          "w": 560,
+          "enter": "fade",
+          "anim": "float",
+          "rot": 8
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "高校生になって\n朝練で早く\n家を出た日",
+      "seconds": 3.27,
+      "speech": "高校生になって、朝練で、早く家を出た日。",
+      "bg": "bg_snow_jutaku_yoru.jpg",
+      "layers": []
+    },
+    {
+      "type": "story",
+      "text": "まだ暗い坂で\nスコップの音がした",
+      "seconds": 3.05,
+      "speech": "まだ暗い坂で、スコップの、音がした。",
+      "bg": "bg_snow_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "shovel.png",
+          "x": 540,
+          "y": 800,
+          "w": 620,
+          "enter": "rise",
+          "anim": "shake",
+          "rot": -18
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "おじさんが ひとりで\n雪をどけていた",
+      "seconds": 3.27,
+      "speech": "おじさんが、ひとりで、雪を、どけていた。",
+      "bg": "bg_snow_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "shovel.png",
+          "x": 830,
+          "y": 880,
+          "w": 460,
+          "enter": "fade",
+          "anim": "sway",
+          "rot": 14
+        },
+        {
+          "src": "oji_smile.png",
+          "x": 540,
+          "y": 1010,
+          "w": 820,
+          "enter": "rise",
+          "anim": "breathe",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "目が合うと\n「早く行け\n走るなよ」",
+      "seconds": 3.05,
+      "speech": "目が合うと、早く行け、走るなよ。",
+      "bg": "bg_snow_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "oji_angry.png",
+          "x": 540,
+          "y": 1010,
+          "w": 820,
+          "enter": "pop",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "あの怒鳴り声は\n転ばないように\nだったんだ",
+      "seconds": 3.49,
+      "speech": "あの怒鳴り声は、転ばないように、だったんだ。",
+      "bg": "bg_snow_jutaku.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "shovel.png",
+          "x": 540,
+          "y": 860,
+          "w": 500,
+          "enter": "fade",
+          "anim": "float",
+          "rot": -8
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "次の朝\nスコップを持って\n坂へ行った",
+      "seconds": 3.16,
+      "speech": "次の朝、スコップを持って、坂へ行った。",
+      "bg": "bg_snow_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "shovel.png",
+          "x": 540,
+          "y": 800,
+          "w": 600,
+          "enter": "rise",
+          "anim": "bob",
+          "rot": 10
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「…おう」\nおじさんは\n少しだけ笑った",
+      "seconds": 3.27,
+      "speech": "おう。おじさんは、少しだけ、笑った。",
+      "bg": "bg_snow_jutaku.jpg",
+      "layers": [
+        {
+          "src": "oji_smile.png",
+          "x": 540,
+          "y": 1010,
+          "w": 820,
+          "enter": "pop",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "二人でどけた坂を\n子どもたちが\n歩いていく",
+      "seconds": 3.49,
+      "speech": "二人でどけた坂を、子どもたちが、歩いていく。",
+      "bg": "bg_snow_jutaku.jpg",
+      "layers": [
+        {
+          "src": "oji_laugh.png",
+          "x": 540,
+          "y": 1010,
+          "w": 820,
+          "enter": "rise",
+          "anim": "hop"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "こわい声の向こうに\n毎朝の\nやさしさがあった",
+      "endCard": true,
+      "seconds": 5.0,
+      "speech": "こわい声の向こうに、毎朝の、やさしさがあった。"
+    }
+  ]
+}

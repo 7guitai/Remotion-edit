@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "command(npx remotion)",
+      "command(npx tsc)",
+      "command(npm run)",
+      "command(node scripts)",
+      "command(bash scripts/render.sh)",
+      "command(.venv/bin/python scripts)",
+      "command(ffprobe)",
+      "command(ffmpeg)",
+      "command(mkdir)",
+      "command(ls)",
+      "command(find public)",
+      "command(find out)",
+      "command(curl -s http://127.0.0.1:50021)",
+      "command(curl -s localhost:50021)"
+    ]
+  }
+}

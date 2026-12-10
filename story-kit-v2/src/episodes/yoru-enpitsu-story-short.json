@@ -1,0 +1,291 @@
+{
+  "id": "yoru-enpitsu-story-short",
+  "title": "父が夜中に削っていた鉛筆【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "夜中の鉛筆"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "yurikago.mp3",
+    "title": "ゆりかご",
+    "credit": "もっぴーさうんど",
+    "page": "https://opentracks.com/bgm/detail/1374",
+    "opentracks": 1374
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "✏️",
+      "irasutoya": "いらすとや（背景・人物・文房具）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "小学生のころ、筆箱の鉛筆はいつもとがっていた。朝早く出て夜遅く帰る父とは、話す時間もほとんどなかった。ある夜、のどがかわいて目をさますと、台所に小さな明かりがついていて――。\n\n※このお話はオリジナルのフィクションです。\n※ナイフで削った鉛筆・削りかす・夜の台所の絵はコードで描いています。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "父",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "小学生のころ\n筆箱の鉛筆は\nいつもとがっていた",
+      "seconds": 3.71,
+      "speech": "小学生のころ、筆箱の鉛筆は、いつも、とがっていた。",
+      "past": true,
+      "bg": "bg_kodomobeya.png",
+      "layers": [
+        {
+          "src": "fudebako.png",
+          "x": 540,
+          "y": 860,
+          "w": 760,
+          "enter": "drop",
+          "anim": "float",
+          "rot": -5
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "父は朝早く出かけて\n夜遅く帰る人だった",
+      "seconds": 3.38,
+      "speech": "父は、朝早く出かけて、夜遅く帰る人だった。",
+      "past": true,
+      "bg": "bg_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "dad_smile.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "fade",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "母のいない家で\n父と話す時間は\nほとんどなかった",
+      "seconds": 3.82,
+      "speech": "母のいない家で、父と話す時間は、ほとんどなかった。",
+      "past": true,
+      "bg": "bg_living.jpg",
+      "layers": [
+        {
+          "src": "girl_cry.png",
+          "x": 540,
+          "y": 1070,
+          "w": 840,
+          "enter": "rise",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「お父さんは\n私のことなんか\nどうでもいいんだ」",
+      "seconds": 3.82,
+      "speech": "お父さんは、私のことなんか、どうでもいいんだ。",
+      "past": true,
+      "bg": "bg_kodomobeya.png",
+      "layers": [
+        {
+          "src": "girl_angry.png",
+          "x": 540,
+          "y": 1070,
+          "w": 840,
+          "enter": "pop",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "ある夜\nのどがかわいて\n目がさめた",
+      "seconds": 3.05,
+      "speech": "ある夜、のどがかわいて、目がさめた。",
+      "bg": "bg_jutaku_yoru.jpg",
+      "bgBlur": true,
+      "layers": []
+    },
+    {
+      "type": "story",
+      "text": "台所に\n小さな明かりが\nついていた",
+      "seconds": 3.05,
+      "speech": "台所に、小さな明かりが、ついていた。",
+      "bg": "bg_kitchen_yoru.jpg",
+      "layers": []
+    },
+    {
+      "type": "story",
+      "text": "父がナイフで\n鉛筆を削っていた",
+      "seconds": 2.94,
+      "speech": "父が、ナイフで、鉛筆を削っていた。",
+      "bg": "bg_kitchen_yoru.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "enpitsu_knife.png",
+          "x": 540,
+          "y": 820,
+          "w": 960,
+          "enter": "fade",
+          "anim": "float",
+          "rot": -3
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "鉛筆削りなら\nうちにもあるのに",
+      "seconds": 2.94,
+      "speech": "鉛筆削りなら、うちにも、あるのに。",
+      "bgColor": "#e9eef5",
+      "layers": [
+        {
+          "src": "enpitsu_kezuri.png",
+          "x": 540,
+          "y": 820,
+          "w": 640,
+          "enter": "pop",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「ガリガリ鳴ったら\n起きちゃうからな」\n父はひとりで笑った",
+      "seconds": 4.37,
+      "speech": "ガリガリ鳴ったら、起きちゃうからな。父は、ひとりで笑った。",
+      "bg": "bg_kitchen_yoru.jpg",
+      "layers": [
+        {
+          "src": "dad_laugh.png",
+          "x": 540,
+          "y": 760,
+          "w": 780,
+          "enter": "fade",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "その指には\nばんそうこうが\n巻いてあった",
+      "seconds": 3.38,
+      "speech": "その指には、ばんそうこうが、巻いてあった。",
+      "bg": "bg_kitchen_yoru.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "bansoukou.png",
+          "x": 540,
+          "y": 860,
+          "w": 700,
+          "enter": "pop",
+          "anim": "float",
+          "rot": -12
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "部屋にもどって\n声を殺して泣いた",
+      "seconds": 3.05,
+      "speech": "部屋にもどって、声を殺して、泣いた。",
+      "past": true,
+      "bg": "bg_kodomobeya.png",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "girl_cry.png",
+          "x": 540,
+          "y": 1070,
+          "w": 840,
+          "enter": "rise",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "次の朝も\n鉛筆はきれいに\nとがっていた",
+      "seconds": 3.27,
+      "speech": "次の朝も、鉛筆は、きれいに、とがっていた。",
+      "past": true,
+      "bgColor": "#f4ead6",
+      "layers": [
+        {
+          "src": "enpitsu_row.png",
+          "x": 540,
+          "y": 740,
+          "w": 640,
+          "enter": "rise",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "大人になった今も\n短くなった一本を\nお守りにしている",
+      "seconds": 4.04,
+      "speech": "大人になった今も、短くなった一本を、お守りにしている。",
+      "bgColor": "#f4ead6",
+      "layers": [
+        {
+          "src": "enpitsu_chibi.png",
+          "x": 540,
+          "y": 860,
+          "w": 720,
+          "enter": "pop",
+          "anim": "float"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "父に話すと\n「覚えてないな」と\nとぼけて笑った",
+      "seconds": 3.71,
+      "speech": "父に話すと、覚えてないなと、とぼけて笑った。",
+      "bg": "bg_living.jpg",
+      "layers": [
+        {
+          "src": "dad_laugh.png",
+          "x": 760,
+          "y": 880,
+          "w": 600,
+          "enter": "slideR",
+          "anim": "hop"
+        },
+        {
+          "src": "dau_smile.png",
+          "x": 320,
+          "y": 880,
+          "w": 600,
+          "enter": "slideL",
+          "anim": "breathe",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "endCard": true,
+      "seconds": 4.5,
+      "text": "話す時間はなくても\n父は毎晩\nそばにいてくれた"
+    }
+  ]
+}

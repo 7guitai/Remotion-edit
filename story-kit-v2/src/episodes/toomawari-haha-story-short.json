@@ -1,0 +1,293 @@
+{
+  "id": "toomawari-haha-story-short",
+  "title": "受験の冬、母がいつも遠回りした理由【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "母の遠回り"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "lofi_shoujo.mp3",
+    "title": "ローファイ少女は今日も寝不足",
+    "credit": "しゃろう",
+    "page": "https://opentracks.com/bgm/detail/11912",
+    "opentracks": 11912
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "🚗",
+      "irasutoya": "いらすとや（背景・人物・鳥居・絵馬）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "受験の冬、毎晩塾まで迎えに来てくれた母。運転中ずっとしゃべっているのに、なぜかいつも遠回りをして、ある場所の前だけ黙った――。\n\n※このお話はオリジナルのフィクションです。\n※地図・掲示板と、絵馬の文字はコードで描いています。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "母",
+    "受験",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "受験の冬\n母は毎晩\n塾まで迎えに来た",
+      "speech": "受験の冬。母は毎晩、塾まで、迎えに来た。",
+      "bg": "bg_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "car_mom_smile.png",
+          "x": 540,
+          "y": 740,
+          "w": 1000,
+          "enter": "slideR",
+          "anim": "bob"
+        }
+      ],
+      "seconds": 3.16
+    },
+    {
+      "type": "story",
+      "text": "母は運転中\nずっとしゃべっている",
+      "speech": "母は運転中、ずっと、しゃべっている。",
+      "bg": "bg_town_night.jpg",
+      "layers": [
+        {
+          "src": "car_mom_laugh.png",
+          "x": 540,
+          "y": 740,
+          "w": 1000,
+          "enter": "pop",
+          "anim": "hop"
+        }
+      ],
+      "seconds": 3.05
+    },
+    {
+      "type": "story",
+      "text": "家まで十分の道を\n母はいつも\n遠回りした",
+      "speech": "家まで十分の道を、母はいつも、遠回りした。",
+      "bgColor": "#e9e2d0",
+      "layers": [
+        {
+          "src": "route_map.png",
+          "x": 540,
+          "y": 700,
+          "w": 800,
+          "enter": "pop",
+          "anim": "none"
+        }
+      ],
+      "seconds": 3.38
+    },
+    {
+      "type": "story",
+      "text": "「道ちがうよ」\n「こっちのほうが\n空いてるの」",
+      "speech": "道ちがうよ。こっちのほうが、空いてるの。",
+      "bg": "bg_jutaku_yoru.jpg",
+      "layers": [
+        {
+          "src": "car_mom_smile.png",
+          "x": 540,
+          "y": 740,
+          "w": 1000,
+          "enter": "fade",
+          "anim": "nod"
+        }
+      ],
+      "seconds": 3.71
+    },
+    {
+      "type": "story",
+      "text": "遠回りの道に\n小さな神社がある",
+      "speech": "遠回りの道に、小さな神社がある。",
+      "bg": "bg_jutaku_yoru.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "torii.png",
+          "x": 540,
+          "y": 820,
+          "w": 820,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ],
+      "seconds": 2.94
+    },
+    {
+      "type": "story",
+      "text": "その前でだけ\n母は黙った",
+      "speech": "その前でだけ、母は、黙った。",
+      "bg": "bg_jutaku_yoru.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "car_mom_think.png",
+          "x": 540,
+          "y": 740,
+          "w": 1000,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ],
+      "seconds": 2.5
+    },
+    {
+      "type": "story",
+      "text": "三月\n掲示板に\n私の番号があった",
+      "speech": "三月。掲示板に、私の番号が、あった。",
+      "bg": "bg_koutei.jpg",
+      "layers": [
+        {
+          "src": "goukaku_board.png",
+          "x": 540,
+          "y": 780,
+          "w": 900,
+          "enter": "pop",
+          "anim": "none"
+        }
+      ],
+      "seconds": 2.94
+    },
+    {
+      "type": "story",
+      "text": "「受かったよ」\n母は運転席で\n声を上げて泣いた",
+      "speech": "受かったよ。母は運転席で、声を上げて泣いた。",
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "car_mom_cry.png",
+          "x": 540,
+          "y": 740,
+          "w": 1000,
+          "enter": "rise",
+          "anim": "shake"
+        }
+      ],
+      "seconds": 3.71
+    },
+    {
+      "type": "story",
+      "text": "帰り道\n母は神社の前で\n車を止めた",
+      "speech": "帰り道、母は、神社の前で、車を止めた。",
+      "bg": "bg_town_evening.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "torii.png",
+          "x": 540,
+          "y": 820,
+          "w": 820,
+          "enter": "rise",
+          "anim": "none"
+        }
+      ],
+      "seconds": 3.05
+    },
+    {
+      "type": "story",
+      "text": "境内には\n絵馬がずらりと\n並んでいた",
+      "speech": "境内には、絵馬がずらりと、並んでいた。",
+      "bgColor": "#2b3348",
+      "layers": [
+        {
+          "src": "ema_rack.png",
+          "x": 540,
+          "y": 740,
+          "w": 1000,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ],
+      "seconds": 3.16
+    },
+    {
+      "type": "story",
+      "text": "全部\n母の字だった",
+      "speech": "全部、母の字だった。",
+      "bgColor": "#2b3348",
+      "layers": [
+        {
+          "src": "ema_close.png",
+          "x": 540,
+          "y": 700,
+          "w": 980,
+          "enter": "pop",
+          "anim": "float",
+          "rot": -3
+        }
+      ],
+      "seconds": 2.28
+    },
+    {
+      "type": "story",
+      "text": "毎晩\n迎えに来る前に\n一枚ずつ書いていた",
+      "speech": "毎晩、迎えに来る前に、一枚ずつ、書いていた。",
+      "bgColor": "#2b3348",
+      "layers": [
+        {
+          "src": "ema_rack.png",
+          "x": 540,
+          "y": 900,
+          "w": 820,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ],
+      "seconds": 3.38
+    },
+    {
+      "type": "story",
+      "text": "「なんで黙ってたの」\n「しゃべったら\nお願いが逃げそうで」",
+      "speech": "なんで黙ってたの。しゃべったら、お願いが、逃げそうで。",
+      "bg": "bg_town_evening.jpg",
+      "layers": [
+        {
+          "src": "car_mom_smile.png",
+          "x": 540,
+          "y": 740,
+          "w": 1000,
+          "enter": "fade",
+          "anim": "nod"
+        }
+      ],
+      "seconds": 4.37
+    },
+    {
+      "type": "story",
+      "text": "その夜の母は\nいつもより\nたくさんしゃべった",
+      "speech": "その夜の母は、いつもより、たくさん、しゃべった。",
+      "bg": "bg_town_night.jpg",
+      "layers": [
+        {
+          "src": "car_mom_laugh.png",
+          "x": 540,
+          "y": 740,
+          "w": 1000,
+          "enter": "slideL",
+          "anim": "hop"
+        }
+      ],
+      "seconds": 3.6
+    },
+    {
+      "type": "story",
+      "endCard": true,
+      "seconds": 4.5,
+      "text": "おしゃべりな母が\n黙っていた時間は\nぜんぶお祈りだった",
+      "speech": "おしゃべりな母が、黙っていた時間は、ぜんぶ、お祈りだった。"
+    }
+  ]
+}

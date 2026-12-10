@@ -1,0 +1,1235 @@
+{
+ "id": "kinyo-kaere-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "two",
+ "capStyle": "outline",
+ "title": "毎週金曜、私だけ定時で帰らせる課長→夜のオフィスで理由を知った結果...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "私だけ帰される"
+ ],
+ "voice": {
+  "speaker": 14,
+  "speed": 1.3,
+  "name": "冥鳴ひまり"
+ },
+ "voiceNames": [
+  "剣崎雌雄"
+ ],
+ "bgm": {
+  "file": "haru_kitchen.mp3",
+  "title": "春のキッチン",
+  "credit": "もっぴーさうんど",
+  "page": "https://opentracks.com/bgm/detail/2881",
+  "opentracks": 2881
+ },
+ "bgmVolume": 0.15,
+ "bgm2": {
+  "file": "tegami_sayonara.mp3",
+  "title": "手紙のさよなら",
+  "credit": "もっぴーさうんど",
+  "page": "https://opentracks.com/bgm/detail/1773",
+  "opentracks": 1773
+ },
+ "bgm2At": 14,
+ "bgm2Volume": 0.26,
+ "bgm3": {
+  "file": "mata_ashita.mp3",
+  "title": "また、あした",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/62",
+  "opentracks": 62
+ },
+ "bgm3At": 29,
+ "bgm3Volume": 0.22,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "pc_w",
+  "type": "mother-30s",
+  "others": [
+   "kacho"
+  ],
+  "firstFrame": "scene",
+  "thumbAt": 31.0
+ },
+ "description": "毎週金曜、大事な企画の会議なのに、なぜか私だけ「6時で帰れ」と言う課長。子どもがいるから外されたんだと思い、ついに声を荒げてしまい――。\nその夜、忘れ物を取りに戻った真っ暗なオフィスで見たものとは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "ほっこり",
+  "誤解",
+  "職場",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "金曜は\n君だけ帰れ",
+   "speech": "きんようはきみだけ帰れ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_cry.png",
+     "x": 330,
+     "y": 900,
+     "w": 540,
+     "anim": "none"
+    },
+    {
+     "src": "kacho_angry.png",
+     "x": 780,
+     "y": 820,
+     "w": 520,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "speaker": 21,
+   "intonation": 0.75,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 180
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "zoom": "in",
+   "pitch": -0.04,
+   "speed": 1.15
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また私だけ\n外されるの…？",
+   "speech": "またわたしだけ外されるの…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 800,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.4,
+   "pitch": 0.04,
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎週金曜は\n大きな企画の会議",
+   "speech": "毎週きんようは大きなきかくの会議",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_think.png",
+     "x": 320,
+     "y": 820,
+     "w": 560,
+     "anim": "none"
+    },
+    {
+     "src": "pc_w_smile.png",
+     "x": 780,
+     "y": 820,
+     "w": 600,
+     "at": 0.15,
+     "enter": "slideR"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "みんなは\n夜まで残るのに",
+   "speech": "みんなは夜まで残るのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "佐藤くんは\n6時で帰りなさい",
+   "speech": "さとうくんはろくじで帰りなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1180
+    },
+    {
+     "src": "clock_6.png",
+     "x": 860,
+     "y": 1250,
+     "w": 300,
+     "outline": false,
+     "at": 0.2,
+     "enter": "pop"
+    }
+   ],
+   "speaker": 21,
+   "intonation": 0.9,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "理由も言わず\nいつもこれ",
+   "speech": "理由も言わずいつもこれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_angry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "shake"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "anger",
+     "x": 860,
+     "y": 800,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "うちには\n小学生の息子",
+   "speech": "うちには小学生のむすこ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "soccer_ball.png",
+     "x": 540,
+     "y": 860,
+     "w": 600,
+     "outline": false,
+     "anim": "float"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 860,
+     "size": 120,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "金曜はサッカーの\nお迎えがある",
+   "speech": "きんようはサッカーのお迎えがある",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "nod"
+    },
+    {
+     "src": "soccer_ball.png",
+     "x": 860,
+     "y": 1250,
+     "w": 300,
+     "outline": false,
+     "at": 0.2,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "子どもがいるから\n外されたの…？",
+   "speech": "子どもがいるから外されたの…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 250,
+     "y": 760,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして発表の\n前の週",
+   "speech": "そして発表の前の週",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "fx": "burstYellow",
+   "flash": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私も\n残ります！",
+   "speech": "わたしも残ります！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 860,
+     "y": 800,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.5,
+   "pitch": 0.05,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "企画に\n入れてください！",
+   "speech": "きかくに入れてください！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_angry.png",
+     "x": 320,
+     "y": 820,
+     "w": 620,
+     "anim": "shake"
+    },
+    {
+     "src": "kacho_surprise.png",
+     "x": 780,
+     "y": 840,
+     "w": 560,
+     "at": 0.15,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 960,
+     "y": 860,
+     "size": 120,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.15,
+    "volume": 0.55
+   },
+   "intonation": 1.5,
+   "pitch": 0.05,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "だめだ\n金曜は帰れ",
+   "speech": "だめだきんようは帰れ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_angry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1180
+    }
+   ],
+   "speaker": 21,
+   "intonation": 1.3,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "子持ちだから\n外すんですか！",
+   "speech": "こもちだから外すんですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 860,
+     "y": 800,
+     "size": 160
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.7,
+   "pitch": 0.08,
+   "speed": 1.2,
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "課長は黙って\n目をそらした",
+   "speech": "かちょうは黙って目をそらした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "zoom": "out"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私は泣きながら\n会社を出た",
+   "speech": "わたしは泣きながら会社を出た",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その夜9時\n忘れ物に気づいた",
+   "speech": "その夜くじ、忘れ物に気づいた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "clock_9.png",
+     "x": 540,
+     "y": 760,
+     "w": 720,
+     "outline": false,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 800,
+     "y": 1350,
+     "size": 150,
+     "text": "ハッ",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.2,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "真っ暗なオフィスに\n明かりがひとつ",
+   "speech": "真っ暗なオフィスに明かりがひとつ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_think.png",
+     "x": 700,
+     "y": 1000,
+     "w": 380,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "課長の机に\n私の名前",
+   "speech": "かちょうの机にわたしの名前",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "shiryo_sato.png",
+     "x": 540,
+     "y": 820,
+     "w": 920,
+     "outline": false,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "flash": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 800,
+     "size": 150,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私の分の資料を\n課長が作ってた",
+   "speech": "わたしの分の資料をかちょうが作ってた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "none"
+    },
+    {
+     "src": "shiryo_sato.png",
+     "x": 820,
+     "y": 1250,
+     "w": 380,
+     "outline": false,
+     "at": 0.15,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "パソコンの横に\n黄色い付箋",
+   "speech": "パソコンの横に黄色いふせん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "fusen_kinyo.png",
+     "x": 540,
+     "y": 800,
+     "w": 820,
+     "outline": false,
+     "enter": "pop"
+    }
+   ],
+   "bgColor": "#efe4cf",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 900,
+     "y": 800,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.1,
+    "volume": 0.55
+   },
+   "zoom": "in",
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "課長…\nどうして…",
+   "speech": "かちょう…どうして…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#ffffff",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.1
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "金曜は息子さんの\nサッカーだろう",
+   "speech": "きんようはむすこさんのサッカーだろう",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "nod"
+    },
+    {
+     "src": "soccer_ball.png",
+     "x": 860,
+     "y": 1250,
+     "w": 280,
+     "outline": false,
+     "at": 0.2,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "speaker": 21,
+   "intonation": 1.0,
+   "bgBlur": true
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "前に電話で\n話してるのを聞いた",
+   "speech": "前に電話で話してるのを聞いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "speaker": 21,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "うちは昔\n一度も行けなくてな",
+   "speech": "うちは昔いちども行けなくてな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1180
+    }
+   ],
+   "speaker": 21,
+   "intonation": 0.9,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 250,
+     "y": 760,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.1,
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "企画は君の案だ\n名前も君で出す",
+   "speech": "きかくはきみの案だ名前もきみで出す",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1180
+    }
+   ],
+   "speaker": 21,
+   "intonation": 1.15,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 740,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎週金曜\n課長はひとりで",
+   "speech": "毎週きんようかちょうはひとりで",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_think.png",
+     "x": 320,
+     "y": 820,
+     "w": 560,
+     "anim": "none"
+    },
+    {
+     "src": "clock_9.png",
+     "x": 800,
+     "y": 1000,
+     "w": 380,
+     "outline": false,
+     "at": 0.15,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私の分まで\n残ってくれていた",
+   "speech": "わたしの分まで残ってくれていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "fx": "gloom",
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "なのに私\nひどいことを…",
+   "speech": "なのにわたしひどいことを…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "shake"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 250,
+     "y": 760,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.8,
+   "speed": 1.1,
+   "bgmMute": true
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "課長 本当に\nすみませんでした",
+   "speech": "かちょう 本当にすみませんでした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "bow"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 800,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "intonation": 1.0,
+   "speed": 1.05,
+   "hold": 0.3
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "謝るのは\n俺の方だ",
+   "speech": "謝るのはおれの方だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "speaker": 21,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "明日の試合\n応援してるぞ",
+   "speech": "明日の試合応援してるぞ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_laugh.png",
+     "x": 540,
+     "y": 640,
+     "w": 1180
+    }
+   ],
+   "speaker": 21,
+   "intonation": 1.2,
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 740,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌月 企画は\n通った",
+   "speech": "よくげつ きかくは通った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "hop"
+    }
+   ],
+   "fx": "burstYellow",
+   "flash": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 820,
+     "y": 1260,
+     "size": 170,
+     "text": "採用！",
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.1,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "発表者の名前は\n私だった",
+   "speech": "はっぴょうしゃの名前はわたしだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "shiryo_sato.png",
+     "x": 540,
+     "y": 820,
+     "w": 900,
+     "outline": false,
+     "anim": "float"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 900,
+     "y": 820,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "次の金曜\n課長の机に",
+   "speech": "次のきんようかちょうの机に",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "fusen_thanks.png",
+     "x": 420,
+     "y": 780,
+     "w": 680,
+     "outline": false,
+     "enter": "pop"
+    },
+    {
+     "src": "coffee.png",
+     "x": 850,
+     "y": 1150,
+     "w": 380,
+     "outline": false,
+     "at": 0.2,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "金曜は\n君だけ帰れ",
+   "speech": "きんようはきみだけ帰れ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_laugh.png",
+     "x": 540,
+     "y": 640,
+     "w": 1180
+    }
+   ],
+   "speaker": 21,
+   "intonation": 1.3,
+   "fx": "shuchu",
+   "fxColor": "#ffffff",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 740,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "pitch": 0.02,
+   "speed": 1.0,
+   "hold": 0.3
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "はい！\n行ってきます！",
+   "speech": "はい！行ってきます！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pc_w_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "hop"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "blush",
+     "x": 540,
+     "y": 1130,
+     "size": 340
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.3,
+   "pitch": 0.04
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "金曜の「帰れ」は\n課長の贈り物だった",
+   "speech": "きんようの「帰れ」はかちょうの贈り物だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kacho_laugh.png",
+     "x": 300,
+     "y": 700,
+     "w": 700
+    },
+    {
+     "src": "pc_w_smile.png",
+     "x": 800,
+     "y": 720,
+     "w": 680,
+     "at": 0.15,
+     "enter": "pop"
+    }
+   ],
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 540,
+     "y": 760,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.4,
+    "volume": 0.35
+   },
+   "speed": 1.2
+  }
+ ]
+}

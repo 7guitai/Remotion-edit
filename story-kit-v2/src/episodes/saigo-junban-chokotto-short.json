@@ -1,0 +1,1291 @@
+{
+ "id": "saigo-junban-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "two",
+ "capStyle": "outline",
+ "title": "予約しても毎回僕だけ「一番最後」に回す町医者→理由を知った結果...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "僕だけ一番最後"
+ ],
+ "voice": {
+  "speaker": 12,
+  "speed": 1.3,
+  "name": "白上虎太郎"
+ },
+ "voiceNames": [
+  "玄野武宏",
+  "九州そら"
+ ],
+ "bgm": {
+  "file": "hirusagari.mp3",
+  "title": "昼下がり気分",
+  "credit": "KK",
+  "page": "https://opentracks.com/bgm/detail/4695",
+  "opentracks": 4695
+ },
+ "bgmVolume": 0.15,
+ "bgm2": {
+  "file": "itsukanoyume.mp3",
+  "title": "いつかの夢",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/78",
+  "opentracks": 78
+ },
+ "bgm2At": 15,
+ "bgm2Volume": 0.24,
+ "bgm3": {
+  "file": "kuchibue.mp3",
+  "title": "口笛は遠くへ",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/55",
+  "opentracks": 55
+ },
+ "bgm3At": 27,
+ "bgm3Volume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "kaku_m",
+  "type": "man-30s",
+  "others": [
+   "isha",
+   "kango"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.1
+ },
+ "description": "手首を治しに通う整形外科。予約しても、なぜか毎回僕だけ「一番最後」。大事な試験の前日、ついに先生に怒鳴ってしまい――。\n診察室の机で見つけた一冊のノートの意味とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "ほっこり",
+  "誤解",
+  "病院",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "君は\n一番最後だ",
+   "speech": "きみはいちばんさいごだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "isha_think.png",
+     "x": 320,
+     "y": 820,
+     "w": 560,
+     "anim": "none"
+    },
+    {
+     "src": "kaku_m_angry.png",
+     "x": 770,
+     "y": 900,
+     "w": 540,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "speaker": 11,
+   "intonation": 0.8,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 180
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "zoom": "in",
+   "pitch": -0.03
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n僕だけ！？",
+   "speech": "えっ…また僕だけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 860,
+     "y": 800,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.06,
+   "speed": 1.2,
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "手首が痛くて\n通う整形外科",
+   "speech": "手首が痛くて通うせいけいげか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000
+    }
+   ],
+   "bg": "bg_byoin_soto.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 830,
+     "y": 1250,
+     "size": 150,
+     "text": "ズキッ",
+     "color": "#e02a2a",
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.15,
+    "volume": 0.5
+   },
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎回ちゃんと\n予約してるのに",
+   "speech": "毎回ちゃんと予約してるのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "nod"
+    },
+    {
+     "src": "clock.png",
+     "x": 860,
+     "y": 1150,
+     "w": 300,
+     "outline": false,
+     "at": 0.2,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_byoin_soto.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "後から来た人が\n先に呼ばれる",
+   "speech": "後から来た人が先に呼ばれる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 870,
+     "y": 760,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "すみません\nまた最後で",
+   "speech": "すみませんまた最後で",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kango_shock.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "enter": "slideR"
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "speaker": 16,
+   "speed": 1.2,
+   "intonation": 1.25,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 800,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "先生は無口で\nそっけない",
+   "speech": "先生は無口でそっけない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "isha_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "none"
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "zoom": "out"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "僕 何か\n嫌われてる…？",
+   "speech": "僕 何か嫌われてる…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 820,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "intonation": 0.85
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "しかも来週は\n資格試験",
+   "speech": "しかも来週は資格試験",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "word",
+     "x": 700,
+     "y": 1250,
+     "size": 140,
+     "text": "あと7日",
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "flash": true
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一年かけて\n勉強してきた",
+   "speech": "一年かけて勉強してきた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "hop"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 230,
+     "y": 760,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに右手が\nペンも握れない",
+   "speech": "なのに右手がペンも握れない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "shake"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "word",
+     "x": 830,
+     "y": 1250,
+     "size": 150,
+     "text": "ズキッ",
+     "color": "#e02a2a",
+     "at": 0.1
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "試験の前日も\nまた最後に回された",
+   "speech": "試験の前日もまた最後に回された",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "clock.png",
+     "x": 540,
+     "y": 760,
+     "w": 760,
+     "outline": false,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_byoin_soto.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "待合室には\nもう僕だけ",
+   "speech": "まちあいしつにはもう僕だけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "clock.png",
+     "x": 540,
+     "y": 740,
+     "w": 860,
+     "outline": false,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "word",
+     "x": 540,
+     "y": 1420,
+     "size": 130,
+     "text": "カチ…カチ…",
+     "at": 0.1
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "どうして僕だけ\n後回しなんですか！",
+   "speech": "どうして僕だけあとまわしなんですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "shake"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 860,
+     "y": 800,
+     "size": 160
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.7,
+   "pitch": 0.08,
+   "speed": 1.2,
+   "camera": "shake"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう二度と\n来ません！",
+   "speech": "もう二度と来ません！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_angry.png",
+     "x": 320,
+     "y": 820,
+     "w": 620,
+     "anim": "shake"
+    },
+    {
+     "src": "isha_surprise.png",
+     "x": 780,
+     "y": 840,
+     "w": 560,
+     "at": 0.15,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 960,
+     "y": 860,
+     "size": 120,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.6,
+   "pitch": 0.07,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "先生は黙って\n頭を下げた",
+   "speech": "先生は黙って頭を下げた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "isha_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "bow"
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "bgBlur": true,
+   "zoom": "out"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "待って！\nこれを見て",
+   "speech": "待って！これを見て",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kango_shock.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "enter": "slideR"
+    }
+   ],
+   "speaker": 16,
+   "speed": 1.2,
+   "intonation": 1.4,
+   "fx": "shuchu",
+   "fxColor": "#ffffff",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 870,
+     "y": 760,
+     "size": 160
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "pitch": 0.04
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "診察室の机に\n一冊のノート",
+   "speech": "診察室の机にいっさつのノート",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "note_open.png",
+     "x": 540,
+     "y": 820,
+     "w": 960,
+     "outline": false,
+     "enter": "drop"
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "僕の試験日が\n赤丸で囲まれてた",
+   "speech": "僕の試験日が赤丸で囲まれてた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "note_open.png",
+     "x": 280,
+     "y": 700,
+     "w": 1500,
+     "outline": false
+    }
+   ],
+   "bgColor": "#efe4cf",
+   "flash": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 160,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "最後の枠なら\n後ろを待たせない",
+   "speech": "最後の枠ならうしろを待たせない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kango_think.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "speaker": 16,
+   "speed": 1.2,
+   "intonation": 1.25,
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "先生ね 昼休みを\n削ってたの",
+   "speech": "先生ね 昼休みを削ってたの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "clock.png",
+     "x": 540,
+     "y": 760,
+     "w": 720,
+     "outline": false
+    }
+   ],
+   "speaker": 16,
+   "speed": 1.2,
+   "intonation": 1.25,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 880,
+     "y": 800,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "あなたの番だけ\n15分 取るために",
+   "speech": "あなたの番だけじゅうごふん 取るために",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kango_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000
+    }
+   ],
+   "speaker": 16,
+   "speed": 1.2,
+   "intonation": 1.1,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 740,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "だから診察が\nいつも長かったんだ",
+   "speech": "だから診察がいつも長かったんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#ffffff",
+   "flash": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 820,
+     "y": 1250,
+     "size": 150,
+     "text": "ハッ！",
+     "at": 0.1
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "机のはしに\n冷めたおにぎり",
+   "speech": "机のはしにさめたおにぎり",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "onigiri.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "outline": false,
+     "anim": "float"
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "zoom": "in"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "気をつかわせたく\nないって 内緒で",
+   "speech": "気をつかわせたくないって ないしょで",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kango_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "speaker": 16,
+   "speed": 1.2,
+   "intonation": 1.25,
+   "bgBlur": true,
+   "zoom": "left"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ノートのすみに\n小さな文字",
+   "speech": "ノートのすみに小さな文字",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "note_corner.png",
+     "x": 540,
+     "y": 800,
+     "w": 940,
+     "outline": false,
+     "enter": "pop"
+    }
+   ],
+   "bgColor": "#efe4cf",
+   "flash": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 900,
+     "y": 780,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.1,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "なのに僕\nあんなことを…",
+   "speech": "なのに僕あんなことを…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "shake"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 250,
+     "y": 760,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.8,
+   "speed": 1.1,
+   "bgmMute": true
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "片づけ中の先生に\n駆け寄った",
+   "speech": "かたづけちゅうの先生にかけよった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "isha_think.png",
+     "x": 760,
+     "y": 840,
+     "w": 560
+    },
+    {
+     "src": "kaku_m_cry.png",
+     "x": 320,
+     "y": 820,
+     "w": 620,
+     "enter": "slideL"
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "先生 本当に\nごめんなさい",
+   "speech": "先生 本当にごめんなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "bow"
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 800,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "intonation": 1.0,
+   "speed": 1.1
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いや\n黙ってた私が悪い",
+   "speech": "いやだまってたわたしが悪い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "isha_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "nod"
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "speaker": 11,
+   "intonation": 0.95,
+   "bgBlur": true,
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "さあ座って\n15分 診よう",
+   "speech": "さあ座ってじゅうごふん みよう",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "isha_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "speaker": 11,
+   "intonation": 1.1,
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 740,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "明日は思いきり\n書いておいで",
+   "speech": "明日は思いきり書いておいで",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "isha_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240,
+     "anim": "nod"
+    }
+   ],
+   "speaker": 11,
+   "intonation": 1.15,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 740,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "はい！\n絶対受かります",
+   "speech": "はい！絶対受かります",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "hop"
+    }
+   ],
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "blush",
+     "x": 540,
+     "y": 1130,
+     "size": 340
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.3,
+   "pitch": 0.04
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一週間後\n試験に合格した",
+   "speech": "いっしゅうかんご、試験に合格した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_smile.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
+     "anim": "hop"
+    }
+   ],
+   "fx": "burstYellow",
+   "flash": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 820,
+     "y": 1260,
+     "size": 170,
+     "text": "合格！",
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.1,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "お礼を言いに\n病院へ",
+   "speech": "お礼を言いに病院へ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_smile.png",
+     "x": 320,
+     "y": 840,
+     "w": 560,
+     "enter": "slideL"
+    }
+   ],
+   "bg": "bg_byoin_soto.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "zoom": "right"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "君は\n一番最後だ",
+   "speech": "きみはいちばんさいごだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "isha_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "speaker": 11,
+   "intonation": 1.2,
+   "fx": "shuchu",
+   "fxColor": "#ffffff",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 740,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…！？",
+   "speech": "えっ…！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 1240
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 870,
+     "y": 760,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.3,
+   "hold": 0.6
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "祝いのコーヒー\nゆっくり飲もう",
+   "speech": "祝いのコーヒーゆっくり飲もう",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "isha_laugh.png",
+     "x": 330,
+     "y": 740,
+     "w": 700
+    },
+    {
+     "src": "coffee.png",
+     "x": 800,
+     "y": 1060,
+     "w": 460,
+     "outline": false,
+     "at": 0.15,
+     "enter": "pop"
+    }
+   ],
+   "bg": "bg_shinsatsu.jpg",
+   "speaker": 11,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 900,
+     "y": 1000,
+     "size": 120,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.2,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "「一番最後」は\n僕の特等席だった",
+   "speech": "「いちばんさいご」は僕のとくとうせきだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "isha_laugh.png",
+     "x": 300,
+     "y": 700,
+     "w": 700
+    },
+    {
+     "src": "kaku_m_smile.png",
+     "x": 800,
+     "y": 720,
+     "w": 680,
+     "at": 0.15,
+     "enter": "pop"
+    }
+   ],
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 540,
+     "y": 760,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.4,
+    "volume": 0.35
+   },
+   "speed": 1.2
+  }
+ ]
+}

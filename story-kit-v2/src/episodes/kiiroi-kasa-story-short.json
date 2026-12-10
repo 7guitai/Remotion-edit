@@ -1,0 +1,329 @@
+{
+  "id": "kiiroi-kasa-story-short",
+  "title": "雨の日にだけ現れた黄色い傘【心にしみる話】",
+  "format": "short",
+  "titleBand": false,
+  "pr": false,
+  "style": "story",
+  "storyTitle": [
+    "心にしみる話",
+    "雨の日の黄色い傘"
+  ],
+  "voice": {
+    "speaker": 14,
+    "speed": 1.05,
+    "name": "冥鳴ひまり"
+  },
+  "bgm": {
+    "file": "noraneko_uchuu.mp3",
+    "title": "野良猫は宇宙を目指した",
+    "credit": "しゃろう",
+    "page": "https://opentracks.com/bgm/detail/2862",
+    "opentracks": 2862
+  },
+  "bgmVolume": 0.22,
+  "slideGap": 0,
+  "illustrations": {
+    "story": {
+      "emoji": "☂️",
+      "irasutoya": "いらすとや（背景・人物・傘・傘立て）",
+      "credit": "いらすとや"
+    }
+  },
+  "description": "「もう来ないで」と言ってしまった雨の日。それから、学校の傘立てには、いつも黄色い傘が一本だけ残っていた――。\n\n※このお話はオリジナルのフィクションです。\n※黄色い傘と傘立ての絵は、いらすとやの素材をもとにコードで色を変えて描いています。",
+  "hashtags": [
+    "感動",
+    "泣ける話",
+    "祖母",
+    "心にしみる話",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "text": "小学生のころ\n雨の日は祖母が\n迎えに来てくれた",
+      "seconds": 3.71,
+      "speech": "小学生のころ、雨の日は、祖母が、迎えに来てくれた。",
+      "past": true,
+      "bg": "bg_rain_school.jpg",
+      "layers": [
+        {
+          "src": "kasa_yellow_open.png",
+          "x": 600,
+          "y": 590,
+          "w": 760,
+          "enter": "fade",
+          "anim": "sway",
+          "rot": -8
+        },
+        {
+          "src": "oba_smile.png",
+          "x": 540,
+          "y": 990,
+          "w": 800,
+          "enter": "rise",
+          "anim": "breathe",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「おばあちゃん来てる！」\n友だちに笑われた",
+      "seconds": 3.6,
+      "speech": "おばあちゃん来てる。友だちに、笑われた。",
+      "past": true,
+      "bg": "bg_rain_school.jpg",
+      "layers": [
+        {
+          "src": "girl_cry.png",
+          "x": 540,
+          "y": 1070,
+          "w": 840,
+          "enter": "rise",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「もう来ないで！」\nそう言ってしまった",
+      "seconds": 3.38,
+      "speech": "もう、来ないで。そう、言ってしまった。",
+      "past": true,
+      "bgColor": "#e9dcc3",
+      "layers": [
+        {
+          "src": "girl_angry.png",
+          "x": 540,
+          "y": 1070,
+          "w": 840,
+          "enter": "pop",
+          "anim": "shake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "祖母は少しだけ\nさみしそうに笑った",
+      "seconds": 3.16,
+      "speech": "祖母は少しだけ、さみしそうに、笑った。",
+      "past": true,
+      "bg": "bg_rain_school.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "oba_smile.png",
+          "x": 540,
+          "y": 990,
+          "w": 800,
+          "enter": "fade",
+          "anim": "breathe"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "次の雨の日\n祖母は来なかった",
+      "seconds": 2.83,
+      "speech": "次の雨の日、祖母は、来なかった。",
+      "past": true,
+      "bg": "bg_rain_school.jpg",
+      "layers": []
+    },
+    {
+      "type": "story",
+      "text": "でも 傘立てに\n黄色い傘が一本\n残っていた",
+      "seconds": 3.49,
+      "speech": "でも、傘立てに、黄色い傘が一本、残っていた。",
+      "past": true,
+      "bgColor": "#e6dfcf",
+      "layers": [
+        {
+          "src": "getabako.png",
+          "x": 540,
+          "y": 720,
+          "w": 1000,
+          "enter": "fade",
+          "anim": "none"
+        },
+        {
+          "src": "kasatate_one.png",
+          "x": 540,
+          "y": 1000,
+          "w": 620,
+          "enter": "pop",
+          "anim": "none",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「忘れ物かな」\n借りて帰った",
+      "seconds": 2.83,
+      "speech": "忘れ物かな。借りて、帰った。",
+      "past": true,
+      "bg": "bg_rain_school.jpg",
+      "layers": [
+        {
+          "src": "kasa_yellow_close.png",
+          "x": 540,
+          "y": 820,
+          "w": 520,
+          "enter": "rise",
+          "anim": "float",
+          "rot": 10
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "雨の日はいつも\nなぜか その傘があった",
+      "seconds": 3.38,
+      "speech": "雨の日はいつも、なぜか、その傘があった。",
+      "past": true,
+      "bgColor": "#e6dfcf",
+      "layers": [
+        {
+          "src": "getabako.png",
+          "x": 540,
+          "y": 720,
+          "w": 1000,
+          "enter": "fade",
+          "anim": "none"
+        },
+        {
+          "src": "kasatate_one.png",
+          "x": 540,
+          "y": 1000,
+          "w": 620,
+          "enter": "fade",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "大人になって\n祖母の家を\nたずねたとき",
+      "seconds": 3.27,
+      "speech": "大人になって、祖母の家を、たずねたとき。",
+      "bg": "bg_living.jpg",
+      "layers": [
+        {
+          "src": "oba_smile.png",
+          "x": 540,
+          "y": 990,
+          "w": 800,
+          "enter": "pop",
+          "anim": "nod"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "玄関に\n同じ黄色い傘が\nならんでいた",
+      "seconds": 3.16,
+      "speech": "玄関に、同じ黄色い傘が、ならんでいた。",
+      "bgColor": "#efe4cf",
+      "layers": [
+        {
+          "src": "kasatate_many.png",
+          "x": 540,
+          "y": 820,
+          "w": 820,
+          "enter": "drop",
+          "anim": "none"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "雨の日のたびに\n学校に置きに\n来てくれていたんだ",
+      "seconds": 3.82,
+      "speech": "雨の日のたびに、学校に、置きに来てくれていたんだ。",
+      "bg": "bg_rain_school.jpg",
+      "bgBlur": true,
+      "layers": [
+        {
+          "src": "kasa_yellow_close.png",
+          "x": 540,
+          "y": 860,
+          "w": 500,
+          "enter": "fade",
+          "anim": "float",
+          "rot": 8
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "「見つかっちゃったね」\nと祖母は笑った",
+      "seconds": 3.38,
+      "speech": "見つかっちゃったね、と祖母は、笑った。",
+      "bg": "bg_living.jpg",
+      "layers": [
+        {
+          "src": "oba_laugh.png",
+          "x": 540,
+          "y": 990,
+          "w": 800,
+          "enter": "pop",
+          "anim": "hop"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "帰り道は雨\n黄色い傘を開いた",
+      "seconds": 2.83,
+      "speech": "帰り道は、雨。黄色い傘を、開いた。",
+      "bg": "bg_city_rain.jpg",
+      "layers": [
+        {
+          "src": "kasa_yellow_open.png",
+          "x": 540,
+          "y": 760,
+          "w": 900,
+          "enter": "rise",
+          "anim": "float",
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "今度は私が\n傘を持って\n迎えに行く番だ",
+      "seconds": 3.27,
+      "speech": "今度は私が、傘を持って、迎えに行く番だ。",
+      "bg": "bg_living.jpg",
+      "layers": [
+        {
+          "src": "kasa_yellow_open.png",
+          "x": 620,
+          "y": 590,
+          "w": 760,
+          "enter": "fade",
+          "anim": "sway",
+          "rot": -8
+        },
+        {
+          "src": "oba_laugh.png",
+          "x": 540,
+          "y": 990,
+          "w": 800,
+          "enter": "rise",
+          "anim": "hop",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "text": "気づかないところで\nずっと\n守られていた",
+      "endCard": true,
+      "seconds": 5.0,
+      "speech": "気づかないところで、ずっと、守られていた。"
+    }
+  ]
+}
