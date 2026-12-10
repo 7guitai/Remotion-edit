@@ -339,16 +339,16 @@ export const SukattoTitle2: React.FC<{ series: string; text: string }> = ({ seri
 export const HEAD_ONE = 300;
 export const SukattoTitle1: React.FC<{ text: string; label?: string }> = ({ text, label }) => {
   // 上 150px は Shorts の UI がかぶるので、題は y 150〜280 に置く（参考：題 約 80px・y 160〜252）
-  const size = Math.min(104, Math.floor(1000 / Math.max(1, text.length)));
+  const size = Math.min(140, Math.floor(1020 / Math.max(1, text.length)));  // 2026-12-11 字幕と同じくらいの大きさに
   return (
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: HEAD_ONE, background: "#000", zIndex: 10 }}>
       {label ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 96, textAlign: "center" }}>
-          <span style={{ fontFamily, fontWeight: 700, fontSize: 36, lineHeight: 1, color: "#fff", background: "#c8102e", padding: "5px 16px 7px", borderRadius: 8, letterSpacing: "0.06em" }}>{label}</span>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 88, textAlign: "center" }}>
+          <span style={{ fontFamily, fontWeight: 700, fontSize: 34, lineHeight: 1, color: "#fff", background: "#c8102e", padding: "5px 16px 7px", borderRadius: 8, letterSpacing: "0.06em" }}>{label}</span>
         </div>
       ) : null}
-      <div style={{ position: "absolute", left: 0, right: 0, top: 150, height: 140, display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <div style={{ position: "relative", fontFamily, fontWeight: 900, fontSize: size, letterSpacing: "0.02em", lineHeight: 1.1, whiteSpace: "nowrap" }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 142, height: 154, display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <div style={{ position: "relative", fontFamily, fontWeight: 900, fontSize: size, letterSpacing: "0.02em", lineHeight: 1.05, whiteSpace: "nowrap" }}>
           <div style={{ position: "absolute", inset: 0, color: "#3a1f00", WebkitTextStroke: `${Math.round(size * 0.12)}px #3a1f00`, filter: "drop-shadow(0 0 10px rgba(255,190,40,0.55))" }}>{text}</div>
           <div style={{ position: "relative", background: "linear-gradient(180deg, #fffbe0 0%, #ffe36a 35%, #f2b705 62%, #c98a00 100%)", WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent" }}>{text}</div>
         </div>

@@ -89,6 +89,17 @@ def upload(eid: str, at: dt.datetime) -> None:
     print(json.dumps(e, ensure_ascii=False))
 
 
+def set_thumb(eid: str) -> None:
+    """記録にある最新の動画のサムネを out/<id>-thumb.jpg に差し替える（scripts/make_thumb.py で作る）"""
+    e = [x for x in log() if x["id"] == eid and not x.get("unscheduled")][-1]
+    thumb = ROOT / "out" / f"{eid}-thumb.jpg"
+    treq = urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={e['video']}",
+                                  data=thumb.read_bytes(), method="POST", headers={"Authorization": f"Bearer {token()}", "Content-Type": "image/jpeg"})
+    with urllib.request.urlopen(treq, timeout=120) as r:
+        r.read()
+    print("サムネを差し替え:", e["url"])
+
+
 def unschedule(eid: str) -> None:
     """予約を取り消して非公開のまま残す（動画は消さない）。作り直した版と差し替えるとき用。"""
     L = log()
@@ -122,7 +133,10 @@ if __name__ == "__main__":
     p.add_argument("--at", help="日本時間 YYYY-MM-DDTHH:MM")
     p.add_argument("--list", action="store_true")
     p.add_argument("--unschedule", action="store_true", help="予約を取り消す（非公開のまま残す・削除しない）")
+    p.add_argument("--thumb", action="store_true", help="サムネだけ差し替える")
     a = p.parse_args()
+    if a.thumb:
+        set_thumb(a.id); sys.exit()
     if a.unschedule:
         unschedule(a.id); sys.exit()
     if a.list or not a.id:
