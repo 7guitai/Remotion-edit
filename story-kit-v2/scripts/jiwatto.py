@@ -114,6 +114,11 @@ def main():
         if len(chars) == 1:
             if key:
                 place_char(chars[0], 560, 800)
+                # 鍵の物の文字を顔で隠さない：人物は物の下端より下から出す
+                kp = max((l for l in props if l["w"] >= 650), key=lambda l: l["w"])
+                kw_, kh_ = size(kp["src"])
+                bottom = kp["y"] + kp["w"] * kh_ / kw_
+                chars[0]["y"] = int(max(chars[0]["y"], bottom - 60))
             else:
                 place_char(chars[0], 980 if not props else 860, 600 if props else 540)
         elif len(chars) >= 2:
