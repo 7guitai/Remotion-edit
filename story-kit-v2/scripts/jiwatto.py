@@ -80,6 +80,9 @@ def main():
     pan = 0
     added = 0
     for i, s in enumerate(ep["slides"]):
+        if s.get("scene"):  # 場面の1枚絵（背景に人物まで描いてある）：人物を足さない・カメラの型だけ決める
+            s.setdefault("shot", "hook" if i == 0 else ("anger" if s.get("camera") == "shake" else ["bust", "panR", "bust", "panL", "face"][i % 5]))
+            continue
         layers = s.get("layers", [])
         chars = [l for l in layers if char_of(l["src"])]
         props = [l for l in layers if not char_of(l["src"])]
