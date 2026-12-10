@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
 # 台本テキスト(.txt)をエピソードJSONに変換する。使い方: python3 scripts/txt_to_episode.py episodes/<id>.txt episodes/sleep-overthinking-60min.json episodes/<id>.json
-# 書式: "@ ラベル|写真" = はじめに/おわりに, "# NN  章ラベル|章タイトル(/で改行)|写真" = 章, その他 = セリフ（|で字幕改行）
+# 書式: "!key: value" = メタ(id,title,mainTitle,subTitle,thumbnailHeadline,thumbnailPhoto,hashtags,descriptionIntro; \\n で改行), "@ ラベル|写真" = はじめに/おわりに, "# NN  章ラベル|章タイトル(/で改行)|写真" = 章, その他 = セリフ（|で字幕改行）
 import json,sys,re
 src,base,out=sys.argv[1:4]
 ep=json.load(open(base))
 segs=[]
-ep_meta=dict(id="sleep-kizukai-60min",
- title="【睡眠導入・聞き流し60分】人に気を使いすぎて疲れた夜に。心がほどけていく心理学の話｜ちょこっと日和",
- mainTitle="人に気を使いすぎて疲れた夜に。",subTitle="心がほどけていく心理学の話",
- thumbnailHeadline="気を使いすぎて\n疲れた夜に。",thumbnailPhoto="warm_candle",
- descriptionIntro="人の顔色を見て、言葉を選んで、気がつけば心がくたくたになっている。そんな夜のための、静かな心理学の話です。\n気疲れが起きる脳の仕組みから、相手の気持ちと自分の気持ちを分ける考え方、そして体の力を抜いて眠りへ向かう時間まで、20章でゆっくりお話しします。\n覚えようとしなくて大丈夫です。途中で眠ってしまっても、そのままラジオのように流しておいて構いません。\n最後の6分間は、音楽だけの静かな時間です。",
- hashtags=["睡眠導入","心理学","気疲れ","聞き流し","寝落ち","ちょこっと日和"])
+ep_meta={}
+for ln in open(src,encoding='utf-8'):
+    if ln.startswith('!'):
+        k,v=ln[1:].split(':',1); v=v.strip().replace('\\n','\n')
+        ep_meta[k.strip()]=v.split(',') if k.strip()=='hashtags' else v
 ep.update(ep_meta)
 def pace(ci):
     if ci<=4: return 0.89 if ci else 0.90, 2.05
@@ -32,7 +31,7 @@ ci=0;chap="";photo=None
 title_photo=None
 for ln in open(src,encoding='utf-8'):
     ln=ln.rstrip('\n')
-    if not ln.strip(): continue
+    if not ln.strip() or ln.startswith('!'): continue
     if ln.startswith('@ '):
         chap,photo=ln[2:].split('|'); ci = 0 if chap=="はじめに" else 21
         if title_photo is None:
@@ -49,7 +48,7 @@ for ln in open(src,encoding='utf-8'):
     for i,g in enumerate(groups):
         t='\n'.join(g)
         segs.append(dict(type="narration",photo=photo,chapter=chap,speed=sp,hold=(ho if i==len(groups)-1 else 0.6),text=t,speech=''.join(g)))
-segs.append(dict(type="outro_music",photo="calm_night_sky",chapter="",duration=360.0,title="おやすみなさい",subtitle="ちょこっと日和  |  夜の心理学・脳科学"))
+segs.append(dict(type="outro_music",photo="calm_night_sky",chapter="",duration=float(ep_meta.get("outroSeconds",360)),title="おやすみなさい",subtitle="ちょこっと日和  |  夜の心理学・脳科学"))
 # chapter titles rows check
 for s in segs:
     if s['type']=='chapter_card':
