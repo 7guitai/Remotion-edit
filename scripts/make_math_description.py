@@ -28,7 +28,9 @@ def main() -> None:
         tags,
         "",
         "▼ 使用素材",
-        f"音声：VOICEVOX:{voice_name}",
+        "音声：" + "、".join(f"VOICEVOX:{v['name']}" for v in ep["voices"].values())
+        if ep.get("voices")
+        else f"音声：VOICEVOX:{voice_name}",
     ]
     if ep.get("bgm"):
         lines.append(f"BGM：{ep['bgm']['title']} / {ep['bgm']['credit']}（{ep['bgm']['page']}）")

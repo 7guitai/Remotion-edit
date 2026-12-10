@@ -7,7 +7,7 @@ const LEAD_IN = 0.2;
 const TAIL = 1.4;
 
 // pause: このフレーズのあとに入れる無音（秒）。強調したい言葉の前後で間をつくる
-export type Narration = { text: string; speech?: string; pause?: number };
+export type Narration = { text: string; speech?: string; pause?: number; who?: string };
 
 export type MathShortProps = {
   id: string;

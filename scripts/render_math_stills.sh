@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 ID="$1"; OUT="$2"; shift 2
 mkdir -p "$OUT"
 for f in "$@"; do
-  npx remotion still "$ID" "$OUT/f$f.png" --frame="$f" --log=error
+  npx remotion still "$ID" "$OUT/f$f.png" --frame="$f" --log=error ${REMOTION_BROWSER:+--browser-executable=$REMOTION_BROWSER}
 done
 # 1枚のシートに並べる（7列。Pillow がない環境でも動くよう ffmpeg の xstack を使う）
 python3 - "$OUT" "$@" <<'PY'

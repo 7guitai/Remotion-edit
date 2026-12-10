@@ -31,7 +31,7 @@ fi
 
 npx tsc --noEmit
 mkdir -p out
-npx remotion render "$ID" "out/$ID-raw.mp4" --log=error
+npx remotion render "$ID" "out/$ID-raw.mp4" --log=error --concurrency=4 ${REMOTION_BROWSER:+--browser-executable=$REMOTION_BROWSER}
 # YouTube の基準の音量（-14 LUFS）にそろえる
 ffmpeg -hide_banner -loglevel error -y -i "out/$ID-raw.mp4" -c:v copy \
   -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k "out/$ID.mp4"

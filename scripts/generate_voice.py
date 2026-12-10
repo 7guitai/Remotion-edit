@@ -103,8 +103,10 @@ def main() -> None:
     for i, slide in enumerate(episode["slides"]):
         text = to_speech(slide.get("speech") or slide["text"], readings)
         out = OUT_DIR / f"{i:03d}.wav"
+        # 掛け合い: slide["who"] があれば episode["voices"][who] の話者・速さを使う
+        v = episode.get("voices", {}).get(slide.get("who", ""), {})
         if engine == "voicevox":
-            synth_voicevox(text, out, args.voicevox_url, args.speaker, args.speed)
+            synth_voicevox(text, out, args.voicevox_url, v.get("speaker", args.speaker), v.get("speed", args.speed))
         else:
             synth_openjtalk(text, out, args.speed)
         print(f"  {out.name}  {text}")
