@@ -80,6 +80,71 @@ export const motion = (l: Layer, f: number) => {
       sy *= 1 + 0.01 * Math.sin(t * Math.PI);
       break;
     }
+    // ↓ 派手な動き（スカッと系）
+    case "jump": {
+      // 大きく跳ねる（着地でつぶれる）
+      const ph = (t * 1.5) % 1;
+      const up = Math.sin(Math.min(1, ph / 0.7) * Math.PI);
+      ty -= ph < 0.7 ? up * 70 : 0;
+      if (ph >= 0.7) { const q = (ph - 0.7) / 0.3; sy *= 1 - 0.1 * Math.sin(q * Math.PI); sx *= 1 + 0.07 * Math.sin(q * Math.PI); }
+      else { sy *= 1 + 0.05 * up; sx *= 1 - 0.03 * up; }
+      break;
+    }
+    case "stretch": {
+      // びよーんと伸び縮み
+      const k = Math.sin(t * Math.PI * 2.2);
+      sy *= 1 + 0.09 * k;
+      sx *= 1 - 0.06 * k;
+      break;
+    }
+    case "tremble":
+      // ガタガタ震える（怖い・焦り）
+      tx += (random(`tr${f}`) - 0.5) * 16;
+      ty += (random(`ty${f}`) - 0.5) * 6;
+      break;
+    case "rage": {
+      // 怒り：小刻みに揺れながら膨らむ
+      tx += Math.sin(f * 2.4) * 9;
+      const k = 1 + 0.05 * Math.abs(Math.sin(t * Math.PI * 3));
+      sx *= k; sy *= k;
+      break;
+    }
+    case "lunge": {
+      // 迫ってくる（0.3 秒で大きく、前のめり）
+      const k = Math.min(1, t / 0.3);
+      const e3 = 1 - (1 - k) ** 3;
+      sx *= 1 + 0.16 * e3; sy *= 1 + 0.16 * e3;
+      ty += 30 * e3;
+      tx += Math.sin(f * 2.2) * 3 * e3;
+      break;
+    }
+    case "wobble":
+      // 左右に大きく揺れる（ドヤ顔・浮かれ）
+      r += Math.sin(t * Math.PI * 1.8) * 6;
+      tx += Math.sin(t * Math.PI * 1.8) * 14;
+      break;
+    case "laugh": {
+      // 小馬鹿にして笑う：小刻みに上下
+      ty -= Math.abs(Math.sin(t * Math.PI * 5)) * 16;
+      r += Math.sin(t * Math.PI * 2.5) * 2.5;
+      break;
+    }
+    case "sink": {
+      // しょんぼり沈む
+      const k = Math.min(1, t / 0.6);
+      const e4 = 1 - (1 - k) ** 2;
+      ty += 70 * e4; sy *= 1 - 0.06 * e4;
+      r += Math.sin(t * Math.PI * 0.8) * 1;
+      break;
+    }
+    case "slam": {
+      // ドンと迫る：最初に大きく出て、震えて止まる
+      const k = Math.min(1, t / 0.18);
+      const big = 1.35 - 0.25 * k;
+      sx *= big; sy *= big;
+      if (t > 0.18 && t < 0.5) tx += Math.sin(f * 3) * 10 * (1 - (t - 0.18) / 0.32);
+      break;
+    }
     default:
       break;
   }

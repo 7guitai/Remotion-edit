@@ -26,6 +26,7 @@ import getsuyoDenwaChokottoShort from "./getsuyo-denwa-chokotto-short.json";
 import ichibanSaigoChokottoShort from "./ichiban-saigo-chokotto-short.json";
 import mizuyoSakuraChokottoShort from "./mizuyo-sakura-chokotto-short.json";
 import kinyoV3ChokottoShort from "./kinyo-v3-chokotto-short.json";
+import hakenKaigiChokottoShort from "./haken-kaigi-chokotto-short.json";
 
 // enter＝出方（最初の0.4秒）、anim＝そのあとずっと続く動き。どちらも足もと（下の真ん中）を軸に動く
 export type Layer = {
@@ -37,7 +38,7 @@ export type Layer = {
   rot?: number; // 傾き（度）
   at?: number; // 出てくる秒（カットの頭から）
   enter?: "pop" | "slideL" | "slideR" | "rise" | "drop" | "fade" | "none";
-  anim?: "breathe" | "bob" | "sway" | "shake" | "hop" | "float" | "nod" | "bow" | "none";
+  anim?: "breathe" | "bob" | "sway" | "shake" | "hop" | "float" | "nod" | "bow" | "jump" | "stretch" | "tremble" | "rage" | "lunge" | "wobble" | "laugh" | "sink" | "slam" | "none";
   outline?: boolean; // sukatto 形式：白いフチ（既定 true。物は false にしてもよい）
   srcW?: number; // 元画像の横の画素数（jiwatto カメラはこれ以上に引き伸ばさない。scripts/jiwatto.py が入れる）
   char?: boolean; // 人物（ズーム上限の計算に使う）
@@ -45,7 +46,7 @@ export type Layer = {
 
 // sukatto 形式（2ch スカッと風）だけで使う演出
 export type Mark = {
-  type: "accent" | "anger" | "sweat" | "shock" | "exclaim" | "question" | "sparkle" | "gloomLines" | "blush" | "heart" | "word";
+  type: "accent" | "anger" | "sweat" | "shock" | "exclaim" | "question" | "sparkle" | "gloomLines" | "blush" | "heart" | "word" | "zigzag" | "wavy" | "spike";
   text?: string; // word：書き文字（「ハッ！」など）
   color?: string; // word の色
   rot?: number; // word の傾き
@@ -77,8 +78,10 @@ export type StorySlide = {
   hold?: number; // v2：読み上げのあとに足す間（秒）
   pitch?: number; // VOICEVOX pitchScale（感情の強いセリフだけ +0.03〜0.06）
   intonation?: number; // VOICEVOX intonationScale（既定 1.0、強い感情は 1.2〜1.4）
+  focus?: [number, number]; // カメラの注目点（0〜1）
+  z?: [number, number]; // カメラのズーム（始め, 終わり）
   who?: string; // v2：字幕の上に出す話し手の名札（例「田村先輩」）
-  fx?: "shuchu" | "burstRed" | "burstYellow" | "gloom" | "sparkle"; // 背景の上・人物の下の演出
+  fx?: "shuchu" | "burstRed" | "burstYellow" | "gloom" | "sparkle" | "spiral" | "spiralBlue"; // 背景の上・人物の下の演出
   fxColor?: string;
   marks?: Mark[];
   camera?: "shake";
@@ -124,6 +127,7 @@ export const EPISODES: Episode[] = [
   ichibanSaigoChokottoShort as Episode,
   mizuyoSakuraChokottoShort as Episode,
   kinyoV3ChokottoShort as Episode,
+  hakenKaigiChokottoShort as unknown as Episode,
   basuteiSofuStoryShort,
   bentoMemoStoryShort,
   chichiKageStoryShort,

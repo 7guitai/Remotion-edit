@@ -1,0 +1,1719 @@
+{
+ "id": "haken-kaigi-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "seriesLabel": "スカッとする話",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "「派遣は会議室に入るな」と言う課長→大口の商談の日、取引先の社長が真っ先に頭を下げたのは…",
+ "storyTitle": [
+  "ちょこっと日和",
+  "派遣は会議室に入るな"
+ ],
+ "voice": {
+  "speaker": 20,
+  "speed": 1.3,
+  "name": "もち子さん"
+ },
+ "voiceNames": [
+  "玄野武宏",
+  "麒ヶ島宗麟"
+ ],
+ "bgm": {
+  "file": "kimyou_annainin.mp3",
+  "title": "奇妙な案内人",
+  "credit": "MATSU",
+  "page": "https://opentracks.com/bgm/detail/12153",
+  "opentracks": 12153
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "businesswoman",
+  "type": "haken-30s",
+  "others": [
+   "suit_man",
+   "shacho"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 20.0
+ },
+ "thumb": {
+  "char": "hi/suit_man_angry.png",
+  "text": "派遣は\n会議室に入るな",
+  "cap": "blue",
+  "bg": "red"
+ },
+ "description": "母の介護で営業を辞め、38歳で派遣社員に。「派遣は会議室に入るな」と言い放つ課長。大口の商談の日、お茶を運んだ私を見た取引先の社長は――。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッとする話",
+  "スカッと",
+  "職場",
+  "派遣",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "派遣は\n会議室に入るな",
+   "speech": "はけんは、会議室にはいるな",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/05.jpg",
+   "layers": [
+    {
+     "src": "hi/businesswoman2_shock.png",
+     "x": 290,
+     "y": 980,
+     "w": 560,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble",
+     "srcW": 900
+    },
+    {
+     "src": "hi/suit_man_angry.png",
+     "x": 800,
+     "y": 960,
+     "w": 580,
+     "char": true,
+     "enter": "none",
+     "anim": "rage",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "zigzag",
+     "x": 790,
+     "y": 820,
+     "size": 110
+    },
+    {
+     "type": "wavy",
+     "x": 300,
+     "y": 1250,
+     "size": 80
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.3,
+   "pitch": -0.02
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "この10分後\n課長は凍りつく",
+   "speech": "この十分後、課長はこおりつく",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/05.jpg",
+   "layers": [
+    {
+     "src": "hi/businessman8_niyari.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "pop",
+     "anim": "laugh",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "word",
+     "x": 830,
+     "y": 860,
+     "size": 120,
+     "text": "…!?",
+     "rot": 10
+    }
+   ],
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "38歳 派遣の私\n毎朝 資料を作る",
+   "speech": "さんじゅうはっさい、はけんのわたし。まいあさ、しりょうを作る",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/01.jpg",
+   "layers": [
+    {
+     "src": "hi/businesswoman1_smile.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "slideL",
+     "anim": "nod",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.15,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "この資料\n俺の名前で出す",
+   "speech": "この資料、おれの名前で出す",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/01.jpg",
+   "layers": [
+    {
+     "src": "hi/businessman8_niyari.png",
+     "x": 800,
+     "y": 960,
+     "w": 580,
+     "char": true,
+     "enter": "slideR",
+     "anim": "wobble",
+     "srcW": 900
+    },
+    {
+     "src": "teian_yamada.png",
+     "x": 300,
+     "y": 900,
+     "w": 520,
+     "char": false,
+     "enter": "pop",
+     "anim": "float",
+     "rot": -8,
+     "outline": true,
+     "at": 0.2
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "word",
+     "x": 830,
+     "y": 860,
+     "size": 100,
+     "text": "ニヤッ",
+     "rot": 12
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "派遣は\nお茶くみだけしてろ",
+   "speech": "はけんは、おちゃくみだけしてろ",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/01.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 900,
+     "char": true,
+     "enter": "pop",
+     "anim": "laugh",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "anger",
+   "fx": "shuchu",
+   "marks": [
+    {
+     "type": "zigzag",
+     "x": 540,
+     "y": 680,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "camera": "shake",
+   "intonation": 1.4
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "母の介護で\n営業を辞めた",
+   "speech": "母のかいごで、えいぎょうをやめた",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/04.jpg",
+   "layers": [
+    {
+     "src": "hi/businesswoman1_cry.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "fade",
+     "anim": "sink",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "shot": "bust",
+   "fx": "gloom"
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "現場の声だけは\n赤ペンで書く",
+   "speech": "げんばのこえだけは、あかペンで書く",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/14.jpg",
+   "layers": [
+    {
+     "src": "hi/businesswoman2_idea.png",
+     "x": 290,
+     "y": 980,
+     "w": 560,
+     "char": true,
+     "enter": "rise",
+     "anim": "nod",
+     "srcW": 900
+    },
+    {
+     "src": "teian_page.png",
+     "x": 790,
+     "y": 1000,
+     "w": 420,
+     "char": false,
+     "enter": "pop",
+     "anim": "float",
+     "rot": 5,
+     "outline": true,
+     "at": 0.3
+    }
+   ],
+   "z": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "今から大口の\n大河内社長が来る",
+   "speech": "いまから大口の、おおこうち社長が来る",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/21.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_smile.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "pop",
+     "anim": "hop",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.1,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "この提案書で\n契約は確実だ",
+   "speech": "この提案書で、けいやくはかくじつだ",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/21.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_laugh.png",
+     "x": 800,
+     "y": 960,
+     "w": 580,
+     "char": true,
+     "enter": "none",
+     "anim": "wobble",
+     "srcW": 900
+    },
+    {
+     "src": "teian_yamada.png",
+     "x": 300,
+     "y": 880,
+     "w": 560,
+     "char": false,
+     "enter": "drop",
+     "anim": "float",
+     "rot": 6,
+     "outline": true
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "お茶を出したら\nすぐ消えろ",
+   "speech": "おちゃを出したら、すぐきえろ",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/07.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_angry.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "pop",
+     "anim": "lunge",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 860,
+     "y": 800,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "10分後\n商談が始まった",
+   "speech": "じゅっぷんご、しょうだんが始まった",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 600,
+     "char": true,
+     "enter": "slideR",
+     "anim": "wobble",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.25,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "自信作の提案書\nご覧ください！",
+   "speech": "じしんさくの提案書です、ごらんください！",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 800,
+     "y": 1000,
+     "w": 580,
+     "char": true,
+     "enter": "none",
+     "anim": "breathe",
+     "srcW": 900
+    },
+    {
+     "src": "hi/suit_man_laugh.png",
+     "x": 250,
+     "y": 1040,
+     "w": 500,
+     "char": true,
+     "enter": "pop",
+     "anim": "jump",
+     "srcW": 900
+    },
+    {
+     "src": "teian_yamada.png",
+     "x": 560,
+     "y": 1180,
+     "w": 420,
+     "char": false,
+     "enter": "pop",
+     "anim": "float",
+     "rot": -4,
+     "outline": true,
+     "at": 0.3
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ほう…\n君が作ったのか",
+   "speech": "ほう。きみが作ったのか",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 540,
+     "y": 900,
+     "w": 640,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "もちろんです\n徹夜しました！",
+   "speech": "もちろんです！てつやしました！",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/businessman8_niyari.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "pop",
+     "anim": "wobble",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "word",
+     "x": 830,
+     "y": 840,
+     "size": 120,
+     "text": "ドヤ",
+     "rot": 12
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "この赤ペンの欄\n誰が調べた？",
+   "speech": "この、あかペンのらん、だれが調べた？",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "teian_page.png",
+     "x": 360,
+     "y": 760,
+     "w": 560,
+     "char": false,
+     "enter": "rise",
+     "anim": "none",
+     "rot": -3,
+     "outline": true
+    },
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 840,
+     "y": 1060,
+     "w": 520,
+     "char": true,
+     "enter": "none",
+     "anim": "breathe",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "question",
+     "x": 860,
+     "y": 900,
+     "size": 140,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "そ、それは\nネットで適当に…",
+   "speech": "そ、それは、ネットでてきとうに",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_cry.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 860,
+     "size": 120
+    },
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1250,
+     "size": 110
+    }
+   ],
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "そのとき私が\nお茶を運んだ",
+   "speech": "そのとき、わたしが、おちゃを運んだ",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/businesswoman1_smile.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "slideL",
+     "anim": "bob",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "…佐藤さん！？",
+   "speech": "さとうさん！？",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 540,
+     "y": 900,
+     "w": 640,
+     "char": true,
+     "enter": "pop",
+     "anim": "stretch",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 820,
+     "size": 170
+    },
+    {
+     "type": "spike",
+     "x": 180,
+     "y": 860,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.4
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "えっ？\nなぜ派遣の名を…",
+   "speech": "えっ？なぜ、はけんの名前を",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_cry.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 880,
+     "y": 820,
+     "size": 120
+    },
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1200,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "社長は私に\n深く頭を下げた",
+   "speech": "社長は、わたしに、ふかく頭を下げた",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 800,
+     "y": 1000,
+     "w": 580,
+     "char": true,
+     "enter": "none",
+     "anim": "bow",
+     "srcW": 900
+    },
+    {
+     "src": "hi/businesswoman2_surprise.png",
+     "x": 250,
+     "y": 1040,
+     "w": 500,
+     "char": true,
+     "enter": "pop",
+     "anim": "tremble",
+     "srcW": 900,
+     "at": 0.3
+    }
+   ],
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "この人は\n私の大恩人だ",
+   "speech": "この人は、わたしの、だいおんじんだ",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 540,
+     "y": 900,
+     "w": 640,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "12年前\n潰れかけた店を",
+   "speech": "じゅうにねんまえ、つぶれかけた、うちの店を",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/21.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 800,
+     "y": 1000,
+     "w": 580,
+     "char": true,
+     "enter": "fade",
+     "anim": "breathe",
+     "srcW": 900
+    },
+    {
+     "src": "hi/businesswoman1_smile.png",
+     "x": 250,
+     "y": 1040,
+     "w": 500,
+     "char": true,
+     "enter": "fade",
+     "anim": "hop",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "客の声を拾って\n救ってくれた",
+   "speech": "きゃくのこえをひろって、すくってくれた",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/21.jpg",
+   "layers": [
+    {
+     "src": "hi/businesswoman1_laugh.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "pop",
+     "anim": "hop",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.1,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "赤ペンで書く癖\n君の資料だな？",
+   "speech": "あかペンで書くくせ、きみの資料だな？",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "teian_page.png",
+     "x": 540,
+     "y": 720,
+     "w": 680,
+     "char": false,
+     "enter": "pop",
+     "anim": "none",
+     "rot": 2,
+     "outline": true
+    }
+   ],
+   "z": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 150,
+     "at": 0.3
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "は、はい…\n課長に頼まれて",
+   "speech": "は、はい。課長にたのまれて",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/businesswoman2_think.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "pop",
+     "anim": "nod",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 860,
+     "y": 820,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "い、いや\n彼女はお茶くみで…",
+   "speech": "い、いや、かのじょはおちゃくみで",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_cry.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 880,
+     "y": 820,
+     "size": 120
+    },
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1200,
+     "size": 120
+    }
+   ],
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お茶くみ…？",
+   "speech": "おちゃくみ？",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 540,
+     "y": 900,
+     "w": 640,
+     "char": true,
+     "enter": "none",
+     "anim": "breathe",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.2
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "shot": "bust",
+   "fx": "gloom",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "人の仕事を奪い\nお茶くみ扱いか！",
+   "speech": "人のしごとをうばって、おちゃくみ扱いか！",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 540,
+     "y": 760,
+     "w": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "rage",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "anger",
+   "fx": "spiral",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 880,
+     "y": 760,
+     "size": 150
+    },
+    {
+     "type": "zigzag",
+     "x": 540,
+     "y": 640,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.9
+   },
+   "camera": "shake",
+   "intonation": 1.6,
+   "pitch": 0.03
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "御社の役員に\n事実を伝える！",
+   "speech": "おんしゃのやくいんに、じじつを伝える！",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 540,
+     "y": 900,
+     "w": 640,
+     "char": true,
+     "enter": "none",
+     "anim": "slam",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "anger",
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "zigzag",
+     "x": 540,
+     "y": 700,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.8
+   },
+   "camera": "shake",
+   "intonation": 1.5
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "も、申し訳\nありません！",
+   "speech": "も、もうしわけ、ありません！",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/20.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_cry.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "none",
+     "anim": "bow",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 880,
+     "y": 820,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.4
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "佐藤さん\nなぜ派遣に？",
+   "speech": "さとうさん、なぜはけんに？",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/16.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 800,
+     "y": 1000,
+     "w": 580,
+     "char": true,
+     "enter": "pop",
+     "anim": "nod",
+     "srcW": 900
+    },
+    {
+     "src": "hi/businesswoman2_think.png",
+     "x": 250,
+     "y": 1040,
+     "w": 500,
+     "char": true,
+     "enter": "pop",
+     "anim": "breathe",
+     "srcW": 900,
+     "at": 0.2
+    }
+   ],
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "介護で離職して\nブランクが…",
+   "speech": "かいごでりしょくして、ブランクが",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/16.jpg",
+   "layers": [
+    {
+     "src": "hi/businesswoman1_cry.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "none",
+     "anim": "sink",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "fx": "gloom"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "腕は知ってる\nうちへ来ないか",
+   "speech": "うではしってる。うちへ来ないか",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/16.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 800,
+     "y": 1000,
+     "w": 580,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "srcW": 900
+    },
+    {
+     "src": "hi/businesswoman2_surprise.png",
+     "x": 250,
+     "y": 1040,
+     "w": 500,
+     "char": true,
+     "enter": "pop",
+     "anim": "stretch",
+     "srcW": 900,
+     "at": 0.3
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "…ぜひ\nお願いします！",
+   "speech": "ぜひ、おねがいします！",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/16.jpg",
+   "layers": [
+    {
+     "src": "hi/businesswoman1_laugh.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "pop",
+     "anim": "hop",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 820,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "翌月 社長の\n会社で正社員に",
+   "speech": "よくげつ、社長の会社で、せいしゃいんに",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/16.jpg",
+   "layers": [
+    {
+     "src": "hi/businesswoman1_laugh.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "pop",
+     "anim": "jump",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "課長は降格され\n倉庫へ左遷",
+   "speech": "課長はこうかくされ、そうこへさせん",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/12.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_cry.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "drop",
+     "anim": "sink",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.15,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ただの派遣に\n俺が負けた…",
+   "speech": "ただのはけんに、おれがまけた",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/12.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_cry.png",
+     "x": 540,
+     "y": 720,
+     "w": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1150,
+     "size": 130
+    }
+   ],
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "佐藤さん\n会議室へどうぞ",
+   "speech": "さとうさん、会議室へどうぞ",
+   "seconds": 1.4,
+   "speaker": 53,
+   "bg": "scenes/bg/05.jpg",
+   "layers": [
+    {
+     "src": "hi/shacho_bust.png",
+     "x": 800,
+     "y": 1000,
+     "w": 580,
+     "char": true,
+     "enter": "pop",
+     "anim": "nod",
+     "srcW": 900
+    },
+    {
+     "src": "hi/businesswoman1_smile.png",
+     "x": 250,
+     "y": 1040,
+     "w": 500,
+     "char": true,
+     "enter": "slideL",
+     "anim": "bob",
+     "srcW": 900,
+     "at": 0.2
+    }
+   ],
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "はい！\n失礼します",
+   "speech": "はい！しつれいします！",
+   "seconds": 1.4,
+   "speaker": 20,
+   "bg": "scenes/bg/05.jpg",
+   "layers": [
+    {
+     "src": "hi/businesswoman1_laugh.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "slam",
+     "anim": "jump",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 820,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.3
+  }
+ ]
+}

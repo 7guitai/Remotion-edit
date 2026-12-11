@@ -112,12 +112,35 @@ const Sparkle: React.FC<{ frame: number }> = ({ frame }) => (
   </svg>
 );
 
+// 赤い渦（同心円が外へ流れる。怒りの頂点）／青い渦（ショック）
+const Spiral: React.FC<{ frame: number; blue?: boolean }> = ({ frame, blue }) => {
+  const c = blue ? ["#1d3f9e", "#3f74e8"] : ["#b5000f", "#e8121e"];
+  const n = 14;
+  const step = 110;
+  const off = (frame * 4) % (step * 2);
+  return (
+    <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+      <rect width={W} height={H} fill={c[0]} />
+      {Array.from({ length: n }).map((_, i) => {
+        const r = (n - i) * step * 2 - off;
+        return r > 0 ? <circle key={i} cx={W / 2} cy={H * 0.42} r={r} fill="none" stroke={c[1]} strokeWidth={step * 0.8} /> : null;
+      })}
+      {Array.from({ length: 60 }).map((_, i) => {
+        const a = (i / 60) * Math.PI * 2 + frame * 0.01;
+        const r0 = 330 + random(`sp${i}`) * 80;
+        return <line key={`l${i}`} x1={W / 2 + Math.cos(a) * r0} y1={H * 0.42 + Math.sin(a) * r0} x2={W / 2 + Math.cos(a) * 1500} y2={H * 0.42 + Math.sin(a) * 1500} stroke="#ffffff" strokeOpacity={0.18} strokeWidth={4 + random(`sw${i}`) * 6} />;
+      })}
+    </svg>
+  );
+};
+
 const Fx: React.FC<{ fx: StorySlide["fx"]; color?: string; frame: number }> = ({ fx, color, frame }) => {
   if (fx === "shuchu") return <Shuchu frame={frame} color={color ?? "#ffffff"} />;
   if (fx === "burstRed") return <Rays frame={frame} colors={["#e60012", "#ff5a3c"]} edge="#5a0000" />;
   if (fx === "burstYellow") return <Rays frame={frame} colors={["#ffd400", "#ffae00"]} edge="#c05a00" />;
   if (fx === "gloom") return <Gloom frame={frame} />;
   if (fx === "sparkle") return <Sparkle frame={frame} />;
+  if (fx === "spiral" || fx === "spiralBlue") return <Spiral frame={frame} blue={fx === "spiralBlue"} />;
   return null;
 };
 
@@ -205,6 +228,41 @@ const MarkView: React.FC<{ m: Mark; frame: number; fps: number; ready?: boolean;
       >
         {m.type === "exclaim" ? "！" : "？"}
       </text>
+    );
+  } else if (m.type === "zigzag") {
+    // 怒りの稲妻（赤い折れ線を 3 本、頭のまわりで点滅）
+    const bolt = (dx: number, dy: number, a: number, i: number) => {
+      const on = Math.floor((f + i * 3) / 5) % 2 === 0 ? 1 : 0.75;
+      return (
+        <g key={i} transform={`translate(${dx}, ${dy}) rotate(${a}) scale(${on})`}>
+          <polyline points="0,0 22,-30 6,-36 30,-78" fill="none" stroke="#ffffff" strokeWidth={26} strokeLinejoin="miter" strokeLinecap="round" />
+          <polyline points="0,0 22,-30 6,-36 30,-78" fill="none" stroke="#e8121e" strokeWidth={13} strokeLinejoin="miter" strokeLinecap="round" />
+        </g>
+      );
+    };
+    inner = <g transform={`scale(${z / 100})`}>{[bolt(-130, 20, -35, 0), bolt(0, -40, 0, 1), bolt(130, 20, 35, 2)]}</g>;
+  } else if (m.type === "wavy") {
+    // 震え線（青い波線を左右に 2 本ずつ）
+    const wv = (dx: number, i: number) => {
+      const ph = f * 0.9 + i;
+      let d = `M ${dx} -160`;
+      for (let k = 1; k <= 16; k++) d += ` L ${dx + Math.sin(ph + k * 1.3) * 14} ${-160 + k * 20}`;
+      return (
+        <g key={i}>
+          <path d={d} fill="none" stroke="#ffffff" strokeWidth={18} strokeLinecap="round" strokeLinejoin="round" />
+          <path d={d} fill="none" stroke="#2f6fe0" strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
+        </g>
+      );
+    };
+    inner = <g transform={`scale(${z / 100})`}>{[wv(-260, 0), wv(-215, 1), wv(215, 2), wv(260, 3)]}</g>;
+    s = 1;
+  } else if (m.type === "spike") {
+    // ギザギザの衝撃（黄色の王冠形）
+    const pts = Array.from({ length: 9 }).map((_, i) => `${-90 + i * 22.5},${i % 2 === 0 ? 0 : -70 - (i % 4 === 1 ? 20 : 0)}`).join(" ");
+    inner = (
+      <g transform={`scale(${z / 100}) rotate(${m.rot ?? -15})`}>
+        <polygon points={`${pts} 90,30 -90,30`} fill="#ffd400" stroke="#1b1b1b" strokeWidth={10} strokeLinejoin="round" />
+      </g>
     );
   } else if (m.type === "sparkle") {
     inner = (
