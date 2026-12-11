@@ -145,7 +145,9 @@ const Outline: React.FC<{ text: string; size: number; color: string; stroke: str
 );
 
 const frameOf = (d: Demo, lt: number) => {
-  const st = Math.min(d.to, d.from + lt * (d.rate ?? 1));
+  const span = Math.max(0.1, d.to - d.from);
+  const run = lt * (d.rate ?? 1);
+  const st = Math.min(d.to, d.from + run);
   return Math.max(1, Math.min(SRC_N[d.src], Math.floor(st * 24) + 1));
 };
 

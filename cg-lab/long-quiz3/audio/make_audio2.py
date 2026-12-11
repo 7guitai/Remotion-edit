@@ -39,7 +39,7 @@ for j, (key, t0) in enumerate(segs):
     t1 = segs[j + 1][1] if j + 1 < len(segs) else TL["duration"]
     name = CH_BGM[key]
     if name not in cache:
-        x = load(R / f"assets/bgm/{name}.mp3"); cache[name] = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * LEV[name] * 0.055
+        x = load(R / f"assets/bgm/{name}.mp3"); cache[name] = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * LEV[name] * 0.034
     src = cache[name]; n = int((t1 - t0 + 0.6) * SR); rep = np.tile(src, n // len(src) + 1)[:n].copy()
     f = int(0.6 * SR); rep[:f] *= np.linspace(0, 1, f); rep[-f:] *= np.linspace(1, 0, f)
     i0 = int(t0 * SR); rep = rep[: N - i0]; bg[i0:i0 + len(rep)] += rep
@@ -51,7 +51,14 @@ for l, s_ in zip(TL["lines"], S["lines"]):
 env = np.convolve((np.abs(vo) > 0.01).astype(float), np.ones(int(0.3 * SR)) / int(0.3 * SR), "same")
 tt = np.arange(N) / SR
 fade = np.minimum(1, np.minimum(tt / 0.8, (TL["duration"] - tt) / 2.5))
-bg = bg * 0.9 * (1 - 0.45 * np.clip(env * 3, 0, 1)) * fade
+# 答えの前のタメ（ドラムロールの行）は BGM を止めて、次の行の頭から戻す
+LN = TL["lines"]
+for j, (l, s_) in enumerate(zip(LN, S["lines"])):
+    if "drumroll" in s_["se"] and j + 1 < len(LN):
+        i0, i1 = int(max(0, l["b"] - 1.7) * SR), int((LN[j + 1]["a"] + 0.4) * SR)
+        g = np.zeros(i1 - i0); f = int(0.12 * SR); g[:f] = np.linspace(1, 0, f); r = int(0.4 * SR); g[-r:] = np.linspace(0, 1, r)
+        bg[i0:i1] *= g[: len(bg[i0:i1])]
+bg = bg * 0.9 * (1 - 0.6 * np.clip(env * 3, 0, 1)) * fade
 vo = vo / np.abs(vo).max() * 0.85
 mix = vo + bg + se * 0.5
 mix /= max(1, np.abs(mix).max() / 0.95)

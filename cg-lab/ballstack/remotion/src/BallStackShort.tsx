@@ -11,7 +11,8 @@ const YELLOW = "#ffd21f", RED = "#ff5a4f", GREEN = "#5fe07a";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const TD = tl.t_drop as number[];
 const TC = tl.t_col as number[];
-const APEX = tl.apex as number[];
+const DIA = [0.24, 0.066, 0.032, 0.04];
+const APEX = (tl.apex as number[]).map((a, k) => a - DIA[k]);
 const TAP = tl.t_apex as number[];
 const TOP = tl.top_h as (number | null)[][];
 const T_CEIL = tl.t_ceil as number;
@@ -30,7 +31,7 @@ const maxSoFar = (s: number, f: number) => {
   let m = 0;
   for (let i = Math.max(0, Math.floor(TC[s] * tl.fps)); i <= Math.min(f, TOP.length - 1); i++) {
     const h = TOP[i][s];
-    if (h !== null && h > m) m = h;
+    if (h !== null && h - DIA[s] > m) m = h - DIA[s];
   }
   return m;
 };
