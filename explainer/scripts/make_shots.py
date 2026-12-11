@@ -387,13 +387,18 @@ def mistakes(md_path):
     sec = md[md.index("5. **レイアウト崩れ"):]
     sec = sec[:sec.index("6. **")]
     items = re.findall(r"- \*\*([^*]+)\*\*：(.+)", sec)
-    rows = "".join(f"<div class=it data-anchor=m{i}><b>{E(t)}</b><span>{E(x.replace('**', ''))}</span></div>" for i, (t, x) in enumerate(items))
-    body = f"""<div class=hd>Geminiの指摘「うっかりミスを全部直す」（原文）</div>{rows}
+    keys = ["#コメント", "1文字だけ改行", "緑が見えない", "キャラが小さい", "立体っぽいアイコン"]  # 原文の要点（見出し用）
+    rows = "".join(f"<div class=it data-anchor=m{i}><b>{E(t)}</b><i>{E(keys[i]) if i < len(keys) else ''}</i>"
+                   f"<span>{E(x.replace('**', ''))}</span></div>" for i, (t, x) in enumerate(items))
+    body = f"""<div class=hd>Geminiが見つけた{len(items)}つのミス<small>（指摘の原文つき）</small></div>{rows}
     <div class=ft>Gemini 4 Neon の採点より（この工作室の最初の動画・初版）</div>"""
     css = """body { background: #FFFFFF; font-family: R; color: #3A3029; padding: 28px 40px; }
-    .hd { font-size: 30px; font-weight: 900; margin-bottom: 16px; }
-    .it { display: flex; gap: 18px; font-size: 27px; font-weight: 800; line-height: 1.4; padding: 10px 12px; border-bottom: 2px solid #EFEAE0; }
-    .it b { flex-shrink: 0; width: 150px; color: #E2483B; font-weight: 900; font-size: 22px; }
+    .hd { font-size: 34px; font-weight: 900; margin-bottom: 14px; } .hd small { font-size: 20px; color: #9A8E82; margin-left: 10px; }
+    .it { display: flex; align-items: center; gap: 18px; padding: 10px 12px; border-bottom: 2px solid #EFEAE0; }
+    .it b { flex-shrink: 0; width: 110px; color: #E2483B; font-weight: 900; font-size: 19px; line-height: 1.3; }
+    .it i { flex-shrink: 0; width: 360px; font-style: normal; font-size: 38px; font-weight: 900; color: #2B2520;
+            background: linear-gradient(transparent 52%, #FFE15A 52%, #FFE15A 92%, transparent 92%); }
+    .it span { font-size: 19px; font-weight: 700; line-height: 1.45; color: #9A8E82; }
     .ft { position: absolute; left: 40px; bottom: 18px; font-size: 17px; font-weight: 700; color: #9A8E82; }"""
     return page("ep03_mistakes", body, css)
 
@@ -511,12 +516,12 @@ def agy_term():
         name, sc = re.match(r"^\d\. (.+?) (\d+\.\d)", l).groups()
         out.append(f"<div class='ln out'>{E(l[:2])} {E(name)}：<b>{sc}</b></div>")
     for l in fixes:
-        out.append(f"<div class='ln fix'>直し方 {E(l[:60])}…</div>")
+        out.append(f"<div class='ln fix'>直し方 {E(l)}</div>")
     rows.append("<div data-anchor=out>" + "".join(out) + "</div>")
     css = f"""body {{ background: #1C1D24; font-family: R; color: #D8DAE5; padding: 20px 28px; }}
     .ln {{ font-size: 23px; line-height: 1.42; }} .cmd {{ font-family: {MONO}; color: #9BE3A6; font-weight: 700; font-size: 22px; margin-bottom: 6px; }}
     .dim {{ color: #8A8DA0; font-size: 20px; margin-bottom: 6px; }} .ok {{ color: #FFD978; font-weight: 900; font-size: 30px; }}
-    .out {{ color: #C9CCDA; font-weight: 700; }} .out b {{ color: #FFD978; }} .fix {{ color: #FF9C8F; font-weight: 800; margin-top: 4px; }}"""
+    .out {{ color: #C9CCDA; font-weight: 700; }} .out b {{ color: #FFD978; }} .fix {{ color: #FF9C8F; font-weight: 800; margin-top: 4px; font-size: 21px; white-space: normal; padding-right: 40px; }}"""
     return page("ep03_agy", "".join(rows), css)
 
 
@@ -622,8 +627,8 @@ def brief():
 
 def shorts_clips():
     """実際に公開したショートの冒頭（音つき）"""
-    # 一番最後の患者は 4.62秒（声の切れ目）まで。引用らしく低音を切って少し小さく、頭とおしりをフェード
-    for name, f, t in (("short_ichiban", "/mnt/project-files/chokotto/v4/1211-1900-ichiban-saigo.mp4", 4.62),
+    # 一番最後の患者は 3.70秒（「30歳 会社を辞めた」の文末、字幕が切りかわる所）まで。引用らしく低音を切って少し小さく、頭とおしりをフェード
+    for name, f, t in (("short_ichiban", "/mnt/project-files/chokotto/v4/1211-1900-ichiban-saigo.mp4", 3.70),
                        ("short_haken", "/mnt/project-files/chokotto/v5/1211-1940-haken-v12.mp4", 3.6)):
         out = SHOTS / f"{name}.mp4"
         if out.exists() or not Path(f).exists():
@@ -631,6 +636,26 @@ def shorts_clips():
         subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", f, "-t", str(t), "-vf", "scale=540:960,fps=30",
                         "-af", f"highpass=f=180,volume=0.8,afade=t=in:st=0:d=0.12,afade=t=out:st={t - 0.25:.2f}:d=0.25",
                         "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(out)], check=True)
+    return {}
+
+
+def wrap_zoom():
+    """ep03 冒頭カード用：初版の「決め / る」1文字改行に寄って赤枠（16:9）"""
+    from PIL import Image, ImageDraw
+    src = SHOTS / "ep03_v1_steps.png"
+    if not src.exists():
+        return {}
+    im = Image.open(src).convert("RGB")
+    W0, H0 = im.size
+    a = json.loads((SHOTS / "anchors.json").read_text(encoding="utf-8"))["shots/ep03_v1_steps.png"]["wrap"]
+    bx, by, bw, bh = a[0] * W0, a[1] * H0, a[2] * W0, a[3] * H0
+    cw = int(bw * 1.15); ch = int(cw * 9 / 16)
+    x0 = int(min(max(0, bx + bw / 2 - cw / 2), W0 - cw)); y0 = int(min(max(0, by + bh / 2 - ch / 2), H0 - ch))
+    crop = im.crop((x0, y0, x0 + cw, y0 + ch)).resize((1040, 585), Image.LANCZOS)
+    k = 1040 / cw
+    d = ImageDraw.Draw(crop)
+    d.rounded_rectangle([(bx - x0) * k - 8, (by - y0) * k - 8, (bx - x0 + bw) * k + 8, (by - y0 + bh) * k + 8], 14, outline="#E2483B", width=9)
+    crop.save(SHOTS / "ep03_wrap_zoom.png")
     return {}
 
 
@@ -685,6 +710,8 @@ def main(ep_id):
     if ep_id == "ep03":
         anchors.update(v1_frame("ep03_v1_json", 50, {"comment": (66, 226, 290, 58)}))
         anchors.update(v1_frame("ep03_v1_steps", 71.5, {"wrap": (226, 356, 620, 110), "icon": (136, 270, 70, 80)}))
+        (SHOTS / "anchors.json").write_text(json.dumps({**json.loads((SHOTS / "anchors.json").read_text(encoding="utf-8")), **anchors}, ensure_ascii=False, indent=1), encoding="utf-8")
+        wrap_zoom()
     ap = SHOTS / "anchors.json"
     old = json.loads(ap.read_text(encoding="utf-8")) if ap.exists() else {}
     old.update(anchors)
