@@ -45,7 +45,7 @@ READ = [
 
 POSE_ALIAS = {"explain": "idle", "talk": "idle", "happy": "cheer", "sad": "trouble", "shock": "surprise"}
 # 立ち絵が無いポーズは近いポーズ＋感情マーク（？・汗・キラキラ等）で表す
-FALLBACK = {"think": "idle", "trouble": "surprise", "wave": "cheer", "smug": "idle", "finger": "point", "laptop": "point", "idle": "idle"}
+FALLBACK = {"think": "idle", "trouble": ["sad", "surprise"], "wave": "cheer", "smug": "idle", "finger": "point", "laptop": "point", "idle": "idle"}
 _AVAIL = {}
 
 
@@ -58,12 +58,18 @@ def resolve_pose(character: str, pose: str):
     p = POSE_ALIAS.get(pose, pose)
     if p in avail:
         return p, None
-    return FALLBACK.get(p, "idle"), p
+    fb = FALLBACK.get(p, "idle")
+    for c in (fb if isinstance(fb, list) else [fb]):  # 候補を順に（しょんぼり顔が無いキャラは驚き顔）
+        if c in avail:
+            return c, p
+    return "idle", p
 
 SFX_ROLE = {
     "cards": "nyu1", "flow": "nyu1", "steps": "slide1", "vs": "text-impact2", "terminal": "typewriter-1",
     "chat": "message-display1", "bars": "data-display1", "big": "jajean1", "quote": "pa1", "title": "pa1",
     "check": "decision22", "meter": "data-display1", "scatter": "data-analysis1", "image": "kira1",
+    # 「ポコッ」の繰り返しを避ける: 実画面・写真・切りかえはそれぞれ別の音
+    "screen": "description-window1", "gallery": "papa1", "phones": "papa1", "flip": "kira1",
 }
 
 

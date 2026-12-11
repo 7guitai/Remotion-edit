@@ -466,12 +466,12 @@ def gitlog():
     fmt = "%h%x09%ct%x09%s"
     out = subprocess.check_output(["git", "log", f"--format={fmt}", "--", "."], cwd=ROOT, text=True).strip().splitlines()
     # 採点（直す前の点数）と、コミットの要点（英語のメッセージを日本語に要約）
-    before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.4", "v7": "7.3", "v8": "7.5", "v9": "7.6", "v10": "7.7"}
+    before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.4", "v7": "7.3", "v8": "7.5", "v9": "7.6", "v10": "7.7", "v11": "7.4"}
     gist = {"v2": "音量バランス・本物の画面・まばたき", "v3": "本物の作業画面・BGMの「間」・音割れ対策",
             "v4": "直す前と後の映像・編集画面の録画・口パク", "v5": "8点の話の回収・直した記録・費用の内訳",
             "v6": "文字の見切れ・読み間違い・効果音を減らす", "v7": "章ごとのBGM・ズームの見切れ・点数の発表",
             "v8": "声の読み・山場の間・終わり方", "v9": "読み間違い・グラフの数字・結論の言い切り",
-            "v10": "声のアクセント・山場の声・効果音の種類"}
+            "v10": "声のアクセント・山場の声・効果音の種類", "v11": "終了画面の重なり・しょんぼり顔・結論"}
     rows = []
     for ln in reversed(out):
         h, ts, subj = ln.split("\t", 2)
@@ -490,11 +490,11 @@ def gitlog():
                  f"<div class=cm><div class=sj>{E(subj)}</div><div class=meta><b>{h}</b>　{t}　{nf}ファイル・+{ni}行</div></div></div>")
     css = """body { background: #1E1F26; font-family: R; color: #D8DAE5; padding: 22px 30px; }
     .hd { font-family: monospace; font-size: 28px; color: #8BE38B; margin-bottom: 8px; } .hd span { font-family: R; color: #A9ACBD; font-size: 22px; }
-    .row { display: flex; gap: 16px; align-items: center; padding: 2px 6px; border-bottom: 2px solid #34364A; }
+    .row { display: flex; gap: 16px; align-items: center; padding: 1px 6px; border-bottom: 2px solid #34364A; }
     .sc { width: 196px; flex-shrink: 0; white-space: nowrap; font-size: 44px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 34px; color: #A9ACBD; margin-left: 6px; }
-    .vv { width: 84px; flex-shrink: 0; font-family: monospace; font-size: 33px; font-weight: 700; color: #8BE38B; }
-    .meta { font-size: 16px; color: #A9ACBD; margin-top: 0; line-height: 1.15; } .meta b { color: #FFD866; font-family: monospace; font-size: 17px; }
-    .sj { font-size: 28px; font-weight: 800; line-height: 1.08; color: #F2F3F8; white-space: nowrap; }"""
+    .vv { width: 84px; flex-shrink: 0; font-family: monospace; font-size: 30px; font-weight: 700; color: #8BE38B; }
+    .meta { font-size: 15px; color: #A9ACBD; margin-top: 0; line-height: 1.1; } .meta b { color: #FFD866; font-family: monospace; font-size: 16px; }
+    .sj { font-size: 26px; font-weight: 800; line-height: 1.05; color: #F2F3F8; white-space: nowrap; }"""
     return page("gitlog", body, css)
 
 

@@ -145,8 +145,9 @@ export const Title: React.FC<{scene: Scene; character: string; channel: string}>
 // キャラが大きく話す（あいさつ・まとめ）
 export const BigTalk: React.FC<{scene: Scene; character: string; outro?: boolean}> = ({scene, character, outro}) => {
   const f = useCurrentFrame();
-  const vis = scene.visuals.filter((v) => f >= v.from && f < v.to);
   const endAt = outro && scene.lines.length >= 2 ? scene.lines[scene.lines.length - 2].from : Infinity;
+  // 終了画面が出たら、それまでの図は消す（重なって読めなくなるので）
+  const vis = scene.visuals.filter((v) => f >= v.from && f < Math.min(v.to, endAt));
   const endP = outro ? slide(f, endAt, 16) : 0;
   const hasVis = vis.length > 0 || endP > 0;
   const zoom = interpolate(f, [0, scene.dur], [1.04, 1.12]);
