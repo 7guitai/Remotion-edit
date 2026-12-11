@@ -111,13 +111,13 @@ M("最後はボール。バスケットボールの上に、テニスボール�
   {"type": "chapter", "no": 3, "title": "何段重ねたら天井に届く？"}, D("ballstack", 0.0, 3.0), se=["switch"], chapter="03 何段重ねたら天井に届く？",
   speech="最後は、ボール。バスケットボールの上に、テニスボール、スーパーボール、ピンポン玉を重ねて、20センチから、落とすわ。")
 Z("20cmなんて、ちょっとしか跳ねないのだ。", "wink", demo="keep", se=["piko"], speech="20センチなんて、ちょっとしか、跳ねないのだ。")
-M("1段だと、0.38m。まあ、そうよね。", "normal", {"type": "bars", "rows": [["1段", 0.38]], "unit": "m", "max": 3.0, "title": "跳んだ高さ（天井は3m）"}, D("ballstack", 0.0, 3.0),
+M("1段だと、0.38m。まあ、そうよね。", "normal", {"type": "big", "value": "1段 0.38m", "note": "まあ、ふつう"}, D("ballstack", 0.0, 3.0),
   speech="1段だと、0.38メートル。まあ、そうよね。")
 M("でも、テニスボールを1つのせると……", "think", demo=D("ballstack", 3.0, 5.0), se=["drumroll"], speech="でも、テニスボールを、1つのせると、")
-Z("1mを超えたのだ！？", "alert", {"type": "bars", "rows": [["1段", 0.38], ["2段", 1.07]], "unit": "m", "hl": 1, "cont": True, "max": 3.0, "title": "跳んだ高さ（天井は3m）"}, D("ballstack", 3.4, 6.4), se=["odoroku"],
+Z("1mを超えたのだ！？", "alert", {"type": "big", "value": "2段 1.07m", "note": "1段の約3倍", "at": "end"}, D("ballstack", 3.4, 6.4), se=["odoroku"],
   fx=["shake"], pop="1m超え！？", speech="1メートルを、超えたのだ！？")
 M("3段だと……", "think", demo=D("ballstack", 7.0, 9.2, 0.7), se=["drumroll"], speech="3段だと、")
-Z("2.5m！ 天井まで、あと50cmなのだ！", "alert", {"type": "bars", "rows": [["1段", 0.38], ["2段", 1.07], ["3段", 2.5]], "unit": "m", "hl": 2, "cont": True, "max": 3.0, "title": "跳んだ高さ（天井は3m）"},
+Z("2.5m！ 天井まで、あと50cmなのだ！", "alert", {"type": "big", "value": "3段 2.50m", "note": "天井（3m）まで、あと50cm", "at": "end"},
   D("ballstack", 7.4, 10.4), se=["shock"], fx=["shake", "lines"], pop="あと50cm！", speech="2.5メートル！ 天井まで、あと、50センチなのだ！")
 M("じゃあ、ピンポン玉をのせて4段にすると……", "think", demo=D("ballstack", 11.4, 12.6), se=["drumroll"], speech="じゃあ、ピンポン玉をのせて、4段にすると、")
 Z("ゴンッ！ 天井に当たったのだー！！", "alert", {"type": "big", "value": "4段で天井", "note": "20cmから落としただけ", "at": "end"}, D("ballstack", 12.4, 16.2),
