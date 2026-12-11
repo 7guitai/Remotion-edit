@@ -1,0 +1,1443 @@
+{
+ "id": "biyo-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "子連れの私だけ予約を受けない美容室の店長→面接3日前に怒鳴って飛び出した結果...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "予約できない客"
+ ],
+ "voice": {
+  "speaker": 8,
+  "speed": 1.3,
+  "name": "春日部つむぎ"
+ },
+ "voiceNames": [
+  "玄野武宏"
+ ],
+ "bgm": {
+  "file": "morning_sharou.mp3",
+  "title": "Morning",
+  "credit": "しゃろう",
+  "page": "https://opentracks.com/bgm/detail/2445",
+  "opentracks": 2445
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや（一部の背景は画像生成AIで作成）"
+  }
+ },
+ "cast": {
+  "protagonist": "bmom",
+  "type": "mother-30s",
+  "others": [
+   "biyo"
+  ],
+  "firstFrame": "scene",
+  "thumbAt": 0.0,
+  "generated": [
+   "biyo_bg1.jpg",
+   "biyo_bg2.jpg"
+  ]
+ },
+ "description": "38歳、3年ぶりの再就職。やっと届いた最終面接の案内。なのに駅前の美容室の店長は、子連れの私の予約だけ受けてくれない。面接3日前、ついに声を荒げて店を飛び出し――。\n忘れ物を取りに戻った昼過ぎ、受付の予約帳で見たものとは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "美容室",
+  "ママ",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "予約はもう\n受けられません",
+   "speech": "予約はもう受けられません",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 290,
+     "y": 540,
+     "w": 720,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/biyo_smile.png",
+     "x": 800,
+     "y": 545,
+     "w": 720,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "speaker": 11,
+   "intonation": 0.7,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 980,
+     "y": 635,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 800,
+     "y": 695,
+     "size": 396
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "面接3日前なのに\nまた私だけ拒否…",
+   "speech": "面接みっかまえなのにまたわたしだけ拒否…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 853.6,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "38歳で再就職\nブランクは3年",
+   "speech": "さんじゅうはっさいでさいしゅうしょく、ブランクはさんねん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 946,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "やっと届いた\n最終面接の案内",
+   "speech": "やっと届いたさいしゅうめんせつの案内",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 942,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 853.6,
+     "y": 630,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "伸びた髪を切りに\n駅前の美容室へ",
+   "speech": "のびた髪を切りに駅前の美容室へ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "enter": "none",
+     "srcW": 946,
+     "char": true
+    }
+   ],
+   "bg": "biyo_bg1.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "先月 娘の熱で\n当日キャンセルした",
+   "speech": "先月 むすめの熱でとうじつキャンセルした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 853.6,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "それから電話しても\n予約が取れない",
+   "speech": "それから電話しても予約が取れない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 853.6,
+     "y": 630,
+     "size": 120,
+     "text": "プツッ",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.15,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "予約はちょっと…\n空いてたらどうぞ",
+   "speech": "予約はちょっと…空いてたらどうぞ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/biyo_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "speaker": 11,
+   "intonation": 0.8,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 848.1600000000001,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "目の前で他の人は\n予約していくのに",
+   "speech": "目の前で他の人は予約していくのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "biyo_book_top.png",
+     "x": 470,
+     "y": 600,
+     "w": 900,
+     "outline": false,
+     "enter": "pop",
+     "srcW": 1200,
+     "char": false
+    },
+    {
+     "src": "hi/biyo_smile.png",
+     "x": 800,
+     "y": 850,
+     "w": 560,
+     "at": 0.2,
+     "enter": "none",
+     "srcW": 836,
+     "char": true
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私だけ嫌われた…\nでも行くしかない",
+   "speech": "わたしだけ嫌われた…でも行くしかない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 853.6,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "面接3日前の昼\n娘を連れて店へ",
+   "speech": "面接みっかまえの昼むすめを連れて店へ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 946,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg1.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "今日だけ\nお願いできますか",
+   "speech": "今日だけお願いできますか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_smile.png",
+     "x": 290,
+     "y": 540,
+     "w": 720,
+     "srcW": 946,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/biyo_cry.png",
+     "x": 800,
+     "y": 550,
+     "w": 720,
+     "at": 0.2,
+     "enter": "none",
+     "srcW": 838,
+     "char": true
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "intonation": 1.15,
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今はちょっと\n手が離せない",
+   "speech": "今はちょっと手が離せない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/biyo_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 11,
+   "intonation": 0.85,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 848.1600000000001,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "時計はまだ11時半\n待合はガラガラ",
+   "speech": "時計はまだ11時半待合はガラガラ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "biyo_book_top.png",
+     "x": 470,
+     "y": 600,
+     "w": 900,
+     "outline": false,
+     "srcW": 1200,
+     "char": false
+    },
+    {
+     "src": "hi/bmom_smile.png",
+     "x": 800,
+     "y": 840,
+     "w": 560,
+     "srcW": 946,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg1.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 979.2,
+     "y": 930,
+     "size": 150,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.15,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "子持ちは迷惑って\nことですよね…",
+   "speech": "こもちは迷惑ってことですよね…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 630,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.45,
+   "pitch": 0.04,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今は無理なんだ\n12時に来てくれ",
+   "speech": "今は無理なんだじゅうにじに来てくれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/biyo_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "speaker": 11,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 848.1600000000001,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "speed": 1.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう結構です！\n二度と来ません！",
+   "speech": "もう結構です！二度と来ません！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.05,
+   "speed": 1.2,
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "娘の靴を忘れたまま\n店を飛び出した",
+   "speech": "むすめのくつを忘れたまま店を飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 600,
+     "y": 540,
+     "w": 860,
+     "at": 0.25,
+     "enter": "none",
+     "srcW": 944,
+     "char": true
+    },
+    {
+     "src": "baby_shoes.png",
+     "x": 290,
+     "y": 620,
+     "w": 440,
+     "outline": false,
+     "enter": "drop",
+     "srcW": 674,
+     "char": false
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "昼過ぎ 取りに戻り\nそっと扉を開けた",
+   "speech": "ひるすぎ 取りに戻りそっととびらを開けた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "enter": "none",
+     "srcW": 944,
+     "char": true
+    }
+   ],
+   "bg": "biyo_bg1.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店長は奥で電話中\n受付に予約帳",
+   "speech": "てんちょうは奥で電話中受付に予約帳",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "biyo_book.png",
+     "x": 470,
+     "y": 600,
+     "w": 900,
+     "outline": false,
+     "enter": "fade",
+     "srcW": 1200,
+     "char": false
+    },
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 800,
+     "y": 1185,
+     "w": 560,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎日12時の欄に\n鉛筆で佐藤様",
+   "speech": "毎日じゅうにじの欄にえんぴつでさとうさま",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "biyo_book.png",
+     "x": 470,
+     "y": 600,
+     "w": 900,
+     "outline": false,
+     "srcW": 1200,
+     "char": false
+    },
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 800,
+     "y": 1185,
+     "w": 560,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ring_red.png",
+     "x": 290,
+     "y": 620,
+     "w": 380,
+     "outline": false,
+     "at": 0.25,
+     "enter": "pop",
+     "srcW": 600,
+     "char": false
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "bgBlur": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 800,
+     "y": 1335,
+     "size": 308
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…！？\n全部 私の名前",
+   "speech": "えっ…！？全部 わたしの名前",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.3,
+   "hold": 0.4,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "横には本部の規定\n当日取消3千円",
+   "speech": "横にはほんぶの規定とうじつとりけしさんぜんえん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "biyo_rule.png",
+     "x": 470,
+     "y": 600,
+     "w": 820,
+     "outline": false,
+     "enter": "drop",
+     "srcW": 900,
+     "char": false
+    },
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 800,
+     "y": 1232,
+     "w": 560,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 979.2,
+     "y": 1322,
+     "size": 150,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "隅の付箋には\n予約にしない",
+   "speech": "すみのふせんには予約にしない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "biyo_fusen.png",
+     "x": 470,
+     "y": 600,
+     "w": 700,
+     "outline": false,
+     "enter": "pop",
+     "rot": -4,
+     "srcW": 620,
+     "char": false
+    },
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 800,
+     "y": 1172,
+     "w": 560,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 979.2,
+     "y": 1262,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "奥の机には\n手つかずのパン",
+   "speech": "奥の机にはてつかずのパン",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 600,
+     "y": 540,
+     "w": 860,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "pan_tetsukazu.png",
+     "x": 290,
+     "y": 620,
+     "w": 440,
+     "outline": false,
+     "enter": "fade",
+     "srcW": 888,
+     "char": false
+    }
+   ],
+   "bg": "biyo_bg1.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私のため毎日\n昼を空けてた…",
+   "speech": "わたしのため毎日昼を空けてた…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.0,
+   "hold": 0.4,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あ…\n戻ってきたのか",
+   "speech": "あ…戻ってきたのか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/biyo_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "enter": "none",
+     "srcW": 836,
+     "char": true
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "speaker": 11,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "どうして\n黙ってたんですか",
+   "speech": "どうして黙ってたんですか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "intonation": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "予約しなけりゃ\n取消料は出ない",
+   "speech": "予約しなけりゃとりけし料は出ない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/biyo_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "speaker": 11,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "急な熱でも\n誰にも謝らずにすむ",
+   "speech": "急な熱でも誰にも謝らずにすむ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "biyo_book.png",
+     "x": 470,
+     "y": 600,
+     "w": 900,
+     "outline": false,
+     "srcW": 1200,
+     "char": false
+    },
+    {
+     "src": "hi/biyo_smile.png",
+     "x": 800,
+     "y": 1185,
+     "w": 560,
+     "at": 0.2,
+     "enter": "none",
+     "srcW": 836,
+     "char": true
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "speaker": 11,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "俺も昔 娘の熱で\n何度も頭を下げた",
+   "speech": "おれも昔 むすめの熱で何度も頭を下げた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/biyo_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_city_rain.jpg",
+   "speaker": 11,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "past": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんな思いだけは\nさせたくなくて",
+   "speech": "あんな思いだけはさせたくなくて",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/biyo_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 11,
+   "intonation": 0.95,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 848.1600000000001,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.1,
+   "hold": 0.4,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "こらえていた涙が\n一気にあふれた",
+   "speech": "こらえていた涙が一気にあふれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ひどいこと言って\nごめんなさい",
+   "speech": "ひどいこと言ってごめんなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg1.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 853.6,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "speed": 1.05,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ほら座って\n面接用に切ろう",
+   "speech": "ほら座って面接用に切ろう",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/biyo_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg1.jpg",
+   "speaker": 11,
+   "intonation": 1.3,
+   "bgBlur": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "鏡の中の私が\n3年ぶりに笑ってた",
+   "speech": "鏡の中のわたしがさんねんぶりに笑ってた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 942,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg1.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 853.6,
+     "y": 630,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一週間後\n採用の電話が鳴った",
+   "speech": "いっしゅうかんご、採用の電話が鳴った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 942,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "word",
+     "x": 853.6,
+     "y": 630,
+     "size": 140,
+     "text": "やった！",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "店長！ 来週の\n予約をお願いします",
+   "speech": "てんちょう！ 来週の予約をお願いします",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_laugh.png",
+     "x": 290,
+     "y": 540,
+     "w": 720,
+     "srcW": 942,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/biyo_laugh.png",
+     "x": 800,
+     "y": 547,
+     "w": 720,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 836,
+     "char": true
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "intonation": 1.35,
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "予約はもう\n受けられません",
+   "speech": "予約はもう受けられません",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/biyo_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "biyo_bg2.jpg",
+   "speaker": 11,
+   "intonation": 1.35,
+   "bgBlur": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "pitch": 0.02,
+   "speed": 1.0,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "しんどい日の12時\nいつでもおいで",
+   "speech": "しんどい日のじゅうにじいつでもおいで",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/biyo_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 11,
+   "intonation": 1.3,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 847.52,
+     "y": 630,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "世界一あたたかい\n予約拒否だった",
+   "speech": "せかいいちあたたかい予約拒否だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_laugh.png",
+     "x": 290,
+     "y": 540,
+     "w": 720,
+     "srcW": 942,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/biyo_laugh.png",
+     "x": 800,
+     "y": 547,
+     "w": 720,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 836,
+     "char": true
+    }
+   ],
+   "bg": "biyo_bg1.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 980,
+     "y": 637,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "panR"
+  }
+ ]
+}
