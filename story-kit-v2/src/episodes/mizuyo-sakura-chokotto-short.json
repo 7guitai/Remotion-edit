@@ -898,8 +898,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "満開まで\nあと2週間",
-   "speech": "まんかいまで、あとにしゅうかん",
+   "text": "満開まで\nあと1週間",
+   "speech": "まんかいまで、あといっしゅうかん",
    "seconds": 1.4,
    "layers": [
     {
@@ -1086,8 +1086,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "3月最後の水曜\n川ぞいは満開",
-   "speech": "さんがつのさいごのすいよう。かわぞいは、まんかいだった",
+   "text": "翌週の水曜\n川ぞいは満開",
+   "speech": "よくしゅうの、すいよう。かわぞいは、まんかい",
    "seconds": 1.4,
    "bg": "bg_sakura_namiki.jpg",
    "fx": "sparkle",
