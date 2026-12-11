@@ -168,7 +168,7 @@ const EndScreen: React.FC<{at: number}> = ({at}) => {
   const b = pop(f, at + 8, 11, 170);
   return (
     <>
-      <div style={{position: 'absolute', left: 100, top: 120, transform: `scale(${a}) rotate(-2deg)`, transformOrigin: '30% 50%'}}>
+      <div style={{position: 'absolute', left: 100, top: 120, transform: `scale(${a})`, transformOrigin: '30% 50%'}}>
         <div style={{fontFamily: FONT.round, fontWeight: 900, fontSize: 54, color: C.navy, marginBottom: 12, ...outlined(C.white, 10)}}>つぎの実験はこちら ▼</div>
         <div style={{width: 800, height: 450, borderRadius: 26, border: `7px dashed ${C.ink}`, background: 'rgba(255,255,255,0.55)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
           <Icon name="play" size={170} />

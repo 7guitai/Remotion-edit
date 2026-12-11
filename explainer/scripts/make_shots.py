@@ -456,8 +456,8 @@ def gitlog():
     out = subprocess.check_output(["git", "log", f"--format={fmt}", "--", "."], cwd=ROOT, text=True).strip().splitlines()
     # 採点（直す前の点数）と、コミットの要点（英語のメッセージを日本語に要約）
     before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.4", "v7": "?"}
-    gist = {"v2": "音量のバランス・本物の画面・まばたき・終わりの画面", "v3": "本物の作業画面・BGMを止める「間」・音割れ対策",
-            "v4": "直す前と後の映像・編集画面の録画・口パクの動き", "v5": "8点の話の回収・直した記録・費用の内訳",
+    gist = {"v2": "音量バランス・本物の画面・まばたき", "v3": "本物の作業画面・BGMの「間」・音割れ対策",
+            "v4": "直す前と後の映像・編集画面の録画・口パク", "v5": "8点の話の回収・直した記録・費用の内訳",
             "v6": "文字の見切れ・読み間違い・効果音を減らす", "v7": "?"}
     rows = []
     for ln in reversed(out):
@@ -475,12 +475,12 @@ def gitlog():
         body += (f"<div class=row data-anchor=c_{v}><div class=sc>{sc}点<small>→</small></div><div class=vv>{v}</div>"
                  f"<div class=cm><div class=sj>{E(subj)}</div><div class=meta><b>{h}</b>　{t}　{nf}ファイル・+{ni}行</div></div></div>")
     css = """body { background: #1E1F26; font-family: R; color: #D8DAE5; padding: 22px 30px; }
-    .hd { font-family: monospace; font-size: 26px; color: #8BE38B; margin-bottom: 12px; } .hd span { font-family: R; color: #A9ACBD; font-size: 22px; }
-    .row { display: flex; gap: 18px; align-items: center; padding: 10px 8px; border-bottom: 2px solid #34364A; }
-    .sc { width: 170px; flex-shrink: 0; white-space: nowrap; font-size: 42px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 34px; color: #A9ACBD; margin-left: 8px; }
-    .vv { width: 58px; flex-shrink: 0; font-family: monospace; font-size: 30px; font-weight: 700; color: #8BE38B; }
-    .meta { font-size: 19px; color: #A9ACBD; margin-top: 2px; } .meta b { color: #FFD866; font-family: monospace; font-size: 21px; }
-    .sj { font-size: 31px; font-weight: 800; line-height: 1.3; color: #F2F3F8; }"""
+    .hd { font-family: monospace; font-size: 28px; color: #8BE38B; margin-bottom: 8px; } .hd span { font-family: R; color: #A9ACBD; font-size: 22px; }
+    .row { display: flex; gap: 16px; align-items: center; padding: 9px 6px; border-bottom: 2px solid #34364A; }
+    .sc { width: 196px; flex-shrink: 0; white-space: nowrap; font-size: 54px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 40px; color: #A9ACBD; margin-left: 6px; }
+    .vv { width: 64px; flex-shrink: 0; font-family: monospace; font-size: 34px; font-weight: 700; color: #8BE38B; }
+    .meta { font-size: 21px; color: #A9ACBD; margin-top: 2px; } .meta b { color: #FFD866; font-family: monospace; font-size: 23px; }
+    .sj { font-size: 35px; font-weight: 800; line-height: 1.22; color: #F2F3F8; white-space: nowrap; }"""
     return page("gitlog", body, css)
 
 
