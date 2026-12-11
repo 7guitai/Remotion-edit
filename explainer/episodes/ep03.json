@@ -36,7 +36,8 @@
       "color": "#FF7F6E",
       "pose": "surprise",
       "sfx": "incorrect1",
-      "speed": 1.05
+      "speed": 1.05,
+      "bgmCut": true
     },
     {
       "text": "AI採点の\n{使い方}を見せます",
@@ -101,7 +102,8 @@
         {
           "text": "12回書き直しても、{6.9〜7.7点}",
           "say": "12回書き直しても、6.9点から7.7点。",
-          "pose": "trouble"
+          "pose": "trouble",
+          "bgmCut": true
         },
         {
           "text": "しかも、{同じ台本}でも採点のたびに",
@@ -161,7 +163,8 @@
           "say": "結果は、",
           "pose": "think",
           "pre": 4,
-          "visual": {"type": "quote", "icon": "question", "text": "AIの点数は…？"}
+          "visual": {"type": "quote", "icon": "question", "text": "AIの点数は…？"},
+          "bgmCut": true
         },
         {
           "text": "{6.1点}",
@@ -177,7 +180,9 @@
             "suffix": "点",
             "caption": "歴代1位の動画の点数",
             "size": 260
-          }
+          },
+          "bgmCut": true,
+          "pre": 10
         },
         {
           "text": "8点ルールなら、{出せなかった}動画です",
@@ -374,7 +379,8 @@
           "say": "チャンネル登録して、待っててね！",
           "pose": "wave"
         }
-      ]
+      ],
+      "tail": 200
     }
   ],
   "thumb": {

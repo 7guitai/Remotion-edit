@@ -324,11 +324,82 @@ def mistakes(md_path):
     return page("ep03_mistakes", body, css)
 
 
+# ---------- 本物のコード（.py をそのまま、行番号つき） ----------
+PY_KW = r"\b(def|return|if|else|elif|for|in|import|from|as|not|and|or|None|True|False|with|while|lambda)\b"
+
+
+def code_file(name, rel, start, end, marks, title=None):
+    src = (ROOT / rel).read_text(encoding="utf-8").splitlines()
+    rows = []
+    for i in range(start - 1, min(end, len(src))):
+        l = src[i]
+        lead = len(l) - len(l.lstrip())
+        body = l.lstrip()
+        cm = ""
+        if "#" in body and not body.startswith(("'", '"')):
+            k = body.index("#")
+            body, cm = body[:k], body[k:]
+        esc = E(body)
+        esc = re.sub(r'(&quot;.*?&quot;|&#x27;.*?&#x27;)', r"<b class=s>\1</b>", esc)
+        esc = re.sub(PY_KW, r"<b class=k>\1</b>", esc)
+        esc = re.sub(r"(?<![\w.])(\d+(?:\.\d+)?)", r"<b class=n>\1</b>", esc)
+        if cm:
+            esc += f"<b class=c>{E(cm)}</b>"
+        a = next((k for k, (x0, x1) in marks.items() if x0 <= i + 1 <= x1), None)
+        rows.append(f"<div class=ln><i>{i + 1}</i><span>{' ' * lead}</span><span {'data-anchor=' + a if a else ''}>{esc}</span></div>")
+    css = f"""body {{ background: #1E1F26; font-family: {MONO}; color: #D8DAE5; padding: 14px 0; }}
+    .ln {{ display: flex; font-size: 23px; line-height: 1.36; white-space: pre; }}
+    .ln i {{ font-style: normal; width: 64px; text-align: right; padding-right: 20px; color: #6A6E80; flex-shrink: 0; }}
+    .ln span {{ padding-right: 10px; }}
+    b {{ font-weight: 400; }} .k {{ color: #C792EA; }} .s {{ color: #FFB98A; }} .n {{ color: #B5E8A0; }} .c {{ color: #8FD18F; font-family: R; font-weight: 700; }}"""
+    return page(name, "".join(rows), css)
+
+
+# ---------- Claude Code に頼んだ文章（実物の抜粋） ----------
+def prompt():
+    msg = [
+        ("（参考にした動画のURL）", ""),
+        ("スキルを色々使ったり、調べて追加していいので、この動画を参考にして動画を生成できるように仕組みを整えてください。", ""),
+        ("Gemini apiやcliを駆使して、素材もいっぱい作っていいよ。", ""),
+        ("これは、既存のものとは別の新しいチャンネルのためのものです。チャンネルが伸びるように自由にやってください。", ""),
+        ("できたら、動画をいくつか生成して、自分で評価してかいぜんして、8点を超えたら終わっていいよ。", "goal"),
+    ]
+    rows = "".join(f"<p {'data-anchor=' + a if a else ''}>{E(t)}</p>" for t, a in msg)
+    body = f"""<div class=who>あなた → Claude Code</div><div class=bubble data-anchor=all>{rows}</div>
+    <div class=ft>この工作室で実際に送った依頼文（一部）。台本・プログラム・素材づくり・採点は、ここから始まりました。</div>"""
+    css = """body { background: #F4F1EA; font-family: R; color: #2F2A26; padding: 34px 50px; }
+    .who { font-size: 22px; font-weight: 800; color: #8A7E72; margin-bottom: 10px; }
+    .bubble { background: #FFFFFF; border: 3px solid #D9D1C3; border-radius: 22px; padding: 18px 28px; box-shadow: 0 6px 0 #00000010; }
+    .bubble p { font-size: 29px; font-weight: 700; line-height: 1.55; margin: 6px 0; }
+    .bubble p:first-child { color: #9A8E82; font-size: 24px; }
+    .ft { position: absolute; left: 50px; bottom: 22px; font-size: 18px; font-weight: 700; color: #9A8E82; }"""
+    return page("prompt", body, css)
+
+
+# ---------- Remotion Studio の実際の画面（studio を起動しているときだけ） ----------
+def studio(sec=26):
+    import urllib.request
+    try:
+        urllib.request.urlopen("http://localhost:3123", timeout=3)
+    except Exception:
+        print("studio not running: skip (npx remotion studio src/index.ts --port=3123)")
+        return {}
+    out = SHOTS / "studio.png"
+    subprocess.run(["node", str(ROOT / "scripts" / "shots" / "studio.js"), str(sec), str(out)], check=True,
+                   env={**__import__("os").environ, "NODE_PATH": subprocess.check_output(["npm", "root", "-g"], text=True).strip()})
+    # 1600x900 の画面: 下がタイムライン、中央上がプレビュー
+    return {"shots/studio.png": {"timeline": [0.0, 0.755, 1.0, 0.245], "preview": [0.27, 0.04, 0.66, 0.66]}}
+
+
 def main(ep_id):
     SHOTS.mkdir(parents=True, exist_ok=True)
     if ep_id == "ep01":
         jobs = [terminal(ep_id), code(ep_id, '"text": "使った道具は'), wave(ep_id, "使った道具は"),
-                review(ROOT / "reviews" / "ep01-v1-score.md", "Gemini 4 Neon による ep01 初版の採点（reviews/ep01-v1-score.md）")]
+                review(ROOT / "reviews" / "ep01-v1-score.md", "Gemini 4 Neon による ep01 初版の採点（reviews/ep01-v1-score.md）"),
+                prompt(),
+                code_file("code_key", "scripts/key_sprites.py", 20, 39, {"thr": (29, 31), "green": (23, 24)}),
+                code_file("code_talk", "scripts/make_talk.py", 27, 45, {"erase": (29, 33), "draw": (43, 45)}),
+                code_file("code_blink", "scripts/make_blink.py", 58, 70, {"fill": (63, 64), "line": (65, 69)})]
     elif ep_id == "ep02":
         jobs = [medians(), scatter()]
     elif ep_id == "ep03":
@@ -345,6 +416,7 @@ def main(ep_id):
     anchors = json.loads(r.stdout)
     if ep_id == "ep01":
         anchors.update(images())
+        anchors.update(studio())
     if ep_id == "ep03":
         anchors.update(v1_frame("ep03_v1_json", 50, {"comment": (66, 226, 290, 58)}))
         anchors.update(v1_frame("ep03_v1_steps", 71.5, {"wrap": (226, 356, 620, 110), "icon": (136, 270, 70, 80)}))

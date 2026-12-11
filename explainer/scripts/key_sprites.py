@@ -26,6 +26,7 @@ def key(img: Image.Image) -> Image.Image:
     border = np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]])
     bg = np.median(border, axis=0)
     dist = np.sqrt(((a - bg) ** 2).sum(-1))
+    # 純緑に近い色だけ透明にする（葉っぱのくすんだ緑は残る）
     hard = (greenness > 110) & (g > 150) & (dist < 140)
     soft = (greenness > 60) & (g > 120) & (dist < 190)
     alpha = np.ones(r.shape, np.float32)

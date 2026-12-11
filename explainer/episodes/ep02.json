@@ -35,7 +35,8 @@
       "pattern": "dots",
       "color": "#5DB873",
       "pose": "trouble",
-      "sfx": "incorrect1"
+      "sfx": "incorrect1",
+      "bgmCut": true
     },
     {
       "text": "越え方を\n{データで}見ます",
@@ -242,7 +243,8 @@
           "say": "説明が多い回は、40パーセント前後で止まりがち。",
           "focus": "@low",
           "box": "@low",
-          "pose": "trouble"
+          "pose": "trouble",
+          "bgmCut": true
         },
         {
           "text": "物理チャンネルだと、{70%}で分けても",
@@ -266,7 +268,8 @@
           "text": "{1,108回}と{1,483回}。はっきり差が出ます",
           "say": "1108回と1483回。はっきり差が出ます。",
           "active": 1,
-          "pose": "cheer"
+          "pose": "cheer",
+          "sfx": "correct1"
         },
         {
           "text": "伸びた例が、この{おにぎり形のコロ}",
@@ -350,7 +353,8 @@
           "say": "チャンネル登録して、待っててね！",
           "pose": "wave"
         }
-      ]
+      ],
+      "tail": 200
     }
   ],
   "thumb": {

@@ -60,6 +60,7 @@ def close_eyes(im, eyes, skin):
     d = ImageDraw.Draw(im)
     for (ex0, ey0, ex1, ey1), (ux0, uy0, ux1, uy1) in eyes:
         w, h = ex1 - ex0, ey1 - ey0
+        # 目のまわりを肌色でぬりつぶす
         d.ellipse((ux0 - 7, uy0 - 6, ux1 + 7, ey1 + 7), fill=skin)
         # 閉じた目: 下向きにゆるい弧の線
         cy = ey0 + h * 0.66
@@ -82,7 +83,7 @@ def main():
         eyes = find_eyes(base)
         if len(eyes) != 2:
             print(p, 'eyes not found', eyes); continue
-        # 肌色: 左目の真下
+        # 肌色: 両目のあいだの肌
         (ex0, ey0, ex1, ey1), _ = eyes[0]
         (fx0, _, _, _), _ = eyes[1]
         mx, my = (ex1 + fx0) // 2, (ey0 + ey1) // 2

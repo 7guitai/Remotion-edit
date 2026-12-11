@@ -53,7 +53,7 @@ export const Side: React.FC<{scene: Scene; character: string}> = ({scene, charac
         <Character character={character} lines={scene.lines} x={1590} y={1090} height={900} />
       </AbsoluteFill>
       <ChapterTag scene={scene} />
-      <Subtitle lines={scene.lines} />
+      <Subtitle lines={scene.lines} left={30} maxWidth={1340} />
     </AbsoluteFill>
   );
 };
@@ -156,7 +156,7 @@ export const BigTalk: React.FC<{scene: Scene; character: string; outro?: boolean
       ))}
       <Character character={character} lines={scene.lines} x={hasVis ? 1520 : 960} y={1150} height={hasVis ? 900 : 1020} enterAt={0} />
       {outro && f >= endAt ? <EndScreen at={endAt} /> : null}
-      <Subtitle lines={scene.lines} />
+      {hasVis ? <Subtitle lines={scene.lines} left={30} maxWidth={1340} /> : <Subtitle lines={scene.lines} />}
     </AbsoluteFill>
   );
 };

@@ -186,8 +186,9 @@ const Vs: React.FC<P> = ({v, w, h, accent}) => {
       {its.map((it, i) => {
         const at = revealFrame(v.keys, i, 2, 8);
         const s = pop(f, at);
+        const arrow = Boolean(v.arrow);
         const win = mark === (i === 0 ? 'left' : 'right');
-        const lose = mark && !win && mark !== 'both';
+        const lose = !arrow && mark && !win && mark !== 'both';
         return (
           <React.Fragment key={i}>
             {i === 1 ? (
@@ -205,9 +206,15 @@ const Vs: React.FC<P> = ({v, w, h, accent}) => {
                   zIndex: 2,
                 }}
               >
-                <T size={58} color={C.white} style={{fontFamily: FONT.dela, fontWeight: 400}}>
-                  VS
-                </T>
+                {v.arrow ? (
+                  <svg width={78} height={78} viewBox="0 0 78 78">
+                    <path d="M10 39 H58 M40 18 L62 39 L40 60" fill="none" stroke={C.white} strokeWidth={11} strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                ) : (
+                  <T size={58} color={C.white} style={{fontFamily: FONT.dela, fontWeight: 400}}>
+                    VS
+                  </T>
+                )}
               </div>
             ) : null}
             <div style={{transform: `scale(${s * (win ? 1.06 : lose ? 0.92 : 1)})`, opacity: Math.min(1, s * 1.5) * (lose ? 0.5 : 1), position: 'relative'}}>
@@ -222,7 +229,7 @@ const Vs: React.FC<P> = ({v, w, h, accent}) => {
                   </T>
                 ) : null}
               </Card>
-              {win ? (
+              {win && !arrow ? (
                 <div style={{position: 'absolute', top: -46, left: '50%', transform: `translateX(-50%) scale(${pop(f, stateAtMark(v, f))})`}}>
                   <Icon name="trophy" size={120} />
                 </div>
@@ -680,7 +687,7 @@ const Screen: React.FC<P> = ({v, w, h, accent}) => {
   const ks = v.keys.filter((k) => k.at <= f);
   const cur: Key | undefined = ks[ks.length - 1];
   const prev: Key | undefined = ks[ks.length - 2];
-  const fc = (k?: Key) => (k?.focus && k.focus.length === 3 ? k.focus : [0.5, 0.5, 1]);
+  const fc = (k?: Key) => (k?.focus && k.focus.length === 3 ? k.focus : [0.5, 0, 1]); // 指定なしは上ぞろえ
   const a = fc(prev);
   const b = fc(cur);
   const t = cur ? ease(f, cur.at, 18) : 1;

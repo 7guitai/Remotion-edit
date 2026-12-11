@@ -143,6 +143,7 @@ def sfx_vol(name: str, rel: float = 1.0) -> float:
 
 _ANCH = {}
 LOG = []
+CUTS = []  # BGM を止める区間（秒）
 
 
 def anchor(vis, kind, val):
@@ -201,6 +202,8 @@ def build(ep_id: str):
         frames = math.ceil(dur * FPS)
         audio.append({"src": f"voice/{ep_id}/{key}.wav", "at": int(at), "volume": 1.0})
         gap = spec.get("gap", 9 if re.search(r"[。？！?!]$", s) else 5)
+        if spec.get("bgmCut"):
+            CUTS.append((max(0, at - spec.get("_lead", 0) - 4) / FPS, (at + frames + 8) / FPS))
         line = {
             "from": int(at), "dur": frames, "text": text, "pose": resolve_pose(CHAR, spec.get("pose", default_pose))[0],
             "emote": resolve_pose(CHAR, spec.get("pose", default_pose))[1],
@@ -223,8 +226,8 @@ def build(ep_id: str):
         for i, c in enumerate(ep["intro"]):
             cf = t
             if c.get("say") or c.get("speak", True):
-                ln, adv = make_line({"text": "", "say": c.get("say") or say_of(c["text"]), "pose": c.get("pose", "surprise"), "gap": 4,
-                                     **{k: c[k] for k in ("speed", "pitch", "intonation") if k in c}}, t + LEAD)
+                ln, adv = make_line({"text": "", "say": c.get("say") or say_of(c["text"]), "pose": c.get("pose", "surprise"), "gap": 4, "_lead": LEAD,
+                                     **{k: c[k] for k in ("speed", "pitch", "intonation", "bgmCut") if k in c}}, t + LEAD)
                 sc["lines"].append(ln)
                 dur = max(c.get("min", 36), adv + LEAD)
             else:
@@ -301,15 +304,11 @@ def build(ep_id: str):
                         key[k] = prev[k]
                 if cur["keys"] and "reveal" in l and prev.get("reveal") is not None and l["reveal"] > prev["reveal"]:
                     add_sfx("puyon1", t, 0.9)
-                if cur["keys"] and "active" in l and l["active"] != prev.get("active") and l["active"] is not None:
-                    add_sfx("cursor9", t, 0.7, 18)
                 if "mark" in l and l["mark"] and l["mark"] != prev.get("mark"):
                     add_sfx("correct1" if cur["type"] == "vs" else "stunned1", t, 0.9, 24)
                 if l.get("box") and l.get("box") != prev.get("box"):
                     add_sfx("cursor1", t + 8, 0.7, 14)
                 cur["keys"].append(key)
-            if l.get("pose") == "cheer" and not l.get("sfx"):
-                add_sfx("kira1", t, 0.6, 20)
             # 効果音が鳴る行は、声を少し遅らせて頭がかぶらないようにする
             lead = l.get("lead", LEAD if (len(sfx) > n_sfx or l.get("stamp") or l.get("fx") == "shake" or l.get("sfx")) else 0)
             ln, adv = make_line({**l, "_lead": lead}, t + lead, "idle")
@@ -325,6 +324,7 @@ def build(ep_id: str):
     tl = {
         "id": ep_id, "title": ep["title"], "channel": ep.get("channel", ""), "fps": FPS, "width": 1920, "height": 1080,
         "durationInFrames": t, "character": ep.get("character", "konoha"), "scenes": scenes, "audio": audio, "sfx": sfx,
+        "bgmCuts": [[round(a, 2), round(b, 2)] for a, b in CUTS],
     }
     (PUB / "timeline").mkdir(parents=True, exist_ok=True)
     (PUB / "timeline" / f"{ep_id}.json").write_text(json.dumps(tl, ensure_ascii=False), encoding="utf-8")
@@ -350,12 +350,17 @@ def bgm_bed(ep, tl, out: Path):
         o = f"[x{i}]"
         filt.append(f"{chain}[{i}:a]acrossfade=d=3:c1=tri:c2=tri{o}")
         chain = o
-    filt.append(f"{chain}atrim=0:{total:.2f},afade=t=in:d=1.0,afade=t=out:st={total - 2.5:.2f}:d=2.5,volume={b.get('volume', 0.1)}[bed]")
+    env = ""
+    for a, e in tl.get("bgmCuts", []):
+        # a で0.12秒かけて消し、e のあと0.4秒かけて戻す（落ちこむ場面の「無音ブレイク」）
+        env += f"*(1-min(clip((t-{a})/0.12,0,1),clip(({e}+0.4-t)/0.4,0,1)))"
+    vol = f",volume='1{env}':eval=frame" if env else ""
+    filt.append(f"{chain}atrim=0:{total:.2f},afade=t=in:d=1.0,afade=t=out:st={total - 2.5:.2f}:d=2.5,volume={b.get('volume', 0.1)}{vol}[bed]")
     subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[bed]", "-ar", "48000", "-ac", "2", str(out)], check=True)
     return out
 
 
-def render(ep, tl, frames=None):
+def render(ep, tl, frames=None, remix=False):
     import time
     t0 = time.time()
     ep_id = tl["id"]
@@ -366,7 +371,8 @@ def render(ep, tl, frames=None):
            f"--browser-executable={CHROME}", "--concurrency=4", "--crf=20", "--log=error"]
     if frames:
         cmd.append(f"--frames={frames}")
-    subprocess.run(cmd, cwd=ROOT, check=True)
+    if not (remix and raw.exists()):
+        subprocess.run(cmd, cwd=ROOT, check=True)
     if frames:
         print("partial:", raw)
         return raw
@@ -381,21 +387,29 @@ def render(ep, tl, frames=None):
         subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw), "-i", str(bed), "-filter_complex", fc, "-map", "[m]", "-ar", "48000", str(mixed)], check=True)
     else:
         subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw), "-vn", "-ar", "48000", str(mixed)], check=True)
-    # 2パス loudnorm で -14 LUFS → リミッターで True Peak を -1.5 dBTP 以下に
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mixed), "-af", "loudnorm=I=-14:TP=-2:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True)
-    js = json.loads(r.stderr[r.stderr.rfind("{"):])
-    ln = (f"loudnorm=I=-14:TP=-2:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:"
-          f"measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,"
-          "aresample=192000,alimiter=limit=0.75:attack=3:release=60:level=disabled,aresample=48000")
+    # 1) 元の音量を測る → 2) 一定のゲインで -14 LUFS へ → 3) 192kHz でリミッター（True Peak 対策）
+    #    loudnorm の自動モードはピークが残ることがあったので、ゲインは手計算にする
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mixed), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True)
+    src_i = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)[-1])
     final = outdir / f"{ep_id}.mp4"
-    subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw), "-i", str(mixed), "-map", "0:v", "-map", "1:a",
-                    "-c:v", "copy", "-af", ln, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final)], check=True)
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(final), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True)
-    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
-    tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r.stderr)
+    gain, lim = -14.0 - src_i + 0.4, 0.70
+    for _ in range(3):
+        af = (f"volume={gain:.2f}dB,aresample=192000,"
+              f"alimiter=limit={lim}:attack=2:release=50:level=disabled:asc=1,aresample=48000")
+        subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw), "-i", str(mixed), "-map", "0:v", "-map", "1:a",
+                        "-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final)], check=True)
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(final), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True)
+        m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
+        tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r.stderr)
+        if not tp or float(tp[-1]) <= -1.0:
+            break
+        lim = round(lim * 0.9, 3)
     done = f"done: out/{final.name}  loudness {m[-1] if m else '?'} LUFS  true peak {tp[-1] if tp else '?'} dBTP"
     el = int(time.time() - t0)
     lines = [f"$ python3 scripts/build.py {ep_id} --render", *LOG, done, f"書き出し時間 {el // 60}分{el % 60:02d}秒"]
+    if remix:  # 音だけ作り直したときは、書き出し時間の行は前回のものを残す
+        old = (outdir / f"{ep_id}-log.txt").read_text(encoding="utf-8").splitlines()
+        lines = [l if not l.startswith("done:") else done for l in old] if old else lines
     (outdir / f"{ep_id}-log.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(done, f"({el // 60}m{el % 60:02d}s)")
     return final
@@ -406,7 +420,8 @@ if __name__ == "__main__":
     ap.add_argument("id")
     ap.add_argument("--render", action="store_true")
     ap.add_argument("--frames")
+    ap.add_argument("--remix", action="store_true", help="out/<id>-raw.mp4 を使い回して音だけ作り直す")
     a = ap.parse_args()
     ep, tl = build(a.id)
-    if a.render:
-        render(ep, tl, a.frames)
+    if a.render or a.remix:
+        render(ep, tl, a.frames, remix=a.remix)

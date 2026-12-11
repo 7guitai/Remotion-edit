@@ -33,14 +33,22 @@ export const Pattern: React.FC<{pattern: string; color: string; local: number}> 
     );
   }
   if (pattern === 'stripes') {
+    // 大きめの板を斜めにして、1周期ずつ流す（継ぎ目が出ない）
     return (
-      <AbsoluteFill
-        style={{
-          background: `repeating-linear-gradient(-35deg, ${color} 0 70px, ${light} 70px 140px)`,
-          backgroundPosition: `${local * 6}px 0`,
-          backgroundSize: '200% 200%',
-        }}
-      />
+      <AbsoluteFill style={{overflow: 'hidden', background: light}}>
+        <div
+          style={{
+            position: 'absolute',
+            left: -1200,
+            top: -1200,
+            width: 4320,
+            height: 3480,
+            background: `repeating-linear-gradient(90deg, ${color} 0 70px, ${light} 70px 140px)`,
+            transform: `rotate(-35deg) translateX(${(local * 4) % 140}px)`,
+            transformOrigin: '50% 50%',
+          }}
+        />
+      </AbsoluteFill>
     );
   }
   if (pattern === 'dots') {
@@ -109,7 +117,7 @@ const CardView: React.FC<{card: IntroCard; character: string; lines: Line[]; idx
   const s = spring({frame: f, fps: 30, config: {damping: 9, stiffness: 200, mass: 0.55}});
   const rows = card.text.split('\n');
   const longest = Math.max(...rows.map((r) => r.replace(/[{}]/g, '').length));
-  const fs = Math.min(210, Math.floor(1220 / Math.max(2, longest)));
+  const fs = Math.min(210, Math.floor(1100 / Math.max(2, longest)));
   const tilt = idx % 2 ? 3 : -3;
   const shakeX = f < 8 ? Math.sin(f * 2.4) * (8 - f) * 1.6 : 0;
   const left = idx % 2 === 0;
@@ -117,7 +125,7 @@ const CardView: React.FC<{card: IntroCard; character: string; lines: Line[]; idx
     <AbsoluteFill>
       <Pattern pattern={card.pattern} color={card.color} local={f + idx * 30} />
       <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', transform: `translateX(${shakeX}px)`}}>
-        <div style={{transform: `scale(${interpolate(s, [0, 1], [2.2, 1])}) rotate(${tilt * s}deg)`, opacity: Math.min(1, f / 3), display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: -60, marginLeft: left ? -260 : 260}}>
+        <div style={{transform: `scale(${interpolate(s, [0, 1], [2.2, 1])}) rotate(${tilt * s}deg)`, opacity: Math.min(1, f / 3), display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: -60, marginLeft: left ? -300 : 300}}>
           {card.image ? <Icon name={card.image} size={260} style={{marginBottom: -10}} /> : null}
           {rows.map((r, i) => (
             <div key={i} style={{fontFamily: FONT.round, fontWeight: 900, fontSize: fs, lineHeight: 1.12, color: card.textColor, ...outlined(C.navy, Math.round(fs * 0.17)), filter: 'drop-shadow(0 12px 0 rgba(34,48,92,0.4))', whiteSpace: 'nowrap'}}>
