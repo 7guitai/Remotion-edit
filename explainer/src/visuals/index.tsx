@@ -359,6 +359,23 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
         </T>
       ) : null}
       <div style={{position: 'absolute', left: 40, right: 40, bottom: 80, height: 6, background: INK, borderRadius: 3}} />
+      {/* ゴールの線は棒と数字の後ろに引く（数字に重ならないように） */}
+      {line && f >= lineAt ? (
+        <div
+          style={{
+            position: 'absolute',
+            left: 40,
+            right: 40,
+            bottom: 86 + (chartH - 70) * (line.value / max),
+            borderTop: `5px dashed ${C.coral}`,
+            opacity: fadeIn(f, lineAt, 10),
+          }}
+        >
+          <div style={{position: 'absolute', ...((line as {left?: boolean}).left ? {left: 0} : {right: 0}), top: -50, background: C.coral, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 30, padding: '4px 14px', borderRadius: 12}}>
+            {line.label}
+          </div>
+        </div>
+      ) : null}
       <div style={{position: 'absolute', left: 60, right: 60, bottom: 86, height: chartH, display: 'flex', alignItems: 'flex-end', justifyContent: 'space-around'}}>
         {its.map((it, i) => {
           const at = revealFrame(v.keys, i, n, 6);
@@ -372,7 +389,7 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
             const g2 = spring({frame: f - openAt, fps: 30, config: {damping: 14, stiffness: 80}});
             return (
               <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: bw + 40}}>
-                <T size={60} color={accent}>
+                <T size={60} color={accent} style={{background: 'rgba(255,250,240,0.95)', borderRadius: 12, padding: '0 8px', whiteSpace: 'nowrap'}}>
                   {fmt((it.value ?? 0) * Math.min(1, g2), Number(v.digits ?? 0))}
                   <span style={{fontSize: 34}}>{unit}</span>
                 </T>
@@ -393,7 +410,7 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
           }
           return (
             <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: bw + 40, opacity: f < at ? 0 : dim(active, i)}}>
-              <T size={50} color={on ? accent : INK}>
+              <T size={50} color={on ? accent : INK} style={{background: 'rgba(255,250,240,0.95)', borderRadius: 12, padding: '0 8px', whiteSpace: 'nowrap'}}>
                 {fmt(val, Number(v.digits ?? 0))}
                 <span style={{fontSize: 30}}>{unit}</span>
               </T>
@@ -420,22 +437,6 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
           </T>
         ))}
       </div>
-      {line && f >= lineAt ? (
-        <div
-          style={{
-            position: 'absolute',
-            left: 40,
-            right: 40,
-            bottom: 86 + (chartH - 70) * (line.value / max),
-            borderTop: `5px dashed ${C.coral}`,
-            opacity: fadeIn(f, lineAt, 10),
-          }}
-        >
-          <div style={{position: 'absolute', ...((line as {left?: boolean}).left ? {left: 0} : {right: 0}), top: -50, background: C.coral, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 30, padding: '4px 14px', borderRadius: 12}}>
-            {line.label}
-          </div>
-        </div>
-      ) : null}
     </div>
   );
 };
