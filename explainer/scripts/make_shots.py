@@ -139,7 +139,8 @@ def wave(ep_id, text_pat):
     .hd small { font-size: 22px; font-weight: 800; color: #7A6E62; margin-left: 18px; }
     .lab { position: absolute; left: 54px; font-size: 22px; font-weight: 800; color: #5A4E44; }
     .box { position: absolute; left: 54px; width: 1060px; }
-    .th { position: absolute; right: 8px; font-size: 19px; font-weight: 800; color: #FF5A5A; background: #FFFDF6; padding: 0 6px; }
+    .th { position: absolute; right: 8px; font-size: 28px; font-weight: 900; color: #FF5A5A; background: #FFFDF6; padding: 0 8px; }
+    .ft { display: none; }
     .ft { position: absolute; left: 54px; bottom: 26px; font-size: 18px; font-weight: 700; color: #9A8E82; }"""
     return page("wave", body, css)
 
@@ -178,7 +179,7 @@ def review(md_path, title):
     .it b { width: 44px; text-align: right; font-size: 24px; }
     .cap { font-size: 24px; font-weight: 900; color: #7A6E62; margin-top: 8px; }
     .q { font-size: 23px; font-weight: 800; line-height: 1.5; background: #FFF6E0; border-left: 8px solid #F5B83D; padding: 12px 16px; border-radius: 8px; }
-    .src { margin-top: auto; font-size: 17px; font-weight: 700; color: #9A8E82; }"""
+    .src { display: none; }"""
     return page("review", body, css)
 
 
@@ -259,7 +260,7 @@ def leaf_fail():
 def clips():
     """ビフォーアフター用の実際の動画クリップ（音つき）: 最初のバージョンと3回目のバージョン"""
     src = Path("/mnt/project-files/newch/review")
-    for name, f, ss, t in (("clip_v1", "ep01-v1-720p.mp4", 30.85, 2.75), ("clip_v1_intro", "ep01-v1-720p.mp4", 28.9, 4.5),
+    for name, f, ss, t in (("clip_v1", "ep01-v1-720p.mp4", 30.85, 2.45), ("clip_v1_intro", "ep01-v1-720p.mp4", 28.9, 4.5),
                            ("clip_v3", "ep01-v3-720p.mp4", 24.1, 3.4)):
         out = SHOTS / f"{name}.mp4"
         if out.exists() or not (src / f).exists():
@@ -375,8 +376,9 @@ V1 = Path("/mnt/project-files/newch/review/ep01-v1-720p.mp4")
 def v1_frame(name, t, anchors):
     """初版(720p)のフレームを書き出し、指定のピクセル範囲を anchor にする"""
     out = SHOTS / f"{name}.png"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", str(V1), "-frames:v", "1", str(out)], check=True)
-    return {f"shots/{name}.png": {k: [x / 1280, y / 720, w / 1280, h / 720] for k, (x, y, w, h) in anchors.items()}}
+    # 下の字幕の帯（初版の字幕）は切り落とす（本編の字幕と二重にならないように）
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", str(V1), "-frames:v", "1", "-vf", "crop=1280:600:0:0", str(out)], check=True)
+    return {f"shots/{name}.png": {k: [x / 1280, y / 600, w / 1280, h / 600] for k, (x, y, w, h) in anchors.items()}}
 
 
 def mistakes(md_path):
@@ -443,8 +445,75 @@ def prompt():
     .bubble { background: #FFFFFF; border: 3px solid #D9D1C3; border-radius: 22px; padding: 18px 28px; box-shadow: 0 6px 0 #00000010; }
     .bubble p { font-size: 29px; font-weight: 700; line-height: 1.55; margin: 6px 0; }
     .bubble p:first-child { color: #9A8E82; font-size: 24px; }
-    .ft { position: absolute; left: 50px; bottom: 22px; font-size: 18px; font-weight: 700; color: #9A8E82; }"""
+    .ft { display: none; }"""
     return page("prompt", body, css)
+
+
+# ---------- ep01: Claude Code が採点を受けて直した記録（git log の実物） ----------
+def gitlog():
+    import datetime
+    fmt = "%h%x09%ct%x09%s"
+    out = subprocess.check_output(["git", "log", f"--format={fmt}", "--", "."], cwd=ROOT, text=True).strip().splitlines()
+    before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.9"}
+    rows = []
+    for ln in reversed(out):
+        h, ts, subj = ln.split("\t", 2)
+        m = re.search(r"\b(v\d)\b", subj)
+        if not m or m.group(1) not in before:
+            continue
+        stat = subprocess.check_output(["git", "show", "--shortstat", "--format=", h, "--", "."], cwd=ROOT, text=True).strip()
+        files = re.search(r"(\d+) files? changed", stat)
+        ins = re.search(r"(\d+) insertions?", stat)
+        t = datetime.datetime.fromtimestamp(int(ts), datetime.timezone(datetime.timedelta(hours=9)))
+        rows.append((m.group(1), h, t.strftime("%m/%d %H:%M"), subj.replace("explainer ", "").replace("ep01 ", ""), files.group(1) if files else "?", ins.group(1) if ins else "?", before[m.group(1)]))
+    body = "<div class=hd>$ git log　<span>（Claude Code が採点を読んで直した記録・実物）</span></div>"
+    for v, h, t, subj, nf, ni, sc in rows:
+        body += (f"<div class=row data-anchor=c_{v}><div class=sc>{sc}点<small>を受けて</small></div>"
+                 f"<div class=cm><div class=meta><b>{h}</b> {t}　{nf}ファイル・+{ni}行</div><div class=sj>{E(subj)}</div></div></div>")
+    css = """body { background: #1E1F26; font-family: R; color: #D8DAE5; padding: 22px 30px; }
+    .hd { font-family: monospace; font-size: 26px; color: #8BE38B; margin-bottom: 16px; } .hd span { font-family: R; color: #A9ACBD; font-size: 22px; }
+    .row { display: flex; gap: 22px; align-items: center; padding: 12px 10px; border-bottom: 2px solid #34364A; }
+    .sc { width: 150px; flex-shrink: 0; font-size: 40px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 18px; color: #A9ACBD; margin-left: 4px; }
+    .meta { font-size: 19px; color: #A9ACBD; } .meta b { color: #FFD866; font-family: monospace; font-size: 21px; }
+    .sj { font-size: 25px; font-weight: 800; line-height: 1.35; color: #F2F3F8; }"""
+    return page("gitlog", body, css)
+
+
+# ---------- ep03: Gemini に渡している採点の指示文（review-brief.md の実物） ----------
+def brief():
+    src = Path("/mnt/project-files/newch/review/review-brief.md").read_text(encoding="utf-8").splitlines()
+    rows = []
+    items = [l for l in src if re.match(r"^\d\. ", l)]
+    done_items = False
+    for l in src:
+        if not l.strip():
+            continue
+        if re.match(r"^\d\. ", l):
+            if not done_items:
+                rows.append(("<span class=dim>" + E(" / ".join(x[3:] for x in items[:4])) + "<br>" + E(" / ".join(x[3:] for x in items[4:])) + "</span>", "list"))
+                done_items = True
+            continue
+        a = "time" if "mm:ss" in l else "strict" if "甘くしないで" in l else "items" if "8項目" in l else "first" if "1行目" in l else ""
+        rows.append((E(l), a))
+    body = "<div class=doc>" + "".join(f"<p {'data-anchor=' + a if a else ''}>{t}</p>" for t, a in rows) + "</div>"
+    # 2段組みにして、1行ずつ拡大しても読めるようにする
+    css = """body { background: #FFFFFF; font-family: R; color: #2F2A26; padding: 20px 30px; }
+    .doc { column-count: 2; column-gap: 40px; column-rule: 2px solid #EEE8DD; height: 596px; column-fill: auto; }
+    .doc p { font-size: 20px; font-weight: 700; line-height: 1.38; margin: 0 0 9px; break-inside: avoid; }
+    .dim { color: #7A6E62; font-size: 18px; }"""
+    return page("brief", body, css)
+
+
+def shorts_clips():
+    """実際に公開したショートの冒頭（音つき）"""
+    for name, f, t in (("short_ichiban", "/mnt/project-files/chokotto/v4/1211-1900-ichiban-saigo.mp4", 3.6),
+                       ("short_haken", "/mnt/project-files/chokotto/v5/1211-1940-haken-v12.mp4", 3.6)):
+        out = SHOTS / f"{name}.mp4"
+        if out.exists() or not Path(f).exists():
+            continue
+        subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", f, "-t", str(t), "-vf", "scale=540:960,fps=30",
+                        "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(out)], check=True)
+    return {}
 
 
 # ---------- Remotion Studio の実際の画面（studio を起動しているときだけ） ----------
@@ -467,14 +536,14 @@ def main(ep_id):
     if ep_id == "ep01":
         jobs = [terminal(ep_id), code(ep_id, '"text": "使った道具は'), wave(ep_id, "使った道具は"),
                 review(ROOT / "reviews" / "ep01-v1-score.md", "Gemini 4 Neon による ep01 初版の採点（reviews/ep01-v1-score.md）"),
-                prompt(),
+                prompt(), gitlog(),
                 code_file("code_key", "scripts/key_sprites.py", 20, 39, {"thr": (29, 31), "green": (23, 24)}),
                 code_file("code_talk", "scripts/make_talk.py", 27, 45, {"erase": (29, 33), "draw": (43, 45)}),
                 code_file("code_blink", "scripts/make_blink.py", 58, 70, {"fill": (63, 64), "line": (65, 69)})]
     elif ep_id == "ep02":
         jobs = [medians(), scatter()]
     elif ep_id == "ep03":
-        jobs = [mistakes(ROOT / "reviews" / "ep01-v1-score.md"),
+        jobs = [brief(), mistakes(ROOT / "reviews" / "ep01-v1-score.md"),
                 review(ROOT / "reviews" / "ep01-v1-score.md", "Gemini 4 Neon による ep01 初版の採点（reviews/ep01-v1-score.md）")]
     else:
         jobs = []
@@ -493,6 +562,7 @@ def main(ep_id):
         if "--rec" in sys.argv:
             anchors.update(studio_rec())
     if ep_id == "ep03":
+        anchors.update(shorts_clips())
         anchors.update(v1_frame("ep03_v1_json", 50, {"comment": (66, 226, 290, 58)}))
         anchors.update(v1_frame("ep03_v1_steps", 71.5, {"wrap": (226, 356, 620, 110), "icon": (136, 270, 70, 80)}))
     ap = SHOTS / "anchors.json"

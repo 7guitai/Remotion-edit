@@ -29,6 +29,7 @@ export type Line = {
   fx?: string | null; // shake / zoom / hop
   stamp?: string | null; // 画面に大きく押すスタンプ文字
   stampColor?: string | null;
+  silent?: boolean; // 声なしの行（字幕は行の終わりですぐ消す）
 };
 
 export type IntroCard = {
@@ -45,6 +46,7 @@ export type IntroCard = {
   clip?: string | null; // 小さな窓で流す動画（public/ 内）
   clipStart?: number; // 秒
   clipLabel?: string | null;
+  clipPos?: string | null; // object-position（縦動画のどこを見せるか）
 };
 
 export type Scene = {

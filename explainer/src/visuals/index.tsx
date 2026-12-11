@@ -366,6 +366,20 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
           const val = (it.value ?? 0) * Math.min(1, g);
           const bh = (chartH - 70) * ((it.value ?? 0) / max) * g;
           const on = active === i || it.color === 'accent';
+          const openAt = v.keys.find((k) => k.mark === 'open')?.at;
+          if (it.q && openAt !== undefined && f >= openAt) {
+            // 「？」だった棒が、本当の値になって伸びる
+            const g2 = spring({frame: f - openAt, fps: 30, config: {damping: 14, stiffness: 80}});
+            return (
+              <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: bw + 40}}>
+                <T size={60} color={accent}>
+                  {fmt((it.value ?? 0) * Math.min(1, g2), Number(v.digits ?? 0))}
+                  <span style={{fontSize: 34}}>{unit}</span>
+                </T>
+                <div style={{width: bw, height: Math.max(0, (chartH - 70) * ((it.value ?? 0) / max) * g2), marginTop: 6, background: accent, border: `5px solid ${INK}`, borderBottom: 'none', borderRadius: '16px 16px 0 0', boxSizing: 'border-box'}} />
+              </div>
+            );
+          }
           if (it.q) {
             // まだ分からない値は「？」の点線の棒
             const qh = (chartH - 70) * ((it.value ?? max * 0.8) / max) * Math.min(1, g);
@@ -448,9 +462,11 @@ const Big: React.FC<P> = ({v, accent}) => {
         <span style={{fontSize: Number(v.size ?? 210) * 0.42}}>{String(v.suffix ?? '')}</span>
       </div>
       {v.caption ? (
-        <T size={44} weight={800} color="#5C5046" style={{marginTop: 12, opacity: fadeIn(f, at + 16, 10)}}>
-          <RichInk text={String(v.caption)} hi={accent} />
-        </T>
+        <div style={{marginTop: 14, opacity: fadeIn(f, at + 16, 10), background: C.white, border: `4px solid ${INK}`, borderRadius: 999, padding: '4px 30px'}}>
+          <T size={44} weight={900} color={INK}>
+            <RichInk text={String(v.caption)} hi={accent} />
+          </T>
+        </div>
       ) : null}
     </div>
   );
@@ -545,7 +561,7 @@ const Meter: React.FC<P> = ({v, w, accent}) => {
                 <RichInk text={it.label ?? ''} hi={accent} />
               </T>
               <T size={52} color={it.color === 'accent' ? accent : INK}>
-                {it.note && g > 0.95 ? it.note : `${fmt(val)}%`}
+                {it.note ? it.note : `${fmt(val)}%`}
               </T>
             </div>
             <div style={{height: 54, border: `5px solid ${INK}`, borderRadius: 30, background: C.white, position: 'relative', overflow: 'visible', marginTop: 6}}>
@@ -841,7 +857,64 @@ const Flip: React.FC<P> = ({v, w, h, accent}) => {
   );
 };
 
+// ---------- phones: 縦動画（ショート）をスマホ枠で並べる。active になった動画だけ音つきで再生 ----------
+const Phones: React.FC<P> = ({v, w, h, accent}) => {
+  const f = useCurrentFrame();
+  const its = items(v) as (Item & {src?: string; start?: number; volume?: number; len?: number; stat?: string})[];
+  const n = its.length;
+  const st = stateAt(v.keys, f);
+  const active = st?.active ?? null;
+  const ph = Math.min(h - 150, 600);
+  const pw = Math.round((ph * 9) / 16);
+  return (
+    <div style={{display: 'flex', gap: n > 1 ? 90 : 0, alignItems: 'flex-start'}}>
+      {its.map((it, i) => {
+        const at = revealFrame(v.keys, i, n, 6);
+        const s = pop(f, at, 12, 150);
+        // この動画が最初に active になったフレーム
+        const playAt = v.keys.find((k) => k.active === i)?.at;
+        const startF = Math.round(Number(it.start ?? 0) * 30);
+        const len = Number(it.len ?? 999999);
+        const rel = playAt === undefined ? -1 : f - playAt;
+        const vid = (muted: boolean) => (
+          <OffthreadVideo src={staticFile(String(it.src))} startFrom={startF} muted={muted || !it.volume} volume={Number(it.volume ?? 0)} style={{width: '100%', height: '100%', objectFit: 'cover', display: 'block'}} />
+        );
+        const on = active === i;
+        return (
+          <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${s * (active === null ? 1 : on ? 1.04 : 0.94)}) rotate(${(i % 2 ? 1.5 : -1.5)}deg)`, opacity: Math.min(1, s * 1.5) * (active === null || on ? 1 : 0.6)}}>
+            <div style={{width: pw + 24, height: ph + 24, borderRadius: 36, background: INK, padding: 12, boxSizing: 'border-box', boxShadow: `12px 14px 0 ${INK}33`, border: `4px solid ${on ? accent : INK}`}}>
+              <div style={{width: pw, height: ph, borderRadius: 26, overflow: 'hidden', background: '#000', position: 'relative'}}>
+                {it.img ? (
+                  <Img src={staticFile(String(it.img))} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+                ) : rel < 0 ? (
+                  <Freeze frame={0}>{vid(true)}</Freeze>
+                ) : rel >= len ? (
+                  <Freeze frame={len - 1}>{vid(true)}</Freeze>
+                ) : (
+                  <Sequence from={playAt} layout="none">{vid(false)}</Sequence>
+                )}
+                {on && !it.img && rel >= 0 && rel < len ? (
+                  <div style={{position: 'absolute', left: 14, top: 14, background: '#E5484D', color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 26, padding: '2px 14px', borderRadius: 10}}>▶ 再生中</div>
+                ) : null}
+              </div>
+            </div>
+            <T size={Math.min(44, (pw + 120) / Math.max(4, rowLen(it.label)))} style={{marginTop: 14, whiteSpace: 'nowrap'}}>
+              <RichInk text={it.label ?? ''} hi={accent} />
+            </T>
+            {it.sub ? (
+              <T size={Math.min(40, (pw + 140) / Math.max(4, rowLen(it.sub)))} weight={900} color={on ? accent : '#6B5E52'} style={{marginTop: 4, whiteSpace: 'nowrap'}}>
+                <RichInk text={it.sub} hi={accent} />
+              </T>
+            ) : null}
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
 const REG: Record<string, React.FC<P>> = {
+  phones: Phones,
   flip: Flip,
   gallery: Gallery,
   screen: Screen,

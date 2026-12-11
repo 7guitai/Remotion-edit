@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame} from 'remotion';
 import {C, FONT, outlined} from '../theme';
 import {IntroCard, Line, Scene} from '../types';
 import {pop, rand} from '../lib/anim';
@@ -129,7 +129,11 @@ const CardView: React.FC<{card: IntroCard; character: string; lines: Line[]; idx
           {card.image ? <Icon name={card.image} size={260} style={{marginBottom: -10}} /> : null}
           {card.clip ? (
             <div style={{position: 'relative', width: 520, height: 293, marginBottom: 26, transform: `rotate(${-tilt * 1.3}deg)`, border: `7px solid ${C.navy}`, borderRadius: 18, overflow: 'hidden', background: C.navy, boxShadow: '10px 12px 0 rgba(34,48,92,0.35)'}}>
-              <OffthreadVideo src={staticFile(card.clip)} startFrom={Math.round((card.clipStart ?? 0) * 30)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+              {card.clip.endsWith('.mp4') ? (
+                <OffthreadVideo src={staticFile(card.clip)} startFrom={Math.round((card.clipStart ?? 0) * 30)} muted style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: card.clipPos ?? '50% 50%'}} />
+              ) : (
+                <Img src={staticFile(card.clip)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+              )}
               {card.clipLabel ? (
                 <div style={{position: 'absolute', left: 12, top: 10, background: C.coral, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 30, padding: '2px 16px', borderRadius: 10, border: `3px solid ${C.navy}`}}>{card.clipLabel}</div>
               ) : null}

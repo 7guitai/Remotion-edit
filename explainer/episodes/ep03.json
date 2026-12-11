@@ -9,45 +9,48 @@
   "theme": "lilac",
   "intro": [
     {
-      "text": "AIの{採点}で",
-      "say": "エーアイの採点で、",
+      "text": "AIの採点\n{8点}未満はボツ",
+      "say": "エーアイの採点で、8点未満はボツ。",
       "pattern": "sunburst",
       "color": "#A98BFF",
-      "pose": "laptop"
+      "pose": "finger"
     },
     {
-      "text": "再生数は\n{当たる}？",
-      "say": "再生数は当たるのか？",
-      "pattern": "dots",
-      "color": "#5AAEF0",
-      "pose": "think"
-    },
-    {
-      "text": "歴代1位の\n動画が…",
-      "say": "歴代1位の動画が、",
+      "text": "歴代1位の動画を\n採点したら…",
+      "say": "歴代1位の動画を、採点したら、",
       "pattern": "stripes",
       "color": "#5DB873",
       "pose": "point"
     },
     {
       "text": "{6.1点}",
-      "say": "6.1点。",
+      "sub": "10点満点中",
+      "say": "6.1点！",
       "pattern": "zoom",
       "color": "#FF7F6E",
       "pose": "surprise",
-      "sfx": "incorrect1",
+      "sfx": "tin1",
       "speed": 1.05,
       "bgmCut": true
+    },
+    {
+      "text": "点数で\n{再生数}は当たる？",
+      "say": "点数で、再生数は当たるのか？",
+      "pattern": "dots",
+      "color": "#5AAEF0",
+      "pose": "think"
     },
     {
       "text": "AI採点の\n{使い方}を見せます",
       "say": "エーアイ採点の、使い方を見せます！",
       "pattern": "confetti",
       "color": "#F5B83D",
-      "pose": "cheer"
+      "pose": "cheer",
+      "clip": "shots/ep03_v1_steps.png",
+      "clipLabel": "AIが見つけたミス"
     }
   ],
-  "titleCard": {"say": "コノハのエーアイ工作室！", "pose": "wave"},
+  "titleCard": {"say": "コノハのエーアイ工作室！", "pose": "wave", "title": "{AIの点数}と{再生数}\n本当のデータで比べた"},
   "scenes": [
     {
       "t": "heading",
@@ -60,25 +63,59 @@
       "t": "side",
       "lines": [
         {
+          "text": "まずは、{前の動画}の答えから",
+          "say": "まずは、前の動画の答えから。",
+          "pose": "point",
+          "visual": {
+            "type": "bars",
+            "unit": "点",
+            "title": "前の動画（作り方の回）のGemini採点",
+            "max": 10,
+            "digits": 1,
+            "items": [
+              {"label": "1回目", "value": 5.2},
+              {"label": "2回目", "value": 6.4},
+              {"label": "3回目", "value": 6.8},
+              {"label": "4回目", "q": true, "value": 8}
+            ],
+            "line": {"value": 8, "label": "ゴール 8点", "left": true}
+          },
+          "mark": "line"
+        },
+        {
+          "text": "{4回目}の点数は…",
+          "say": "4回目の点数は、",
+          "pose": "think",
+          "pre": 4,
+          "bgmCut": true,
+          "sfx": [{"name": "drum-roll1", "len": 56, "rel": 0.45}]
+        },
+        {
+          "text": "{4回目}の点数は、まだ採点中です",
+          "say": "4回目の点数は、まだ採点中です。",
+          "pose": "think"
+        },
+        {
           "text": "この工作室では、出す前に{AIに採点}させています",
           "say": "この工作室では、出す前に、エーアイに採点させています。",
-          "pose": "laptop",
+          "pose": "point",
           "visual": {
             "type": "screen",
             "src": "shots/review.png",
             "title": "Geminiの採点結果（実物）"
-          }
+          },
+          "hold": 6
         },
         {
           "text": "8つの項目で、{10点満点}",
           "say": "8つの項目で、10点満点。",
           "focus": "@total",
           "box": "@total",
-          "pose": "point"
+          "pose": "finger"
         },
         {
-          "text": "そして、{8点を超えたら投稿OK}のルールにしました",
-          "say": "そして、8点を超えたら投稿オーケー、のルールにしました。",
+          "text": "{8点を超えたら}投稿OK、のルールです",
+          "say": "8点を超えたら投稿オーケー、のルールです。",
           "pose": "smug",
           "visual": {
             "type": "quote",
@@ -87,28 +124,39 @@
           }
         },
         {
-          "text": "ところが、感動の話の台本は…",
-          "say": "ところが、感動の話の台本は、",
+          "text": "ところが…",
+          "say": "ところが、",
           "pose": "trouble",
-          "pre": 6,
+          "pre": 8,
+          "bgmCut": true,
+          "visual": false
+        },
+        {
+          "text": "別のチャンネルで作っている、{感動の話}のショートは",
+          "say": "別のチャンネルで作っている、感動の話のショートは、",
+          "pose": "think",
+          "bgmCut": true,
           "visual": {
             "type": "big",
             "icon": "scissors",
             "value": 12,
             "suffix": "回",
-            "caption": "書き直しても{8点に届かない}"
+            "caption": "台本を書き直しても{8点に届かない}"
           }
         },
         {
-          "text": "12回書き直しても、{6.9〜7.7点}",
-          "say": "12回書き直しても、6.9点から7.7点。",
+          "text": "台本を{12回}書き直しても、{6.9〜7.7点}",
+          "say": "台本を12回書き直しても、6.9から7.7点。",
           "pose": "trouble",
-          "bgmCut": true
+          "bgmCut": true,
+          "sfx": [{"name": "teardrop1", "len": 40, "rel": 0.9}]
         },
         {
-          "text": "しかも、{同じ台本}でも採点のたびに",
-          "say": "しかも、同じ台本でも、採点のたびに、",
-          "pose": "think",
+          "text": "しかも、{同じ台本}でも、採点するたびに",
+          "say": "しかも、同じ台本でも、採点するたびに、",
+          "pose": "finger",
+          "bgmAlt": "bgm/yonhonnorecorder.mp3",
+          "bgmAltVolume": 0.07,
           "visual": {
             "type": "big",
             "value": 0.5,
@@ -119,14 +167,15 @@
           }
         },
         {
-          "text": "{±0.5点}くらい、ぶれるんです",
-          "say": "プラスマイナス0.5点くらい、ぶれるんです。",
+          "text": "{0.5点}くらい、上下にぶれます",
+          "say": "0.5点くらい、上下に、ぶれます。",
           "pose": "surprise",
-          "fx": "shake"
+          "fx": "shake",
+          "intonation": 1.45
         },
         {
           "text": "これだと、8点のラインは{運しだい}",
-          "say": "これだと、8点のラインは運しだい。",
+          "say": "これだと、8点のラインは、運しだい。",
           "pose": "trouble"
         }
       ]
@@ -136,35 +185,50 @@
       "num": 2,
       "title": "歴代1位が6.1点",
       "say": "つぎは、歴代1位が6.1点。",
-      "theme": "coral"
+      "theme": "coral",
+      "bgmAlt": false
     },
     {
       "t": "side",
       "lines": [
         {
           "text": "そこで、{もう出した動画}を採点させてみました",
-          "say": "そこで、もう出した動画を採点させてみました。",
-          "pose": "laptop",
+          "say": "そこで、もう出した動画を、採点させてみました。",
+          "pose": "point",
           "visual": {
-            "type": "big",
-            "icon": "heart",
-            "value": 4979,
-            "suffix": "回",
-            "caption": "感動の話チャンネル {歴代1位}（13時間）"
+            "type": "phones",
+            "items": [
+              {
+                "src": "shots/short_ichiban.mp4",
+                "label": "感動の話 {歴代1位}",
+                "sub": "公開22時間で10,488回",
+                "volume": 0.55,
+                "len": 105
+              }
+            ]
           }
         },
         {
-          "text": "チャンネルで{歴代1位}の動画です",
-          "say": "チャンネルで、歴代1位の動画です。",
-          "pose": "point"
+          "text": "（実際のショートの冒頭）",
+          "silent": 104,
+          "active": 0,
+          "pose": "think",
+          "bgmCut": true,
+          "gap": 4
         },
         {
-          "text": "結果は…",
-          "say": "結果は、",
+          "text": "公開から22時間で{1万488回}。チャンネルで歴代1位です",
+          "say": "公開から22時間で、1万488回。チャンネルで、歴代1位です。",
+          "pose": "cheer"
+        },
+        {
+          "text": "AIの点数は…",
+          "say": "エーアイの点数は、",
           "pose": "think",
           "pre": 4,
+          "bgmCut": true,
           "visual": {"type": "quote", "icon": "question", "text": "AIの点数は…？"},
-          "bgmCut": true
+          "sfx": [{"name": "drum-roll1", "len": 54, "rel": 0.45}]
         },
         {
           "text": "{6.1点}",
@@ -173,54 +237,94 @@
           "fx": "shake",
           "stamp": "6.1点!?",
           "speed": 1.05,
+          "bgmCut": true,
+          "pre": 12,
           "visual": {
             "type": "big",
             "value": 6.1,
             "digits": 1,
             "suffix": "点",
-            "caption": "歴代1位の動画の点数",
+            "caption": "歴代1位の動画の点数（10点満点）",
             "size": 260
-          },
-          "bgmCut": true,
-          "pre": 10
+          }
         },
         {
-          "text": "8点ルールなら、{出せなかった}動画です",
-          "say": "8点ルールなら、出せなかった動画です。",
-          "pose": "trouble"
+          "text": "8点ルールなら、{ボツ}になっていた動画です",
+          "say": "8点ルールなら、ボツになっていた動画です。",
+          "pose": "trouble",
+          "bgmCut": true
         },
         {
-          "text": "一方、{大人気チャンネル}の動画は",
-          "say": "一方、大人気チャンネルの動画は、",
-          "pose": "idle",
+          "text": "同じチャンネルで、{7.2点}まで上げた台本と比べます",
+          "say": "同じチャンネルで、7.2点まで上げた台本と、比べます。",
+          "pose": "point",
           "visual": {
-            "type": "vs",
+            "type": "phones",
             "items": [
               {
-                "icon": "trophy",
-                "label": "大人気チャンネル",
-                "sub": "8.6点"
+                "src": "shots/short_haken.mp4",
+                "label": "{7.2点}の台本",
+                "sub": "12回書き直した",
+                "volume": 0.55,
+                "len": 105
               },
               {
-                "icon": "heart",
-                "label": "うちの歴代1位",
-                "sub": "6.1点"
+                "src": "shots/short_ichiban.mp4",
+                "label": "{6.1点}の台本",
+                "sub": "歴代1位",
+                "volume": 0.55,
+                "len": 105
+              }
+            ]
+          }
+        },
+        {
+          "text": "公開してからの、{1時間あたり}の再生数は",
+          "say": "公開してからの、1時間あたりの再生数は、",
+          "pose": "finger",
+          "visual": {
+            "type": "bars",
+            "unit": "回",
+            "title": "1時間あたりの再生数（12月12日 0時30分の時点）",
+            "items": [
+              {"label": "7.2点の台本", "value": 217},
+              {
+                "label": "6.1点の台本",
+                "value": 472,
+                "color": "accent"
               }
             ]
           },
+          "reveal": 0
+        },
+        {
+          "text": "7.2点の台本は、{217回}",
+          "say": "7.2点の台本は、217回。",
+          "pose": "idle",
           "reveal": 1
         },
         {
-          "text": "{8.6点}。点数だけなら、あっちの勝ち",
-          "say": "8.6点。点数だけなら、あっちの勝ち。",
+          "text": "6.1点の台本は、{472回}",
+          "say": "6.1点の台本は、472回。",
+          "pose": "surprise",
           "reveal": 2,
-          "mark": "left",
-          "pose": "point"
+          "sfx": "correct1"
         },
         {
-          "text": "点数では、{伸びるかどうか}は当てられませんでした",
-          "say": "点数では、伸びるかどうかは当てられませんでした。",
-          "pose": "finger"
+          "text": "点数の{低いほう}が、2倍以上のびました",
+          "say": "点数の低いほうが、2倍以上のびました。",
+          "pose": "surprise",
+          "fx": "zoom"
+        },
+        {
+          "text": "まだ2本だけなので、{たまたま}かもしれません",
+          "say": "まだ2本だけなので、たまたまかもしれません。",
+          "pose": "think"
+        },
+        {
+          "text": "でも、点数で{伸びるかどうか}は当てられない",
+          "say": "でも、点数で、伸びるかどうかは、当てられない。",
+          "pose": "point"
         }
       ]
     },
@@ -236,8 +340,8 @@
       "lines": [
         {
           "text": "でも、{ミス探し}はとても得意です",
-          "say": "でも、ミス探しはとても得意です。",
-          "pose": "point",
+          "say": "でも、ミス探しは、とても得意です。",
+          "pose": "cheer",
           "visual": {
             "type": "screen",
             "src": "shots/ep03_mistakes.png",
@@ -247,12 +351,12 @@
         {
           "text": "たとえば、この工作室の{最初の動画}の初版",
           "say": "たとえば、この工作室の、最初の動画の初版。",
-          "pose": "idle",
+          "pose": "point",
           "visual": {
             "type": "screen",
             "src": "shots/ep03_v1_json.png",
             "title": "初版の画面（そのまま）",
-            "aspect": 0.5625
+            "aspect": 0.46875
           }
         },
         {
@@ -263,24 +367,24 @@
           "pose": "trouble"
         },
         {
-          "text": "こっちは、「決める」の{る}だけが改行",
-          "say": "こっちは、決めるの、るだけが改行。",
+          "text": "こっちは、「決める」の{「る」}だけが次の行に",
+          "say": "こっちは、決めるの、るの字だけが、次の行に落ちていました。",
           "pose": "surprise",
           "visual": {
             "type": "screen",
             "src": "shots/ep03_v1_steps.png",
             "title": "初版の画面（そのまま）",
-            "aspect": 0.5625
+            "aspect": 0.46875
           },
-          "focus": "@wrap",
+          "focus": [0.42, 0.68, 1.35],
           "box": "@wrap"
         },
         {
           "text": "アイコンも、ここだけ{立体っぽい}",
-          "say": "アイコンも、ここだけ立体っぽい。",
+          "say": "アイコンも、ここだけ、立体っぽい。",
           "focus": "@icon",
           "box": "@icon",
-          "pose": "trouble"
+          "pose": "finger"
         },
         {
           "text": "自分では気づかなかったミスを、{ぜんぶ}見つけてくれました",
@@ -289,9 +393,48 @@
           "pose": "cheer"
         },
         {
+          "text": "使っている{指示文}は、これです",
+          "say": "使っている指示文は、これです。",
+          "pose": "point",
+          "visual": {
+            "type": "screen",
+            "src": "shots/brief.png",
+            "title": "review-brief.md（Geminiに渡している指示文・実物）"
+          },
+          "hold": 6
+        },
+        {
+          "text": "{8つの項目}を、10点満点でつけてもらう",
+          "say": "8つの項目を、10点満点でつけてもらう。",
+          "focus": "@items",
+          "box": "@items",
+          "pose": "finger"
+        },
+        {
+          "text": "コツは、{時刻つき}で直し方を出させること",
+          "say": "コツは、時刻つきで、直し方を出させること。",
+          "focus": "@time",
+          "box": "@time",
+          "pose": "point"
+        },
+        {
+          "text": "それと、「{甘くしないで}」と書くこと",
+          "say": "それと、甘くしないで、と書くこと。",
+          "focus": "@strict",
+          "box": "@strict",
+          "pose": "smug"
+        },
+        {
+          "text": "動画を{そのまま}渡すと、音のミスまで拾ってくれます",
+          "say": "動画をそのまま渡すと、音のミスまで拾ってくれます。",
+          "pose": "cheer",
+          "focus": [0.5, 0, 1.0]
+        },
+        {
           "text": "つまり、{ミス探し}は得意",
           "say": "つまり、ミス探しは得意。",
           "pose": "point",
+          "mark": "left",
           "visual": {
             "type": "vs",
             "items": [
@@ -306,46 +449,45 @@
                 "sub": "苦手"
               }
             ]
-          },
-          "mark": "left"
+          }
         },
         {"text": "でも、{ヒットの予言}は苦手", "say": "でも、ヒットの予言は苦手。", "pose": "trouble"},
         {
           "text": "だから、使い方を{3つ}変えました",
           "say": "だから、使い方を3つ変えました。",
-          "pose": "finger",
+          "pose": "point",
+          "reveal": 1,
           "visual": {
             "type": "steps",
             "items": [
-              {"icon": "envelope", "label": "点数より{指摘}を読む"},
-              {"icon": "gear", "label": "合格ラインは{7点}に"},
               {
-                "icon": "chart_up",
-                "label": "最後は{再生数}で決める"
-              }
+                "icon": "clipboard",
+                "label": "点数より{指摘}を読む"
+              },
+              {"icon": "trophy", "label": "合格ラインは{7点}に"},
+              {"icon": "play", "label": "最後は{再生数}で決める"}
             ]
-          },
-          "reveal": 1
+          }
         },
         {
           "text": "ひとつめ、点数より{指摘}を読む",
           "say": "ひとつめ。点数より、指摘を読む。",
           "active": 0,
-          "pose": "point"
+          "pose": "finger"
         },
         {
           "text": "ふたつめ、合格ラインは{7点}にゆるめる",
           "say": "ふたつめ。合格ラインは、7点にゆるめる。",
           "reveal": 2,
           "active": 1,
-          "pose": "point"
+          "pose": "idle"
         },
         {
           "text": "みっつめ、最後は{実際の再生数}で決める",
           "say": "みっつめ。最後は、実際の再生数で決める。",
           "reveal": 3,
           "active": 2,
-          "pose": "smug"
+          "pose": "point"
         }
       ]
     },
@@ -355,24 +497,24 @@
         {
           "text": "AIは{予言者}じゃなくて",
           "say": "エーアイは、予言者じゃなくて、",
-          "pose": "idle",
+          "pose": "think",
           "pre": 4
         },
         {
           "text": "{すごく細かい先生}、なんです",
           "say": "すごく細かい先生、なんです。",
-          "pose": "smug",
+          "pose": "cheer",
           "fx": "zoom"
         },
         {
           "text": "次は、この使い方で{ショートを作り直して}",
-          "say": "次は、この使い方でショートを作り直して、",
+          "say": "次は、この使い方で、ショートを作り直して、",
           "pose": "point"
         },
         {
           "text": "{再生数がどう変わるか}を見せます",
-          "say": "再生数がどう変わるかを見せます。",
-          "pose": "finger"
+          "say": "再生数がどう変わるかを、見せます。",
+          "pose": "smug"
         },
         {
           "text": "チャンネル登録して、待っててね！",
@@ -380,7 +522,7 @@
           "pose": "wave"
         }
       ],
-      "tail": 200
+      "tail": 120
     }
   ],
   "thumb": {
@@ -391,6 +533,6 @@
     "icon": "robot",
     "pattern": "zoom"
   },
-  "description": "動画を出す前に AI（Gemini）に10点満点で採点させるルールで運用してみたら、チャンネル歴代1位の動画が6.1点でした。AI採点が得意なこと・苦手なこと、そしてこの工作室の使い方を話します。",
+  "description": "動画を出す前に AI（Gemini）に10点満点で採点させ、8点を超えたら投稿OKというルールで運用してみました。ところが、別のチャンネルで歴代1位になったショートは6.1点。12回書き直して7.2点にした台本より、1時間あたりの再生数は2倍以上でした（12月12日0時30分時点、まだ2本だけの比較です）。AI採点が得意なこと・苦手なこと、実際に使っている採点の指示文、そしてこの工作室の使い方を話します。\n\n▼採点の指示文のコツ\n・8つの項目を10点満点で、最後に総合点\n・直し方は重要な順に最大8個、時刻（mm:ss）つきで\n・「甘くしないで。8点は人気チャンネルと並べても見劣りしない水準」と書く\n・動画ファイルをそのまま渡す（音のミスも拾ってくれる）",
   "tags": ["#Gemini", "#AI活用", "#YouTube", "#AI動画"]
 }

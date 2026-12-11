@@ -230,7 +230,7 @@ def build(ep_id: str):
             "from": int(at), "dur": frames, "text": text, "pose": resolve_pose(CHAR, spec.get("pose", default_pose))[0],
             "emote": resolve_pose(CHAR, spec.get("pose", default_pose))[1],
             "mouth": mouth_of(rms), "visual": None, "fx": spec.get("fx"), "stamp": spec.get("stamp"),
-            "stampColor": spec.get("stampColor"),
+            "stampColor": spec.get("stampColor"), "silent": bool(spec.get("silent")),
         }
         lead0 = spec.get("_lead", 0)
         if spec.get("stamp"):
@@ -261,7 +261,7 @@ def build(ep_id: str):
             sc["cards"].append({
                 "from": cf, "dur": dur, "text": c["text"], "sub": c.get("sub"), "pattern": c.get("pattern", "sunburst"),
                 "color": c.get("color", "#FF7F6E"), "textColor": c.get("textColor", "#FFFFFF"), "pose": resolve_pose(CHAR, c.get("pose", "surprise"))[0], "emote": resolve_pose(CHAR, c.get("pose", "surprise"))[1],
-                "image": c.get("image"), "clip": c.get("clip"), "clipStart": c.get("clipStart", 0), "clipLabel": c.get("clipLabel"),
+                "image": c.get("image"), "clip": c.get("clip"), "clipStart": c.get("clipStart", 0), "clipLabel": c.get("clipLabel"), "clipPos": c.get("clipPos"),
             })
             t += dur
         sc["dur"] = t - sc["from"]
@@ -310,6 +310,7 @@ def build(ep_id: str):
             n_sfx = len(sfx)
             v = l.get("visual")
             if v is not None and v is not False and "type" in v:
+                prev_type = cur["type"] if cur is not None else None
                 if cur is not None:
                     cur["to"] = t
                 cur = {**v, "from": t, "to": None, "keys": []}
@@ -317,7 +318,9 @@ def build(ep_id: str):
                     d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(PUB / v["src"])]).strip())
                     cur["clipLen"] = int(d * FPS) - int(v.get("start", 0) * FPS)
                 sc["visuals"].append(cur)
-                add_sfx(v.get("sfx", SFX_ROLE.get(v["type"], "nyu1")), t, 0.9, 24)
+                # 同じ種類の図が続くときは効果音を鳴らさない（鳴らしすぎない）
+                if v.get("sfx") or v["type"] != prev_type:
+                    add_sfx(v.get("sfx", SFX_ROLE.get(v["type"], "nyu1")), t, 0.9, 24)
             elif v is False and cur is not None:
                 cur["to"] = t
                 cur = None
@@ -333,7 +336,7 @@ def build(ep_id: str):
                         key[k] = prev[k]
                 if cur["keys"] and "reveal" in l and prev.get("reveal") is not None and l["reveal"] > prev["reveal"]:
                     add_sfx("puyon1", t, 0.9)
-                if "mark" in l and l["mark"] and l["mark"] != "line" and l["mark"] != prev.get("mark"):
+                if "mark" in l and l["mark"] and l["mark"] not in ("line", "open") and l["mark"] != prev.get("mark"):
                     add_sfx("correct1" if cur["type"] == "vs" else "stunned1", t, 0.9, 24)
                 if l.get("box") and l.get("box") != prev.get("box"):
                     add_sfx("cursor1", t + 8, 0.7, 14)

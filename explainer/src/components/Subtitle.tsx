@@ -33,7 +33,7 @@ export const Subtitle: React.FC<{lines: Line[]; bottom?: number; size?: number; 
   const {line} = currentLine(lines, f);
   if (!line || !line.text) return null;
   const k = f - line.from;
-  if (k > line.dur + 12) return null;
+  if (k > line.dur + (line.silent ? 0 : 12)) return null;
   const s = spring({frame: k, fps: 30, config: {damping: 14, stiffness: 260, mass: 0.5}});
   const sc = interpolate(s, [0, 1], [0.9, 1]);
   const rows = line.text.split('\n');
