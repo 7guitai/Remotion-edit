@@ -63,8 +63,8 @@
   {
    "type": "story",
    "cap": "blue",
-   "text": "手柄は俺のものだ\n派遣は会議室来るな",
-   "speech": "てがらは、おれのものだ。はけんは、会議室に来るな",
+   "text": "名前は俺にしとけ\n派遣は会議室来るな",
+   "speech": "なまえは、おれにしとけ。はけんは、会議室に来るな",
    "seconds": 1.4,
    "speaker": 11,
    "bg": "scenes/bg/05.jpg",
@@ -124,8 +124,8 @@
   {
    "type": "story",
    "cap": "red",
-   "text": "10分後 赤い印が\n課長の嘘を暴く",
-   "speech": "じゅっぷんご、あかいしるしが、課長のうそをあばく",
+   "text": "10分後 赤い丸が\n課長の嘘を暴く",
+   "speech": "じゅっぷんご、あかいまるが、課長のうそをあばく",
    "seconds": 1.4,
    "speaker": 20,
    "bg": "scenes/bg/05.jpg",
@@ -333,9 +333,44 @@
   },
   {
    "type": "story",
+   "cap": "blue",
+   "text": "今から大口客の\n大河内社長が来る",
+   "speech": "いまから、おおぐちきゃくの、おおこうち社長が来る",
+   "seconds": 1.4,
+   "speaker": 11,
+   "bg": "scenes/bg/21.jpg",
+   "layers": [
+    {
+     "src": "hi/suit_man_smile.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "char": true,
+     "enter": "pop",
+     "anim": "hop",
+     "srcW": 900
+    }
+   ],
+   "z": [
+    1.1,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "shot": "bust",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
    "cap": "red",
-   "text": "中身を見ない課長へ\n付箋に赤丸を添えた",
-   "speech": "なかみを見ない課長へ。ふせんに、あかまるをそえた",
+   "text": "その名に手が止まり\n赤丸をそっと書いた",
+   "speech": "その名前に、手がとまり。あかまるを、そっと書いた",
    "seconds": 1.4,
    "speaker": 20,
    "bg": "scenes/bg/14.jpg",
@@ -374,41 +409,6 @@
    "shot": "bust",
    "se": {
     "file": "kira2.mp3",
-    "at": 0,
-    "volume": 0.5
-   }
-  },
-  {
-   "type": "story",
-   "cap": "blue",
-   "text": "今から大口の\n大河内社長が来る",
-   "speech": "いまから大口の、おおこうち社長が来る",
-   "seconds": 1.4,
-   "speaker": 11,
-   "bg": "scenes/bg/21.jpg",
-   "layers": [
-    {
-     "src": "hi/suit_man_smile.png",
-     "x": 540,
-     "y": 860,
-     "w": 640,
-     "char": true,
-     "enter": "pop",
-     "anim": "hop",
-     "srcW": 900
-    }
-   ],
-   "z": [
-    1.1,
-    1.0
-   ],
-   "focus": [
-    0.5,
-    0.45
-   ],
-   "shot": "bust",
-   "se": {
-    "file": "surprise1.mp3",
     "at": 0,
     "volume": 0.5
    }
@@ -727,8 +727,8 @@
   {
    "type": "story",
    "cap": "blue",
-   "text": "俺の勝負の印です！\n気合を入れました",
-   "speech": "おれの、しょうぶのしるしです！きあいをいれました",
+   "text": "俺の必勝マークです\n昔からこれが流儀で",
+   "speech": "おれの、ひっしょうマークです。むかしから、これがりゅうぎで",
    "seconds": 1.4,
    "speaker": 11,
    "bg": "scenes/bg/20.jpg",
@@ -1051,8 +1051,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "客の声を拾う印だ\n君の流儀を忘れない",
-   "speech": "きゃくのこえを、ひろうしるしだ。きみのりゅうぎを、わすれない",
+   "text": "客の声を拾う赤丸…\n佐藤さんの流儀だ！",
+   "speech": "きゃくのこえを、ひろうあかまる。さとうさんの、りゅうぎだ！",
    "seconds": 1.4,
    "speaker": 53,
    "bg": "scenes/bg/20.jpg",
@@ -1133,8 +1133,8 @@
   {
    "type": "story",
    "cap": "blue",
-   "text": "お、おい！\n余計なことを…",
-   "speech": "お、おい！よけいなことを",
+   "text": "い、いや彼女には\n少し手伝わせただけ",
+   "speech": "い、いや、かのじょには、すこし手伝わせただけで",
    "seconds": 1.4,
    "speaker": 11,
    "bg": "scenes/bg/20.jpg",
@@ -1216,8 +1216,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "勝負の印だと？\n恩人の手柄を盗むな",
-   "speech": "しょうぶのしるしだと？おんじんのてがらを、ぬすむな！",
+   "text": "必勝マークだと？\n恩人の手柄を盗むな",
+   "speech": "ひっしょうマークだと？おんじんのてがらを、ぬすむな！",
    "seconds": 1.4,
    "speaker": 53,
    "bg": "scenes/bg/20.jpg",
@@ -1269,8 +1269,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "この契約は白紙だ\n御社の役員に伝える",
-   "speech": "このけいやくは、はくしだ。おんしゃのやくいんに伝える",
+   "text": "契約は白紙だ\n虚偽も役員へ伝える",
+   "speech": "けいやくは、はくしだ。きょぎも、やくいんへつたえる",
    "seconds": 1.4,
    "speaker": 53,
    "bg": "scenes/bg/20.jpg",
@@ -1315,8 +1315,8 @@
   {
    "type": "story",
    "cap": "blue",
-   "text": "も、申し訳\nありません！",
-   "speech": "も、もうしわけ、ありません！",
+   "text": "そ、それだけは…！\n俺の昇進が消える！",
+   "speech": "そ、それだけは！おれの、しょうしんがきえる！",
    "seconds": 1.4,
    "speaker": 11,
    "bg": "scenes/bg/20.jpg",
@@ -1558,8 +1558,8 @@
   {
    "type": "story",
    "cap": "red",
-   "text": "課長は役員に呼ばれ\n平社員へ降格された",
-   "speech": "課長は、やくいんによばれ、ひらしゃいんへ、こうかくされた",
+   "text": "課長は虚偽がバレて\n平社員へ降格された",
+   "speech": "課長は、きょぎがバレて、ひらしゃいんへ、こうかくされた",
    "seconds": 1.4,
    "speaker": 20,
    "bg": "scenes/bg/12.jpg",
@@ -1674,8 +1674,8 @@
   {
    "type": "story",
    "cap": "red",
-   "text": "はい、失礼します！\n私の出番はここから",
-   "speech": "はい、しつれいします！わたしの出番は、ここから",
+   "text": "はい、失礼します！\n今度は私の名前で！",
+   "speech": "はい、しつれいします！こんどは、わたしの名前で！",
    "seconds": 1.4,
    "speaker": 20,
    "bg": "scenes/bg/05.jpg",
