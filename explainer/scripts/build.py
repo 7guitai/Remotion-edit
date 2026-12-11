@@ -195,6 +195,15 @@ def build(ep_id: str):
     audio, sfx, scenes = [], [], []
     t = 0
 
+    last_auto = [-999]
+
+    def auto_sfx(name, at, rel=1.0, length=None, gap=120):
+        """図の切りかえ・赤枠などで自動で鳴らす音。前の自動音から gap フレーム以内なら鳴らさない（鳴らしすぎ防止）"""
+        if at - last_auto[0] < gap:
+            return
+        last_auto[0] = at
+        add_sfx(name, at, rel, length)
+
     def add_sfx(name, at, rel=1.0, length=None):
         """length: フレーム数。指定すると最後の10フレームでフェードして切る（余韻が声にかぶらないように）"""
         if name and (PUB / "sfx" / f"{name}.mp3").exists():
@@ -320,7 +329,10 @@ def build(ep_id: str):
                 sc["visuals"].append(cur)
                 # 同じ種類の図が続くときは効果音を鳴らさない（鳴らしすぎない）
                 if v.get("sfx") or v["type"] != prev_type:
-                    add_sfx(v.get("sfx", SFX_ROLE.get(v["type"], "nyu1")), t, 0.9, 24)
+                    if v.get("sfx"):
+                        add_sfx(v["sfx"], t, 0.9, 24)
+                    else:
+                        auto_sfx(SFX_ROLE.get(v["type"], "nyu1"), t, 0.9, 24)
             elif v is False and cur is not None:
                 cur["to"] = t
                 cur = None
@@ -335,11 +347,11 @@ def build(ep_id: str):
                     if k not in key and k in prev:
                         key[k] = prev[k]
                 if cur["keys"] and "reveal" in l and prev.get("reveal") is not None and l["reveal"] > prev["reveal"]:
-                    add_sfx("puyon1", t, 0.9)
+                    auto_sfx("puyon1", t, 0.9)
                 if "mark" in l and l["mark"] and l["mark"] not in ("line", "open") and l["mark"] != prev.get("mark"):
-                    add_sfx("correct1" if cur["type"] == "vs" else "stunned1", t, 0.9, 24)
+                    auto_sfx("correct1" if cur["type"] == "vs" else "stunned1", t, 0.9, 24)
                 if l.get("box") and l.get("box") != prev.get("box"):
-                    add_sfx("cursor1", t + 8, 0.7, 14)
+                    auto_sfx("cursor1", t + 8, 0.55, 14, gap=240)
                 cur["keys"].append(key)
             if l.get("silent") and cur is not None and "clipLen" in cur and "delay" not in cur:
                 cur["delay"] = t - cur["from"]  # 声なしの行が始まったら動画を再生する
@@ -433,7 +445,7 @@ def render(ep, tl, frames=None, remix=False):
     if bed:
         # BGM は声の帯域(1.5〜4kHz)を少し削り、声が出ている間は大きく下げる
         fc = ("[0:a]aresample=48000,asplit=2[v1][v2];"
-              "[1:a]equalizer=f=2600:t=q:w=1.2:g=-5,equalizer=f=1500:t=q:w=1:g=-2[eq];"
+              "[1:a]equalizer=f=2600:t=q:w=1.2:g=-5,equalizer=f=1500:t=q:w=1:g=-2,equalizer=f=3600:t=q:w=1:g=-3[eq];"
               "[eq][v2]sidechaincompress=threshold=0.015:ratio=7:attack=20:release=380:makeup=1[duck];"
               "[v1][duck]amix=inputs=2:normalize=0:duration=first[m]")
         subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw), "-i", str(bed), "-filter_complex", fc, "-map", "[m]", "-ar", "48000", str(mixed)], check=True)

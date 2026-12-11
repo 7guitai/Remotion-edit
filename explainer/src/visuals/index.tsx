@@ -793,9 +793,15 @@ const Screen: React.FC<P> = ({v, w, h, accent}) => {
             <div
               style={{
                 position: 'absolute',
-                left: Math.min(cw - 40, Math.max(20, tx + sc * (box[0] + box[2]) * iw - 60)),
+                // 吹き出しの幅を見積もり、枠の中に収める（右端で切れないように）
+                left: (() => {
+                  const nw = [...String(cur.note)].reduce((a, c) => a + (c.charCodeAt(0) < 128 ? 24 : 42), 0) + 52;
+                  const ax = tx + sc * (box[0] + box[2]) * iw - 60 - nw * 0.6;
+                  return Math.max(16, Math.min(cw - nw - 16, ax));
+                })(),
                 top: Math.min(ch - 90, Math.max(10, ty + sc * (box[1] + box[3]) * ih + 16)),
-                transform: `translateX(-60%) scale(${bp})`,
+                transform: `scale(${bp})`,
+                transformOrigin: '50% 0',
                 background: '#FF3B3B',
                 color: C.white,
                 fontFamily: FONT.round,

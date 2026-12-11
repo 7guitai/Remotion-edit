@@ -454,28 +454,33 @@ def gitlog():
     import datetime
     fmt = "%h%x09%ct%x09%s"
     out = subprocess.check_output(["git", "log", f"--format={fmt}", "--", "."], cwd=ROOT, text=True).strip().splitlines()
-    before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.9"}
+    # 採点（直す前の点数）と、コミットの要点（英語のメッセージを日本語に要約）
+    before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.4", "v7": "?"}
+    gist = {"v2": "音量のバランス・本物の画面・まばたき・終わりの画面", "v3": "本物の作業画面・BGMを止める「間」・音割れ対策",
+            "v4": "直す前と後の映像・編集画面の録画・口パクの動き", "v5": "8点の話の回収・直した記録・費用の内訳",
+            "v6": "文字の見切れ・読み間違い・効果音を減らす", "v7": "?"}
     rows = []
     for ln in reversed(out):
         h, ts, subj = ln.split("\t", 2)
         m = re.search(r"\b(v\d)\b", subj)
-        if not m or m.group(1) not in before:
+        if not m or m.group(1) not in before or re.search(r"ep0[23]", subj):  # ep02/ep03 の直しは除く
             continue
         stat = subprocess.check_output(["git", "show", "--shortstat", "--format=", h, "--", "."], cwd=ROOT, text=True).strip()
         files = re.search(r"(\d+) files? changed", stat)
         ins = re.search(r"(\d+) insertions?", stat)
         t = datetime.datetime.fromtimestamp(int(ts), datetime.timezone(datetime.timedelta(hours=9)))
-        rows.append((m.group(1), h, t.strftime("%m/%d %H:%M"), subj.replace("explainer ", "").replace("ep01 ", ""), files.group(1) if files else "?", ins.group(1) if ins else "?", before[m.group(1)]))
-    body = "<div class=hd>$ git log　<span>（Claude Code が採点を読んで直した記録・実物）</span></div>"
+        rows.append((m.group(1), h, t.strftime("%m/%d %H:%M"), gist[m.group(1)], files.group(1) if files else "?", ins.group(1) if ins else "?", before[m.group(1)]))
+    body = "<div class=hd>$ git log　<span>（Claude Code が採点を読んで直した記録・実物。要点は日本語に要約）</span></div>"
     for v, h, t, subj, nf, ni, sc in rows:
-        body += (f"<div class=row data-anchor=c_{v}><div class=sc>{sc}点<small>を受けて</small></div>"
-                 f"<div class=cm><div class=meta><b>{h}</b> {t}　{nf}ファイル・+{ni}行</div><div class=sj>{E(subj)}</div></div></div>")
+        body += (f"<div class=row data-anchor=c_{v}><div class=sc>{sc}点<small>→</small></div><div class=vv>{v}</div>"
+                 f"<div class=cm><div class=sj>{E(subj)}</div><div class=meta><b>{h}</b>　{t}　{nf}ファイル・+{ni}行</div></div></div>")
     css = """body { background: #1E1F26; font-family: R; color: #D8DAE5; padding: 22px 30px; }
-    .hd { font-family: monospace; font-size: 26px; color: #8BE38B; margin-bottom: 16px; } .hd span { font-family: R; color: #A9ACBD; font-size: 22px; }
-    .row { display: flex; gap: 22px; align-items: center; padding: 12px 10px; border-bottom: 2px solid #34364A; }
-    .sc { width: 150px; flex-shrink: 0; font-size: 40px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 18px; color: #A9ACBD; margin-left: 4px; }
-    .meta { font-size: 19px; color: #A9ACBD; } .meta b { color: #FFD866; font-family: monospace; font-size: 21px; }
-    .sj { font-size: 25px; font-weight: 800; line-height: 1.35; color: #F2F3F8; }"""
+    .hd { font-family: monospace; font-size: 26px; color: #8BE38B; margin-bottom: 12px; } .hd span { font-family: R; color: #A9ACBD; font-size: 22px; }
+    .row { display: flex; gap: 18px; align-items: center; padding: 10px 8px; border-bottom: 2px solid #34364A; }
+    .sc { width: 170px; flex-shrink: 0; white-space: nowrap; font-size: 42px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 34px; color: #A9ACBD; margin-left: 8px; }
+    .vv { width: 58px; flex-shrink: 0; font-family: monospace; font-size: 30px; font-weight: 700; color: #8BE38B; }
+    .meta { font-size: 19px; color: #A9ACBD; margin-top: 2px; } .meta b { color: #FFD866; font-family: monospace; font-size: 21px; }
+    .sj { font-size: 31px; font-weight: 800; line-height: 1.3; color: #F2F3F8; }"""
     return page("gitlog", body, css)
 
 
@@ -551,7 +556,7 @@ def main(ep_id):
     if ep_id == "ep01":
         jobs = [terminal(ep_id), code(ep_id, '"text": "使った道具は'), wave(ep_id, "使った道具は"),
                 review(ROOT / "reviews" / "ep01-v1-score.md", "Gemini 4 Neon による ep01 初版の採点（reviews/ep01-v1-score.md）"),
-                prompt(), gitlog(),
+                prompt(), gitlog(), brief(),
                 code_file("code_key", "scripts/key_sprites.py", 20, 39, {"thr": (29, 31), "green": (23, 24)}),
                 code_file("code_talk", "scripts/make_talk.py", 27, 45, {"erase": (29, 33), "draw": (43, 45)}),
                 code_file("code_blink", "scripts/make_blink.py", 58, 70, {"fill": (63, 64), "line": (65, 69)})]
