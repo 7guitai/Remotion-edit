@@ -24,7 +24,7 @@ const Header: React.FC<{ t: number; f: number }> = ({ t, f }) => {
       <div style={{ fontSize: 120, fontWeight: 900, color: YELLOW, lineHeight: 1.1, marginTop: 8, fontVariantNumeric: "tabular-nums" }}>
         {th.toFixed(1)}°
       </div>
-      <div style={{ display: "flex", justifyContent: "center", gap: 14, marginTop: 14 }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1410, display: "flex", justifyContent: "center", gap: 14 }}>
         {ITEMS.map((it, i) => {
           const slid = t >= it.t_rel;
           const p = interpolate(t, [it.t_rel, it.t_rel + 0.25], [0, 1], clamp);
@@ -49,7 +49,7 @@ const Answer: React.FC<{ t: number }> = ({ t }) => {
   const o = interpolate(t, [T_ANS, T_ANS + 0.25], [0, 1], clamp);
   if (o <= 0) return null;
   return (
-    <div style={{ position: "absolute", left: 70, right: 70, top: 1330, opacity: o, transform: `scale(${0.9 + 0.1 * o})`, fontFamily: FONT,
+    <div style={{ position: "absolute", left: 70, right: 70, top: 600, opacity: o, transform: `scale(${0.9 + 0.1 * o})`, fontFamily: FONT,
       background: "rgba(10,10,12,0.8)", borderRadius: 34, padding: "24px 30px", textAlign: "center", color: "#fff", border: `3px solid ${GREEN}` }}>
       <div style={{ fontSize: 44, fontWeight: 700 }}>最後まで残ったのは</div>
       <div style={{ fontSize: 100, fontWeight: 900, color: GREEN, lineHeight: 1.15 }}>消しゴム</div>

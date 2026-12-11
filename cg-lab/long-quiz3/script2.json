@@ -1,0 +1,1430 @@
+{
+ "title": "物理クイズ3連発（コミカル版）",
+ "voices": {
+  "z": {
+   "name": "ずんだもん",
+   "speaker": 3,
+   "speed": 1.2,
+   "pitch": 0.0,
+   "intonation": 1.3
+  },
+  "m": {
+   "name": "四国めたん",
+   "speaker": 2,
+   "speed": 1.18,
+   "pitch": 0.0,
+   "intonation": 1.2
+  }
+ },
+ "lines": [
+  {
+   "id": "c01",
+   "who": "m",
+   "emo": "normal",
+   "text": "ずんだもん、クイズよ。卵4個の上に板をのせて、本を積んでいくの。何冊まで耐えると思う？",
+   "speech": "ずんだもん、クイズよ。卵4個の上に、板をのせて、本を積んでいくの。何冊まで、耐えると思う？",
+   "slide": {
+    "type": "question",
+    "q": "卵4個の上に\n本は何冊\nのせられる？"
+   },
+   "demo": {
+    "src": "eggs",
+    "from": 0.0,
+    "to": 9.5,
+    "rate": 1.0
+   },
+   "se": [
+    "quiz_q"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c02",
+   "who": "z",
+   "emo": "wink",
+   "text": "卵なんてすぐ割れるのだ。1冊でパリーンなのだ！",
+   "speech": "卵なんてすぐ割れるのだ。1冊でパリーンなのだ！",
+   "slide": null,
+   "demo": "keep",
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c03",
+   "who": "m",
+   "emo": "happy",
+   "text": "ブッブー。正解は……18冊！",
+   "speech": "ブッブー。正解は、、18冊！",
+   "slide": {
+    "type": "big",
+    "value": "18冊",
+    "note": "約16kgでも割れない",
+    "at": "end"
+   },
+   "demo": {
+    "src": "eggs",
+    "from": 19.0,
+    "to": 26.0,
+    "rate": 1.0
+   },
+   "se": [
+    "wrong",
+    "@end:dodon"
+   ],
+   "fx": [
+    "zoom"
+   ],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c04",
+   "who": "z",
+   "emo": "alert",
+   "text": "じゅ、18冊！？ 卵、強すぎるのだ！？",
+   "speech": "じゅ、じゅうはっさつ！？ 卵、強すぎるのだ！？",
+   "slide": null,
+   "demo": "keep",
+   "se": [
+    "shock"
+   ],
+   "fx": [
+    "shake",
+    "lines"
+   ],
+   "pop": "18冊！？",
+   "fxat": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c05",
+   "who": "m",
+   "emo": "think",
+   "text": "ほかにも、板を傾けていって、最後まですべらないのはどれか。",
+   "speech": "ほかにも、板を傾けていって、最後まで、すべらないのはどれか。",
+   "slide": {
+    "type": "question",
+    "q": "最後まで\nすべらないのは？"
+   },
+   "demo": {
+    "src": "tilt",
+    "from": 0.0,
+    "to": 6.5,
+    "rate": 1.0
+   },
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c06",
+   "who": "m",
+   "emo": "think",
+   "text": "ボールを何段重ねて落とせば、天井まで届くか。",
+   "speech": "ボールを何段重ねて落とせば、天井まで届くか。",
+   "slide": {
+    "type": "question",
+    "q": "何段重ねたら\n天井に届く？"
+   },
+   "demo": {
+    "src": "ballstack",
+    "from": 7.0,
+    "to": 12.4,
+    "rate": 1.0
+   },
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c07",
+   "who": "m",
+   "emo": "happy",
+   "text": "今日は、直感が裏切られる物理を、3DCGの実験で確かめていくわよ。",
+   "speech": "今日は、直感が、裏切られる物理を、3DCGの実験で、確かめていくわよ。",
+   "slide": {
+    "type": "title",
+    "title": "その予想、たぶん外れます",
+    "sub": "3DCGで確かめる 物理クイズ3連発"
+   },
+   "demo": null,
+   "se": [
+    "jajan"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c08",
+   "who": "z",
+   "emo": "happy",
+   "text": "全問正解して、めたんをギャフンと言わせるのだ！",
+   "speech": "全問正解して、めたんをギャフンと言わせるのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "kira"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c09",
+   "who": "m",
+   "emo": "normal",
+   "text": "まずは卵。卵パックに卵を4個立てて、板をのせたわ。",
+   "speech": "まずは、卵。卵パックに、卵を4個立てて、板をのせたわ。",
+   "slide": {
+    "type": "chapter",
+    "no": 1,
+    "title": "卵4個に、本は何冊？"
+   },
+   "demo": {
+    "src": "eggs",
+    "from": 4.9,
+    "to": 9.9,
+    "rate": 1.0
+   },
+   "se": [
+    "switch"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c10",
+   "who": "m",
+   "emo": "normal",
+   "text": "本は1冊0.9kg。1冊ずつ積んでいくわよ。",
+   "speech": "本は、1冊、0.9キロ。1冊ずつ、積んでいくわよ。",
+   "slide": {
+    "type": "formula",
+    "f": "本1冊 ＝ 0.9kg",
+    "note": "1冊ずつ、そっと積む"
+   },
+   "demo": {
+    "src": "eggs",
+    "from": 10.0,
+    "to": 14.3,
+    "rate": 1.0
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c11",
+   "who": "z",
+   "emo": "question",
+   "text": "5冊……10冊……まだ割れないのだ。",
+   "speech": "5冊、、10冊、、まだ、割れないのだ。",
+   "slide": {
+    "type": "big",
+    "value": "10冊",
+    "note": "9kg"
+   },
+   "demo": {
+    "src": "eggs",
+    "from": 13.6,
+    "to": 17.2,
+    "rate": 1.0
+   },
+   "se": [
+    "pokupoku"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c12",
+   "who": "z",
+   "emo": "alert",
+   "text": "15冊、18冊……！ ぼくより重いんじゃないのだ！？",
+   "speech": "15冊、18冊、、！ ぼくより、重いんじゃないのだ！？",
+   "slide": {
+    "type": "big",
+    "value": "18冊",
+    "note": "16.2kg"
+   },
+   "demo": {
+    "src": "eggs",
+    "from": 21.5,
+    "to": 26.5,
+    "rate": 1.0
+   },
+   "se": [
+    "odoroku"
+   ],
+   "fx": [
+    "shake"
+   ],
+   "pop": "まだ耐える！",
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c13",
+   "who": "m",
+   "emo": "think",
+   "text": "そして19冊目で……",
+   "speech": "そして、19冊目で、",
+   "slide": null,
+   "demo": {
+    "src": "eggs",
+    "from": 27.6,
+    "to": 30.2,
+    "rate": 0.5
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c14",
+   "who": "z",
+   "emo": "alert",
+   "text": "割れたのだー！！",
+   "speech": "割れたのだー！！",
+   "slide": {
+    "type": "big",
+    "value": "19冊目で",
+    "note": "17.1kg で、ついに割れた"
+   },
+   "demo": {
+    "src": "eggs",
+    "from": 29.9,
+    "to": 32.2,
+    "rate": 1.0
+   },
+   "se": [
+    "impact",
+    "@end:kirakira"
+   ],
+   "fx": [
+    "zoom",
+    "lines"
+   ],
+   "pop": "パリーン！！",
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c15",
+   "who": "m",
+   "emo": "normal",
+   "text": "1個あたり、およそ4kg。卵の殻は、たった0.3mmしかないのにね。",
+   "speech": "1個あたり、およそ4キロ。卵のからは、たった0.3ミリしか、ないのにね。",
+   "slide": {
+    "type": "formula",
+    "f": "17kg ÷ 4個 ≒ 1個あたり 約4kg",
+    "note": "殻の厚さは、わずか 約0.3mm"
+   },
+   "demo": {
+    "src": "eggs",
+    "from": 32.2,
+    "to": 38.0,
+    "rate": 1.0
+   },
+   "se": [
+    "shakin"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c16",
+   "who": "z",
+   "emo": "wink",
+   "text": "ぼくのほっぺのほうが、ぶ厚いのだ。",
+   "speech": "ぼくのほっぺのほうが、ぶ厚いのだ。",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c17",
+   "who": "m",
+   "emo": "think",
+   "text": "比べなくていいの！",
+   "speech": "比べなくていいの！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "tsukkomi"
+   ],
+   "fx": [
+    "shake",
+    "stop"
+   ],
+   "pop": "比べない！",
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c18",
+   "who": "m",
+   "emo": "normal",
+   "text": "強さのひみつは、形。卵のとがった端は、アーチと同じ形なの。",
+   "speech": "強さのひみつは、形。卵の、とがった端は、アーチと同じ形なの。",
+   "slide": {
+    "type": "twobox",
+    "a": [
+     "アーチ形",
+     "上からの力を\n殻全体に分ける"
+    ],
+    "b": [
+     "平らな板",
+     "1か所に\n力が集まる"
+    ]
+   },
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c19",
+   "who": "m",
+   "emo": "normal",
+   "text": "上から押されると、力が殻全体に分かれて、押し合う力になる。殻は、押される力にとても強いのよ。",
+   "speech": "上から押されると、力が、から全体に分かれて、押し合う力になる。からは、押される力に、とても強いのよ。",
+   "slide": {
+    "type": "formula",
+    "f": "上からの力 → 殻全体に分かれる",
+    "note": "殻は「押される力」にとても強い"
+   },
+   "demo": {
+    "src": "eggs",
+    "from": 38.0,
+    "to": 45.0,
+    "rate": 1.0
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c20",
+   "who": "z",
+   "emo": "wink",
+   "text": "じゃあ、卵は無敵なのだ！ ハンマーで叩いても平気なのだ！",
+   "speech": "じゃあ、卵は無敵なのだ！ ハンマーで叩いても平気なのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c21",
+   "who": "m",
+   "emo": "think",
+   "text": "一点を強く叩かれると弱いの。机の角でコンと割れるでしょ。",
+   "speech": "一点を、強く叩かれると、弱いの。机のかどで、コンと割れるでしょ。",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "tsukkomi"
+   ],
+   "fx": [
+    "shake",
+    "stop"
+   ],
+   "pop": "割れます！",
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c22",
+   "who": "m",
+   "emo": "happy",
+   "text": "それに、内側からも弱い。だから、ヒナは中から殻を割って出てこられるのよ。",
+   "speech": "それに、内側からも弱い。だから、ヒナは、なかから、からを割って、出てこられるのよ。",
+   "slide": {
+    "type": "twobox",
+    "a": [
+     "外から押す",
+     "とても強い"
+    ],
+    "b": [
+     "内から押す",
+     "わりと弱い\n→ ヒナが出られる"
+    ]
+   },
+   "demo": null,
+   "se": [
+    "kira"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c23",
+   "who": "z",
+   "emo": "hirameki",
+   "text": "外には強くて、中のヒナにはやさしい……卵、よくできてるのだ。",
+   "speech": "外には強くて、中のヒナには、やさしい、、卵、よくできてるのだ。",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "hirameki"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "01 卵4個に、本は何冊？"
+  },
+  {
+   "id": "c24",
+   "who": "m",
+   "emo": "normal",
+   "text": "次は摩擦。板の上に、氷、スマホ、積み木、消しゴムをのせて、少しずつ傾けるわ。",
+   "speech": "次は、摩擦。板の上に、氷、スマホ、積み木、消しゴムをのせて、少しずつ、傾けるわ。",
+   "slide": {
+    "type": "chapter",
+    "no": 2,
+    "title": "最後まですべらないのは？"
+   },
+   "demo": {
+    "src": "tilt",
+    "from": 0.0,
+    "to": 4.0,
+    "rate": 1.0
+   },
+   "se": [
+    "switch"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c25",
+   "who": "m",
+   "emo": "think",
+   "text": "最後まで残るのは、どれだと思う？",
+   "speech": "最後まで残るのは、どれだと思う？",
+   "slide": {
+    "type": "question",
+    "q": "氷・スマホ・積み木・消しゴム\n最後まで残るのは？"
+   },
+   "demo": "keep",
+   "se": [
+    "quiz_q"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c26",
+   "who": "z",
+   "emo": "wink",
+   "text": "いちばん重いスマホなのだ！ 重いほうが、どっしりしてるのだ！",
+   "speech": "いちばん重いスマホなのだ！ 重いほうが、どっしりしてるのだ！",
+   "slide": null,
+   "demo": "keep",
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c27",
+   "who": "m",
+   "emo": "think",
+   "text": "さあ、どうかしら。まずは……",
+   "speech": "さあ、どうかしら。まずは、",
+   "slide": null,
+   "demo": {
+    "src": "tilt",
+    "from": 0.0,
+    "to": 2.2,
+    "rate": 1.0
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c28",
+   "who": "z",
+   "emo": "alert",
+   "text": "氷がもうすべったのだ！ まだ3度なのだ！",
+   "speech": "氷が、もう、すべったのだ！ まだ、3度なのだ！",
+   "slide": {
+    "type": "big",
+    "value": "氷 3°",
+    "note": "ほとんど平らでも、すべる"
+   },
+   "demo": {
+    "src": "tilt",
+    "from": 0.6,
+    "to": 2.4,
+    "rate": 1.0
+   },
+   "se": [
+    "tsuru"
+   ],
+   "fx": [
+    "zoom"
+   ],
+   "pop": "ツルッ",
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c29",
+   "who": "m",
+   "emo": "think",
+   "text": "続いて、16度で……",
+   "speech": "つづいて、16度で、",
+   "slide": null,
+   "demo": {
+    "src": "tilt",
+    "from": 3.2,
+    "to": 6.2,
+    "rate": 1.0
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c30",
+   "who": "z",
+   "emo": "alert",
+   "text": "ぼくのスマホがー！！",
+   "speech": "ぼくのスマホがー！！",
+   "slide": {
+    "type": "big",
+    "value": "スマホ 16°",
+    "note": "ガラスはすべりやすい"
+   },
+   "demo": {
+    "src": "tilt",
+    "from": 4.8,
+    "to": 6.4,
+    "rate": 1.0
+   },
+   "se": [
+    "shock"
+   ],
+   "fx": [
+    "shake",
+    "lines"
+   ],
+   "pop": "スマホー！",
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c31",
+   "who": "m",
+   "emo": "normal",
+   "text": "24度で積み木。残るは消しゴムだけ。",
+   "speech": "24度で、積み木。残るは、消しゴムだけ。",
+   "slide": {
+    "type": "big",
+    "value": "積み木 24°",
+    "note": "木と木"
+   },
+   "demo": {
+    "src": "tilt",
+    "from": 9.0,
+    "to": 11.0,
+    "rate": 1.0
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c32",
+   "who": "m",
+   "emo": "think",
+   "text": "消しゴムは、30度を超えてもまだ耐える。そして……",
+   "speech": "消しゴムは、30度を超えても、まだ耐える。そして、",
+   "slide": null,
+   "demo": {
+    "src": "tilt",
+    "from": 13.0,
+    "to": 18.6,
+    "rate": 0.8
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c33",
+   "who": "z",
+   "emo": "alert",
+   "text": "37度で、ついに落ちたのだ！",
+   "speech": "37度で、ついに、落ちたのだ！",
+   "slide": {
+    "type": "big",
+    "value": "消しゴム 37°",
+    "note": "最後まで残った",
+    "at": "end"
+   },
+   "demo": {
+    "src": "tilt",
+    "from": 17.0,
+    "to": 20.5,
+    "rate": 1.0
+   },
+   "se": [
+    "rollend",
+    "@end:correct"
+   ],
+   "fx": [
+    "zoom",
+    "lines"
+   ],
+   "pop": "37°！",
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c34",
+   "who": "m",
+   "emo": "normal",
+   "text": "すべり出す角度は、「静止摩擦係数」で決まるの。",
+   "speech": "すべり出す角度は、静止摩擦係数で、決まるの。",
+   "slide": {
+    "type": "formula",
+    "f": "tan（すべり出す角度）＝ μ",
+    "note": "μ（ミュー）＝ 静止摩擦係数"
+   },
+   "demo": null,
+   "se": [
+    "shakin"
+   ],
+   "fx": [
+    "zoom"
+   ],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c35",
+   "who": "m",
+   "emo": "normal",
+   "text": "角度のタンジェントが、ちょうどミューになる。表にすると、こうね。",
+   "speech": "角度の、タンジェントが、ちょうど、ミューになる。表にすると、こうね。",
+   "slide": {
+    "type": "table",
+    "rows": [
+     [
+      "氷",
+      "3°",
+      "μ 0.05"
+     ],
+     [
+      "スマホ（ガラス）",
+      "16°",
+      "μ 0.29"
+     ],
+     [
+      "積み木（木）",
+      "24°",
+      "μ 0.45"
+     ],
+     [
+      "消しゴム（ゴム）",
+      "37°",
+      "μ 0.75"
+     ]
+    ],
+    "hl": 3
+   },
+   "demo": null,
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c36",
+   "who": "z",
+   "emo": "question",
+   "text": "でも、重いほうが、すべりにくいはずなのだ。",
+   "speech": "でも、重いほうが、すべりにくいはずなのだ。",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "me_ten"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c37",
+   "who": "m",
+   "emo": "normal",
+   "text": "それが、重さは関係ないの。重いと、すべらせる力も、摩擦の力も、同じ割合で大きくなるから、打ち消し合うのよ。",
+   "speech": "それが、重さは、関係ないの。重いと、すべらせる力も、摩擦の力も、同じ割合で大きくなるから、打ち消し合うのよ。",
+   "slide": {
+    "type": "twobox",
+    "a": [
+     "すべらせる力",
+     "重さ × sin"
+    ],
+    "b": [
+     "摩擦の力",
+     "重さ × cos × μ"
+    ]
+   },
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c38",
+   "who": "z",
+   "emo": "wink",
+   "text": "じゃあ、スマホを消しゴムでくるめば、最強なのだ！",
+   "speech": "じゃあ、スマホを消しゴムでくるめば、最強なのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c39",
+   "who": "m",
+   "emo": "happy",
+   "text": "それ、ケースのことね！ ゴムのケースは、本当にすべりにくいわよ。",
+   "speech": "それ、ケースのことね！ ゴムのケースは、本当に、すべりにくいわよ。",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "tsukkomi"
+   ],
+   "fx": [
+    "shake",
+    "stop"
+   ],
+   "pop": "それケース！",
+   "fxat": 0.0,
+   "chapter": "02 最後まですべらないのは？"
+  },
+  {
+   "id": "c40",
+   "who": "m",
+   "emo": "normal",
+   "text": "最後はボール。バスケットボールの上に、テニスボール、スーパーボール、ピンポン玉を重ねて、20cmから落とすわ。",
+   "speech": "最後は、ボール。バスケットボールの上に、テニスボール、スーパーボール、ピンポン玉を重ねて、20センチから、落とすわ。",
+   "slide": {
+    "type": "chapter",
+    "no": 3,
+    "title": "何段重ねたら天井に届く？"
+   },
+   "demo": {
+    "src": "ballstack",
+    "from": 0.0,
+    "to": 3.0,
+    "rate": 1.0
+   },
+   "se": [
+    "switch"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c41",
+   "who": "z",
+   "emo": "wink",
+   "text": "20cmなんて、ちょっとしか跳ねないのだ。",
+   "speech": "20センチなんて、ちょっとしか、跳ねないのだ。",
+   "slide": null,
+   "demo": "keep",
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c42",
+   "who": "m",
+   "emo": "normal",
+   "text": "1段だと、0.38m。まあ、そうよね。",
+   "speech": "1段だと、0.38メートル。まあ、そうよね。",
+   "slide": {
+    "type": "bars",
+    "rows": [
+     [
+      "1段",
+      0.38
+     ]
+    ],
+    "unit": "m",
+    "max": 3.0,
+    "title": "跳んだ高さ（天井は3m）"
+   },
+   "demo": {
+    "src": "ballstack",
+    "from": 0.0,
+    "to": 3.0,
+    "rate": 1.0
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c43",
+   "who": "m",
+   "emo": "think",
+   "text": "でも、テニスボールを1つのせると……",
+   "speech": "でも、テニスボールを、1つのせると、",
+   "slide": null,
+   "demo": {
+    "src": "ballstack",
+    "from": 3.0,
+    "to": 5.0,
+    "rate": 1.0
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c44",
+   "who": "z",
+   "emo": "alert",
+   "text": "1mを超えたのだ！？",
+   "speech": "1メートルを、超えたのだ！？",
+   "slide": {
+    "type": "bars",
+    "rows": [
+     [
+      "1段",
+      0.38
+     ],
+     [
+      "2段",
+      1.07
+     ]
+    ],
+    "unit": "m",
+    "hl": 1,
+    "cont": true,
+    "max": 3.0,
+    "title": "跳んだ高さ（天井は3m）"
+   },
+   "demo": {
+    "src": "ballstack",
+    "from": 3.4,
+    "to": 6.4,
+    "rate": 1.0
+   },
+   "se": [
+    "odoroku"
+   ],
+   "fx": [
+    "shake"
+   ],
+   "pop": "1m超え！？",
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c45",
+   "who": "m",
+   "emo": "think",
+   "text": "3段だと……",
+   "speech": "3段だと、",
+   "slide": null,
+   "demo": {
+    "src": "ballstack",
+    "from": 7.0,
+    "to": 9.2,
+    "rate": 0.7
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c46",
+   "who": "z",
+   "emo": "alert",
+   "text": "2.5m！ 天井まで、あと50cmなのだ！",
+   "speech": "2.5メートル！ 天井まで、あと、50センチなのだ！",
+   "slide": {
+    "type": "bars",
+    "rows": [
+     [
+      "1段",
+      0.38
+     ],
+     [
+      "2段",
+      1.07
+     ],
+     [
+      "3段",
+      2.5
+     ]
+    ],
+    "unit": "m",
+    "hl": 2,
+    "cont": true,
+    "max": 3.0,
+    "title": "跳んだ高さ（天井は3m）"
+   },
+   "demo": {
+    "src": "ballstack",
+    "from": 7.4,
+    "to": 10.4,
+    "rate": 1.0
+   },
+   "se": [
+    "shock"
+   ],
+   "fx": [
+    "shake",
+    "lines"
+   ],
+   "pop": "あと50cm！",
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c47",
+   "who": "m",
+   "emo": "think",
+   "text": "じゃあ、ピンポン玉をのせて4段にすると……",
+   "speech": "じゃあ、ピンポン玉をのせて、4段にすると、",
+   "slide": null,
+   "demo": {
+    "src": "ballstack",
+    "from": 11.4,
+    "to": 12.6,
+    "rate": 1.0
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c48",
+   "who": "z",
+   "emo": "alert",
+   "text": "ゴンッ！ 天井に当たったのだー！！",
+   "speech": "ゴン！ 天井に、当たったのだー！！",
+   "slide": {
+    "type": "big",
+    "value": "4段で天井",
+    "note": "20cmから落としただけ",
+    "at": "end"
+   },
+   "demo": {
+    "src": "ballstack",
+    "from": 12.4,
+    "to": 16.2,
+    "rate": 1.0
+   },
+   "se": [
+    "@end:correct"
+   ],
+   "fx": [
+    "zoom",
+    "lines"
+   ],
+   "pop": "天井！！",
+   "fxat": 1.2,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c49",
+   "who": "m",
+   "emo": "normal",
+   "text": "計算だと、天井がなければ5mを超える勢いだったわ。",
+   "speech": "計算だと、天井がなければ、5メートルを超える、勢いだったわ。",
+   "slide": {
+    "type": "big",
+    "value": "5m 超え",
+    "note": "天井がなかったら"
+   },
+   "demo": {
+    "src": "ballstack",
+    "from": 15.8,
+    "to": 19.5,
+    "rate": 1.0
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c50",
+   "who": "z",
+   "emo": "question",
+   "text": "なんでなのだ！？ ボールが増えただけなのだ！",
+   "speech": "なんでなのだ！？ ボールが、増えただけなのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "me_ten"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c51",
+   "who": "m",
+   "emo": "normal",
+   "text": "ポイントは、重いボールから軽いボールへの、勢いのバトンタッチ。",
+   "speech": "ポイントは、重いボールから、軽いボールへの、勢いの、バトンタッチ。",
+   "slide": {
+    "type": "formula",
+    "f": "重いボール → 軽いボール",
+    "note": "床ではね返った勢いを、上へ上へと手渡す"
+   },
+   "demo": null,
+   "se": [
+    "shakin"
+   ],
+   "fx": [
+    "zoom"
+   ],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c52",
+   "who": "m",
+   "emo": "normal",
+   "text": "床ではね返ったバスケットボールが、落ちてくるテニスボールにぶつかって、ほとんど全部の勢いを渡すの。",
+   "speech": "床で、はね返ったバスケットボールが、落ちてくる、テニスボールにぶつかって、ほとんど全部の勢いを、渡すの。",
+   "slide": null,
+   "demo": {
+    "src": "ballstack",
+    "from": 3.3,
+    "to": 4.6,
+    "rate": 0.4
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c53",
+   "who": "m",
+   "emo": "normal",
+   "text": "軽いほうは、理想的には3倍の速さで飛び出す。高さは速さの2乗だから、9倍よ。",
+   "speech": "軽いほうは、理想的には、3倍の速さで、飛び出す。高さは、速さの2乗だから、9倍よ。",
+   "slide": {
+    "type": "formula",
+    "f": "速さ 3倍 → 高さ 9倍",
+    "note": "高さは、速さの2乗に比例"
+   },
+   "demo": null,
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c54",
+   "who": "z",
+   "emo": "hirameki",
+   "text": "それを段ごとにくり返すから、どんどん速くなるのだ！",
+   "speech": "それを、段ごとに、くり返すから、どんどん、速くなるのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "hirameki"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c55",
+   "who": "m",
+   "emo": "happy",
+   "text": "そのかわり、下のバスケットボールは、勢いを渡して、ほとんど跳ねなくなるのよ。",
+   "speech": "そのかわり、下のバスケットボールは、勢いを渡して、ほとんど、跳ねなくなるのよ。",
+   "slide": null,
+   "demo": {
+    "src": "ballstack",
+    "from": 12.2,
+    "to": 13.0,
+    "rate": 0.5
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c56",
+   "who": "z",
+   "emo": "wink",
+   "text": "よーし、10段重ねて、宇宙までとばすのだ！",
+   "speech": "よーし、10段重ねて、宇宙まで、とばすのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c57",
+   "who": "m",
+   "emo": "think",
+   "text": "危ないからやめなさい！ 試すなら、外で、まずは2段からね。",
+   "speech": "危ないから、やめなさい！ 試すなら、外で、まずは、2段からね。",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "tsukkomi"
+   ],
+   "fx": [
+    "shake",
+    "stop"
+   ],
+   "pop": "危ない！",
+   "fxat": 0.0,
+   "chapter": "03 何段重ねたら天井に届く？"
+  },
+  {
+   "id": "c58",
+   "who": "m",
+   "emo": "happy",
+   "text": "まとめ！ 卵はアーチ形で力を分ける。すべり出す角度は、重さじゃなくてミューで決まる。",
+   "speech": "まとめ！ 卵は、アーチ形で、力を分ける。すべり出す角度は、重さじゃなくて、ミューで決まる。",
+   "slide": {
+    "type": "summary",
+    "items": [
+     "卵はアーチ形で力を分ける（4個で本18冊）",
+     "すべり出す角度は μ で決まる（重さは無関係）",
+     "重い→軽いへ勢いを渡すと、高く跳ぶ"
+    ],
+    "n": 2
+   },
+   "demo": null,
+   "se": [
+    "switch"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c59",
+   "who": "z",
+   "emo": "happy",
+   "text": "重いボールから軽いボールへ、勢いのバトンタッチなのだ！",
+   "speech": "重いボールから軽いボールへ、勢いのバトンタッチなのだ！",
+   "slide": {
+    "type": "summary",
+    "items": [
+     "卵はアーチ形で力を分ける（4個で本18冊）",
+     "すべり出す角度は μ で決まる（重さは無関係）",
+     "重い→軽いへ勢いを渡すと、高く跳ぶ"
+    ],
+    "n": 3,
+    "cont": true
+   },
+   "demo": null,
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c60",
+   "who": "m",
+   "emo": "normal",
+   "text": "ずんだもん、何問正解した？",
+   "speech": "ずんだもん、何問正解した？",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c61",
+   "who": "z",
+   "emo": "question",
+   "text": "……0問なのだ。",
+   "speech": "……0問なのだ。",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "manuke"
+   ],
+   "fx": [],
+   "pop": "0問…",
+   "fxat": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c62",
+   "who": "m",
+   "emo": "happy",
+   "text": "でしょうね。みんなは何問当たったか、コメントで教えてね。",
+   "speech": "でしょうね。みんなは、何問当たったか、コメントで、教えてね。",
+   "slide": {
+    "type": "question",
+    "q": "何問当たった？\nコメント欄で教えて！"
+   },
+   "demo": null,
+   "se": [
+    "kira"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c63",
+   "who": "z",
+   "emo": "happy",
+   "text": "チャンネル登録もよろしくなのだ！",
+   "speech": "チャンネル登録もよろしくなのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "@end:chanchan"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "chapter": "まとめ"
+  }
+ ]
+}
