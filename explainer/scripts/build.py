@@ -197,7 +197,7 @@ def build(ep_id: str):
 
     last_auto = [-999]
 
-    def auto_sfx(name, at, rel=1.0, length=None, gap=120):
+    def auto_sfx(name, at, rel=1.0, length=None, gap=180):
         """図の切りかえ・赤枠などで自動で鳴らす音。前の自動音から gap フレーム以内なら鳴らさない（鳴らしすぎ防止）"""
         if at - last_auto[0] < gap:
             return
@@ -300,7 +300,7 @@ def build(ep_id: str):
             add_sfx("machdash1", t - 6, 0.5, 14)
             add_sfx(spec.get("sfx", "title1"), t + 2, 0.75, 26)
             ln, adv = make_line({"text": spec.get("text", ""), "say": spec.get("say") or say_of(spec["title"]), "pose": spec.get("pose", "cheer"),
-                                 **{k: spec[k] for k in ("bgmAlt", "bgmCut") if k in spec}}, t + 24)
+                                 **{k: spec[k] for k in ("bgmAlt", "bgmAltVolume", "bgmCut") if k in spec}}, t + 24)
             sc["lines"].append(ln)
             sc["dur"] = 24 + adv + 6
             t += sc["dur"]
@@ -399,7 +399,14 @@ def bgm_bed(ep, tl, out: Path):
         chain = o
     # 別の曲に切りかえる区間は、もとの曲を0.4秒で下げて、終わったら0.5秒でもどす
     alts = tl.get("bgmAlts", [])
-    mute = "".join(f"*(1-min(clip((t-{a})/0.4,0,1),clip(({e}+0.5-t)/0.5,0,1)))" for a, e, _, _ in alts)
+    # 続けて別の曲に切りかえるときは、そのあいだに元の曲がもどってこないよう区間をつなげる
+    spans = []
+    for a, e, _, _ in alts:
+        if spans and a - spans[-1][1] < 0.8:
+            spans[-1][1] = max(spans[-1][1], e)
+        else:
+            spans.append([a, e])
+    mute = "".join(f"*(1-min(clip((t-{a})/0.4,0,1),clip(({e}+0.5-t)/0.5,0,1)))" for a, e in spans)
     mvol = f",volume='1{mute}':eval=frame" if mute else ""
     filt.append(f"{chain}atrim=0:{total:.2f},afade=t=in:d=1.0,afade=t=out:st={total - 2.5:.2f}:d=2.5,volume={b.get('volume', 0.1)}{mvol}[main]")
     mix = ["[main]"]

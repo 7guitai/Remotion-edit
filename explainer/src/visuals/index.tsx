@@ -781,7 +781,7 @@ const Screen: React.FC<P> = ({v, w, h, accent}) => {
                   height: box[3] * ih + 16,
                   border: `${7 / sc}px solid #FF3B3B`,
                   borderRadius: 14 / sc,
-                  boxShadow: `0 0 0 ${3 / sc}px #FFFFFF`,
+                  boxShadow: `0 0 0 ${3 / sc}px #FFFFFF, 0 0 0 4000px ${dark ? 'rgba(10,10,16,0.5)' : 'rgba(255,255,255,0.55)'}`,
                   opacity: Math.min(1, bp * 1.4),
                   transform: `scale(${1.25 - 0.25 * bp})`,
                   boxSizing: 'border-box',

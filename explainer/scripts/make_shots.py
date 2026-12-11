@@ -402,16 +402,26 @@ def mistakes(md_path):
 PY_KW = r"\b(def|return|if|else|elif|for|in|import|from|as|not|and|or|None|True|False|with|while|lambda)\b"
 
 
-def code_file(name, rel, start, end, marks, title=None):
+def _cut(l, limit=74):
+    """画面の幅に入らない行は「…」で切る（全角は2文字分）"""
+    w = 0
+    for k, ch in enumerate(l):
+        w += 1 if ord(ch) < 128 else 2
+        if w > limit:
+            return l[:k].rstrip() + " …"
+    return l
+
+
+def code_file(name, rel, start, end, marks, title=None, cmt="#"):
     src = (ROOT / rel).read_text(encoding="utf-8").splitlines()
     rows = []
     for i in range(start - 1, min(end, len(src))):
-        l = src[i]
+        l = _cut(src[i])
         lead = len(l) - len(l.lstrip())
         body = l.lstrip()
         cm = ""
-        if "#" in body and not body.startswith(("'", '"')):
-            k = body.index("#")
+        if cmt in body and not body.startswith(("'", '"')):
+            k = body.index(cmt)
             body, cm = body[:k], body[k:]
         esc = E(body)
         esc = re.sub(r'(&quot;.*?&quot;|&#x27;.*?&#x27;)', r"<b class=s>\1</b>", esc)
@@ -456,10 +466,10 @@ def gitlog():
     fmt = "%h%x09%ct%x09%s"
     out = subprocess.check_output(["git", "log", f"--format={fmt}", "--", "."], cwd=ROOT, text=True).strip().splitlines()
     # 採点（直す前の点数）と、コミットの要点（英語のメッセージを日本語に要約）
-    before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.4", "v7": "?"}
+    before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.4", "v7": "7.3"}
     gist = {"v2": "音量バランス・本物の画面・まばたき", "v3": "本物の作業画面・BGMの「間」・音割れ対策",
             "v4": "直す前と後の映像・編集画面の録画・口パク", "v5": "8点の話の回収・直した記録・費用の内訳",
-            "v6": "文字の見切れ・読み間違い・効果音を減らす", "v7": "?"}
+            "v6": "文字の見切れ・読み間違い・効果音を減らす", "v7": "章ごとのBGM・ズームの見切れ・点数の発表"}
     rows = []
     for ln in reversed(out):
         h, ts, subj = ln.split("\t", 2)
@@ -477,8 +487,8 @@ def gitlog():
                  f"<div class=cm><div class=sj>{E(subj)}</div><div class=meta><b>{h}</b>　{t}　{nf}ファイル・+{ni}行</div></div></div>")
     css = """body { background: #1E1F26; font-family: R; color: #D8DAE5; padding: 22px 30px; }
     .hd { font-family: monospace; font-size: 28px; color: #8BE38B; margin-bottom: 8px; } .hd span { font-family: R; color: #A9ACBD; font-size: 22px; }
-    .row { display: flex; gap: 16px; align-items: center; padding: 9px 6px; border-bottom: 2px solid #34364A; }
-    .sc { width: 196px; flex-shrink: 0; white-space: nowrap; font-size: 54px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 40px; color: #A9ACBD; margin-left: 6px; }
+    .row { display: flex; gap: 16px; align-items: center; padding: 5px 6px; border-bottom: 2px solid #34364A; }
+    .sc { width: 196px; flex-shrink: 0; white-space: nowrap; font-size: 50px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 40px; color: #A9ACBD; margin-left: 6px; }
     .vv { width: 64px; flex-shrink: 0; font-family: monospace; font-size: 34px; font-weight: 700; color: #8BE38B; }
     .meta { font-size: 21px; color: #A9ACBD; margin-top: 2px; } .meta b { color: #FFD866; font-family: monospace; font-size: 23px; }
     .sj { font-size: 35px; font-weight: 800; line-height: 1.22; color: #F2F3F8; white-space: nowrap; }"""
@@ -560,7 +570,8 @@ def main(ep_id):
                 prompt(), gitlog(), brief(),
                 code_file("code_key", "scripts/key_sprites.py", 20, 39, {"thr": (29, 31), "green": (23, 24)}),
                 code_file("code_talk", "scripts/make_talk.py", 27, 45, {"erase": (29, 33), "draw": (43, 45)}),
-                code_file("code_blink", "scripts/make_blink.py", 58, 70, {"fill": (63, 64), "line": (65, 69)})]
+                code_file("code_blink", "scripts/make_blink.py", 58, 70, {"fill": (63, 64), "line": (65, 69)}),
+                code_file("code_icon", "src/visuals/svgIcons.tsx", 3, 21, {"cm": (3, 3), "width": (4, 6)}, cmt="//")]
     elif ep_id == "ep02":
         jobs = [medians(), scatter(), rule_doc()]
     elif ep_id == "ep03":

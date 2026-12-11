@@ -135,7 +135,7 @@ const CardView: React.FC<{card: IntroCard; character: string; lines: Line[]; idx
                 <Img src={staticFile(card.clip)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
               )}
               {card.clipLabel ? (
-                <div style={{position: 'absolute', left: 12, top: 10, background: C.coral, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 30, padding: '2px 16px', borderRadius: 10, border: `3px solid ${C.navy}`}}>{card.clipLabel}</div>
+                <div style={{position: 'absolute', left: 12, top: 10, background: C.coral, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 40, padding: '4px 18px', borderRadius: 12, border: `4px solid ${C.navy}`, boxShadow: '4px 5px 0 rgba(34,48,92,0.35)'}}>{card.clipLabel}</div>
               ) : null}
             </div>
           ) : null}
