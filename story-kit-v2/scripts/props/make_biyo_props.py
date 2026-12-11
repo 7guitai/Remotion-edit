@@ -61,6 +61,13 @@ def book(name="biyo_book.png", show_noon=True):
     im.save(S / name)
 
 
+def book_mark():  # 12:00 の行を赤い枠で囲む（真相のカット）
+    im = Image.open(S / "biyo_book.png").convert("RGBA")
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([30, 398, im.width - 30, 535], 24, outline="#e0281e", width=14)
+    im.save(S / "biyo_book_mark.png")
+
+
 def book_top():
     im = Image.open(S / "biyo_book.png")
     im.crop((0, 0, im.width, 400)).save(S / "biyo_book_top.png")
@@ -107,6 +114,8 @@ def card():
 if __name__ == "__main__":
     book()
     book_top()
+    book_mark()
+    book("biyo_book_plain.png", show_noon=False)
     rule()
     fusen()
     card()

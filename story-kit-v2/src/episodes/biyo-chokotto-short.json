@@ -30,7 +30,7 @@
  "seCredit": "効果音ラボ",
  "illustrations": {
   "story": {
-   "credit": "いらすとや（一部の背景は画像生成AIで作成）"
+   "credit": "いらすとや"
   }
  },
  "cast": {
@@ -40,11 +40,8 @@
    "biyo"
   ],
   "firstFrame": "scene",
-  "thumbAt": 0.0,
-  "generated": [
-   "biyo_bg1.jpg",
-   "biyo_bg2.jpg"
-  ]
+  "thumbAt": 30.0,
+  "generated": []
  },
  "description": "38歳、3年ぶりの再就職。やっと届いた最終面接の案内。なのに駅前の美容室の店長は、子連れの私の予約だけ受けてくれない。面接3日前、ついに声を荒げて店を飛び出し――。\n忘れ物を取りに戻った昼過ぎ、受付の予約帳で見たものとは。\n\n※このお話はオリジナルのフィクションです。",
  "hashtags": [
@@ -65,18 +62,20 @@
    "layers": [
     {
      "src": "hi/bmom_cry.png",
-     "x": 290,
-     "y": 540,
-     "w": 720,
+     "x": 300,
+     "y": 600,
+     "w": 460,
+     "keep": true,
      "srcW": 944,
      "char": true,
      "enter": "none"
     },
     {
      "src": "hi/biyo_smile.png",
-     "x": 800,
-     "y": 545,
-     "w": 720,
+     "x": 790,
+     "y": 820,
+     "w": 540,
+     "keep": true,
      "srcW": 836,
      "char": true,
      "enter": "none"
@@ -88,15 +87,15 @@
    "marks": [
     {
      "type": "sweat",
-     "x": 980,
-     "y": 635,
+     "x": 962.8,
+     "y": 910,
      "size": 110
     },
     {
      "type": "accent",
-     "x": 800,
-     "y": 695,
-     "size": 396
+     "x": 790,
+     "y": 970,
+     "size": 297
     }
    ],
    "se": {
@@ -151,8 +150,9 @@
     {
      "src": "hi/bmom_smile.png",
      "x": 540,
-     "y": 540,
-     "w": 980,
+     "y": 570,
+     "w": 480,
+     "keep": true,
      "srcW": 946,
      "char": true,
      "enter": "none"
@@ -172,8 +172,9 @@
     {
      "src": "hi/bmom_laugh.png",
      "x": 540,
-     "y": 540,
-     "w": 980,
+     "y": 570,
+     "w": 480,
+     "keep": true,
      "srcW": 942,
      "char": true,
      "enter": "none"
@@ -184,8 +185,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 853.6,
-     "y": 630,
+     "x": 693.6,
+     "y": 660,
      "size": 130,
      "at": 0.15
     }
@@ -206,9 +207,10 @@
    "layers": [
     {
      "src": "hi/bmom_smile.png",
-     "x": 540,
-     "y": 540,
-     "w": 980,
+     "x": 720,
+     "y": 700,
+     "w": 420,
+     "keep": true,
      "enter": "none",
      "srcW": 946,
      "char": true
@@ -265,8 +267,9 @@
     {
      "src": "hi/bmom_angry.png",
      "x": 540,
-     "y": 540,
-     "w": 980,
+     "y": 570,
+     "w": 480,
+     "keep": true,
      "srcW": 944,
      "char": true,
      "enter": "none"
@@ -277,8 +280,8 @@
    "marks": [
     {
      "type": "word",
-     "x": 853.6,
-     "y": 630,
+     "x": 693.6,
+     "y": 660,
      "size": 120,
      "text": "プツッ",
      "at": 0.2
@@ -403,8 +406,9 @@
     {
      "src": "hi/bmom_smile.png",
      "x": 540,
-     "y": 540,
-     "w": 980,
+     "y": 570,
+     "w": 480,
+     "keep": true,
      "srcW": 946,
      "char": true,
      "enter": "none"
@@ -427,18 +431,20 @@
    "layers": [
     {
      "src": "hi/bmom_smile.png",
-     "x": 290,
-     "y": 540,
-     "w": 720,
+     "x": 300,
+     "y": 600,
+     "w": 460,
+     "keep": true,
      "srcW": 946,
      "char": true,
      "enter": "none"
     },
     {
      "src": "hi/biyo_cry.png",
-     "x": 800,
-     "y": 550,
-     "w": 720,
+     "x": 790,
+     "y": 820,
+     "w": 540,
+     "keep": true,
      "at": 0.2,
      "enter": "none",
      "srcW": 838,
@@ -493,18 +499,19 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "biyo_book_top.png",
+     "src": "biyo_clock.png",
      "x": 470,
      "y": 600,
-     "w": 900,
+     "w": 700,
      "outline": false,
-     "srcW": 1200,
+     "enter": "pop",
+     "srcW": 840,
      "char": false
     },
     {
      "src": "hi/bmom_smile.png",
      "x": 800,
-     "y": 840,
+     "y": 1240,
      "w": 560,
      "srcW": 946,
      "char": true,
@@ -517,7 +524,7 @@
     {
      "type": "exclaim",
      "x": 979.2,
-     "y": 930,
+     "y": 1330,
      "size": 150,
      "at": 0.2
     }
@@ -636,9 +643,10 @@
    "layers": [
     {
      "src": "hi/bmom_cry.png",
-     "x": 600,
-     "y": 540,
-     "w": 860,
+     "x": 760,
+     "y": 570,
+     "w": 420,
+     "keep": true,
      "at": 0.25,
      "enter": "none",
      "srcW": 944,
@@ -646,11 +654,12 @@
     },
     {
      "src": "baby_shoes.png",
-     "x": 290,
-     "y": 620,
+     "x": 300,
+     "y": 1180,
      "w": 440,
      "outline": false,
      "enter": "drop",
+     "keep": true,
      "srcW": 674,
      "char": false
     }
@@ -674,8 +683,9 @@
     {
      "src": "hi/bmom_cry.png",
      "x": 540,
-     "y": 540,
-     "w": 980,
+     "y": 570,
+     "w": 480,
+     "keep": true,
      "enter": "none",
      "srcW": 944,
      "char": true
@@ -697,7 +707,7 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "biyo_book.png",
+     "src": "biyo_book_top.png",
      "x": 470,
      "y": 600,
      "w": 900,
@@ -709,7 +719,7 @@
     {
      "src": "hi/bmom_cry.png",
      "x": 800,
-     "y": 1185,
+     "y": 840,
      "w": 560,
      "srcW": 944,
      "char": true,
@@ -728,33 +738,25 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "biyo_book.png",
-     "x": 470,
-     "y": 600,
-     "w": 900,
+     "src": "biyo_book_mark.png",
+     "x": 540,
+     "y": 640,
+     "w": 1000,
      "outline": false,
+     "enter": "pop",
+     "keep": true,
      "srcW": 1200,
      "char": false
     },
     {
      "src": "hi/bmom_cry.png",
-     "x": 800,
-     "y": 1185,
-     "w": 560,
+     "x": 860,
+     "y": 1330,
+     "w": 300,
+     "keep": true,
      "srcW": 944,
      "char": true,
      "enter": "none"
-    },
-    {
-     "src": "ring_red.png",
-     "x": 290,
-     "y": 620,
-     "w": 380,
-     "outline": false,
-     "at": 0.25,
-     "enter": "pop",
-     "srcW": 600,
-     "char": false
     }
    ],
    "bg": "biyo_bg2.jpg",
@@ -769,9 +771,9 @@
    "marks": [
     {
      "type": "accent",
-     "x": 800,
-     "y": 1335,
-     "size": 308
+     "x": 860,
+     "y": 1480,
+     "size": 165
     }
    ]
   },
@@ -1179,8 +1181,9 @@
     {
      "src": "hi/bmom_cry.png",
      "x": 540,
-     "y": 540,
-     "w": 980,
+     "y": 570,
+     "w": 480,
+     "keep": true,
      "srcW": 944,
      "char": true,
      "enter": "none"
@@ -1190,8 +1193,8 @@
    "marks": [
     {
      "type": "sweat",
-     "x": 853.6,
-     "y": 630,
+     "x": 693.6,
+     "y": 660,
      "size": 110
     }
    ],
@@ -1238,8 +1241,9 @@
     {
      "src": "hi/bmom_laugh.png",
      "x": 540,
-     "y": 540,
-     "w": 980,
+     "y": 570,
+     "w": 480,
+     "keep": true,
      "srcW": 942,
      "char": true,
      "enter": "none"
@@ -1250,8 +1254,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 853.6,
-     "y": 630,
+     "x": 693.6,
+     "y": 660,
      "size": 130,
      "at": 0.15
     }
@@ -1308,18 +1312,20 @@
    "layers": [
     {
      "src": "hi/bmom_laugh.png",
-     "x": 290,
-     "y": 540,
-     "w": 720,
+     "x": 300,
+     "y": 600,
+     "w": 460,
+     "keep": true,
      "srcW": 942,
      "char": true,
      "enter": "none"
     },
     {
      "src": "hi/biyo_laugh.png",
-     "x": 800,
-     "y": 547,
-     "w": 720,
+     "x": 790,
+     "y": 820,
+     "w": 540,
+     "keep": true,
      "at": 0.15,
      "enter": "none",
      "srcW": 836,
@@ -1407,18 +1413,20 @@
    "layers": [
     {
      "src": "hi/bmom_laugh.png",
-     "x": 290,
-     "y": 540,
-     "w": 720,
+     "x": 300,
+     "y": 600,
+     "w": 460,
+     "keep": true,
      "srcW": 942,
      "char": true,
      "enter": "none"
     },
     {
      "src": "hi/biyo_laugh.png",
-     "x": 800,
-     "y": 547,
-     "w": 720,
+     "x": 790,
+     "y": 820,
+     "w": 540,
+     "keep": true,
      "at": 0.15,
      "enter": "none",
      "srcW": 836,
@@ -1430,8 +1438,8 @@
    "marks": [
     {
      "type": "sparkle",
-     "x": 980,
-     "y": 637,
+     "x": 962.8,
+     "y": 910,
      "size": 130,
      "at": 0.3
     }
@@ -1439,5 +1447,12 @@
    "speed": 1.2,
    "shot": "panR"
   }
- ]
+ ],
+ "thumb": {
+  "char": "bmom_angry.png",
+  "text": "子持ちは\n迷惑ですか！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ }
 }

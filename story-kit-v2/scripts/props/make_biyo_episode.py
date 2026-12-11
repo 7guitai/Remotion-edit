@@ -5,7 +5,7 @@
 台本は Gemini（agy-ask・Neon）が「一番最後の患者」の型で書き、第三者採点 7.0 → Gemini の修正案（設定のリアリティ）を入れた版。
 主人公＝38 歳で再就職を目指す母（いらすとや「ベビーカーを押すお母さんの表情イラスト『喜怒哀楽』」bmom_*・全身でベビーカー）、
 店長＝「いろいろな表情の紙に何かを書く人（男性）」biyo_*（予約帳に書く）。
-背景は Gemini の画像生成（人物なし・文字なし）：biyo_bg1.jpg（店内）、biyo_bg2.jpg（受付）。小物は make_biyo_props.py。
+背景は make_biyo_bg.py で PIL 描画：biyo_bg1.jpg（店内）、biyo_bg2.jpg（受付）。小物は make_biyo_props.py。
 声：私（ナレと私）＝春日部つむぎ 8、店長＝玄野武宏 11。
 """
 import json
@@ -76,8 +76,12 @@ def pface(src, **kw):  # 私（ベビーカーごとの全身絵）の上半身�
     return L(src, x=540, y=600, w=1400, **kw)
 
 
-def full(src, x=420, y=700, w=480, **kw):  # 私の全身（ベビーカーごと）
-    return L(src, x=x, y=y, w=w, **kw)
+def full(src, x=540, y=570, w=480, **kw):  # 私の全身（ベビーカーごと・引き）。jiwatto.py で大きくしない
+    return L(src, x=x, y=y, w=w, keep=True, **kw)
+
+
+def two(m, t, **kw):  # 2 ショット（左に私の全身、右に店長）
+    return [full(m, x=300, y=600, w=460, anim="none"), L(t, x=790, y=820, w=540, keep=True, **kw)]
 
 
 def se(file, at=0.0, volume=0.6):
@@ -110,18 +114,18 @@ BOOK_TOP = lambda **kw: P("biyo_book_top.png", kw.pop("x", 540), kw.pop("y", 900
 slides = [
     # ---- A：理不尽（0 フレーム目＝受付で予約を断る店長と、ベビーカーの私）
     cut("M", "予約はもう\n受けられません",
-        [full("bmom_cry.png", x=310, y=700, w=470, anim="none"), L("biyo_smile.png", x=790, y=900, w=560, anim="none")],
+        two("bmom_cry.png", "biyo_smile.png", anim="none"),
         bg=UKE, marks=[mk("sweat", 430, 760, 110)], se=se("don-1.mp3", 0, 0.5), zoom="in", intonation=0.7, pitch=-0.03),
     cut("W", "面接3日前なのに\nまた私だけ拒否…", [pface("bmom_cry.png")], fx="gloom",
         marks=[mk("gloomLines", 250, 760, 120)], se=se("shock1.mp3", 0, 0.45), intonation=0.85),
-    cut("N", "38歳で再就職\nブランクは3年", [full("bmom_smile.png", x=540, y=720, w=470, anim="none")], bg=HOME, bgBlur=True, zoom="left"),
-    cut("N", "やっと届いた\n最終面接の案内", [full("bmom_laugh.png", x=540, y=720, w=470, anim="hop")], bg=HOME, bgBlur=True,
+    cut("N", "38歳で再就職\nブランクは3年", [full("bmom_smile.png", anim="none")], bg=HOME, bgBlur=True, zoom="left"),
+    cut("N", "やっと届いた\n最終面接の案内", [full("bmom_laugh.png", anim="hop")], bg=HOME, bgBlur=True,
         marks=[mk("sparkle", 820, 900, 130, at=0.15)], se=se("kira2.mp3", 0, 0.45), zoom="in"),
-    cut("N", "伸びた髪を切りに\n駅前の美容室へ", [full("bmom_smile.png", x=700, y=760, w=430, anim="none", enter="slideL")], bg=SALON,
+    cut("N", "伸びた髪を切りに\n駅前の美容室へ", [full("bmom_smile.png", x=720, y=700, w=420, anim="none", enter="slideL")], bg=SALON,
         se=se("papa1.mp3", 0, 0.4), zoom="right"),
     cut("N", "先月 娘の熱で\n当日キャンセルした", [pface("bmom_cry.png", anim="nod")], fx="gloom",
         marks=[mk("sweat", 860, 760, 120)], se=se("shock2.mp3", 0, 0.35)),
-    cut("N", "それから電話しても\n予約が取れない", [full("bmom_angry.png", x=540, y=720, w=470, anim="none")], bg=HOME, bgBlur=True,
+    cut("N", "それから電話しても\n予約が取れない", [full("bmom_angry.png", anim="none")], bg=HOME, bgBlur=True,
         marks=[mk("word", 820, 1150, 120, text="プツッ", at=0.2)], se=se("don-1.mp3", 0.15, 0.5), zoom="in"),
     cut("M", "予約はちょっと…\n空いてたらどうぞ", [bust("biyo_cry.png", anim="none")], bg=UKE, bgBlur=True,
         marks=[mk("sweat", 820, 800, 110)], intonation=0.8),
@@ -130,13 +134,12 @@ slides = [
     cut("W", "私だけ嫌われた…\nでも行くしかない", [pface("bmom_cry.png")], fx="gloom",
         marks=[mk("gloomLines", 250, 760, 120)], se=se("shock1.mp3", 0, 0.45), intonation=0.85),
     # ---- 面接の 3 日前・爆発
-    cut("N", "面接3日前の昼\n娘を連れて店へ", [full("bmom_smile.png", x=540, y=720, w=470, anim="hop")], bg=SALON,
+    cut("N", "面接3日前の昼\n娘を連れて店へ", [full("bmom_smile.png", anim="hop")], bg=SALON,
         se=se("papa1.mp3", 0, 0.4), zoom="in"),
-    cut("W", "今日だけ\nお願いできますか", [full("bmom_smile.png", x=320, y=720, w=440, anim="nod"),
-                                     L("biyo_cry.png", x=790, y=900, w=540, at=0.2, enter="slideR")], bg=UKE, intonation=1.15),
+    cut("W", "今日だけ\nお願いできますか", two("bmom_smile.png", "biyo_cry.png", at=0.2, enter="slideR"), bg=UKE, intonation=1.15),
     cut("M", "今はちょっと\n手が離せない", [face("biyo_cry.png", anim="none")], fx="gloom",
         marks=[mk("sweat", 860, 820, 120)], se=se("don-1.mp3", 0, 0.5), intonation=0.85, speed=1.2),
-    cut("N", "時計はまだ11時半\n待合はガラガラ", [P("biyo_book_top.png", 540, 860, 1000)], bg=SALON, bgBlur=True,
+    cut("N", "時計はまだ11時半\n待合はガラガラ", [P("biyo_clock.png", 540, 700, 700, enter="pop")], bg=SALON, bgBlur=True,
         marks=[mk("exclaim", 880, 860, 150, at=0.2)], se=se("surprise1.mp3", 0.15, 0.5), zoom="right"),
     cut("W", "子持ちは迷惑って\nことですよね…", [pface("bmom_angry.png", anim="shake")], fx="burstRed",
         marks=[mk("anger", 880, 760, 150)], se=se("tsukkomi-1.mp3", 0, 0.65), intonation=1.45, pitch=0.04, speed=1.2),
@@ -144,14 +147,14 @@ slides = [
         marks=[mk("sweat", 820, 800, 120)], intonation=1.2, speed=1.3),
     cut("W", "もう結構です！\n二度と来ません！", [L("bmom_angry.png", x=540, y=560, w=1650, anim="shake")], fx="shuchu", fxColor="#b3121b",
         se=se("text-impact3.mp3", 0, 0.7), intonation=1.6, pitch=0.05, speed=1.2, camera="shake"),
-    cut("N", "娘の靴を忘れたまま\n店を飛び出した", [P("baby_shoes.png", 540, 900, 620, enter="drop"),
-                                       full("bmom_cry.png", x=820, y=960, w=330, at=0.25, enter="slideR")], bg=UKE, bgBlur=True,
+    cut("N", "娘の靴を忘れたまま\n店を飛び出した", [P("baby_shoes.png", 300, 1180, 440, enter="drop", keep=True),
+                                       full("bmom_cry.png", x=760, w=420, at=0.25, enter="slideR")], bg=UKE, bgBlur=True,
         se=se("shock2.mp3", 0, 0.5)),
     # ---- B：真相（私が自分で見つける）
-    cut("N", "昼過ぎ 取りに戻り\nそっと扉を開けた", [full("bmom_cry.png", x=760, y=860, w=380, anim="none", enter="slideL")], bg=SALON,
+    cut("N", "昼過ぎ 取りに戻り\nそっと扉を開けた", [full("bmom_cry.png", anim="none", enter="slideL")], bg=SALON,
         se=se("papa1.mp3", 0, 0.4), zoom="in"),
-    cut("N", "店長は奥で電話中\n受付に予約帳", [BOOK(enter="fade")], bg=UKE, bgBlur=True, zoom="in"),
-    cut("N", "毎日12時の欄に\n鉛筆で佐藤様", [P("biyo_book.png", 540, 640, 1900), P("ring_red.png", 540, 1000, 380, at=0.25, enter="pop")],
+    cut("N", "店長は奥で電話中\n受付に予約帳", [BOOK_TOP(enter="fade")], bg=UKE, bgBlur=True, zoom="in"),
+    cut("N", "毎日12時の欄に\n鉛筆で佐藤様", [P("biyo_book_mark.png", 540, 640, 1000, enter="pop", keep=True), full("bmom_cry.png", x=860, y=1330, w=300)],
         bg=UKE, bgBlur=True, flash=True, se=se("text-impact3.mp3", 0, 0.6), zoom="in"),
     cut("W", "えっ…！？\n全部 私の名前", [pface("bmom_cry.png")], fx="shuchu", fxColor="#1b1b1b", flash=True,
         se=se("surprise1.mp3", 0, 0.55), intonation=1.3, hold=0.4),
@@ -174,24 +177,23 @@ slides = [
     cut("M", "あんな思いだけは\nさせたくなくて", [face("biyo_cry.png", anim="shake")], fx="gloom",
         marks=[mk("gloomLines", 250, 760, 120)], se=se("shock2.mp3", 0, 0.4), intonation=0.95, speed=1.1, hold=0.4),
     cut("N", "こらえていた涙が\n一気にあふれた", [pface("bmom_cry.png")], fx="gloom", se=se("shock2.mp3", 0, 0.35)),
-    cut("W", "ひどいこと言って\nごめんなさい", [full("bmom_cry.png", x=540, y=720, w=470, anim="bow")], bg=SALON,
+    cut("W", "ひどいこと言って\nごめんなさい", [full("bmom_cry.png", anim="bow")], bg=SALON,
         marks=[mk("sweat", 760, 760, 110)], intonation=0.9, speed=1.05, hold=0.3),
     # ---- C：二つ目の山・回収
     cut("M", "ほら座って\n面接用に切ろう", [L("biyo_laugh.png", x=540, y=720, w=900, anim="nod")], bg=SALON, bgBlur=True,
         se=se("kira2.mp3", 0, 0.45), intonation=1.3),
-    cut("N", "鏡の中の私が\n3年ぶりに笑ってた", [full("bmom_laugh.png", x=540, y=720, w=470, anim="hop")], bg=SALON,
+    cut("N", "鏡の中の私が\n3年ぶりに笑ってた", [full("bmom_laugh.png", anim="hop")], bg=SALON,
         fx="sparkle", marks=[mk("sparkle", 830, 880, 130, at=0.15)], se=se("correct2.mp3", 0, 0.45)),
     cut("N", "一週間後\n採用の電話が鳴った", [pface("bmom_laugh.png", anim="hop")], fx="burstYellow",
         marks=[mk("word", 820, 1250, 140, text="やった！", at=0.2)], se=se("correct2.mp3", 0, 0.5), intonation=1.3),
-    cut("W", "店長！ 来週の\n予約をお願いします", [full("bmom_laugh.png", x=320, y=720, w=440, anim="none"),
-                                         L("biyo_laugh.png", x=790, y=900, w=540, at=0.15, enter="pop")], bg=UKE,
+    cut("W", "店長！ 来週の\n予約をお願いします", two("bmom_laugh.png", "biyo_laugh.png", at=0.15, enter="pop"), bg=UKE,
         intonation=1.35),
     cut("M", "予約はもう\n受けられません", [bust("biyo_laugh.png", anim="nod")], bg=UKE, bgBlur=True,
         se=se("kira2.mp3", 0, 0.45), intonation=1.35, pitch=0.02, speed=1.0, hold=0.2),
     cut("M", "しんどい日の12時\nいつでもおいで", [face("biyo_laugh.png")], fx="burstYellow",
         marks=[mk("heart", 860, 820, 130, at=0.15)], se=se("heart2.mp3", 0.05, 0.45), intonation=1.3, speed=1.0),
     cut("N", "世界一あたたかい\n予約拒否だった",
-        [full("bmom_laugh.png", x=310, y=700, w=470), L("biyo_laugh.png", x=790, y=900, w=540, at=0.15, enter="pop")],
+        two("bmom_laugh.png", "biyo_laugh.png", at=0.15, enter="pop"),
         bg=SALON, fx="sparkle", marks=[mk("sparkle", 540, 760, 130, at=0.3)], speed=1.2),
 ]
 
@@ -211,9 +213,10 @@ ep = {
     "bgm": BGM("morning_sharou.mp3", "Morning", "しゃろう", 2445),
     "bgmVolume": 0.2,
     "seCredit": "効果音ラボ",
-    "illustrations": {"story": {"credit": "いらすとや（一部の背景は画像生成AIで作成）"}},
+    "illustrations": {"story": {"credit": "いらすとや"}},
     "cast": {"protagonist": "bmom", "type": "mother-30s", "others": ["biyo"], "firstFrame": "scene",
-             "thumbAt": 0.0, "generated": ["biyo_bg1.jpg", "biyo_bg2.jpg"]},
+             "thumbAt": 30.0, "generated": []},
+    "thumb": {"char": "bmom_angry.png", "text": "子持ちは\n迷惑ですか！？", "cap": "pink", "bg": "red", "mark": "anger"},
     "description": "38歳、3年ぶりの再就職。やっと届いた最終面接の案内。なのに駅前の美容室の店長は、子連れの私の予約だけ受けてくれない。面接3日前、ついに声を荒げて店を飛び出し――。\n忘れ物を取りに戻った昼過ぎ、受付の予約帳で見たものとは。\n\n※このお話はオリジナルのフィクションです。",
     "hashtags": ["ちょこっと日和", "泣ける話", "感動", "美容室", "ママ", "Shorts"],
     "slides": slides,

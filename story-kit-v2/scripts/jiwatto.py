@@ -50,6 +50,9 @@ def hi(src):
 def place_char(l, w_max, x):
     l["src"] = hi(l["src"])
     iw, ih = size(l["src"])
+    if l.get("keep"):  # 台本で決めた位置・大きさのまま（全身・引きの絵）
+        l.update({"srcW": iw, "char": True})
+        return l
     w = int(min(ZMAX * iw, w_max))
     h = w * ih / iw
     y = int(max(SCREEN_H - h * 0.95, HEAD + 240))
@@ -107,6 +110,9 @@ def main():
         key = any(l["w"] >= 650 for l in props)  # 鍵になる物（大きく見せる）
         for l in props:
             iw, ih = size(l["src"])
+            if l.get("keep"):
+                l.update({"srcW": iw, "char": False, "outline": l.get("outline", True)})
+                continue
             if key and l["w"] >= 650:
                 w = int(min(ZMAX * iw, 900, l["w"]))
                 l.update({"x": 540 if len(chars) == 0 else 470, "y": HEAD + 300})
@@ -118,12 +124,17 @@ def main():
             if key:
                 place_char(chars[0], 560, 800)
                 # 鍵の物の文字を顔で隠さない：人物は物の下端より下から出す
-                kp = max((l for l in props if l["w"] >= 650), key=lambda l: l["w"])
+                kp = max(props, key=lambda l: l["w"])
                 kw_, kh_ = size(kp["src"])
                 bottom = kp["y"] + kp["w"] * kh_ / kw_
-                chars[0]["y"] = int(max(chars[0]["y"], bottom - 60))
+                if not chars[0].get("keep"):
+                    chars[0]["y"] = int(max(chars[0]["y"], bottom - 60))
             else:
                 place_char(chars[0], 980 if not props else 860, 600 if props else 540)
+        elif len(chars) >= 2 and all(l.get("keep") for l in chars[:2]):
+            for l in chars[:2]:
+                place_char(l, 0, 0)
+            chars = chars[:2]
         elif len(chars) >= 2:
             place_char(chars[0], 720, 290)
             place_char(chars[1], 720, 800)
