@@ -63,8 +63,8 @@
   {
    "type": "story",
    "cap": "blue",
-   "text": "派遣は\n会議室に入るな",
-   "speech": "はけんは、会議室にはいるな",
+   "text": "資料だけ渡せ\n会議室に入るな",
+   "speech": "しりょうだけわたせ。会議室にはいるな",
    "seconds": 1.4,
    "speaker": 11,
    "bg": "scenes/bg/05.jpg",
@@ -334,8 +334,8 @@
   {
    "type": "story",
    "cap": "red",
-   "text": "現場の声だけは\n赤ペンで書く",
-   "speech": "げんばのこえだけは、あかペンで書く",
+   "text": "末尾の付箋だけ\n赤ペンで添えた",
+   "speech": "まつびのふせんだけ、あかペンでそえた",
    "seconds": 1.4,
    "speaker": 20,
    "bg": "scenes/bg/14.jpg",
@@ -672,8 +672,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "この赤ペンの欄\n誰が調べた？",
-   "speech": "この、あかペンのらん、だれが調べた？",
+   "text": "この付箋の字\n誰が書いた？",
+   "speech": "このふせんの字、だれが書いた？",
    "seconds": 1.4,
    "speaker": 53,
    "bg": "scenes/bg/20.jpg",
@@ -727,20 +727,20 @@
   {
    "type": "story",
    "cap": "blue",
-   "text": "そ、それは\nネットで適当に…",
-   "speech": "そ、それは、ネットでてきとうに",
+   "text": "俺が足で稼いだ\n現場の声です！",
+   "speech": "おれが足でかせいだ、げんばのこえです！",
    "seconds": 1.4,
    "speaker": 11,
    "bg": "scenes/bg/20.jpg",
    "layers": [
     {
-     "src": "hi/suit_man_cry.png",
+     "src": "hi/businessman8_niyari.png",
      "x": 540,
      "y": 860,
      "w": 640,
      "char": true,
-     "enter": "none",
-     "anim": "tremble",
+     "enter": "pop",
+     "anim": "wobble",
      "srcW": 900
     }
    ],
@@ -753,20 +753,22 @@
     0.45
    ],
    "shot": "bust",
+   "fx": "burstYellow",
    "marks": [
     {
-     "type": "sweat",
-     "x": 860,
-     "y": 860,
-     "size": 120
-    },
-    {
-     "type": "wavy",
-     "x": 540,
-     "y": 1250,
-     "size": 110
+     "type": "word",
+     "x": 830,
+     "y": 840,
+     "size": 120,
+     "text": "ドヤ",
+     "rot": 12
     }
    ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
    "intonation": 1.3
   },
   {
@@ -1049,8 +1051,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "赤ペンで書く癖\n君の資料だな？",
-   "speech": "あかペンで書くくせ、きみの資料だな？",
+   "text": "この付箋の癖\n君の字だな？",
+   "speech": "このふせんのくせ、きみの字だな？",
    "seconds": 1.4,
    "speaker": 53,
    "bg": "scenes/bg/20.jpg",
@@ -1094,14 +1096,14 @@
   {
    "type": "story",
    "cap": "red",
-   "text": "は、はい…\n課長に頼まれて",
-   "speech": "は、はい。課長にたのまれて",
+   "text": "名前は課長です\n私はお茶くみで",
+   "speech": "なまえは、課長です。わたしは、おちゃくみですので",
    "seconds": 1.4,
    "speaker": 20,
    "bg": "scenes/bg/20.jpg",
    "layers": [
     {
-     "src": "hi/businesswoman2_think.png",
+     "src": "hi/businesswoman1_smile.png",
      "x": 540,
      "y": 860,
      "w": 640,
@@ -1120,20 +1122,19 @@
     0.45
    ],
    "shot": "bust",
-   "marks": [
-    {
-     "type": "sweat",
-     "x": 860,
-     "y": 820,
-     "size": 100
-    }
-   ]
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 0.9
   },
   {
    "type": "story",
    "cap": "blue",
-   "text": "い、いや\n彼女はお茶くみで…",
-   "speech": "い、いや、かのじょはおちゃくみで",
+   "text": "お、おい！\n余計なことを…",
+   "speech": "お、おい！よけいなことを",
    "seconds": 1.4,
    "speaker": 11,
    "bg": "scenes/bg/20.jpg",
