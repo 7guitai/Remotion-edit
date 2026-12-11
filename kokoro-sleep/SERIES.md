@@ -19,7 +19,8 @@
 2. 台本は `episodes/<id>.txt` に書く（書式は `scripts/txt_to_episode.py` 冒頭）。20章、1章 18〜25行、合計 約11,000字が目安。字幕1行28字以内。
 3. `python3 -I scripts/txt_to_episode.py episodes/<id>.txt episodes/sleep-overthinking-60min.json episodes/<id>.json`
 4. `python3 scripts/fetch_and_voice.py --script episodes/<id>.json` → 合計 57〜60分か確認。足りなければ行を足すか `!outroSeconds`（音楽だけの時間、360〜480）で調整し、概要文の「最後のN分間」も合わせる。
-5. `nohup python3 scripts/build_sleep_video.py --script episodes/<id>.json &`（約40分）→ サムネとコンタクトシート確認、`ffmpeg -v error -i out/<id>/<id>.mp4 -f null -`
-6. アップ: デフォルトブランチの `physics-lab/scripts/upload-youtube.ts` を取り出して `node --experimental-strip-types upload-youtube.ts --channel=chokotto --video=... --desc-file=(1行目タイトル+概要欄) --tags=... --category-id=22 --thumb=...png --publish-at=YYYY-MM-DDT20:00:00+09:00`
-7. 再生リストに追加、mp4 を video-files ブランチに分割保存、この表を更新してコミット。
+5. サムネは「A 定番型」（12/11 ユーザー採用）: 台本に `!thumbCatch: <下の黄色い安心ワード 12字前後、例: 人に合わせなくていい / 考えすぎる夜も大丈夫>` を書き、`python3 -I scripts/make_thumb_a.py --script episodes/<id>.json` → `out/<id>/<id>-thumbnail-a.jpg` をアップの --thumb に使う。写真は明るめ・暖色のものを選ぶ。
+6. `nohup python3 scripts/build_sleep_video.py --script episodes/<id>.json &`（約40分）→ サムネとコンタクトシート確認、`ffmpeg -v error -i out/<id>/<id>.mp4 -f null -`
+7. アップ: デフォルトブランチの `physics-lab/scripts/upload-youtube.ts` を取り出して `node --experimental-strip-types upload-youtube.ts --channel=chokotto --video=... --desc-file=(1行目タイトル+概要欄) --tags=... --category-id=22 --thumb=...png --publish-at=YYYY-MM-DDT20:00:00+09:00`
+8. 再生リストに追加、mp4 を video-files ブランチに分割保存、この表を更新してコミット。
 - 概要欄の目次の直前に再生リストへのリンク（▼ 夜の心理学シリーズ…）を入れる。
