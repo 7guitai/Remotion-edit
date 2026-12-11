@@ -3,7 +3,7 @@
 export type Key = {
   at: number;
   reveal?: number;
-  active?: number | null;
+  active?: number | number[] | null;
   mark?: string | null;
   focus?: number[] | null; // screen: [cx, cy, 倍率]（画像の0〜1座標）
   box?: number[] | null; // screen: 赤枠 [x, y, w, h]（0〜1）

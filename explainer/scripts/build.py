@@ -85,6 +85,9 @@ def synth(text: str, voice: dict, out: Path):
     if out.exists():
         return
     q = json.loads(http("/audio_query", b"", {"text": text, "speaker": voice["speaker"]}))
+    if voice.get("kana"):
+        # アクセントを手で直す（AquesTalk 風の記法: ' がアクセント、/ が区切り、、が息つぎ）
+        q["accent_phrases"] = json.loads(http("/accent_phrases", b"", {"text": voice["kana"], "speaker": voice["speaker"], "is_kana": "true"}))
     q["speedScale"] = voice.get("speed", 1.15)
     q["pitchScale"] = voice.get("pitch", 0.0)
     q["intonationScale"] = voice.get("intonation", 1.15)
@@ -208,6 +211,9 @@ def build(ep_id: str):
 
     last_auto = [-999]
 
+    POSE_SFX = {"surprise": "surprise1", "trouble": "shrink1", "think": "question1", "finger": "pa1", "smug": "kira1", "cheer": "kira2"} if ep.get("poseSfx") else {}
+    last_mood = [None]
+
     def auto_sfx(name, at, rel=1.0, length=None, gap=AUTO_GAP):
         """図の切りかえ・赤枠などで自動で鳴らす音。前の自動音から gap フレーム以内なら鳴らさない（鳴らしすぎ防止）"""
         if at - last_auto[0] < gap:
@@ -230,7 +236,7 @@ def build(ep_id: str):
             s, frames, rms = "", int(spec["silent"]), []
         else:
             s = spec.get("say") or say_of(text)
-            v = {**voice, **{k: spec[k] for k in ("speed", "pitch", "intonation") if k in spec}}
+            v = {**voice, **{k: spec[k] for k in ("speed", "pitch", "intonation", "kana") if k in spec}}
             key = hashlib.md5(json.dumps([s, v], ensure_ascii=False).encode()).hexdigest()[:12]
             wp = vdir / f"{key}.wav"
             synth(s, v, wp)
@@ -253,14 +259,20 @@ def build(ep_id: str):
             "stampColor": spec.get("stampColor"), "silent": bool(spec.get("silent")),
         }
         lead0 = spec.get("_lead", 0)
+        # 気持ちが変わったときの小さな効果音（驚き・困り・ひらめき…）。鳴らしすぎないよう自動音と同じ間隔制限
+        mood = spec.get("pose", default_pose)
+        if POSE_SFX and mood != last_mood[0] and not spec.get("sfx") and not spec.get("silent") and mood in POSE_SFX:
+            auto_sfx(POSE_SFX[mood], at - lead0, 0.6, 22)
+        last_mood[0] = mood
         if spec.get("stamp"):
             add_sfx(spec.get("stampSfx", "surprise1"), at - lead0, 0.85, 22)
         if spec.get("fx") == "shake":
             add_sfx("shock1", at - lead0, 0.6, 24)
         if spec.get("sfx"):
             for it in spec["sfx"] if isinstance(spec["sfx"], list) else [spec["sfx"]]:
-                if isinstance(it, dict):  # {"name": 効果音, "len": フレーム, "rel": 音量, "at": ずらし}
-                    add_sfx(it["name"], at - lead0 + it.get("at", 0), it.get("rel", 0.85), it.get("len", 26))
+                if isinstance(it, dict):  # {"name": 効果音, "len": フレーム, "rel": 音量, "at": ずらし, "after": 声のあとに鳴らす}
+                    a0 = at + frames if it.get("after") else at - lead0
+                    add_sfx(it["name"], a0 + it.get("at", 0), it.get("rel", 0.85), it.get("len", 26))
                 else:
                     add_sfx(it, at - lead0, 0.85, 26)
         return line, frames + gap

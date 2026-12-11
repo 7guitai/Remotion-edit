@@ -39,8 +39,17 @@ export const Character: React.FC<{
   const since = line ? f - line.from : 999;
   const jump = changed ? spring({frame: since, fps: FPS, config: {damping: 9, stiffness: 220, mass: 0.5}}) : 1;
   // ポーズ替えは大きく、同じポーズでもセリフの頭で小さく弾む
-  const hopY = changed ? -Math.sin(Math.min(1, since / 9) * Math.PI) * 34 : -Math.sin(Math.min(1, Math.max(0, since) / 8) * Math.PI) * 12;
-  const squash = changed ? interpolate(jump, [0, 1], [0.9, 1]) : 1;
+  // 気持ちごとの動き: 驚く＝ビクッと跳ねて震える、困る＝沈む、喜ぶ＝大きく跳ぶ、ひらめく＝前に乗り出す
+  const mood = emote ?? pose;
+  const hopH = !changed ? 12 : mood === 'cheer' || mood === 'wave' ? 58 : mood === 'surprise' ? 46 : mood === 'trouble' ? 14 : 34;
+  const hopLen = changed && mood === 'surprise' ? 7 : changed ? 9 : 8;
+  let hopY = -Math.sin(Math.min(1, Math.max(0, since) / hopLen) * Math.PI) * hopH;
+  let shakeX = 0;
+  if (changed && mood === 'surprise' && since < 16) shakeX = Math.sin(since * 2.2) * (16 - since) * 0.7;
+  if (mood === 'trouble') hopY += interpolate(since, [0, 14], [0, 22], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const squash = changed ? interpolate(jump, [0, 1], [mood === 'cheer' || mood === 'surprise' ? 0.84 : 0.9, 1]) : 1;
+  const lean = changed && mood === 'finger' ? interpolate(since, [0, 6, 18], [0, 4, 2], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : mood === 'finger' ? 2 : 0;
+  const slump = mood === 'trouble' ? 0.975 : 1;
   const breathe = 1 + Math.sin(f / 13) * 0.012;
   let sway = Math.sin(f / 37) * 1.4;
   let jitterY = 0;
@@ -71,12 +80,12 @@ export const Character: React.FC<{
     <div
       style={{
         position: 'absolute',
-        left: x - w / 2,
+        left: x - w / 2 + shakeX,
         top: y - height + hopY + jitterY + (1 - enter) * 500,
         width: w,
         height,
         transformOrigin: '50% 100%',
-        transform: `scaleX(${(flip ? -1 : 1) * (2 - squash) * (2 - breathe)}) scaleY(${squash * breathe}) rotate(${sway}deg)`,
+        transform: `scaleX(${(flip ? -1 : 1) * (2 - squash) * (2 - breathe)}) scaleY(${squash * breathe * slump}) rotate(${sway + lean}deg)`,
       }}
     >
       <Img src={base} style={{...imgStyle, opacity: !talking && !blinking ? 1 : 0}} />

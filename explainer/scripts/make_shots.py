@@ -261,7 +261,7 @@ def clips():
     """ビフォーアフター用の実際の動画クリップ（音つき）: 最初のバージョンと3回目のバージョン"""
     src = Path("/mnt/project-files/newch/review")
     for name, f, ss, t in (("clip_v1", "ep01-v1-720p.mp4", 30.85, 2.45), ("clip_v1_intro", "ep01-v1-720p.mp4", 28.9, 4.5),
-                           ("clip_v3", "ep01-v3-720p.mp4", 24.1, 3.4)):
+                           ("clip_v3", "ep01-v3-720p.mp4", 24.05, 4.83)):
         out = SHOTS / f"{name}.mp4"
         if out.exists() or not (src / f).exists():
             continue
@@ -466,15 +466,16 @@ def gitlog():
     fmt = "%h%x09%ct%x09%s"
     out = subprocess.check_output(["git", "log", f"--format={fmt}", "--", "."], cwd=ROOT, text=True).strip().splitlines()
     # 採点（直す前の点数）と、コミットの要点（英語のメッセージを日本語に要約）
-    before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.4", "v7": "7.3", "v8": "7.5", "v9": "7.6"}
+    before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.4", "v7": "7.3", "v8": "7.5", "v9": "7.6", "v10": "7.7"}
     gist = {"v2": "音量バランス・本物の画面・まばたき", "v3": "本物の作業画面・BGMの「間」・音割れ対策",
             "v4": "直す前と後の映像・編集画面の録画・口パク", "v5": "8点の話の回収・直した記録・費用の内訳",
             "v6": "文字の見切れ・読み間違い・効果音を減らす", "v7": "章ごとのBGM・ズームの見切れ・点数の発表",
-            "v8": "声の読み・山場の間・終わり方", "v9": "読み間違い・グラフの数字・結論の言い切り"}
+            "v8": "声の読み・山場の間・終わり方", "v9": "読み間違い・グラフの数字・結論の言い切り",
+            "v10": "声のアクセント・山場の声・効果音の種類"}
     rows = []
     for ln in reversed(out):
         h, ts, subj = ln.split("\t", 2)
-        m = re.search(r"\b(v\d)\b", subj)
+        m = re.search(r"\b(v\d+)\b", subj)
         if not m or m.group(1) not in before or re.search(r"ep0[23]", subj):  # ep02/ep03 の直しは除く
             continue
         stat = subprocess.check_output(["git", "show", "--shortstat", "--format=", h, "--", "."], cwd=ROOT, text=True).strip()

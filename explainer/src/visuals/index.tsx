@@ -16,11 +16,14 @@ const items = (v: VisualSpec): Item[] =>
 const useKeyState = (v: VisualSpec) => {
   const f = useCurrentFrame();
   const st = stateAt(v.keys, f);
-  return {f, active: st?.active ?? null, mark: st?.mark ?? null};
+  return {f, active: (st?.active ?? null) as Act, mark: st?.mark ?? null};
 };
 
-const emph = (active: number | null, i: number) => (active === null || active === undefined ? 1 : active === i ? 1.07 : 0.94);
-const dim = (active: number | null, i: number) => (active === null || active === undefined || active === i ? 1 : 0.55);
+// active は1つ（番号）でも複数（番号の配列）でもよい
+type Act = number | number[] | null | undefined;
+const isOn = (active: Act, i: number) => (Array.isArray(active) ? active.includes(i) : active === i);
+const emph = (active: Act, i: number) => (active === null || active === undefined ? 1 : isOn(active, i) ? 1.07 : 0.94);
+const dim = (active: Act, i: number) => (active === null || active === undefined || isOn(active, i) ? 1 : 0.55);
 
 // ---------- cards: アイコン付きカードを並べる ----------
 const Cards: React.FC<P> = ({v, w, h, accent}) => {
@@ -38,7 +41,7 @@ const Cards: React.FC<P> = ({v, w, h, accent}) => {
       {its.map((it, i) => {
         const at = revealFrame(v.keys, i, n, 6);
         const s = pop(f, at);
-        const on = active === i;
+        const on = isOn(active, i);
         return (
           <div key={i} style={{transform: `scale(${s * emph(active, i)}) rotate(${(i % 2 ? 1 : -1) * 1.2}deg)`, opacity: Math.min(1, s * 1.5) * dim(active, i)}}>
             <Card w={cw} h={ch} fill={on ? '#FFF3C9' : C.cream} border={on ? accent : INK} pad={18}>
@@ -77,7 +80,7 @@ const Flow: React.FC<P> = ({v, w, accent}) => {
       {its.map((it, i) => {
         const at = revealFrame(v.keys, i, n, 8);
         const s = pop(f, at);
-        const on = active === i;
+        const on = isOn(active, i);
         return (
           <React.Fragment key={i}>
             {i > 0 ? <Arrow p={slide(f, at - 2, 8)} color={accent} /> : null}
@@ -117,7 +120,7 @@ const Steps: React.FC<P> = ({v, w, h, accent}) => {
       {its.map((it, i) => {
         const at = revealFrame(v.keys, i, n, 6);
         const s = slide(f, at, 10);
-        const on = active === i;
+        const on = isOn(active, i);
         return (
           <div
             key={i}
@@ -382,7 +385,7 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
           const g = f < at ? 0 : spring({frame: f - at, fps: 30, config: {damping: 16, stiffness: 90}});
           const val = (it.value ?? 0) * Math.min(1, g);
           const bh = (chartH - 70) * ((it.value ?? 0) / max) * g;
-          const on = active === i || it.color === 'accent';
+          const on = isOn(active, i) || it.color === 'accent';
           const openAt = v.keys.find((k) => k.mark === 'open')?.at;
           if (it.q && openAt !== undefined && f >= openAt) {
             // 「？」だった棒が、本当の値になって伸びる
@@ -526,7 +529,7 @@ const Check: React.FC<P> = ({v, w, h, accent}) => {
       {its.map((it, i) => {
         const at = revealFrame(v.keys, i, n, 8);
         const p = pop(f, at, 10, 200);
-        const on = active === i;
+        const on = isOn(active, i);
         return (
           <div key={i} style={{display: 'flex', alignItems: 'center', gap: 22, height: rowH, opacity: f < at ? 0.25 : dim(active, i)}}>
             <div style={{width: rowH * 0.62, height: rowH * 0.62, border: `5px solid ${INK}`, borderRadius: 12, background: C.white, position: 'relative', flexShrink: 0}}>
@@ -692,7 +695,7 @@ const Gallery: React.FC<P> = ({v, w, h, accent}) => {
       {its.map((it, i) => {
         const at = revealFrame(v.keys, i, n, 5);
         const s = pop(f, at);
-        const on = active === i;
+        const on = isOn(active, i);
         return (
           <div key={i} style={{transform: `scale(${s * emph(active, i)}) rotate(${(i % 2 ? 1 : -1) * 1.5}deg)`, opacity: Math.min(1, s * 1.5) * dim(active, i)}}>
             <Card w={tw} h={th} pad={10} fill={on ? '#FFF3C9' : C.cream} border={on ? accent : INK}>
@@ -793,7 +796,7 @@ const Screen: React.FC<P> = ({v, w, h, accent}) => {
                   height: box[3] * ih + 16,
                   border: `${7 / sc}px solid #FF3B3B`,
                   borderRadius: 14 / sc,
-                  boxShadow: `0 0 0 ${3 / sc}px #FFFFFF, 0 0 0 4000px ${dark ? 'rgba(10,10,16,0.5)' : 'rgba(255,255,255,0.55)'}`,
+                  boxShadow: `0 0 0 ${3 / sc}px #FFFFFF, 0 0 0 4000px ${dark ? 'rgba(10,10,16,0.62)' : 'rgba(255,255,255,0.55)'}`,
                   opacity: Math.min(1, bp * 1.4),
                   transform: `scale(${1.25 - 0.25 * bp})`,
                   boxSizing: 'border-box',
@@ -900,7 +903,7 @@ const Phones: React.FC<P> = ({v, w, h, accent}) => {
         const vid = (muted: boolean) => (
           <OffthreadVideo src={staticFile(String(it.src))} startFrom={startF} muted={muted || !it.volume} volume={muted ? 0 : volAt} style={{width: '100%', height: '100%', objectFit: 'cover', display: 'block'}} />
         );
-        const on = active === i;
+        const on = isOn(active, i);
         return (
           <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${s * (active === null ? 1 : on ? 1.04 : 0.94)}) rotate(${(i % 2 ? 1.5 : -1.5)}deg)`, opacity: Math.min(1, s * 1.5) * (active === null || on ? 1 : 0.6)}}>
             <div style={{position: 'relative', width: pw + 24, height: ph + 24, borderRadius: 36, background: INK, padding: 12, boxSizing: 'border-box', boxShadow: `12px 14px 0 ${INK}33`, border: `4px solid ${on ? accent : INK}`}}>
