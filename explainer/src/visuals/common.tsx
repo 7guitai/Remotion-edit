@@ -2,7 +2,6 @@ import React from 'react';
 import {Img, staticFile} from 'remotion';
 import {C, FONT} from '../theme';
 import {SVG_ICONS} from './svgIcons';
-import PNG_ICONS from '../pngIcons.json';
 
 export const INK = '#3A3029';
 
@@ -40,7 +39,7 @@ export const Card: React.FC<{
 
 export const Icon: React.FC<{name?: string | null; size: number; style?: React.CSSProperties}> = ({name, size, style}) => {
   if (!name) return null;
-  if (!name.includes('/') && !(PNG_ICONS as string[]).includes(name) && SVG_ICONS[name]) {
+  if (!name.includes('/') && SVG_ICONS[name]) {
     return (
       <svg viewBox="0 0 200 200" width={size} height={size} style={{overflow: 'visible', filter: 'drop-shadow(0 6px 0 rgba(58,48,41,0.12))', ...style}}>
         {SVG_ICONS[name]}

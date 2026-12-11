@@ -1,0 +1,360 @@
+#!/usr/bin/env python3
+"""「本物の画面」素材を作る（public/shots/）。台本ファイル・ターミナルのログ・声の波形・採点結果・切り抜き前後。
+どれも実際のファイルやログから作る（作り物の数字は入れない）。
+[data-anchor] を付けた場所の位置を public/shots/anchors.json に書き、台本の "focus": "@名前" / "box": "@名前" で使う。
+
+  python3 scripts/make_shots.py ep01
+"""
+import html
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+PUB = ROOT / "public"
+SHOTS = PUB / "shots"
+TMP = ROOT / ".cache" / "shots"
+W, H = 1170, 640  # screen 図の中身と同じ比率
+
+sys.path.insert(0, str(ROOT / "scripts"))
+from build import wav_info  # noqa: E402
+
+FONTS = f"""
+@font-face {{ font-family: R; src: url('file://{PUB}/fonts/MPLUSRounded1c-ExtraBold.ttf'); font-weight: 800; }}
+@font-face {{ font-family: R; src: url('file://{PUB}/fonts/MPLUSRounded1c-Black.ttf'); font-weight: 900; }}
+@font-face {{ font-family: R; src: url('file://{PUB}/fonts/MPLUSRounded1c-Bold.ttf'); font-weight: 700; }}
+* {{ box-sizing: border-box; margin: 0; padding: 0; }}
+html, body {{ width: {W}px; height: {H}px; overflow: hidden; }}
+"""
+MONO = "'JetBrains Mono', R, monospace"
+E = html.escape
+
+
+def page(name, body, css=""):
+    TMP.mkdir(parents=True, exist_ok=True)
+    p = TMP / f"{name}.html"
+    p.write_text(f"<!doctype html><meta charset=utf-8><style>{FONTS}{css}</style><body>{body}</body>", encoding="utf-8")
+    return {"key": f"shots/{name}.png", "html": str(p), "out": str(SHOTS / f"{name}.png"), "w": W, "h": H}
+
+
+# ---------- ターミナル（実際のログ） ----------
+def terminal(ep_id):
+    log = ROOT / "out" / f"{ep_id}-log.txt"
+    if log.exists():
+        lines = [ln.rstrip() for ln in log.read_text(encoding="utf-8").splitlines() if ln.strip()]
+    else:  # 初版のときの実際の出力
+        lines = [f"$ python3 scripts/build.py {ep_id} --render", "[ep01] 4703 frames = 156.8s, scenes 16, lines 60, sfx 71",
+                 "done: out/ep01.mp4  loudness -14.2 LUFS"]
+    rows = []
+    for ln in lines:
+        a = ""
+        if ln.startswith("$"):
+            a, cls = "cmd", "cmd"
+        elif ln.startswith("done"):
+            a, cls = "done", "ok"
+        elif ln.startswith("書き出し時間") or ln.startswith("time"):
+            a, cls = "time", "ok"
+        else:
+            cls = "out"
+        rows.append(f"<div class='ln {cls}'><span {'data-anchor=' + a if a else ''}>{E(ln)}</span></div>")
+    css = f"""body {{ background: #1C1D24; font-family: {MONO}; color: #D8DAE5; padding: 26px 30px; }}
+    .ln {{ font-size: 29px; line-height: 1.6; white-space: pre; }} .ln span {{ padding: 2px 6px; }}
+    .cmd {{ color: #9BE3A6; font-weight: 700; }} .ok {{ color: #FFD978; font-weight: 700; }} .out {{ color: #C9CCDA; }}
+    .cur {{ display: inline-block; width: 13px; height: 26px; background: #D8DAE5; vertical-align: middle; }}"""
+    return page("terminal", "".join(rows) + "<div class='ln'><span>$ <i class='cur'></i></span></div>", css)
+
+
+# ---------- 台本ファイル（エディタ風・本物の行番号） ----------
+def code(ep_id, start_pat, n=21):
+    src = (ROOT / "episodes" / f"{ep_id}.json").read_text(encoding="utf-8").splitlines()
+    i0 = next(i for i, l in enumerate(src) if start_pat in l)
+    i0 = max(0, i0 - 3)
+    seg = src[i0:i0 + n]
+    rows = []
+    in_visual = False
+    depth = 0
+    for k, l in enumerate(seg):
+        a = ""
+        if '"text":' in l and not in_visual and not any("data-anchor=text" in r for r in rows):
+            a = "text"
+        elif '"pose":' in l and not in_visual and any("data-anchor=text" in r for r in rows) and not any('data-anchor=pose' in r for r in rows):
+            a = "pose"
+        if '"visual": {' in l and not in_visual and any('data-anchor=pose' in r for r in rows):
+            in_visual, depth = True, 0
+        if in_visual:
+            a = "visual"
+            depth += l.count("{") + l.count("[") - l.count("}") - l.count("]")
+        lead = len(l) - len(l.lstrip())
+        esc = E(l.lstrip())
+        esc = re.sub(r'(&quot;[^&]*?&quot;)(\s*:)', r"<b class=k>\1</b>\2", esc)
+        esc = re.sub(r'(:\s*|\[|,\s*|^\s*)(&quot;.*?&quot;)', r"\1<b class=s>\2</b>", esc)
+        esc = re.sub(r'(:\s*)(-?\d+(?:\.\d+)?)', r"\1<b class=n>\2</b>", esc)
+        rows.append(f"<div class=ln><i>{i0 + k + 1}</i><span>{' ' * lead}</span><span {'data-anchor=' + a if a else ''}>{esc}</span></div>")
+        if in_visual and depth <= 0:
+            in_visual = False
+    css = f"""body {{ background: #1E1F26; font-family: {MONO}; color: #D8DAE5; padding: 18px 0; }}
+    .ln {{ display: flex; font-size: 22.5px; line-height: 1.32; white-space: pre; }}
+    .ln i {{ font-style: normal; width: 74px; text-align: right; padding-right: 22px; color: #6A6E80; flex-shrink: 0; }}
+    .ln span {{ padding-right: 12px; }}
+    b {{ font-weight: 400; }} .k {{ color: #8CC8FF; }} .s {{ color: #FFB98A; }} .n {{ color: #B5E8A0; }}"""
+    return page("json", "".join(rows), css)
+
+
+# ---------- 声の波形と口パク（実データ） ----------
+def wave(ep_id, text_pat):
+    tl = json.loads((PUB / "timeline" / f"{ep_id}.json").read_text(encoding="utf-8"))
+    line = next(l for s in tl["scenes"] for l in s["lines"] if text_pat in l["text"])
+    au = next(a for a in tl["audio"] if a["at"] == line["from"])
+    dur, rms = wav_info(PUB / au["src"])
+    mouth = line["mouth"]
+    n = len(rms)
+    peak = max(rms) or 1
+    bw = 1060 / n
+    bars = "".join(
+        f"<div style='position:absolute;left:{i * bw:.1f}px;bottom:0;width:{max(1, bw - 2):.1f}px;height:{r / peak * 100:.1f}%;background:{'#FF9E5E' if r > peak * 0.13 else '#B9C3D6'};border-radius:3px 3px 0 0'></div>"
+        for i, r in enumerate(rms))
+    mo = "".join(
+        f"<div style='position:absolute;left:{i * bw:.1f}px;top:0;width:{max(1, bw - 2):.1f}px;height:100%;background:{'#FF7F6E' if m == '1' else '#E4DED2'};border-radius:3px'></div>"
+        for i, m in enumerate(mouth))
+    thr = 13
+    say = re.sub(r"[{}]", "", line["text"]).replace("\n", "")
+    body = f"""
+    <div class=hd>「{E(say)}」<small>{dur:.2f}秒 ＝ {n}フレーム（1フレーム＝1/30秒）</small></div>
+    <div class=lab style='top:86px'>声の大きさ（1フレームごと）</div>
+    <div class=box data-anchor=wave style='top:120px;height:250px'>
+      <div style='position:absolute;inset:0'>{bars}</div>
+      <div style='position:absolute;left:0;right:0;bottom:{thr}%;border-top:3px dashed #FF5A5A'></div>
+      <div class=th style='bottom:calc({thr}% + 6px)'>この線より大きいと「口を開ける」</div>
+    </div>
+    <div class=lab style='top:404px'>口パク（<b style='color:#FF7F6E'>■</b> 開く　<b style='color:#B5AE9F'>■</b> 閉じる）※開いたら2フレームごとに開け閉め</div>
+    <div class=box data-anchor=mouth style='top:440px;height:70px'>{mo}</div>
+    <div class=ft>声：VOICEVOX 春日部つむぎ　/　数値は scripts/build.py が実際に測ったもの</div>"""
+    css = """body { background: #FFFDF6; font-family: R; color: #3A3029; }
+    .hd { position: absolute; left: 50px; top: 22px; font-size: 34px; font-weight: 900; }
+    .hd small { font-size: 22px; font-weight: 800; color: #7A6E62; margin-left: 18px; }
+    .lab { position: absolute; left: 54px; font-size: 22px; font-weight: 800; color: #5A4E44; }
+    .box { position: absolute; left: 54px; width: 1060px; }
+    .th { position: absolute; right: 8px; font-size: 19px; font-weight: 800; color: #FF5A5A; background: #FFFDF6; padding: 0 6px; }
+    .ft { position: absolute; left: 54px; bottom: 26px; font-size: 18px; font-weight: 700; color: #9A8E82; }"""
+    return page("wave", body, css)
+
+
+# ---------- Gemini の採点結果（実物の抜粋） ----------
+def review(md_path, title):
+    md = Path(md_path).read_text(encoding="utf-8")
+    total = re.search(r"総合[:：]\s*([\d.]+)\s*/\s*10", md).group(1)
+    items = re.findall(r"\*\*(\d)\.\s*(.+?)：([\d.]+)\s*/\s*10\*\*", md)
+    def find(pat):
+        m = re.search(pat, md)
+        return m.group(0).replace("**", "") if m else ""
+    q_bgm = find(r"\*\*BGMが大きすぎる\*\*[^。]*。")
+    q_scr = find(r"\*\*実際にやっている画面[^。]*。")
+    rows = "".join(
+        f"<div class=it><span class=nm>{E(nm)}</span><span class=bar><i style='width:{float(sc) * 10}%;background:{'#FF7F6E' if float(sc) < 5 else '#F5B83D' if float(sc) < 7 else '#5DB873'}'></i></span><b>{sc}</b></div>"
+        for _, nm, sc in items)
+    body = f"""
+    <div class=l>
+      <div class=tt data-anchor=total><small>総合</small> {total}<small> / 10</small></div>
+      {rows}
+    </div>
+    <div class=r>
+      <div class=cap>指摘（原文から抜粋）</div>
+      <div class=q data-anchor=bgm>{E(q_bgm)}</div>
+      <div class=q data-anchor=screen>{E(q_scr)}</div>
+      <div class=src>{E(title)}</div>
+    </div>"""
+    css = """body { background: #FFFFFF; font-family: R; color: #3A3029; display: flex; padding: 26px 34px; gap: 34px; }
+    .l { width: 520px; } .r { flex: 1; display: flex; flex-direction: column; gap: 16px; }
+    .tt { display: inline-block; font-size: 64px; font-weight: 900; color: #E2483B; padding: 0 14px; margin-bottom: 8px; }
+    .tt small { font-size: 28px; color: #3A3029; }
+    .it { display: flex; align-items: center; gap: 12px; font-size: 21px; font-weight: 800; margin: 9px 0; }
+    .nm { width: 250px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .bar { flex: 1; height: 20px; background: #EFEAE0; border-radius: 10px; overflow: hidden; } .bar i { display: block; height: 100%; }
+    .it b { width: 44px; text-align: right; font-size: 24px; }
+    .cap { font-size: 24px; font-weight: 900; color: #7A6E62; margin-top: 8px; }
+    .q { font-size: 23px; font-weight: 800; line-height: 1.5; background: #FFF6E0; border-left: 8px solid #F5B83D; padding: 12px 16px; border-radius: 8px; }
+    .src { margin-top: auto; font-size: 17px; font-weight: 700; color: #9A8E82; }"""
+    return page("review", body, css)
+
+
+# ---------- 画像（切り抜き前後・顔のアップ・葉っぱ） ----------
+def images():
+    out = {}
+    raw = Image.open("/mnt/project-files/newch/gen/chars/idle.png").convert("RGB")
+    raw.save(SHOTS / "raw_green.png")
+    cb = (212, 80, 812, 1010)  # 全身が入る範囲
+    raw.crop(cb).save(SHOTS / "raw_green_crop.png")
+    ch = PUB / "chars" / "konoha"
+    Image.open(ch / "idle.png").convert("RGBA").crop(cb).save(SHOTS / "keyed_crop.png")
+    for name, src in (("face_closed", "idle.png"), ("face_open", "idle_talk.png"), ("face_blink", "idle_blink.png")):
+        im = Image.open(ch / src).convert("RGBA").crop((300, 170, 720, 500))
+        im.save(SHOTS / f"{name}.png")
+    # 切り抜き後の頭まわりを市松の上に（W:H の比率）
+    keyed = Image.open(ch / "idle.png").convert("RGBA")
+    cx, cy, cw = 512, 300, 760
+    chh = int(cw * H / W)
+    box = (cx - cw // 2, cy - chh // 2, cx + cw // 2, cy - chh // 2 + chh)
+    crop = keyed.crop(box)
+    bg = Image.new("RGBA", crop.size, (255, 255, 255, 255))
+    a = np.zeros((crop.size[1], crop.size[0], 4), np.uint8)
+    yy, xx = np.mgrid[0:crop.size[1], 0:crop.size[0]]
+    chk = ((yy // 24 + xx // 24) % 2 == 0)
+    a[..., :3] = np.where(chk[..., None], 232, 255)
+    a[..., 3] = 255
+    bg = Image.fromarray(a, "RGBA")
+    bg.alpha_composite(crop)
+    bg.resize((W * 2, H * 2), Image.LANCZOS).save(SHOTS / "leaf.png")
+    # 葉っぱ（緑の画素）の位置
+    c = np.asarray(crop).astype(int)
+    g = (c[..., 1] > c[..., 0] + 4) & (c[..., 1] > c[..., 2] + 25) & (c[..., 3] > 250)
+    ys, xs = np.nonzero(g)
+    if len(xs) > 50:
+        x0, x1 = np.percentile(xs, 3), np.percentile(xs, 97)
+        y0, y1 = np.percentile(ys, 3), np.percentile(ys, 97)
+        out["leaf"] = [float(v) for v in (x0 / crop.size[0], y0 / crop.size[1], (x1 - x0) / crop.size[0], (y1 - y0) / crop.size[1])]
+    return {"shots/leaf.png": out}
+
+
+# ---------- ep02: チャンネル別の中央値（実データ） ----------
+ANA = Path("/mnt/project-files/analysis/data")
+GENRE = {"zatsugaku": ("物理", "#5AAEF0"), "chokotto": ("感動の話", "#FF7F6E"), "math": ("数学", "#5DB873"), "zundamon": ("AIニュース", "#A98BFF")}
+
+
+def _snap():
+    return json.loads((ANA / "snap-20261211-1530jst.json").read_text(encoding="utf-8"))
+
+
+def medians():
+    import statistics
+    s = _snap()
+    rows = []
+    for ch in ("zatsugaku", "chokotto", "math", "zundamon"):
+        vids = sorted([v for v in s[ch]["videos"] if v["privacy"] == "public" and 0 < v["dur"] <= 180], key=lambda v: v["publishedAt"], reverse=True)
+        last = vids[:30]
+        med = statistics.median([v["views"] for v in last])
+        g, c = GENRE[ch]
+        rows.append(f"<tr data-anchor=r_{ch}><td><i style='background:{c}'></i>{g}</td><td class=n>{len(vids)}本</td><td class=n>{len(last)}本</td><td class=m>{int(med + 0.5):,}<small>回</small></td></tr>")
+    body = f"""<div class=hd>ショートの再生数　チャンネル別のまん中の値</div>
+    <table><tr><th>ジャンル</th><th>公開ショート</th><th>集計した本数</th><th data-anchor=medcol>直近の再生数（中央値）</th></tr>{''.join(rows)}</table>
+    <div class=ft>2026年12月11日 15:30 時点 / YouTube Data API で取得 / 3分以下の公開動画・新しい順に最大30本</div>"""
+    css = """body { background: #FFFFFF; font-family: R; color: #3A3029; padding: 34px 44px; }
+    .hd { font-size: 34px; font-weight: 900; margin-bottom: 22px; }
+    table { width: 100%; border-collapse: collapse; font-size: 30px; font-weight: 800; }
+    th { font-size: 22px; color: #7A6E62; text-align: left; padding: 8px 14px; border-bottom: 3px solid #E4DED2; }
+    td { padding: 20px 14px; border-bottom: 2px solid #EFEAE0; }
+    td i { display: inline-block; width: 22px; height: 22px; border-radius: 50%; margin-right: 14px; vertical-align: -2px; }
+    .n { color: #6B5E52; } .m { font-size: 44px; font-weight: 900; color: #E2483B; } .m small { font-size: 24px; color: #3A3029; margin-left: 4px; }
+    .ft { position: absolute; left: 44px; bottom: 24px; font-size: 18px; font-weight: 700; color: #9A8E82; }"""
+    return page("ep02_medians", body, css)
+
+
+def scatter():
+    import math
+    s = _snap()
+    a = json.loads((ANA / "analytics-lifetime-thru-20261208.json").read_text(encoding="utf-8"))
+    X0, X1, PW, PH, L, T = 0, 120, 930, 450, 120, 70
+    lo, hi = math.log10(50), math.log10(12000)
+    pts = []
+    for ch in ("zatsugaku", "chokotto", "math", "zundamon"):
+        sid = {v["id"]: v for v in s[ch]["videos"]}
+        for r in a[ch]["rows"]:
+            v = sid.get(r[0])
+            if v and 0 < v["dur"] <= 180 and r[1] > 0:
+                pts.append((min(r[4], X1), r[1], GENRE[ch][1]))
+    px = lambda x: L + (x - X0) / (X1 - X0) * PW
+    py = lambda y: T + PH - (math.log10(max(y, 50)) - lo) / (hi - lo) * PH
+    dots = "".join(f"<circle cx='{px(x):.1f}' cy='{py(y):.1f}' r='7' fill='{c}' fill-opacity='0.75' stroke='#3A3029' stroke-width='1.5'/>" for x, y, c in pts)
+    grid = ""
+    for y in (100, 300, 1000, 3000, 10000):
+        grid += f"<line x1='{L}' x2='{L + PW}' y1='{py(y):.1f}' y2='{py(y):.1f}' stroke='#EFEAE0' stroke-width='2'/><text x='{L - 12}' y='{py(y) + 8:.1f}' text-anchor='end'>{y:,}</text>"
+    for x in (0, 20, 40, 60, 80, 100, 120):
+        grid += f"<text x='{px(x):.1f}' y='{T + PH + 34}' text-anchor='middle'>{x}%</text>"
+    line85 = f"<line x1='{px(85):.1f}' x2='{px(85):.1f}' y1='{T}' y2='{T + PH}' stroke='#E2483B' stroke-width='4' stroke-dasharray='10 8'/><text x='{px(85) + 10:.1f}' y='{T + 26}' fill='#E2483B' style='font-size:24px'>85%</text>"
+    wall = f"<line x1='{L}' x2='{L + PW}' y1='{py(1200):.1f}' y2='{py(1200):.1f}' stroke='#3A3029' stroke-width='3' stroke-dasharray='4 6'/><text x='{L + 10}' y='{py(1200) - 10:.1f}' style='font-size:22px'>1,200回</text>"
+    legend = "".join(f"<span><i style='background:{c}'></i>{g}</span>" for g, c in GENRE.values())
+    n_hi = sum(1 for x, y, c in pts if y >= 3000)
+    n_hi85 = sum(1 for x, y, c in pts if y >= 3000 and x >= 85)
+    body = f"""<div class=hd>ショート{len(pts)}本：視聴維持率と再生数<div class=lg>{legend}</div></div>
+    <svg width='{W}' height='{H}' style='position:absolute;left:0;top:0'>{grid}{wall}{line85}{dots}
+    <text x='{L + PW / 2}' y='{T + PH + 72}' text-anchor='middle' style='font-size:24px'>視聴維持率（動画の何%まで見られたか）→</text>
+    <text x='34' y='{T + PH / 2}' text-anchor='middle' transform='rotate(-90 34 {T + PH / 2})' style='font-size:24px'>再生数 →</text></svg>
+    <div data-anchor=top style='position:absolute;left:{px(85) - 10:.0f}px;top:{T:.0f}px;width:{px(X1) - px(85) + 20:.0f}px;height:{py(2500) - T:.0f}px'></div>
+    <div data-anchor=low style='position:absolute;left:{px(20):.0f}px;top:{py(1300):.0f}px;width:{px(56) - px(20):.0f}px;height:{py(150) - py(1300):.0f}px'></div>
+    <div data-anchor=xaxis style='position:absolute;left:{L:.0f}px;top:{T + PH + 6:.0f}px;width:{PW:.0f}px;height:80px'></div>
+    <div class=ft>再生数3,000回以上の{n_hi}本のうち{n_hi85}本が維持率85%以上 / YouTube Analytics（〜2026/12/8）</div>"""
+    css = """body { background: #FFFFFF; font-family: R; color: #3A3029; }
+    svg text { font-family: R; font-weight: 800; font-size: 20px; fill: #6B5E52; }
+    .hd { position: absolute; left: 40px; top: 14px; right: 30px; font-size: 28px; font-weight: 900; display: flex; align-items: center; }
+    .lg { margin-left: auto; display: flex; gap: 16px; font-size: 20px; font-weight: 800; }
+    .lg i { display: inline-block; width: 16px; height: 16px; border-radius: 50%; margin-right: 6px; border: 1.5px solid #3A3029; }
+    .ft { position: absolute; right: 30px; bottom: 6px; font-size: 17px; font-weight: 700; color: #9A8E82; }"""
+    print(f"scatter: {len(pts)} pts, >=3000: {n_hi}, of which >=85%: {n_hi85}")
+    return page("ep02_scatter", body, css)
+
+
+# ---------- ep03: 初版で実際に見つかったミス（初版の画面そのもの） ----------
+V1 = Path("/mnt/project-files/newch/review/ep01-v1-720p.mp4")
+
+
+def v1_frame(name, t, anchors):
+    """初版(720p)のフレームを書き出し、指定のピクセル範囲を anchor にする"""
+    out = SHOTS / f"{name}.png"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", str(V1), "-frames:v", "1", str(out)], check=True)
+    return {f"shots/{name}.png": {k: [x / 1280, y / 720, w / 1280, h / 720] for k, (x, y, w, h) in anchors.items()}}
+
+
+def mistakes(md_path):
+    md = Path(md_path).read_text(encoding="utf-8")
+    sec = md[md.index("5. **レイアウト崩れ"):]
+    sec = sec[:sec.index("6. **")]
+    items = re.findall(r"- \*\*([^*]+)\*\*：(.+)", sec)
+    rows = "".join(f"<div class=it data-anchor=m{i}><b>{E(t)}</b><span>{E(x.replace('**', ''))}</span></div>" for i, (t, x) in enumerate(items))
+    body = f"""<div class=hd>Geminiの指摘「うっかりミスを全部直す」（原文）</div>{rows}
+    <div class=ft>reviews/ep01-v1-score.md より（Gemini 4 Neon、初版の採点）</div>"""
+    css = """body { background: #FFFFFF; font-family: R; color: #3A3029; padding: 28px 40px; }
+    .hd { font-size: 30px; font-weight: 900; margin-bottom: 16px; }
+    .it { display: flex; gap: 18px; font-size: 27px; font-weight: 800; line-height: 1.4; padding: 10px 12px; border-bottom: 2px solid #EFEAE0; }
+    .it b { flex-shrink: 0; width: 150px; color: #E2483B; font-weight: 900; font-size: 22px; }
+    .ft { position: absolute; left: 40px; bottom: 18px; font-size: 17px; font-weight: 700; color: #9A8E82; }"""
+    return page("ep03_mistakes", body, css)
+
+
+def main(ep_id):
+    SHOTS.mkdir(parents=True, exist_ok=True)
+    if ep_id == "ep01":
+        jobs = [terminal(ep_id), code(ep_id, '"text": "使った道具は'), wave(ep_id, "使った道具は"),
+                review(ROOT / "reviews" / "ep01-v1-score.md", "Gemini 4 Neon による ep01 初版の採点（reviews/ep01-v1-score.md）")]
+    elif ep_id == "ep02":
+        jobs = [medians(), scatter()]
+    elif ep_id == "ep03":
+        jobs = [mistakes(ROOT / "reviews" / "ep01-v1-score.md"),
+                review(ROOT / "reviews" / "ep01-v1-score.md", "Gemini 4 Neon による ep01 初版の採点（reviews/ep01-v1-score.md）")]
+    else:
+        jobs = []
+    jp = TMP / "jobs.json"
+    jp.write_text(json.dumps(jobs), encoding="utf-8")
+    r = subprocess.run(["node", str(ROOT / "scripts" / "shots" / "snap.js"), str(jp)], capture_output=True, text=True, cwd=ROOT)
+    if r.returncode:
+        print(r.stderr)
+        sys.exit(1)
+    anchors = json.loads(r.stdout)
+    if ep_id == "ep01":
+        anchors.update(images())
+    if ep_id == "ep03":
+        anchors.update(v1_frame("ep03_v1_json", 50, {"comment": (66, 226, 290, 58)}))
+        anchors.update(v1_frame("ep03_v1_steps", 71.5, {"wrap": (226, 356, 620, 110), "icon": (136, 270, 70, 80)}))
+    ap = SHOTS / "anchors.json"
+    old = json.loads(ap.read_text(encoding="utf-8")) if ap.exists() else {}
+    old.update(anchors)
+    ap.write_text(json.dumps(old, ensure_ascii=False, indent=1), encoding="utf-8")
+    for k, v in anchors.items():
+        print(k, {n: [round(x, 3) for x in b] for n, b in v.items()})
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

@@ -1,19 +1,11 @@
 {
   "id": "ep01",
   "title": "台本1枚で解説動画！\n{AI動画編集}のしくみ",
-  "sub": "この動画で全部見せます",
+  "sub": "この動画の作り方、全部見せます",
   "channel": "コノハのAI工作室",
   "character": "konoha",
-  "voice": {
-    "speaker": 8,
-    "speed": 1.2,
-    "pitch": 0.0,
-    "intonation": 1.2
-  },
-  "bgm": {
-    "file": "bgm/happytime.mp3",
-    "volume": 0.2
-  },
+  "voice": {"speaker": 8, "speed": 1.2, "pitch": 0.0, "intonation": 1.25},
+  "bgm": {"file": "bgm/happytime.mp3", "volume": 0.1},
   "theme": "mustard",
   "intro": [
     {
@@ -24,570 +16,436 @@
       "pose": "surprise"
     },
     {
-      "text": "ぜんぶ\n{AI}が作った",
-      "say": "ぜんぶエーアイが作りました。",
+      "text": "{台本1枚}から",
+      "say": "台本1枚から、",
       "pattern": "zoom",
       "color": "#5AAEF0",
-      "pose": "smug"
-    },
-    {
-      "text": "台本は{1枚}",
-      "say": "台本は、たった1枚。",
-      "pattern": "stripes",
-      "color": "#5DB873",
       "pose": "finger",
       "image": "clipboard"
     },
     {
-      "text": "声も 絵も\n編集も",
-      "say": "声も、絵も、編集も、",
-      "pattern": "dots",
-      "color": "#A98BFF",
-      "pose": "cheer"
+      "text": "{AI}が\n自動で作りました",
+      "say": "エーアイが自動で作りました。",
+      "pattern": "stripes",
+      "color": "#5DB873",
+      "pose": "smug"
     },
     {
-      "text": "やり方\n{全部見せます}",
-      "say": "やり方を全部見せます！",
+      "text": "でも最初は\n{5.2点}",
+      "say": "でも最初は、エーアイの採点で5.2点。",
+      "pattern": "dots",
+      "color": "#A98BFF",
+      "pose": "trouble",
+      "sfx": "incorrect1"
+    },
+    {
+      "text": "直し方まで\n{全部見せます}",
+      "say": "直し方まで、全部見せます！",
       "pattern": "confetti",
       "color": "#F5B83D",
       "pose": "point"
     }
   ],
-  "titleCard": {
-    "say": "コノハのエーアイ工作室、はじまります！",
-    "pose": "wave"
-  },
+  "titleCard": {"say": "コノハのエーアイ工作室！", "pose": "wave"},
   "scenes": [
     {
-      "t": "bigtalk",
+      "t": "side",
       "lines": [
         {
-          "text": "こんにちは、{コノハ}です！",
-          "pose": "wave"
+          "text": "使った道具は、この{4つ}",
+          "pose": "point",
+          "visual": {
+            "type": "cards",
+            "items": [
+              {
+                "icon": "laptop",
+                "label": "Claude Code",
+                "sub": "台本・プログラム"
+              },
+              {
+                "icon": "mic",
+                "label": "VOICEVOX",
+                "sub": "声（無料）"
+              },
+              {
+                "icon": "palette",
+                "label": "Gemini",
+                "sub": "キャラの絵"
+              },
+              {
+                "icon": "clapper",
+                "label": "Remotion",
+                "sub": "映像の組み立て"
+              }
+            ]
+          }
         },
         {
-          "text": "このチャンネルでは、AIで動画や絵をつくる方法を\n{実際に試して}、全部見せます",
-          "say": "このチャンネルでは、エーアイで動画や絵をつくる方法を、実際に試して、全部見せます。",
+          "text": "台本とプログラムは、{Claude Code}",
+          "say": "台本とプログラムは、クロードコード。",
+          "active": 0,
           "pose": "idle"
         },
         {
-          "text": "今回は、いま見ている{この動画}の作り方です",
+          "text": "声は、無料の{VOICEVOX}",
+          "say": "声は、無料のボイスボックス。",
+          "active": 1,
+          "pose": "finger"
+        },
+        {
+          "text": "キャラの絵は{Gemini}",
+          "say": "キャラの絵はジェミニ。",
+          "active": 2,
+          "pose": "idle"
+        },
+        {
+          "text": "映像は{Remotion}で組み立てます",
+          "say": "映像は、リモーションで組み立てます。",
+          "active": 3,
+          "pose": "point"
+        },
+        {
+          "text": "作るときは、この{コマンド1回}だけ",
+          "say": "作るときは、このコマンド1回だけ。",
+          "pose": "finger",
+          "visual": {
+            "type": "screen",
+            "src": "shots/terminal.png",
+            "title": "ターミナル",
+            "theme": "dark",
+            "h": 480
+          },
+          "focus": "@cmd",
+          "box": "@cmd"
+        },
+        {
+          "text": "声づくりから仕上げまで{全自動}",
+          "say": "声づくりから仕上げまで、全自動。",
+          "focus": [0.5, 0.5, 1.0],
+          "pose": "idle"
+        },
+        {
+          "text": "この動画の書き出しは、約{8分}でした",
+          "say": "この動画の書き出しは、約8分でした。",
+          "focus": "@done",
+          "box": "@done",
+          "pose": "cheer"
+        }
+      ]
+    },
+    {"t": "heading", "num": 1, "title": "台本と声", "say": "まずは、台本と声。", "theme": "sky"},
+    {
+      "t": "side",
+      "lines": [
+        {
+          "text": "台本は、こんな{ファイル1枚}です",
+          "say": "台本は、こんなファイル1枚です。",
+          "pose": "point",
+          "visual": {
+            "type": "screen",
+            "src": "shots/json.png",
+            "title": "episodes/ep01.json",
+            "theme": "dark"
+          }
+        },
+        {
+          "text": "1行ごとに、{セリフ}と",
+          "say": "1行ごとに、セリフと、",
+          "focus": "@text",
+          "box": "@text",
+          "pose": "finger"
+        },
+        {
+          "text": "キャラの{ポーズ}と",
+          "say": "キャラのポーズと、",
+          "focus": "@pose",
+          "box": "@pose",
+          "pose": "idle"
+        },
+        {
+          "text": "出す{図}を書くだけ",
+          "say": "出す図を書くだけ。",
+          "focus": "@visual",
+          "box": "@visual",
+          "pose": "point"
+        },
+        {
+          "text": "この台本も、{Claude Code}が書きました",
+          "say": "この台本も、クロードコードが書きました。",
+          "focus": [0.5, 0.5, 1.0],
+          "pose": "smug"
+        },
+        {
+          "text": "声は、ボイスボックスで{1行ずつ}作ります",
+          "say": "声は、ボイスボックスで1行ずつ作ります。",
+          "pose": "idle",
+          "visual": {
+            "type": "screen",
+            "src": "shots/wave.png",
+            "title": "声の波形と口パク（実際のデータ）"
+          }
+        },
+        {
+          "text": "声の大きさを測って",
+          "focus": "@wave",
+          "box": "@wave",
+          "pose": "finger"
+        },
+        {
+          "text": "大きいところで{口を開ける}",
+          "say": "大きいところで、口を開ける。",
+          "focus": "@mouth",
+          "box": "@mouth",
+          "pose": "point"
+        },
+        {
+          "text": "口を開けた絵は、{プログラムで描き足し}ました",
+          "say": "口を開けた絵は、プログラムで描き足しました。",
+          "pose": "idle",
+          "visual": {
+            "type": "vs",
+            "items": [
+              {
+                "img": "shots/face_closed.png",
+                "label": "Geminiの絵"
+              },
+              {
+                "img": "shots/face_open.png",
+                "label": "口を描き足し"
+              }
+            ]
+          },
+          "reveal": 2
+        },
+        {
+          "text": "{まばたき}の絵も、同じやり方で作りました",
+          "say": "まばたきの絵も、同じやり方で作りました。",
+          "pose": "cheer",
+          "visual": {
+            "type": "gallery",
+            "fit": "contain",
+            "ratio": 1.12,
+            "items": [
+              {
+                "img": "shots/face_closed.png",
+                "label": "ふつう"
+              },
+              {
+                "img": "shots/face_open.png",
+                "label": "口を開けた"
+              },
+              {
+                "img": "shots/face_blink.png",
+                "label": "まばたき"
+              }
+            ]
+          },
+          "reveal": 3
+        }
+      ]
+    },
+    {"t": "heading", "num": 2, "title": "キャラの絵", "say": "つぎは、キャラの絵。", "theme": "leaf"},
+    {
+      "t": "side",
+      "lines": [
+        {
+          "text": "Geminiには、{緑一色}の背景で描いてもらいます",
+          "say": "ジェミニには、緑一色の背景で描いてもらいます。",
+          "pose": "point",
+          "visual": {
+            "type": "vs",
+            "items": [
+              {
+                "img": "shots/raw_green_crop.png",
+                "bg": "#00FF00",
+                "label": "生成したまま"
+              },
+              {
+                "img": "shots/keyed_crop.png",
+                "bg": "checker",
+                "label": "緑を消した"
+              }
+            ]
+          },
+          "reveal": 1
+        },
+        {
+          "text": "緑だけを消すと、{キャラだけ}が残ります",
+          "say": "緑だけを消すと、キャラだけが残ります。",
+          "reveal": 2,
+          "mark": "right",
+          "pose": "cheer"
+        },
+        {
+          "text": "髪の{葉っぱ}は緑なので、消えないように調整",
+          "say": "髪の葉っぱは緑なので、消えないように調整しました。",
+          "pose": "finger",
+          "visual": {
+            "type": "screen",
+            "src": "shots/leaf.png",
+            "title": "切り抜き後（拡大）"
+          },
+          "box": "@leaf"
+        },
+        {
+          "text": "こうして、{4つのポーズ}をそろえました",
+          "say": "こうして、4つのポーズをそろえました。",
+          "pose": "idle",
+          "visual": {
+            "type": "gallery",
+            "zoom": 1.0,
+            "items": [
+              {
+                "img": "chars/konoha/idle.png",
+                "label": "ふつう"
+              },
+              {
+                "img": "chars/konoha/point.png",
+                "label": "指さし"
+              },
+              {
+                "img": "chars/konoha/cheer.png",
+                "label": "よろこぶ"
+              },
+              {
+                "img": "chars/konoha/surprise.png",
+                "label": "おどろく"
+              }
+            ],
+            "ratio": 2.2
+          }
+        },
+        {
+          "text": "ところが…",
+          "say": "ところが、",
+          "pose": "trouble",
+          "pre": 6,
+          "visual": false
+        },
+        {
+          "text": "{11枚}描いたところで、画像の{上限}に",
+          "say": "11枚描いたところで、画像の上限に。",
+          "pose": "surprise",
+          "fx": "shake",
+          "stamp": "ストップ!",
+          "visual": {
+            "type": "big",
+            "value": 11,
+            "icon": "warning",
+            "suffix": "枚",
+            "caption": "描いたところで、画像づくりがストップ"
+          }
+        },
+        {
+          "text": "足りないアイコンは、プログラムで{手描き風}に",
+          "say": "足りないアイコンは、プログラムで手描き風に描きました。",
+          "pose": "idle",
+          "visual": {
+            "type": "cards",
+            "items": [
+              {"icon": "mic", "label": "マイク"},
+              {"icon": "rocket", "label": "ロケット"},
+              {"icon": "bulb", "label": "電球"},
+              {"icon": "headphones", "label": "ヘッドホン"},
+              {"icon": "hourglass", "label": "砂時計"},
+              {"icon": "trophy", "label": "トロフィー"}
+            ]
+          }
+        },
+        {
+          "text": "線の太さと色を、キャラに{合わせて}います",
+          "say": "線の太さと色を、キャラに合わせています。",
           "pose": "point"
         }
       ]
     },
     {
       "t": "heading",
-      "num": 1,
-      "title": "全体の流れ",
-      "say": "まずは、全体の流れから。",
-      "theme": "mustard"
-    },
-    {
-      "t": "side",
-      "lines": [
-        {
-          "text": "流れは、たったの{4ステップ}",
-          "say": "流れは、たったの4ステップ。",
-          "pose": "finger",
-          "visual": {
-            "type": "flow",
-            "items": [
-              {
-                "icon": "clipboard",
-                "label": "台本"
-              },
-              {
-                "icon": "mic",
-                "label": "声"
-              },
-              {
-                "icon": "clapper",
-                "label": "映像"
-              },
-              {
-                "icon": "speaker",
-                "label": "仕上げ"
-              }
-            ]
-          },
-          "reveal": 4
-        },
-        {
-          "text": "まず、{台本}を書く",
-          "pose": "point",
-          "active": 0
-        },
-        {
-          "text": "つぎに、AIの{声}で読み上げる",
-          "say": "つぎに、エーアイの声で読み上げる。",
-          "pose": "point",
-          "active": 1
-        },
-        {
-          "text": "それを、図とキャラの{映像}にして",
-          "pose": "explain",
-          "active": 2
-        },
-        {
-          "text": "最後に{音}をととのえて、完成です",
-          "pose": "cheer",
-          "active": 3
-        },
-        {
-          "text": "しかも今回は、{台本もAI}が書いています",
-          "say": "しかも今回は、台本もエーアイが書いています。",
-          "pose": "smug",
-          "stamp": "えっ!?",
-          "visual": {
-            "type": "chat",
-            "items": [
-              {
-                "who": "me",
-                "text": "参考動画みたいな解説動画、作って"
-              },
-              {
-                "who": "ai",
-                "text": "台本からBGMまで\n{全部やります}！"
-              }
-            ]
-          },
-          "reveal": 1
-        },
-        {
-          "text": "人がやったのは、{お願いすることだけ}",
-          "pose": "cheer",
-          "reveal": 2
-        }
-      ]
-    },
-    {
-      "t": "heading",
-      "num": 2,
-      "title": "台本は1枚のファイル",
-      "say": "台本は、1枚のファイル。",
-      "theme": "sky"
-    },
-    {
-      "t": "side",
-      "lines": [
-        {
-          "text": "台本は、こんな{ファイル1枚}です",
-          "pose": "laptop",
-          "visual": {
-            "type": "terminal",
-            "title": "episodes/ep01.json",
-            "items": [
-              "# 1行 = 字幕1つ",
-              "\"text\": \"流れは4ステップ\",",
-              "\"pose\": \"finger\",",
-              "\"visual\": \"flow\""
-            ]
-          },
-          "reveal": 1
-        },
-        {
-          "text": "1行ごとに、{字幕}と",
-          "pose": "point",
-          "reveal": 2
-        },
-        {
-          "text": "キャラの{ポーズ}と",
-          "pose": "point",
-          "reveal": 3
-        },
-        {
-          "text": "出したい{図}を書くだけ",
-          "pose": "finger",
-          "reveal": 4
-        },
-        {
-          "text": "図は、{13種類}から選べます",
-          "say": "図は、13種類から選べます。",
-          "pose": "explain",
-          "visual": {
-            "type": "cards",
-            "items": [
-              {
-                "icon": "chart_up",
-                "label": "グラフ"
-              },
-              {
-                "icon": "bubbles",
-                "label": "会話"
-              },
-              {
-                "icon": "clipboard",
-                "label": "チェック"
-              },
-              {
-                "icon": "laptop",
-                "label": "画面"
-              },
-              {
-                "icon": "trophy",
-                "label": "くらべる"
-              },
-              {
-                "icon": "magnifier",
-                "label": "大きな数字"
-              }
-            ]
-          }
-        },
-        {
-          "text": "いま出ている{この図}も",
-          "pose": "point",
-          "active": 0
-        },
-        {
-          "text": "台本の1行から{自動で}動いています",
-          "say": "台本の1行から、自動で動いています。",
-          "pose": "cheer",
-          "active": null
-        }
-      ]
-    },
-    {
-      "t": "heading",
       "num": 3,
-      "title": "声と口パクは自動",
-      "say": "声と口パクは、自動。",
-      "theme": "leaf"
-    },
-    {
-      "t": "side",
-      "lines": [
-        {
-          "text": "声は、{VOICEVOX}という読み上げソフト",
-          "say": "声は、ボイスボックスという読み上げソフト。",
-          "pose": "idle",
-          "visual": {
-            "type": "quote",
-            "icon": "mic",
-            "text": "{VOICEVOX}",
-            "sub": "無料で使える読み上げソフト"
-          }
-        },
-        {
-          "text": "台本を{1行ずつ}音声にして",
-          "pose": "explain",
-          "visual": {
-            "type": "steps",
-            "items": [
-              {
-                "icon": "mic",
-                "label": "1行ずつ読み上げる"
-              },
-              {
-                "icon": "hourglass",
-                "label": "長さをはかる"
-              },
-              {
-                "icon": "clock",
-                "label": "字幕と図のタイミングを決める"
-              }
-            ]
-          },
-          "reveal": 1,
-          "active": 0
-        },
-        {
-          "text": "その{長さ}をはかります",
-          "pose": "point",
-          "reveal": 2,
-          "active": 1
-        },
-        {
-          "text": "だから字幕と図は、{声にぴったり}",
-          "pose": "cheer",
-          "reveal": 3,
-          "active": 2
-        },
-        {
-          "text": "{口パク}も、声の大きさから自動",
-          "pose": "finger",
-          "visual": {
-            "type": "flow",
-            "items": [
-              {
-                "icon": "speaker",
-                "label": "声が出る",
-                "sub": "大きい音"
-              },
-              {
-                "icon": "chars/konoha/idle_talk.png",
-                "label": "口をあける"
-              },
-              {
-                "icon": "chars/konoha/idle.png",
-                "label": "止まったら",
-                "sub": "口をとじる"
-              }
-            ]
-          },
-          "reveal": 1
-        },
-        {
-          "text": "声が出ているあいだは{パクパク}",
-          "pose": "explain",
-          "reveal": 2,
-          "stamp": "パクパク",
-          "stampSfx": "cute-motion1"
-        },
-        {
-          "text": "止まったら、{口をとじる}",
-          "pose": "smug",
-          "reveal": 3
-        }
-      ]
-    },
-    {
-      "t": "heading",
-      "num": 4,
-      "title": "絵はGeminiで作る",
-      "say": "絵は、ジェミニで作る。",
-      "theme": "lilac"
-    },
-    {
-      "t": "side",
-      "lines": [
-        {
-          "text": "じつは{わたしの絵}も、AIで作りました",
-          "say": "じつは、わたしの絵も、エーアイで作りました。",
-          "pose": "cheer",
-          "visual": {
-            "type": "quote",
-            "icon": "chars/konoha/cheer.png",
-            "text": "Geminiで{生成}",
-            "sub": "手描き風のオリジナルキャラ"
-          }
-        },
-        {
-          "text": "コツは、{背景を緑一色}にしてもらうこと",
-          "pose": "finger",
-          "visual": {
-            "type": "vs",
-            "items": [
-              {
-                "icon": "palette",
-                "label": "背景あり",
-                "sub": "切り抜きにくい"
-              },
-              {
-                "icon": "chars/konoha/idle.png",
-                "label": "緑一色",
-                "sub": "緑だけ消せる"
-              }
-            ]
-          }
-        },
-        {
-          "text": "緑だけ消せば、{キャラだけ}切り抜けます",
-          "pose": "point",
-          "mark": "right"
-        },
-        {
-          "text": "立ち絵は{4ポーズ}、口パク用もあわせて{8枚}",
-          "say": "立ち絵は4ポーズ、口パク用もあわせて8枚。",
-          "pose": "smug",
-          "visual": {
-            "type": "cards",
-            "items": [
-              {
-                "icon": "chars/konoha/idle.png",
-                "label": "ふつう"
-              },
-              {
-                "icon": "chars/konoha/point.png",
-                "label": "指さし"
-              },
-              {
-                "icon": "chars/konoha/cheer.png",
-                "label": "よろこぶ"
-              },
-              {
-                "icon": "chars/konoha/surprise.png",
-                "label": "びっくり"
-              }
-            ]
-          }
-        },
-        {
-          "text": "足りないアイコンは、{同じ雰囲気}でプログラムで描き足し",
-          "pose": "explain",
-          "visual": {
-            "type": "cards",
-            "items": [
-              {
-                "icon": "rocket",
-                "label": ""
-              },
-              {
-                "icon": "bulb",
-                "label": ""
-              },
-              {
-                "icon": "camera",
-                "label": ""
-              },
-              {
-                "icon": "headphones",
-                "label": ""
-              },
-              {
-                "icon": "wand",
-                "label": ""
-              },
-              {
-                "icon": "coins",
-                "label": ""
-              }
-            ]
-          },
-          "say": "足りないアイコンは、同じ雰囲気で、プログラムで描き足しました。"
-        },
-        {
-          "text": "絵柄がバラバラだと、{チグハグ}に見えるからです",
-          "pose": "trouble"
-        }
-      ]
-    },
-    {
-      "t": "heading",
-      "num": 5,
-      "title": "音をととのえる",
-      "say": "音をととのえる。",
+      "title": "AIに採点させる",
+      "say": "最後は、エーアイの採点。",
       "theme": "coral"
     },
     {
       "t": "side",
       "lines": [
         {
-          "text": "見落としがちなのが、{音}",
-          "say": "見落としがちなのが、音。",
-          "pose": "think",
-          "visual": {
-            "type": "steps",
-            "items": [
-              {
-                "icon": "sparkle",
-                "label": "効果音は声より{小さく}"
-              },
-              {
-                "icon": "headphones",
-                "label": "BGMは話すとき{下げる}"
-              },
-              {
-                "icon": "speaker",
-                "label": "全体の音量を{そろえる}"
-              }
-            ]
-          },
-          "reveal": 0
-        },
-        {
-          "text": "効果音は、声より{少し小さく}",
-          "pose": "finger",
-          "reveal": 1,
-          "active": 0
-        },
-        {
-          "text": "BGMは、しゃべっている間だけ{自動で下がります}",
-          "say": "ビージーエムは、しゃべっている間だけ、自動で下がります。",
-          "pose": "explain",
-          "reveal": 2,
-          "active": 1
-        },
-        {
-          "text": "最後に、動画全体の{音量をそろえる}",
+          "text": "できた動画は、Geminiに{10点満点}で採点させます",
+          "say": "できた動画は、ジェミニに、10点満点で採点させます。",
           "pose": "point",
-          "reveal": 3,
-          "active": 2
-        },
-        {
-          "text": "目安は、{マイナス14 LUFS}",
-          "say": "目安は、マイナス14ラフス。",
-          "pose": "smug",
           "visual": {
-            "type": "big",
-            "value": 14,
-            "prefix": "-",
-            "suffix": "LUFS",
-            "caption": "YouTubeでよく使われる音量の目安",
-            "size": 230
+            "type": "screen",
+            "src": "shots/review.png",
+            "title": "Geminiの採点結果（初版）"
           }
         },
         {
-          "text": "これで、どの場面でも{聞きやすい音}になります",
-          "pose": "cheer"
-        }
-      ]
-    },
-    {
-      "t": "heading",
-      "num": 6,
-      "title": "AIに採点させる",
-      "say": "最後に、エーアイに採点させる。",
-      "theme": "sky"
-    },
-    {
-      "t": "side",
-      "lines": [
-        {
-          "text": "できた動画は、{別のAI}に見せて",
-          "say": "できた動画は、別のエーアイに見せて、",
-          "pose": "laptop",
-          "visual": {
-            "type": "chat",
-            "items": [
-              {
-                "who": "me",
-                "text": "この動画、10点満点で何点？"
-              },
-              {
-                "who": "ai",
-                "text": "たとえば…{7点}。\n字幕が速い所があります"
-              }
-            ]
-          },
-          "reveal": 1
+          "text": "最初の版は…{5.2点}",
+          "say": "最初の版は、5.2点。",
+          "focus": "@total",
+          "box": "@total",
+          "pose": "surprise",
+          "pre": 8,
+          "speed": 1.1
         },
         {
-          "text": "{10点満点}で採点してもらいます",
+          "text": "いちばん怒られたのは、{BGMがうるさい}",
+          "say": "いちばん怒られたのは、ビージーエムがうるさい。",
+          "focus": "@bgm",
+          "box": "@bgm",
+          "pose": "trouble"
+        },
+        {
+          "text": "それと、{本物の画面}がひとつもない",
+          "say": "それと、本物の画面がひとつもない。",
+          "focus": "@screen",
+          "box": "@screen",
+          "pose": "trouble"
+        },
+        {
+          "text": "たしかに、図とアイコンだけでした",
+          "focus": [0.5, 0.5, 1.0],
+          "pose": "idle"
+        },
+        {
+          "text": "なので、言われたことを{全部}直しました",
+          "say": "なので、言われたことを全部直しました。",
           "pose": "point",
-          "reveal": 2
-        },
-        {
-          "text": "直すところも、{具体的に}教えてくれる",
-          "pose": "finger"
-        },
-        {
-          "text": "{8点}をこえるまで、作る・見せる・直すをくり返す",
-          "say": "8点をこえるまで、作る、見せる、直すを、くり返す。",
-          "pose": "explain",
           "visual": {
-            "type": "flow",
+            "type": "check",
+            "title": "直したところ",
             "items": [
-              {
-                "icon": "clapper",
-                "label": "作る"
-              },
-              {
-                "icon": "robot",
-                "label": "採点"
-              },
-              {
-                "icon": "scissors",
-                "label": "直す"
-              }
+              "BGMを下げて、効果音のあとに{間}",
+              "{本物の画面}を見せる",
+              "あいさつを{3秒}に",
+              "章を6つ→{3つ}に"
             ]
           },
-          "reveal": 3
+          "reveal": 4
         },
         {
-          "text": "この動画も、{そうやって}仕上げました",
-          "pose": "cheer"
+          "text": "声とBGMの差も、{数字}で確かめました",
+          "say": "声とビージーエムの差も、数字で確かめました。",
+          "pose": "finger",
+          "visual": {
+            "type": "bars",
+            "unit": "dB",
+            "title": "声とBGMの音量差",
+            "items": [
+              {"label": "初版", "value": 8},
+              {
+                "label": "直した版",
+                "value": 14,
+                "color": "accent"
+              }
+            ]
+          }
+        },
+        {
+          "text": "いま見ているのが、その{直した版}です",
+          "say": "いま見ているのが、その直した版です。",
+          "pose": "smug",
+          "active": 1
         }
       ]
     },
@@ -595,71 +453,52 @@
       "t": "outro",
       "lines": [
         {
-          "text": "まとめです！",
-          "pose": "finger",
+          "text": "まとめると…",
+          "say": "まとめると、",
+          "pose": "idle",
           "visual": {
-            "type": "check",
-            "title": "今回のポイント",
+            "type": "steps",
             "items": [
-              "台本は{ファイル1枚}",
-              "声と口パクは{自動}",
-              "絵はGeminiで{そろえる}",
-              "音は{-14 LUFS}に",
-              "AIに{採点}させて直す"
+              {"icon": "clipboard", "label": "{台本}を1枚書く"},
+              {"icon": "laptop", "label": "{コマンド}を1回"},
+              {"icon": "trophy", "label": "{AIの採点}で直す"}
             ]
           },
           "reveal": 0
         },
         {
-          "text": "台本は1枚、声と口パクは自動",
-          "pose": "point",
-          "reveal": 2
+          "text": "台本1枚、コマンド1回、{AIの採点}で直す",
+          "say": "台本1枚、コマンド1回、そしてエーアイの採点で直す。",
+          "reveal": 3,
+          "pose": "point"
         },
         {
-          "text": "絵はそろえて、音はととのえる",
-          "pose": "point",
-          "reveal": 4
-        },
-        {
-          "text": "そして、{AIに採点}させて直す",
-          "say": "そして、エーアイに採点させて直す。",
-          "pose": "smug",
-          "reveal": 5
-        },
-        {
-          "text": "次は、このしくみで{ショート動画}を作ってみます",
-          "pose": "cheer",
+          "text": "じゃあ、{AIの点数}が高いと、再生数も伸びる？",
+          "say": "じゃあ、エーアイの点数が高いと、再生数も伸びるのか？",
+          "pose": "think",
           "visual": false
         },
         {
-          "text": "{チャンネル登録}して、待っていてくださいね",
-          "pose": "wave"
+          "text": "次の動画で、{本当のデータ}で確かめます",
+          "say": "次の動画で、本当のデータで確かめます。",
+          "pose": "point"
         },
         {
-          "text": "コノハでした！ {またね}！",
-          "say": "コノハでした！またね！",
+          "text": "チャンネル登録して、待っててね！",
+          "say": "チャンネル登録して、待っててね！",
           "pose": "wave"
         }
       ]
     }
   ],
   "thumb": {
-    "lines": [
-      "この動画",
-      "{AIが全部}作った"
-    ],
-    "badge": "台本1枚から",
-    "pose": "smug",
+    "lines": ["この動画", "{AIが自動で}作った"],
+    "badge": "最初は5.2点…",
+    "pose": "surprise",
     "color": "#5AAEF0",
     "icon": "clapper",
     "pattern": "zoom"
   },
-  "description": "いま見ているこの動画は、台本ファイル1枚から AI が作りました。台本・声・口パク・図・効果音・BGM・音量調整まで、しくみを全部見せます。（2026年12月時点の、この工作室のやり方です）",
-  "tags": [
-    "#AI動画編集",
-    "#ClaudeCode",
-    "#Remotion",
-    "#VOICEVOX",
-    "#Gemini"
-  ]
+  "description": "いま見ているこの動画は、台本ファイル1枚から AI が自動で作りました。使った道具（Claude Code / VOICEVOX / Gemini / Remotion）、台本の書き方、声と口パク、キャラの切り抜き、そして Gemini に採点させて 5.2点 から直したところまで、全部見せます。（2026年12月時点のやり方です）",
+  "tags": ["#AI動画編集", "#ClaudeCode", "#Remotion", "#VOICEVOX", "#Gemini"]
 }

@@ -1,11 +1,11 @@
 import React from 'react';
-import {interpolate, spring, useCurrentFrame} from 'remotion';
+import {Img, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
 import {C, FONT, THEMES} from '../theme';
-import {VisualSpec} from '../types';
+import {Key, VisualSpec} from '../types';
 import {fadeIn, pop, revealFrame, slide, stateAt} from '../lib/anim';
 import {Card, Icon, INK, RichInk, T, fmt} from './common';
 
-type Item = {icon?: string; label?: string; sub?: string; text?: string; who?: string; value?: number; color?: string; note?: string; x?: number; y?: number; cross?: boolean};
+type Item = {img?: string; bg?: string; icon?: string; label?: string; sub?: string; text?: string; who?: string; value?: number; color?: string; note?: string; x?: number; y?: number; cross?: boolean};
 type P = {v: VisualSpec; w: number; h: number; accent: string};
 
 const rowLen = (t?: string) => Math.max(1, ...String(t ?? '').replace(/[{}]/g, '').split('\n').map((r) => r.length));
@@ -156,7 +156,10 @@ const Steps: React.FC<P> = ({v, w, h, accent}) => {
               {i + 1}
             </div>
             {it.icon ? <Icon name={it.icon} size={rowH * 0.7} /> : null}
-            <T size={Math.min(62, rowH * 0.44)} style={{textAlign: 'left'}}>
+            <T
+              size={Math.min(62, rowH * 0.44, (Math.min(w, 1140) - rowH * 0.62 - (it.icon ? rowH * 0.7 + 22 : 0) - 90 - (it.sub ? 280 : 0)) / rowLen(it.label))}
+              style={{textAlign: 'left', whiteSpace: 'nowrap'}}
+            >
               <RichInk text={it.label ?? ''} hi={accent} />
             </T>
             {it.sub ? (
@@ -209,7 +212,7 @@ const Vs: React.FC<P> = ({v, w, h, accent}) => {
             ) : null}
             <div style={{transform: `scale(${s * (win ? 1.06 : lose ? 0.92 : 1)})`, opacity: Math.min(1, s * 1.5) * (lose ? 0.5 : 1), position: 'relative'}}>
               <Card w={cw} h={ch} fill={win ? '#FFF3C9' : C.cream} border={win ? accent : INK}>
-                <Icon name={it.icon} size={cw * 0.55} />
+                {it.img ? <ImgBox src={it.img} bg={it.bg} w={cw - 50} h={ch * 0.66} /> : <Icon name={it.icon} size={cw * 0.55} />}
                 <T size={Math.min(56, (cw - 80) / Math.max(3, rowLen(it.label)))} style={{marginTop: 12, whiteSpace: 'nowrap'}}>
                   <RichInk text={it.label ?? ''} hi={accent} />
                 </T>
@@ -608,7 +611,163 @@ const ImageV: React.FC<P> = ({v, w, h, accent}) => {
   );
 };
 
+
+// 画像を枠に入れる（bg: 色 or 'checker'=透明を示す市松）
+const ImgBox: React.FC<{src: string; bg?: string; w: number; h: number}> = ({src, bg, w, h}) => (
+  <div
+    style={{
+      width: w,
+      height: h,
+      borderRadius: 16,
+      border: `4px solid ${INK}`,
+      overflow: 'hidden',
+      boxSizing: 'border-box',
+      background:
+        bg === 'checker'
+          ? 'repeating-conic-gradient(#E8E2D6 0% 25%, #FFFFFF 0% 50%) 50% / 36px 36px'
+          : bg ?? C.white,
+      flexShrink: 0,
+    }}
+  >
+    <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'contain'}} />
+  </div>
+);
+
+// ---------- gallery: 画像を大きく横に並べる（立ち絵の一覧など） ----------
+const Gallery: React.FC<P> = ({v, w, h, accent}) => {
+  const {f, active} = useKeyState(v);
+  const its = items(v);
+  const n = its.length;
+  const gap = 22;
+  const tw = Math.min(380, (w - gap * (n - 1)) / n);
+  const th = Math.min(h - 40, tw * Number(v.ratio ?? 1.45));
+  return (
+    <div style={{display: 'flex', gap, alignItems: 'center'}}>
+      {its.map((it, i) => {
+        const at = revealFrame(v.keys, i, n, 5);
+        const s = pop(f, at);
+        const on = active === i;
+        return (
+          <div key={i} style={{transform: `scale(${s * emph(active, i)}) rotate(${(i % 2 ? 1 : -1) * 1.5}deg)`, opacity: Math.min(1, s * 1.5) * dim(active, i)}}>
+            <Card w={tw} h={th} pad={10} fill={on ? '#FFF3C9' : C.cream} border={on ? accent : INK}>
+              <div style={{width: tw - 30, height: th - 90, overflow: 'hidden', borderRadius: 14, background: it.bg ?? 'transparent'}}>
+                <Img src={staticFile(String(it.img))} style={{width: '100%', height: '100%', objectFit: v.fit === 'contain' ? 'contain' : 'cover', objectPosition: '50% 20%', transform: `scale(${Number(v.zoom ?? 1)})`, transformOrigin: '50% 30%'}} />
+              </div>
+              <T size={Math.min(44, (tw - 20) / Math.max(3, rowLen(it.label)))} style={{marginTop: 8, whiteSpace: 'nowrap'}}>
+                <RichInk text={it.label ?? ''} hi={accent} />
+              </T>
+            </Card>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+// ---------- screen: 本物の画面（スクショ）をウィンドウ枠で見せる。focus でズーム、box で赤枠 ----------
+const ease = (f: number, at: number, len = 16) =>
+  interpolate(f, [at, at + len], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: (t) => 1 - Math.pow(1 - t, 3)});
+
+const Screen: React.FC<P> = ({v, w, h, accent}) => {
+  const f = useCurrentFrame();
+  const ww = Math.min(w, Number(v.w ?? 1180));
+  const wh = Math.min(h - 10, Number(v.h ?? 700));
+  const bar = 50;
+  const cw = ww - 10;
+  const ch = wh - bar - 10;
+  const s0 = pop(f, v.from, 13, 150);
+  // いまと1つ前の focus を補間
+  const ks = v.keys.filter((k) => k.at <= f);
+  const cur: Key | undefined = ks[ks.length - 1];
+  const prev: Key | undefined = ks[ks.length - 2];
+  const fc = (k?: Key) => (k?.focus && k.focus.length === 3 ? k.focus : [0.5, 0.5, 1]);
+  const a = fc(prev);
+  const b = fc(cur);
+  const t = cur ? ease(f, cur.at, 18) : 1;
+  const cx = a[0] + (b[0] - a[0]) * t;
+  const cy = a[1] + (b[1] - a[1]) * t;
+  const sc = a[2] + (b[2] - a[2]) * t;
+  // 画像は横幅いっぱい（縦は比率どおり）。枠からはみ出す分は下が切れる
+  const iw = cw;
+  const ih = cw * Number(v.aspect ?? 640 / 1170);
+  let tx = cw / 2 - sc * cx * iw;
+  let ty = ch / 2 - sc * cy * ih;
+  tx = Math.min(0, Math.max(cw - sc * iw, tx));
+  ty = Math.min(0, Math.max(Math.min(0, ch - sc * ih), ty));
+  const box = cur?.box;
+  const boxAt = cur ? cur.at + 8 : 0;
+  const bp = box ? pop(f, boxAt, 12, 200) : 0;
+  const dark = v.theme === 'dark';
+  return (
+    <div style={{transform: `scale(${s0}) rotate(${Number(v.rot ?? -0.8)}deg)`}}>
+      <div style={{width: ww, height: wh, borderRadius: 22, border: `6px solid ${INK}`, overflow: 'hidden', background: dark ? '#1E1F26' : C.white, boxShadow: `12px 14px 0 ${INK}33`, boxSizing: 'border-box'}}>
+        <div style={{height: bar, background: dark ? '#2D2F3A' : '#EDE6D8', display: 'flex', alignItems: 'center', padding: '0 18px', gap: 12, borderBottom: `4px solid ${INK}`}}>
+          {[C.coral, C.mustard, C.leaf].map((c, i) => (
+            <div key={i} style={{width: 20, height: 20, borderRadius: '50%', background: c, border: `3px solid ${INK}`}} />
+          ))}
+          <div style={{marginLeft: 16, fontFamily: FONT.round, fontWeight: 800, fontSize: 26, color: dark ? '#E8E8F0' : INK}}>{String(v.title ?? '')}</div>
+          {v.badge ? (
+            <div style={{marginLeft: 'auto', background: accent, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 24, padding: '2px 14px', borderRadius: 10, border: `3px solid ${INK}`}}>
+              {String(v.badge)}
+            </div>
+          ) : null}
+        </div>
+        <div style={{width: cw, height: ch, overflow: 'hidden', position: 'relative'}}>
+          <div style={{position: 'absolute', left: 0, top: 0, width: iw, height: ih, transformOrigin: '0 0', transform: `translate(${tx}px, ${ty}px) scale(${sc})`}}>
+            <Img src={staticFile(String(v.src))} style={{width: iw, height: ih}} />
+            {box ? (
+              <div
+                style={{
+                  position: 'absolute',
+                  left: box[0] * iw - 8,
+                  top: box[1] * ih - 8,
+                  width: box[2] * iw + 16,
+                  height: box[3] * ih + 16,
+                  border: `${7 / sc}px solid #FF3B3B`,
+                  borderRadius: 14 / sc,
+                  boxShadow: `0 0 0 ${3 / sc}px #FFFFFF`,
+                  opacity: Math.min(1, bp * 1.4),
+                  transform: `scale(${1.25 - 0.25 * bp})`,
+                  boxSizing: 'border-box',
+                }}
+              />
+            ) : null}
+          </div>
+          {box && cur?.note ? (
+            <div
+              style={{
+                position: 'absolute',
+                left: Math.min(cw - 40, Math.max(20, tx + sc * (box[0] + box[2]) * iw - 60)),
+                top: Math.min(ch - 90, Math.max(10, ty + sc * (box[1] + box[3]) * ih + 16)),
+                transform: `translateX(-60%) scale(${bp})`,
+                background: '#FF3B3B',
+                color: C.white,
+                fontFamily: FONT.round,
+                fontWeight: 900,
+                fontSize: 40,
+                padding: '6px 22px',
+                borderRadius: 16,
+                border: `4px solid ${INK}`,
+                whiteSpace: 'nowrap',
+              }}
+            >
+              {cur.note}
+            </div>
+          ) : null}
+        </div>
+      </div>
+      {v.caption ? (
+        <T size={42} style={{marginTop: 14}}>
+          <RichInk text={String(v.caption)} hi={accent} />
+        </T>
+      ) : null}
+    </div>
+  );
+};
+
 const REG: Record<string, React.FC<P>> = {
+  gallery: Gallery,
+  screen: Screen,
   cards: Cards,
   flow: Flow,
   steps: Steps,

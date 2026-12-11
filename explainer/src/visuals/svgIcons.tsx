@@ -253,4 +253,35 @@ export const SVG_ICONS: Record<string, React.ReactNode> = {
       <path d="M24 82 H176" {...s} strokeWidth={5} />
     </g>
   ),
+  headphones: (
+    <g>
+      <path d="M40 116 V100 C40 58 68 34 100 34 C132 34 160 58 160 100 V116" fill="none" {...s} strokeWidth={10} />
+      <rect x={28} y={106} width={38} height={64} rx={16} fill="#FF9E8A" {...s} />
+      <rect x={134} y={106} width={38} height={64} rx={16} fill="#FF9E8A" {...s} />
+      {hi(40, 124, 5, 12, 0)}
+      {hi(146, 124, 5, 12, 0)}
+    </g>
+  ),
+  hourglass: (
+    <g>
+      <path d="M46 30 H154 M46 170 H154" {...s} strokeWidth={10} />
+      <path d="M60 34 C60 78 92 86 92 100 C92 114 60 122 60 166 H140 C140 122 108 114 108 100 C108 86 140 78 140 34 Z" fill="#FFFDF5" {...s} />
+      <path d="M74 52 H126 C122 72 104 82 100 92 C96 82 78 72 74 52 Z" fill="#F5C66B" />
+      <path d="M72 158 C76 136 92 128 100 120 C108 128 124 136 128 158 Z" fill="#F5C66B" />
+      <path d="M100 98 V122" stroke="#F5C66B" strokeWidth={5} strokeDasharray="4 6" />
+    </g>
+  ),
+  heart: (
+    <g>
+      <path d="M100 166 C58 136 28 110 28 76 C28 52 46 36 68 36 C84 36 94 46 100 58 C106 46 116 36 132 36 C154 36 172 52 172 76 C172 110 142 136 100 166 Z" fill="#FF8A80" {...s} />
+      {hi(64, 70, 10, 18, -40)}
+    </g>
+  ),
+  sparkle: (
+    <g>
+      <path d="M92 26 C98 70 108 84 150 92 C108 100 98 114 92 160 C86 114 76 100 34 92 C76 84 86 70 92 26 Z" fill="#FFE14D" {...s} />
+      <path d="M152 122 C155 138 160 144 174 146 C160 149 155 154 152 170 C149 154 144 149 130 146 C144 144 149 138 152 122 Z" fill="#FFE14D" {...s} strokeWidth={5} />
+      <path d="M150 30 C152 40 156 44 166 46 C156 48 152 52 150 62 C148 52 144 48 134 46 C144 44 148 40 150 30 Z" fill="#A9D8FF" {...s} strokeWidth={5} />
+    </g>
+  ),
 };

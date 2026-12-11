@@ -135,7 +135,9 @@ export const Title: React.FC<{scene: Scene; character: string; channel: string}>
 export const BigTalk: React.FC<{scene: Scene; character: string; outro?: boolean}> = ({scene, character, outro}) => {
   const f = useCurrentFrame();
   const vis = scene.visuals.filter((v) => f >= v.from && f < v.to);
-  const hasVis = vis.length > 0;
+  const endAt = outro && scene.lines.length >= 2 ? scene.lines[scene.lines.length - 2].from : Infinity;
+  const endP = outro ? slide(f, endAt, 16) : 0;
+  const hasVis = vis.length > 0 || endP > 0;
   const zoom = interpolate(f, [0, scene.dur], [1.04, 1.12]);
   return (
     <AbsoluteFill>
@@ -153,24 +155,30 @@ export const BigTalk: React.FC<{scene: Scene; character: string; outro?: boolean
         </div>
       ))}
       <Character character={character} lines={scene.lines} x={hasVis ? 1520 : 960} y={1150} height={hasVis ? 900 : 1020} enterAt={0} />
-      {outro ? <SubscribeCTA scene={scene} /> : null}
+      {outro && f >= endAt ? <EndScreen at={endAt} /> : null}
       <Subtitle lines={scene.lines} />
     </AbsoluteFill>
   );
 };
 
-const SubscribeCTA: React.FC<{scene: Scene}> = ({scene}) => {
+// 終了画面: YouTube の終了画面（動画カード・登録ボタン）を置く場所をあけておく
+const EndScreen: React.FC<{at: number}> = ({at}) => {
   const f = useCurrentFrame();
-  const at = Math.max(0, scene.dur - 260);
-  const s = pop(f, at, 9, 180);
-  if (f < at) return null;
+  const a = pop(f, at, 11, 170);
+  const b = pop(f, at + 8, 11, 170);
   return (
-    <div style={{position: 'absolute', left: 80, top: 120, transform: `scale(${s}) rotate(-3deg)`, display: 'flex', alignItems: 'center', gap: 18, background: C.cream, border: `6px solid ${C.ink}`, borderRadius: 30, padding: '18px 34px', boxShadow: `10px 12px 0 ${C.ink}33`}}>
-      <Icon name="heart" size={110} />
-      <div>
-        <div style={{fontFamily: FONT.round, fontWeight: 900, fontSize: 64, color: C.coral}}>チャンネル登録</div>
-        <div style={{fontFamily: FONT.round, fontWeight: 800, fontSize: 38, color: C.ink}}>つぎの実験も全部見せます</div>
+    <>
+      <div style={{position: 'absolute', left: 100, top: 120, transform: `scale(${a}) rotate(-2deg)`, transformOrigin: '30% 50%'}}>
+        <div style={{fontFamily: FONT.round, fontWeight: 900, fontSize: 54, color: C.navy, marginBottom: 12, ...outlined(C.white, 10)}}>つぎの実験はこちら ▼</div>
+        <div style={{width: 800, height: 450, borderRadius: 26, border: `7px dashed ${C.ink}`, background: 'rgba(255,255,255,0.55)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+          <Icon name="play" size={170} />
+        </div>
       </div>
-    </div>
+      <div style={{position: 'absolute', left: 130, top: 770, display: 'flex', alignItems: 'center', gap: 18, transform: `scale(${b})`, transformOrigin: '20% 50%', background: C.cream, border: `6px solid ${C.ink}`, borderRadius: 30, padding: '12px 30px', boxShadow: `10px 12px 0 ${C.ink}33`}}>
+        <Icon name="heart" size={86} />
+        <div style={{fontFamily: FONT.round, fontWeight: 900, fontSize: 54, color: C.coral}}>チャンネル登録</div>
+        <div style={{fontFamily: FONT.round, fontWeight: 800, fontSize: 34, color: C.ink}}>で つぎの実験も見られます</div>
+      </div>
+    </>
   );
 };

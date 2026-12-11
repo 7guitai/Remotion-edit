@@ -1,6 +1,8 @@
 import React from 'react';
 import {Img, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
 import {Line} from '../types';
+import {rand} from '../lib/anim';
+import META from '../charsMeta.json';
 
 const FPS = 30;
 
@@ -20,7 +22,8 @@ export const Character: React.FC<{
   flip?: boolean;
   defaultPose?: string;
   enterAt?: number;
-}> = ({character, lines, x, y, height, flip = false, defaultPose = 'idle', enterAt}) => {
+  blink?: string[]; // まばたき差分(<pose>_blink.png)がある立ち絵
+}> = ({character, lines, x, y, height, flip = false, defaultPose = 'idle', enterAt, blink}) => {
   const f = useCurrentFrame();
   const {line, idx} = currentLine(lines, f);
   const pose = line?.pose ?? defaultPose;
@@ -35,7 +38,8 @@ export const Character: React.FC<{
   const changed = line && (!prev || prev.pose !== line.pose || line.fx === 'hop');
   const since = line ? f - line.from : 999;
   const jump = changed ? spring({frame: since, fps: FPS, config: {damping: 9, stiffness: 220, mass: 0.5}}) : 1;
-  const hopY = changed ? -Math.sin(Math.min(1, since / 9) * Math.PI) * 34 : 0;
+  // ポーズ替えは大きく、同じポーズでもセリフの頭で小さく弾む
+  const hopY = changed ? -Math.sin(Math.min(1, since / 9) * Math.PI) * 34 : -Math.sin(Math.min(1, Math.max(0, since) / 8) * Math.PI) * 12;
   const squash = changed ? interpolate(jump, [0, 1], [0.9, 1]) : 1;
   const breathe = 1 + Math.sin(f / 13) * 0.012;
   let sway = Math.sin(f / 37) * 1.4;
@@ -47,6 +51,13 @@ export const Character: React.FC<{
   const enter = enterAt === undefined ? 1 : spring({frame: f - enterAt, fps: FPS, config: {damping: 12, stiffness: 140}});
   const base = staticFile(`chars/${character}/${pose}.png`);
   const talk = staticFile(`chars/${character}/${pose}_talk.png`);
+  // まばたき: 3〜6秒ごとに4フレーム
+  const canBlink = (blink ?? ((META as Record<string, {blink: string[]}>)[character]?.blink ?? [])).includes(pose);
+  const per = 120;
+  const k = Math.floor(f / per);
+  const off = 10 + Math.floor(rand(k * 7.13 + 1) * 90);
+  const bf = f - k * per - off;
+  const blinking = canBlink && bf >= 0 && bf < 4;
   const w = height; // 正方形スプライト
   const imgStyle: React.CSSProperties = {
     position: 'absolute',
@@ -68,8 +79,10 @@ export const Character: React.FC<{
         transform: `scaleX(${(flip ? -1 : 1) * (2 - squash) * (2 - breathe)}) scaleY(${squash * breathe}) rotate(${sway}deg)`,
       }}
     >
-      <Img src={base} style={{...imgStyle, opacity: talking ? 0 : 1}} />
-      <Img src={talk} style={{...imgStyle, opacity: talking ? 1 : 0}} />
+      <Img src={base} style={{...imgStyle, opacity: !talking && !blinking ? 1 : 0}} />
+      <Img src={talk} style={{...imgStyle, opacity: talking && !blinking ? 1 : 0}} />
+      {canBlink ? <Img src={staticFile(`chars/${character}/${pose}_blink.png`)} style={{...imgStyle, opacity: !talking && blinking ? 1 : 0}} /> : null}
+      {canBlink ? <Img src={staticFile(`chars/${character}/${pose}_talk_blink.png`)} style={{...imgStyle, opacity: talking && blinking ? 1 : 0}} /> : null}
       {emote ? <Emote kind={emote} since={since} f={f} flip={flip} /> : null}
     </div>
   );

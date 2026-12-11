@@ -109,7 +109,7 @@ const CardView: React.FC<{card: IntroCard; character: string; lines: Line[]; idx
   const s = spring({frame: f, fps: 30, config: {damping: 9, stiffness: 200, mass: 0.55}});
   const rows = card.text.split('\n');
   const longest = Math.max(...rows.map((r) => r.replace(/[{}]/g, '').length));
-  const fs = Math.min(210, Math.floor(1500 / Math.max(2, longest)));
+  const fs = Math.min(210, Math.floor(1220 / Math.max(2, longest)));
   const tilt = idx % 2 ? 3 : -3;
   const shakeX = f < 8 ? Math.sin(f * 2.4) * (8 - f) * 1.6 : 0;
   const left = idx % 2 === 0;

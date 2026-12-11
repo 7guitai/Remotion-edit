@@ -108,8 +108,11 @@ export const Episode: React.FC<{tl: Timeline | null}> = ({tl}) => {
         </Sequence>
       ))}
       {tl.sfx.map((a, i) => (
-        <Sequence key={`s${i}`} from={a.at} layout="none">
-          <Audio src={staticFile(a.src)} volume={a.volume} />
+        <Sequence key={`s${i}`} from={Math.max(0, a.at)} durationInFrames={a.len ?? Infinity} layout="none">
+          <Audio
+            src={staticFile(a.src)}
+            volume={(fr) => (a.len ? a.volume * interpolate(fr, [a.len - 10, a.len], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : a.volume)}
+          />
         </Sequence>
       ))}
     </AbsoluteFill>

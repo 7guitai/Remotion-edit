@@ -1,6 +1,14 @@
 // タイムライン（scripts/build.py が episodes/<id>.json から作る）の型
 
-export type Key = {at: number; reveal?: number; active?: number | null; mark?: string | null};
+export type Key = {
+  at: number;
+  reveal?: number;
+  active?: number | null;
+  mark?: string | null;
+  focus?: number[] | null; // screen: [cx, cy, 倍率]（画像の0〜1座標）
+  box?: number[] | null; // screen: 赤枠 [x, y, w, h]（0〜1）
+  note?: string | null; // screen: 赤枠に付ける吹き出し
+};
 
 export type VisualSpec = {
   type: string;
@@ -62,5 +70,5 @@ export type Timeline = {
   character: string; // public/chars/<character>/
   scenes: Scene[];
   audio: {src: string; at: number; volume: number}[];
-  sfx: {src: string; at: number; volume: number}[];
+  sfx: {src: string; at: number; volume: number; len?: number}[];
 };
