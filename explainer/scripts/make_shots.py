@@ -498,6 +498,88 @@ def gitlog():
     return page("gitlog", body, css)
 
 
+# ---------- ep03: Gemini に動画と指示文を渡すコマンドと、返ってきた採点（ep01 v9 の実物の冒頭） ----------
+def agy_term():
+    src = (ROOT / "reviews" / "ep01-v9-score.md").read_text(encoding="utf-8").splitlines()
+    total = next(l for l in src if l.startswith("総合"))
+    items = [l for l in src if re.match(r"^\d\. ", l)][:8]
+    fixes = [l for l in src if re.match(r"^\d\. ", l)][8:9]
+    rows = ["<div class='ln cmd' data-anchor=cmd><span>$ agy-ask -f ep01-v9-720p.mp4 -f review-brief.md -t 900s \\<br>　　\"review-brief.md の指示どおりに、添付の動画を採点してください\"</span></div>",
+            "<div class='ln dim'>（Gemini 4 Neon が動画を最後まで見て、聞いて、採点中…）</div>"]
+    out = [f"<div class='ln ok'>{E(total.split('(')[0].strip())}</div>"]
+    for l in items:
+        name, sc = re.match(r"^\d\. (.+?) (\d+\.\d)", l).groups()
+        out.append(f"<div class='ln out'>{E(l[:2])} {E(name)}：<b>{sc}</b></div>")
+    for l in fixes:
+        out.append(f"<div class='ln fix'>直し方 {E(l[:60])}…</div>")
+    rows.append("<div data-anchor=out>" + "".join(out) + "</div>")
+    css = f"""body {{ background: #1C1D24; font-family: R; color: #D8DAE5; padding: 20px 28px; }}
+    .ln {{ font-size: 23px; line-height: 1.42; }} .cmd {{ font-family: {MONO}; color: #9BE3A6; font-weight: 700; font-size: 22px; margin-bottom: 6px; }}
+    .dim {{ color: #8A8DA0; font-size: 20px; margin-bottom: 6px; }} .ok {{ color: #FFD978; font-weight: 900; font-size: 30px; }}
+    .out {{ color: #C9CCDA; font-weight: 700; }} .out b {{ color: #FFD978; }} .fix {{ color: #FF9C8F; font-weight: 800; margin-top: 4px; }}"""
+    return page("ep03_agy", "".join(rows), css)
+
+
+# ---------- ep02: 壁をこえた8本（3,000回以上・維持率85%以上）をタイトルの一言で3つの型に分ける ----------
+TOP8 = [  # (型, 動画ID, 短くしたタイトル)。数字はアナリティクス（12/8まで）から読む
+    ("a", "_sTV4kkfHj4", "もし世界から摩擦が\n突然なくなったら？"), ("a", "7dMVwLAbdak", "積み木は、机の端から\nどこまではみ出せる？"),
+    ("a", "hV-u1Hunpfo", "球を2つ重ねると、\n上の球が飛ぶ？"), ("a", "MBcV4_PH8P0", "地球に巻いたロープを\n1m伸ばすと？"),
+    ("b", "o0xWox_C74A", "0.001度だけずらした\n3本の二重振り子"),
+    ("c", "QstqnEYFmpc", "先輩の引き継ぎファイルが\n「白紙」だった"), ("c", "KCysXarOW0I", "バスが毎朝、同じ停留所で\n少し待つ理由"),
+    ("c", "4Dx0dmD5vqg", "母が帰省の日だけ\nカレーを作らなくなった理由"),
+]
+
+
+def top8():
+    import base64
+    import urllib.request
+    a = json.loads((ANA / "analytics-lifetime-thru-20261208.json").read_text(encoding="utf-8"))
+    stat = {r[0]: (r[1], r[4]) for ch in a for r in a[ch]["rows"]}
+    cache = TMP / "thumbs"
+    cache.mkdir(parents=True, exist_ok=True)
+
+    def thumb(vid):
+        f = cache / f"{vid}.jpg"
+        if not f.exists():
+            for name in ("oardefault", "hqdefault"):
+                try:
+                    f.write_bytes(urllib.request.urlopen(f"https://i.ytimg.com/vi/{vid}/{name}.jpg", timeout=20).read())
+                    break
+                except Exception:
+                    continue
+        im = Image.open(f).convert("RGB")
+        w, h = im.size
+        tw = int(h * 9 / 16)  # 縦長に切り出す（横長サムネは真ん中）
+        im = im.crop(((w - tw) // 2, 0, (w - tw) // 2 + tw, h)).resize((96, 170))
+        out = cache / f"{vid}_s.jpg"
+        im.save(out, quality=85)
+        return "data:image/jpeg;base64," + base64.b64encode(out.read_bytes()).decode()
+
+    groups = {"a": ("予想したくなる「問い」", "#5AAEF0"), "b": ("目を疑う「現象」", "#5DB873"), "c": ("理由が気になる「なぜ」", "#FF7F6E")}
+    cols = ""
+    for g, (name, color) in groups.items():
+        items = ""
+        for gg, vid, title in TOP8:
+            if gg != g:
+                continue
+            v, ret = stat[vid]
+            items += (f"<div class=it><img src='{thumb(vid)}'><div><div class=tt>{E(title).replace(chr(10), '<br>')}</div>"
+                      f"<div class=st>{v:,}回・維持率{ret:.0f}%</div></div></div>")
+        n = sum(1 for x in TOP8 if x[0] == g)
+        cols += f"<div class=col data-anchor=t{g}><div class=gh style='background:{color}'>{name}<b>{n}本</b></div>{items}</div>"
+    body = f"""<div class=hd>壁をこえた8本　<span>3,000回以上・維持率85%以上 / タイトルの一言で分けました</span></div><div class=row>{cols}</div>"""
+    css = """body { background: #FFFFFF; font-family: R; color: #3A3029; padding: 22px 26px; }
+    .hd { font-size: 32px; font-weight: 900; margin-bottom: 14px; } .hd span { font-size: 19px; font-weight: 700; color: #7A6E62; }
+    .row { display: flex; gap: 16px; align-items: flex-start; }
+    .col { width: 362px; border: 3px solid #E4DED2; border-radius: 16px; padding: 10px; }
+    .gh { color: #FFFFFF; font-size: 22px; font-weight: 900; padding: 5px 12px; white-space: nowrap; border-radius: 10px; margin-bottom: 8px; display: flex; justify-content: space-between; }
+    .gh b { font-size: 24px; }
+    .it { display: flex; gap: 10px; align-items: center; margin-bottom: 5px; }
+    .it img { width: 54px; height: 96px; border-radius: 8px; border: 2px solid #3A3029; object-fit: cover; flex-shrink: 0; }
+    .tt { font-size: 20px; font-weight: 800; line-height: 1.2; } .st { font-size: 16px; font-weight: 700; color: #E2483B; margin-top: 3px; }"""
+    return page("ep02_top8", body, css)
+
+
 # ---------- ep02: AI への台本の頼み方（実物の一部。チャンネル名は出さない） ----------
 def rule_doc():
     src = Path("/mnt/project-files/chokotto/gemini/script-request.md").read_text(encoding="utf-8").splitlines()
@@ -540,14 +622,14 @@ def brief():
 
 def shorts_clips():
     """実際に公開したショートの冒頭（音つき）"""
-    # 一番最後の患者は「また僕だけ…？」の直後（2.75秒）で切る（ナレーションの途中で切れないように）
-    for name, f, t in (("short_ichiban", "/mnt/project-files/chokotto/v4/1211-1900-ichiban-saigo.mp4", 2.75),
+    # 一番最後の患者は 4.62秒（声の切れ目）まで。引用らしく低音を切って少し小さく、頭とおしりをフェード
+    for name, f, t in (("short_ichiban", "/mnt/project-files/chokotto/v4/1211-1900-ichiban-saigo.mp4", 4.62),
                        ("short_haken", "/mnt/project-files/chokotto/v5/1211-1940-haken-v12.mp4", 3.6)):
         out = SHOTS / f"{name}.mp4"
         if out.exists() or not Path(f).exists():
             continue
         subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", f, "-t", str(t), "-vf", "scale=540:960,fps=30",
-                        "-af", f"afade=t=out:st={t - 0.25:.2f}:d=0.25",
+                        "-af", f"highpass=f=180,volume=0.8,afade=t=in:st=0:d=0.12,afade=t=out:st={t - 0.25:.2f}:d=0.25",
                         "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(out)], check=True)
     return {}
 
@@ -578,9 +660,9 @@ def main(ep_id):
                 code_file("code_blink", "scripts/make_blink.py", 58, 70, {"fill": (63, 64), "line": (65, 69)}),
                 code_file("code_icon", "src/visuals/svgIcons.tsx", 3, 21, {"cm": (3, 3), "width": (4, 6)}, cmt="//")]
     elif ep_id == "ep02":
-        jobs = [medians(), scatter(), rule_doc()]
+        jobs = [medians(), scatter(), rule_doc(), top8()]
     elif ep_id == "ep03":
-        jobs = [brief(), mistakes(ROOT / "reviews" / "ep01-v1-score.md"),
+        jobs = [brief(), agy_term(), mistakes(ROOT / "reviews" / "ep01-v1-score.md"),
                 review(ROOT / "reviews" / "ep01-v1-score.md", "Gemini 4 Neon による ep01 初版の採点（reviews/ep01-v1-score.md）")]
     else:
         jobs = []
