@@ -391,7 +391,7 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
           <line x1={310} y1={430} x2={310 + 1300 * ease(t / 1.2)} y2={430} stroke="#555" strokeWidth={4} />
           {scene.items.map(([year, label], i) => {
             const x = n === 1 ? 960 : 410 + i * gap;
-            const k = fadeIn(t - 0.3 - i * 0.6);
+            const k = fadeIn(t - (reveal?.[i] ?? 0.3 + i * 0.6));
             const up = i % 2 === 0;
             const h = hotness(lineText, year, lt);
             return (
@@ -408,16 +408,16 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
     }
     case "flow": {
       const n = scene.steps.length;
-      const bw = Math.min(330, (1600 - (n - 1) * 90) / n);
+      const bw = Math.min(480, (1640 - (n - 1) * 90) / n);
       const x0 = 960 - (n * bw + (n - 1) * 90) / 2;
-      const y = 400;
+      const y = 450;
       let active = -1;
       scene.steps.forEach((_, j) => {
         if (t >= (reveal?.[j] ?? 0.4 + j * 0.8)) active = j;
       });
       return (
         <div style={{ ...center, opacity: o }}>
-          {scene.title ? <div style={{ position: "absolute", top: 150, fontSize: 64, color: C.a }}>{scene.title}</div> : null}
+          {scene.title ? <div style={{ position: "absolute", top: 170, fontSize: 68, color: C.a }}>{scene.title}</div> : null}
           <svg width={W} height={860} style={{ position: "absolute", left: 0, top: 0 }}>
             {scene.steps.map((st, i) => {
               const at = reveal?.[i] ?? 0.4 + i * 0.8;
@@ -432,9 +432,9 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
                       <polygon points={`${x - 16},${y} ${x - 34},${y - 13} ${x - 34},${y + 13}`} fill={C.a} opacity={k} />
                     </g>
                   ) : null}
-                  <rect x={x} y={y - 85 + (1 - k) * 30} width={bw} height={170} rx={20} fill={on ? "rgba(226,196,142,0.16)" : "rgba(255,255,255,0.04)"} stroke={on ? C.a : "#556"} strokeWidth={on ? 4 : 2} />
-                  <foreignObject x={x + 12} y={y - 85 + (1 - k) * 30} width={bw - 24} height={170}>
-                    <div style={{ height: 170, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: serif, fontWeight: 700, fontSize: bw < 250 ? 38 : 46, lineHeight: 1.3, color: on ? C.white : "#bbb", textAlign: "center", wordBreak: "auto-phrase" as React.CSSProperties["wordBreak"] }} lang="ja">
+                  <rect x={x} y={y - 110 + (1 - k) * 30} width={bw} height={220} rx={20} fill={on ? "rgba(226,196,142,0.16)" : "rgba(255,255,255,0.04)"} stroke={on ? C.a : "#556"} strokeWidth={on ? 4 : 2} />
+                  <foreignObject x={x + 14} y={y - 110 + (1 - k) * 30} width={bw - 28} height={220}>
+                    <div style={{ height: 220, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: serif, fontWeight: 700, fontSize: bw < 420 ? 50 : 58, lineHeight: 1.3, color: on ? C.white : "#bbb", textAlign: "center", wordBreak: "auto-phrase" as React.CSSProperties["wordBreak"] }} lang="ja">
                       {st}
                     </div>
                   </foreignObject>
@@ -443,7 +443,7 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
             })}
             {scene.loop && n > 1 ? (
               <path
-                d={`M ${x0 + (n - 1) * (bw + 90) + bw / 2} ${y + 95} C ${x0 + (n - 1) * (bw + 90) + bw / 2} ${y + 230}, ${x0 + bw / 2} ${y + 230}, ${x0 + bw / 2} ${y + 100}`}
+                d={`M ${x0 + (n - 1) * (bw + 90) + bw / 2} ${y + 120} C ${x0 + (n - 1) * (bw + 90) + bw / 2} ${y + 270}, ${x0 + bw / 2} ${y + 270}, ${x0 + bw / 2} ${y + 125}`}
                 fill="none"
                 stroke={C.b}
                 strokeWidth={4}
@@ -466,12 +466,12 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
         const base = side === "l" ? 0 : scene.left.items.length;
         const headAt = side === "l" ? 0.2 : (reveal?.[base] ?? 0.4 + base * 0.7) - 0.1;
         return (
-          <div style={{ position: "absolute", left, top: 150, width: 680, opacity: fadeIn(t - headAt), transform: `translateY(${(1 - ease((t - headAt) / 0.5)) * 20}px)` }}>
-            <div style={{ fontSize: 62, color, borderBottom: `3px solid ${color}`, paddingBottom: 14, marginBottom: 30, textAlign: "center" }}>{data.title}</div>
+          <div style={{ position: "absolute", left, top: 230, width: 700, opacity: fadeIn(t - headAt), transform: `translateY(${(1 - ease((t - headAt) / 0.5)) * 20}px)` }}>
+            <div style={{ fontSize: 70, color, borderBottom: `3px solid ${color}`, paddingBottom: 14, marginBottom: 30, textAlign: "center" }}>{data.title}</div>
             {data.items.map((it, i) => {
               const at = reveal?.[base + i] ?? 0.5 + (base + i) * 0.7;
               return (
-                <div key={i} style={{ fontSize: 48, lineHeight: 1.6, opacity: fadeIn(t - at), transform: `translateX(${(1 - ease((t - at) / 0.45)) * (side === "l" ? -40 : 40)}px)`, textAlign: "left", paddingLeft: 30 }}>
+                <div key={i} style={{ fontSize: 54, lineHeight: 1.65, opacity: fadeIn(t - at), transform: `translateX(${(1 - ease((t - at) / 0.45)) * (side === "l" ? -40 : 40)}px)`, textAlign: "left", paddingLeft: 30 }}>
                   <span style={{ color }}>・</span>
                   {it}
                 </div>
@@ -482,8 +482,8 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
       };
       return (
         <div style={{ position: "absolute", left: 0, top: 0, width: W, height: 860, fontFamily: serif, fontWeight: 700, color: C.white, opacity: o }}>
-          {col("l", scene.left, C.b, 180)}
-          <div style={{ position: "absolute", left: 900, top: 340, width: 120, textAlign: "center", fontSize: 64, color: "#777", opacity: fadeIn(t - 0.6) }}>{scene.vs ?? "VS"}</div>
+          {col("l", scene.left, C.b, 160)}
+          <div style={{ position: "absolute", left: 900, top: 400, width: 120, textAlign: "center", fontSize: 64, color: "#777", opacity: fadeIn(t - 0.6) }}>{scene.vs ?? "VS"}</div>
           {col("r", scene.right, C.a, 1060)}
         </div>
       );
@@ -526,12 +526,33 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
     const span = nextScene - sceneIdx;
     revealItems.forEach((_, i) => {
       const li = sceneIdx + Math.floor((i * span) / revealItems.length);
-      reveal.push(i === 0 ? 0.3 : starts[li] - starts[sceneIdx] + 0.2);
+      const at = i === 0 ? 0.3 : starts[li] - starts[sceneIdx] + 0.2;
+      // 同じ文に複数の項目が当たるときは0.6秒ずつずらす
+      reveal.push(i > 0 && at <= reveal[i - 1] + 0.6 ? reveal[i - 1] + 0.6 : at);
     });
   }
   // 答えを伏せる画面：その答えが読まれる文が始まるまで主役を出さない
   const rl = scene && (scene.type === "big" || scene.type === "tex") ? scene.revealLine : undefined;
   const mainAt = rl !== undefined && rl > sceneIdx ? starts[rl] - starts[sceneIdx] - 0.15 : 0;
+  // 年表：その年が読まれる文で点を出す（読まれない年は、前の点の0.6秒後）
+  if (scene && scene.type === "timeline") {
+    let nextScene = lines.length;
+    for (let i = sceneIdx + 1; i < lines.length; i++) if ((lines[i] as { scene?: Scene }).scene) { nextScene = i; break; }
+    let prev = 0.3 - 0.6;
+    scene.items.forEach(([year]) => {
+      const y4 = (year.match(/\d{4}/) ?? [year])[0];
+      let at = -1;
+      for (let j = sceneIdx; j < nextScene; j++) {
+        if (lines[j].text.includes(y4) || (year.includes("歳") && lines[j].text.includes(year.replace(/ごろ$/, "")))) {
+          at = j === sceneIdx ? 0.3 : starts[j] - starts[sceneIdx] + 0.2;
+          break;
+        }
+      }
+      if (at < 0 || at < prev) at = prev + 0.6;
+      reveal.push(at);
+      prev = at;
+    });
+  }
   // 直前の画面（クロスフェード用）
   let prevIdx = -1;
   for (let i = sceneIdx - 1; i >= 0; i--) if ((lines[i] as { scene?: Scene }).scene) { prevIdx = i; break; }
