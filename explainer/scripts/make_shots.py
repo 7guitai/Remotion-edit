@@ -479,6 +479,21 @@ def gitlog():
     return page("gitlog", body, css)
 
 
+# ---------- ep02: AI への台本の頼み方（実物の一部。チャンネル名は出さない） ----------
+def rule_doc():
+    src = Path("/mnt/project-files/chokotto/gemini/script-request.md").read_text(encoding="utf-8").splitlines()
+    i = next(k for k, l in enumerate(src) if l.startswith("### 話の型"))
+    rows = [("<b class=h>" + E(src[i].lstrip("# ")) + "</b>", "")]
+    for l in [x for x in src[i + 1:i + 8] if x.strip()][:3]:
+        t = E(l).replace("**", "")
+        rows.append((t, "r" + l[0] if l[:1].isdigit() else ""))
+    body = "<div class=doc>" + "".join(f"<p {'data-anchor=' + a if a else ''}>{t}</p>" for t, a in rows) + "</div>"
+    # 縮小表示でも読めるよう、ルールは3つに絞って大きく
+    css = """body { background: #FFFFFF; font-family: R; color: #2F2A26; padding: 22px 36px; }
+    .doc p { font-size: 35px; font-weight: 700; line-height: 1.42; margin: 0 0 16px; } .h { font-size: 36px; font-weight: 900; }"""
+    return page("ep02_rule", body, css)
+
+
 # ---------- ep03: Gemini に渡している採点の指示文（review-brief.md の実物） ----------
 def brief():
     src = Path("/mnt/project-files/newch/review/review-brief.md").read_text(encoding="utf-8").splitlines()
@@ -541,7 +556,7 @@ def main(ep_id):
                 code_file("code_talk", "scripts/make_talk.py", 27, 45, {"erase": (29, 33), "draw": (43, 45)}),
                 code_file("code_blink", "scripts/make_blink.py", 58, 70, {"fill": (63, 64), "line": (65, 69)})]
     elif ep_id == "ep02":
-        jobs = [medians(), scatter()]
+        jobs = [medians(), scatter(), rule_doc()]
     elif ep_id == "ep03":
         jobs = [brief(), mistakes(ROOT / "reviews" / "ep01-v1-score.md"),
                 review(ROOT / "reviews" / "ep01-v1-score.md", "Gemini 4 Neon による ep01 初版の採点（reviews/ep01-v1-score.md）")]
@@ -561,8 +576,9 @@ def main(ep_id):
         anchors.update(studio())
         if "--rec" in sys.argv:
             anchors.update(studio_rec())
-    if ep_id == "ep03":
+    if ep_id in ("ep02", "ep03"):
         anchors.update(shorts_clips())
+    if ep_id == "ep03":
         anchors.update(v1_frame("ep03_v1_json", 50, {"comment": (66, 226, 290, 58)}))
         anchors.update(v1_frame("ep03_v1_steps", 71.5, {"wrap": (226, 356, 620, 110), "icon": (136, 270, 70, 80)}))
     ap = SHOTS / "anchors.json"
