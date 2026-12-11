@@ -47,15 +47,13 @@ M("まずは卵。卵パックに卵を4個立てて、板をのせたわ。", "
   D("eggs", 4.9, 9.9), se=["switch"], chapter="01 卵4個に、本は何冊？", speech="まずは、卵。卵パックに、卵を4個立てて、板をのせたわ。")
 M("本は1冊0.9kg。1冊ずつ積んでいくわよ。", "normal", {"type": "formula", "f": "本1冊 ＝ 0.9kg", "note": "1冊ずつ、そっと積む"}, D("eggs", 10.0, 14.3),
   speech="本は、1冊、0.9キロ。1冊ずつ、積んでいくわよ。")
-Z("5冊……10冊……まだ割れないのだ。", "question", {"type": "big", "value": "10冊", "note": "9kg"}, D("eggs", 13.6, 17.2), se=["pokupoku"],
-  speech="5冊、、10冊、、まだ、割れないのだ。")
 Z("15冊、18冊……！ ぼくより重いんじゃないのだ！？", "alert", {"type": "big", "value": "18冊", "note": "16.2kg"}, D("eggs", 21.5, 26.5), se=["odoroku"], fx=["shake"],
   pop="まだ耐える！", speech="15冊、18冊、、！ ぼくより、重いんじゃないのだ！？")
 M("そして19冊目で……", "think", demo=D("eggs", 27.6, 30.2, 0.5), se=["drumroll"], speech="そして、19冊目で、")
 Z("割れたのだー！！", "alert", slide={"type": "big", "value": "19冊目で", "note": "17.1kg で、ついに割れた"}, demo=D("eggs", 29.9, 32.2), se=["impact", "@end:kirakira"],
   fx=["zoom", "lines"], pop="パリーン！！")
 M("1個あたり、およそ4kg。卵の殻は、たった0.3mmしかないのにね。", "normal",
-  {"type": "formula", "f": "16.2kg ÷ 4個 ≒ 約4kg", "note": "殻の厚さは わずか0.3mm"}, D("eggs", 32.2, 38.0), se=["shakin"],
+  {"type": "formula", "f": "16.2kg ÷ 4個 ≒ 4kg", "note": "殻の厚さは わずか0.3mm"}, D("eggs", 32.2, 38.0), se=["shakin"],
   speech="1個あたり、およそ4キロ。卵のからは、たった0.3ミリしか、ないのにね。")
 Z("0.3ミリ……ぼくのやる気より、薄いのだ。", "wink", se=["piko"], speech="0.3ミリ、、ぼくのやる気より、薄いのだ。")
 M("自覚あるのね！", "think", se=["tsukkomi"], fx=["shake", "stop"], pop="自覚あり！")
@@ -79,10 +77,10 @@ M("次は摩擦。板の上に、氷、スマホ、積み木、消しゴムを�
   speech="次は、摩擦。板の上に、氷、スマホ、積み木、消しゴムをのせて、少しずつ、傾けるわ。")
 M("最後まで残るのは、どれだと思う？", "think", {"type": "question", "q": "氷・スマホ・積み木・消しゴム\n最後まで残るのは？"}, "keep", se=["quiz_q"])
 Z("いちばん重いスマホなのだ！ ぼくの新品スマホで勝負なのだ！", "wink", demo="keep", se=["piko"])
-M("さあ、どうかしら。まずは……", "think", demo=D("tilt", 0.0, 2.2), se=["drumroll"], speech="さあ、どうかしら。まずは、")
+M("さあ、どうかしら。まずは……", "think", demo=D("tilt", 0.0, 2.2), se=["pa"], speech="さあ、どうかしら。まずは、")
 Z("氷がもうすべったのだ！ まだ3度なのだ！", "alert", {"type": "big", "value": "氷 3°", "note": "ほとんど平らでも、すべる", "at": 0.5}, D("tilt", 0.6, 4.6), se=["tsuru"], fx=["zoom"], pop="ツルッ", fxat=0.5,
   speech="氷が、もう、すべったのだ！ まだ、3度なのだ！")
-M("続いて、16度で……", "think", demo=D("tilt", 3.2, 6.2), se=["drumroll"], speech="つづいて、16度で、")
+M("続いて、16度で……", "think", demo=D("tilt", 3.2, 6.2), se=["pa"], speech="つづいて、16度で、")
 Z("ぼくのスマホがー！！", "alert", {"type": "big", "value": "スマホ 16°", "note": "ガラスはすべりやすい", "at": 0.5}, D("tilt", 4.8, 6.4), se=["shock"], fx=["shake", "lines"], pop="スマホー！", fxat=0.5,
   speech="ぼくのスマホがー！！")
 M("自分でのせたんでしょ！", "think", demo=D("tilt", 6.0, 9.0), se=["tsukkomi"], fx=["shake", "stop"], pop="自業自得！")
@@ -114,17 +112,17 @@ M("最後はボール。バスケットボールの上に\nテニスボールな
 M("天井は3m。何段重ねたら、天井まで届くと思う？", "think", {"type": "question", "q": "何段重ねたら\n天井（3m）に届く？"}, "keep", se=["quiz_q"],
   speech="天井は、3メートル。何段重ねたら、天井まで、届くと思う？")
 Z("20cmから3mなんて、100段は必要なのだ！", "wink", demo="keep", se=["piko"], speech="20センチから、3メートルなんて、100段は、必要なのだ！")
-M("1段だと、20cmから落として14cmまで戻るだけ。", "normal", {"type": "big", "value": "1段 14cm", "note": "落とした20cmより低い"}, D("ballstack", 0.0, 3.2),
+M("1段だと、20cmから落として14cmまで戻るだけ。", "normal", {"type": "big", "value": "1段 14cm", "note": "高さはボールの下端で測定"}, D("ballstack", 0.0, 3.2),
   speech="1段だと、20センチから落として、14センチまで、戻るだけ。")
-M("でも、テニスボールを1つのせると……", "think", demo=D("ballstack", 3.0, 5.0), se=["drumroll"], speech="でも、テニスボールを、1つのせると、")
-Z("1mまで跳んだのだ！？", "alert", {"type": "big", "value": "2段 1.0m", "note": "テニスボールが1mまで", "at": 0.6}, D("ballstack", 3.4, 6.4), se=["odoroku"],
-  fx=["shake"], pop="1m！？", fxat=0.6, speech="1メートルまで、跳んだのだ！？")
-M("スーパーボールものせて、3段だと……", "think", demo=D("ballstack", 7.0, 9.2, 0.7), se=["drumroll"], speech="スーパーボールものせて、3段だと、")
-Z("2.5m！ 天井まで、あと50cmなのだ！", "alert", {"type": "big", "value": "3段 2.5m", "note": "天井（3m）まで、あと50cm", "at": 0.85},
-  D("ballstack", 7.4, 11.0), se=["shock"], fx=["shake", "lines"], pop="あと50cm！", fxat=0.85, speech="2.5メートル！ 天井まで、あと、50センチなのだ！")
-M("じゃあ、ピンポン玉をのせて4段にすると……", "think", demo=D("ballstack", 10.8, 12.55, 0.7), se=["drumroll"], speech="じゃあ、ピンポン玉をのせて、4段にすると、")
-Z("ゴンッ！ 天井に当たったのだー！！", "alert", {"type": "big", "value": "4段で天井", "note": "20cmから落としただけ", "at": 1.0}, D("ballstack", 12.55, 15.6),
-  se=["@end:correct"], fx=["zoom", "lines"], pop="天井！！", fxat=1.0, speech="ゴン！ 天井に、当たったのだー！！")
+M("でも、テニスボールを1つのせると……", "think", demo={"src": "ballstack", "from": 2.9, "to": 3.55, "rate": 0.4, "quiet": True}, se=["pa"], speech="でも、テニスボールを、1つのせると、")
+Z("1mまで跳んだのだ！？", "alert", {"type": "big", "value": "2段 1.0m", "note": "テニスボールが1mまで", "at": 0.5}, D("ballstack", 3.5, 6.8), se=["odoroku"],
+  fx=["shake"], pop="1m！？", fxat=0.5, speech="1メートルまで、跳んだのだ！？")
+M("スーパーボールものせて、3段だと……", "think", demo={"src": "ballstack", "from": 6.8, "to": 7.55, "rate": 0.4, "quiet": True}, se=["pa"], speech="スーパーボールものせて、3段だと、")
+Z("2.5m！ 天井まで、あと50cmなのだ！", "alert", {"type": "big", "value": "3段 2.5m", "note": "天井（3m）まで、あと50cm", "at": 0.8},
+  D("ballstack", 7.55, 11.0, 0.9), se=["shock"], fx=["shake", "lines"], pop="あと50cm！", fxat=0.8, speech="2.5メートル！ 天井まで、あと、50センチなのだ！")
+M("じゃあ、ピンポン玉をのせて4段にすると……", "think", demo={"src": "ballstack", "from": 11.6, "to": 12.45, "rate": 0.4, "quiet": True}, se=["drumroll"], speech="じゃあ、ピンポン玉をのせて、4段にすると、")
+Z("ゴンッ！ 天井に当たったのだー！！", "alert", {"type": "big", "value": "4段で天井", "note": "20cmから落としただけ", "at": 0.35}, D("ballstack", 13.25, 16.5),
+  se=["@end:correct"], fx=["zoom", "lines"], pop="天井！！", fxat=0.35, speech="ゴン！ 天井に、当たったのだー！！")
 M("計算だと、天井がなければ5mを超える勢いだったわ。", "normal", {"type": "big", "value": "5m 超え", "note": "天井がなかったら"}, D("ballstack", 15.8, 19.5),
   speech="計算だと、天井がなければ、5メートルを超える、勢いだったわ。")
 Z("なんでなのだ！？ ボールが増えただけなのだ！", "question", se=["me_ten"], speech="なんでなのだ！？ ボールが、増えただけなのだ！")
@@ -136,10 +134,10 @@ M("床ではね返った重いバスケットボールが\n落ちてくる軽い
 M("下がずっと重いと、軽いボールは理想的には\n3倍の速さで飛び出す。高さは速さの2乗で、9倍よ。", "normal",
   {"type": "formula", "f": "速さ 3倍 → 高さ 9倍", "note": "下のボールがずっと重いとき（理想）"}, None, se=["pa"],
   speech="下がずっと重いと、軽いボールは、理想的には、3倍の速さで、飛び出す。高さは、速さの2乗で、9倍よ。")
-Z("それを段ごとにくり返すから、どんどん速くなるのだ！", "hirameki", se=["hirameki"], speech="それを、段ごとに、くり返すから、どんどん、速くなるのだ！")
+Z("段を重ねるたびに、勢いが上乗せされるのだ！", "hirameki", se=["hirameki"], speech="段を重ねるたびに、勢いが、上乗せされるのだ！")
 M("そのかわり、勢いを渡したバスケットボールは\n1段のときより低くしか跳ねないのよ。", "happy", demo=D("ballstack", 3.3, 6.5, 0.6),
   speech="そのかわり、勢いを渡した、バスケットボールは、1段のときより、低くしか、跳ねないのよ。")
-Z("よーし、10段重ねて、宇宙までとばすのだ！", "wink", se=["piko"], speech="よーし、10段重ねて、宇宙まで、とばすのだ！")
+Z("よーし、10段重ねて、宇宙までとばすのだ！", "wink", demo=D("ballstack", 15.8, 19.6, 0.8), se=["piko"], speech="よーし、10段重ねて、宇宙まで、とばすのだ！")
 M("10段目、米つぶサイズになるわよ！", "think", se=["tsukkomi"], fx=["shake", "stop"], pop="米つぶ！",
   speech="10段目、こめつぶサイズに、なるわよ！")
 M("それに危ないから、試すなら外で、2段からね。", "normal", speech="それに、危ないから、試すなら、外で、2段からね。")

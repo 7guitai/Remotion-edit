@@ -48,7 +48,7 @@ const Formula: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => (
   <div style={{ textAlign: "center" }}>
     <div style={{ display: "inline-block", fontSize: 76, fontWeight: 900, color: INK, background: PAPER, border: `5px solid ${INK}`, borderRadius: 24,
       padding: "34px 54px", opacity: ease(lt), transform: `translateY(${(1 - ease(lt)) * 16}px)` }}>{s.f}</div>
-    <div style={{ fontSize: 48, fontWeight: 700, color: ORANGE, marginTop: 34, opacity: ease(lt - 0.4) }}>{s.note}</div>
+    <div style={{ fontSize: 54, fontWeight: 900, color: INK, marginTop: 34, opacity: ease(lt - 0.4) }}>{s.note}</div>
   </div>
 );
 const TwoBox: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => (
