@@ -10,12 +10,12 @@ t = 0.15
 L = []
 for i, l in enumerate(S["lines"]):
     nxt = S["lines"][i + 1] if i + 1 < len(S["lines"]) else None
-    gap = 0.18
-    if any(s.startswith("@end:") for s in l["se"]): gap = 0.7
-    if l["pop"]: gap = max(gap, 0.4)
-    if nxt and nxt["who"] == "z" and nxt["emo"] == "wink": gap = max(gap, 0.45)   # ボケの前の間
-    if nxt and "tsukkomi" in nxt["se"]: gap = 0.12                                # ツッコミは食い気味に
-    if nxt and ("shock" in nxt["se"] or "odoroku" in nxt["se"]): gap = max(gap, 0.5)  # 驚きの効果音を声の前に置く
+    gap = 0.1
+    if any(s.startswith("@end:") for s in l["se"]): gap = 0.5
+    if l["pop"]: gap = max(gap, 0.3)
+    if nxt and nxt["who"] == "z" and nxt["emo"] == "wink": gap = max(gap, 0.35)   # ボケの前の間
+    if nxt and "tsukkomi" in nxt["se"]: gap = 0.06                                # ツッコミは食い気味に
+    if nxt and ("shock" in nxt["se"] or "odoroku" in nxt["se"]): gap = max(gap, 0.4)  # 驚きの効果音を声の前に置く
     if nxt and nxt["slide"] and nxt["slide"]["type"] in ("chapter", "title"): gap = 0.9
     x, sr = sf.read(ROOT / f"audio/voice2/{l['id']}.wav"); x = x if x.ndim == 1 else x.mean(1)
     hop = sr // FPS

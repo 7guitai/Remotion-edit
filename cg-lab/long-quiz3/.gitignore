@@ -4,3 +4,6 @@ remotion/public/
 audio/bgm/
 assets/
 remotion/public/
+out/
+audio/out/
+assets

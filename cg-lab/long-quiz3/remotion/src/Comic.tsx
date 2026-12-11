@@ -24,7 +24,7 @@ const RES = (() => {
     const prev = { slide, slideA };
     if (l.slide) {
       const cont = l.slide.cont && slide && slide.type === l.slide.type;
-      slide = l.slide; slideA = cont ? slideA : l.slide.at === "end" ? T[i].b - 0.5 : T[i].a;
+      slide = l.slide; slideA = cont ? slideA : l.slide.at === "end" ? T[i].b - 0.5 : typeof l.slide.at === "number" ? T[i].a + l.slide.at : T[i].a;
       if (l.demo !== "keep" && !l.demo) demo = null;
     }
     if (l.demo === "keep") { /* 続ける */ } else if (l.demo) {
@@ -172,7 +172,7 @@ export const Comic: React.FC = () => {
   const wipeOn = wj >= 0;
   const wipe = wipeOn ? interpolate(t - T[wj].a, [-0.35, -0.07, 0.07, 0.35], [-1, 0, 0, 1], clamp) : 2;
   // スライド（後出しの場合は、出るまで前のスライドを見せる）
-  const showPrev = res.slide && res.slide.at === "end" && t < res.slideA;
+  const showPrev = res.slide && (res.slide.at === "end" || typeof res.slide.at === "number") && t < res.slideA;
   const slide = showPrev ? res.prev.slide : res.slide;
   const slideLt = t - (showPrev ? res.prev.slideA : res.slideA) + 0.2;
   const slideKey = `${showPrev ? "p" : "c"}-${k}-${slide?.type}`;
@@ -208,7 +208,7 @@ export const Comic: React.FC = () => {
               boxShadow: "0 18px 40px rgba(0,0,0,0.45)", transform: `scale(${(0.75 + 0.25 * dIn) * zs}) rotate(${(1 - dIn) * 5}deg)` }}>
               <Img src={staticFile(`${demo.src}/f${pad(df)}.png`)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
               <div style={{ position: "absolute", top: 14, right: 14, fontSize: 30, fontWeight: 900, color: "#fff", background: "#e03131", padding: "4px 16px", borderRadius: 10 }}>
-                {(demo.rate ?? 1) < 1 ? "スロー" : "実験映像"}
+                {(demo.rate ?? 1) < 1 && !(demo as any).quiet ? "スロー" : "実験映像"}
               </div>
             </div>
             {slide ? (

@@ -35,7 +35,7 @@ const Question: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => (
 const Big: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => (
   <div style={{ textAlign: "center" }}>
     <div style={{ fontSize: 170, fontWeight: 900, color: ORANGE, transform: `scale(${0.7 + 0.3 * ease(lt, 0.4)})`, opacity: ease(lt, 0.2) }}>{s.value}</div>
-    <div style={{ fontSize: 56, fontWeight: 700, color: SUB, opacity: ease(lt - 0.3) }}>{s.note}</div>
+    <div style={{ fontSize: 60, fontWeight: 900, color: INK, opacity: ease(lt - 0.3) }}>{s.note}</div>
   </div>
 );
 const Chapter: React.FC<{ s: Slide; lt: number }> = ({ s, lt }) => (

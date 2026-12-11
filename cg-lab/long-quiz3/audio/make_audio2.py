@@ -39,7 +39,7 @@ for j, (key, t0) in enumerate(segs):
     t1 = segs[j + 1][1] if j + 1 < len(segs) else TL["duration"]
     name = CH_BGM[key]
     if name not in cache:
-        x = load(R / f"assets/bgm/{name}.mp3"); cache[name] = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * LEV[name] * 0.034
+        x = load(R / f"assets/bgm/{name}.mp3"); cache[name] = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * LEV[name] * 0.024
     src = cache[name]; n = int((t1 - t0 + 0.6) * SR); rep = np.tile(src, n // len(src) + 1)[:n].copy()
     f = int(0.6 * SR); rep[:f] *= np.linspace(0, 1, f); rep[-f:] *= np.linspace(1, 0, f)
     i0 = int(t0 * SR); rep = rep[: N - i0]; bg[i0:i0 + len(rep)] += rep
