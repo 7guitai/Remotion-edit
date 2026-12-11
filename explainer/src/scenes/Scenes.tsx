@@ -39,18 +39,29 @@ export const Side: React.FC<{scene: Scene; character: string}> = ({scene, charac
   const since = line ? f - line.from : 99;
   const shake = fx === 'shake' && since < 14 ? Math.sin(since * 2.2) * (14 - since) * 1.3 : 0;
   const zoom = fx === 'zoom' ? interpolate(spring({frame: since, fps: 30, config: {damping: 12}}), [0, 1], [1.12, 1.04]) : 1;
+  // solo: キャラを右へ逃がして図を中央に（動画クリップの比較など）。close: キャラのアップ（山場のリアクション）
+  const {idx} = currentLine(scene.lines, f);
+  const prevFx = idx > 0 ? scene.lines[idx - 1]?.fx : undefined;
+  const ease = (on: boolean, was: boolean) => {
+    const k = spring({frame: since, fps: 30, config: {damping: 14, stiffness: 120}});
+    return on ? (was ? 1 : k) : was ? 1 - k : 0;
+  };
+  const solo = line ? ease(fx === 'solo', prevFx === 'solo') : 0;
+  const close = line ? ease(fx === 'close', prevFx === 'close') : 0;
   return (
     <AbsoluteFill>
       <Background theme={scene.theme} glowX={640} />
       <AbsoluteFill style={{transform: `translateX(${shake}px) scale(${zoom})`, transformOrigin: '35% 45%'}}>
-        <div style={{position: 'absolute', left: 50, top: 100, width: 1200, height: 740}}>
+        <div style={{position: 'absolute', left: 50, top: 100, width: 1200, height: 740, transform: `translateX(${solo * 310}px) scale(${1 + solo * 0.1})`, opacity: 1 - close * 0.45}}>
           {vis.map((v, i) => (
             <div key={i} style={{position: 'absolute', inset: 0}}>
               <Visual v={v} w={1200} h={740} theme={scene.theme} />
             </div>
           ))}
         </div>
-        <Character character={character} lines={scene.lines} x={1590} y={1090} height={900} />
+        <AbsoluteFill style={{transform: `translateX(${solo * 620 - close * 170}px) scale(${1 + close * 0.42})`, transformOrigin: '1590px 330px'}}>
+          <Character character={character} lines={scene.lines} x={1590} y={1090} height={900} />
+        </AbsoluteFill>
       </AbsoluteFill>
       <ChapterTag scene={scene} />
       <Subtitle lines={scene.lines} left={30} maxWidth={1340} />

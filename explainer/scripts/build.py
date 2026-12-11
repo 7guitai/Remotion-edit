@@ -89,6 +89,15 @@ def synth(text: str, voice: dict, out: Path):
     q["pitchScale"] = voice.get("pitch", 0.0)
     q["intonationScale"] = voice.get("intonation", 1.15)
     q["volumeScale"] = voice.get("volume", 1.0)
+    if voice.get("floor"):
+        # 速く読むと短い音がつぶれる（ジェミニ→ジュミニ、おしえてね→おしえね）。子音と母音に最低の長さをつける
+        cmin, vmin = voice["floor"]
+        for ap in q["accent_phrases"]:
+            for m in ap["moras"]:
+                if m.get("consonant") and (m.get("consonant_length") or 0) < cmin:
+                    m["consonant_length"] = cmin
+                if m["vowel"] not in ("N", "cl", "pau") and m["vowel_length"] < vmin:
+                    m["vowel_length"] = vmin
     q["prePhonemeLength"] = 0.04
     q["postPhonemeLength"] = 0.06
     wav = http("/synthesis", json.dumps(q).encode(), {"speaker": voice["speaker"]})
@@ -188,6 +197,7 @@ def write_meta():
 def build(ep_id: str):
     write_meta()
     ep = json.loads((ROOT / "episodes" / f"{ep_id}.json").read_text(encoding="utf-8"))
+    AUTO_GAP = int(ep.get("sfxGap", 180))  # 自動の効果音どうしの最小間隔（フレーム）
     global CHAR
     CHAR = ep.get("character", "konoha")
     voice = ep.get("voice", {"speaker": 8, "speed": 1.18})
@@ -197,7 +207,7 @@ def build(ep_id: str):
 
     last_auto = [-999]
 
-    def auto_sfx(name, at, rel=1.0, length=None, gap=180):
+    def auto_sfx(name, at, rel=1.0, length=None, gap=AUTO_GAP):
         """図の切りかえ・赤枠などで自動で鳴らす音。前の自動音から gap フレーム以内なら鳴らさない（鳴らしすぎ防止）"""
         if at - last_auto[0] < gap:
             return
@@ -351,7 +361,7 @@ def build(ep_id: str):
                 if "mark" in l and l["mark"] and l["mark"] not in ("line", "open") and l["mark"] != prev.get("mark"):
                     auto_sfx("correct1" if cur["type"] == "vs" else "stunned1", t, 0.9, 24)
                 if l.get("box") and l.get("box") != prev.get("box"):
-                    auto_sfx("cursor1", t + 8, 0.55, 14, gap=240)
+                    auto_sfx("cursor1", t + 8, 0.55, 14, gap=max(240, AUTO_GAP))
                 cur["keys"].append(key)
             if l.get("silent") and cur is not None and "clipLen" in cur and "delay" not in cur:
                 cur["delay"] = t - cur["from"]  # 声なしの行が始まったら動画を再生する
