@@ -128,14 +128,16 @@ const CardView: React.FC<{card: IntroCard; character: string; lines: Line[]; idx
         <div style={{transform: `scale(${interpolate(s, [0, 1], [2.2, 1])}) rotate(${tilt * s}deg)`, opacity: Math.min(1, f / 3), display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: -60, marginLeft: left ? -300 : 300}}>
           {card.image ? <Icon name={card.image} size={260} style={{marginBottom: -10}} /> : null}
           {card.clip ? (
-            <div style={{position: 'relative', width: 520, height: 293, marginBottom: 26, transform: `rotate(${-tilt * 1.3}deg)`, border: `7px solid ${C.navy}`, borderRadius: 18, overflow: 'hidden', background: C.navy, boxShadow: '10px 12px 0 rgba(34,48,92,0.35)'}}>
+            <div style={{position: 'relative', width: 520, height: 293, marginBottom: 26, transform: `rotate(${-tilt * 1.3}deg)`}}>
+            <div style={{position: 'absolute', inset: 0, border: `7px solid ${C.navy}`, borderRadius: 18, overflow: 'hidden', background: C.navy, boxShadow: '10px 12px 0 rgba(34,48,92,0.35)'}}>
               {card.clip.endsWith('.mp4') ? (
                 <OffthreadVideo src={staticFile(card.clip)} startFrom={Math.round((card.clipStart ?? 0) * 30)} muted style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: card.clipPos ?? '50% 50%'}} />
               ) : (
                 <Img src={staticFile(card.clip)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
               )}
+            </div>
               {card.clipLabel ? (
-                <div style={{position: 'absolute', left: 12, top: 10, background: C.coral, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 40, padding: '4px 18px', borderRadius: 12, border: `4px solid ${C.navy}`, boxShadow: '4px 5px 0 rgba(34,48,92,0.35)'}}>{card.clipLabel}</div>
+                <div style={{position: 'absolute', left: -34, top: -38, transform: 'rotate(-4deg)', whiteSpace: 'nowrap', background: C.coral, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 40, padding: '4px 18px', borderRadius: 12, border: `4px solid ${C.navy}`, boxShadow: '4px 5px 0 rgba(34,48,92,0.35)'}}>{card.clipLabel}</div>
               ) : null}
             </div>
           ) : null}

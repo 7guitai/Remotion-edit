@@ -47,7 +47,7 @@ const Cards: React.FC<P> = ({v, w, h, accent}) => {
                 <RichInk text={it.label ?? ''} hi={accent} />
               </T>
               {it.sub ? (
-                <T size={30} weight={700} color="#6B5E52" style={{marginTop: 4}}>
+                <T size={Math.max(30, Math.min(42, (cw - 40) / Math.max(6, rowLen(it.sub)) * 1.15))} weight={800} color="#4E4339" style={{marginTop: 6, whiteSpace: 'nowrap'}}>
                   <RichInk text={it.sub} hi={accent} />
                 </T>
               ) : null}
