@@ -1,0 +1,13 @@
+node_modules/
+out/
+public/voice/
+public/timeline/
+public/bed/
+.cache/
+# 素材は公開リポジトリに入れない（効果音ラボ・甘茶は再配布不可／キャラはオリジナル）
+# 効果音とBGMは scripts/fetch_audio.py、絵は /mnt/project-files/newch/assets.tgz から
+public/sfx/
+public/bgm/
+public/chars/
+public/icons/
+public/bg/

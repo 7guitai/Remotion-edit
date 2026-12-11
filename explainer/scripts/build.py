@@ -1,0 +1,332 @@
+#!/usr/bin/env python3
+"""台本 episodes/<id>.json → 音声(VOICEVOX) → タイムライン → (任意)レンダリング＋BGM＋音量調整
+
+使い方:
+  python3 scripts/build.py ep01            # 音声とタイムラインだけ作る（Studioで確認できる）
+  python3 scripts/build.py ep01 --render   # out/<id>.mp4 まで作る（-14 LUFS）
+  python3 scripts/build.py ep01 --render --frames 0-300   # 一部だけ書き出して確認
+"""
+import argparse
+import hashlib
+import json
+import math
+import os
+import re
+import struct
+import subprocess
+import sys
+import urllib.parse
+import urllib.request
+import wave
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PUB = ROOT / "public"
+FPS = 30
+VV = os.environ.get("VOICEVOX_URL", "http://127.0.0.1:50021")
+CHROME = os.environ.get(
+    "REMOTION_CHROME",
+    "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell",
+)
+
+# VOICEVOX が苦手な語の読み（say を書かなかったときに使う）
+READ = [
+    ("Claude Code", "クロードコード"), ("Claude", "クロード"), ("Gemini", "ジェミニ"), ("Neon", "ネオン"),
+    ("ChatGPT", "チャットジーピーティー"), ("YouTube", "ユーチューブ"), ("Remotion", "リモーション"),
+    ("VOICEVOX", "ボイスボックス"), ("ffmpeg", "エフエフエムペグ"), ("JSON", "ジェイソン"), ("BGM", "ビージーエム"),
+    ("API", "エーピーアイ"), ("AI", "エーアイ"), ("PC", "パソコン"), ("CPU", "シーピーユー"), ("GPU", "ジーピーユー"),
+    ("LUFS", "ラフス"), ("Shorts", "ショーツ"), ("CTR", "シーティーアール"), ("SE", "エスイー"), ("OK", "オーケー"),
+    ("Mac", "マック"), ("Windows", "ウィンドウズ"), ("Python", "パイソン"), ("Blender", "ブレンダー"),
+    ("1本", "いっぽん"), ("1回", "いっかい"), ("4つ", "よっつ"), ("4本", "よんほん"), ("%", "パーセント"),
+    ("〜", "から"), ("→", "、"), ("×", "かける"), ("&", "アンド"), ("vs", "バーサス"), ("VS", "バーサス"),
+]
+
+POSE_ALIAS = {"explain": "idle", "talk": "idle", "happy": "cheer", "sad": "trouble", "shock": "surprise"}
+
+SFX_ROLE = {
+    "cards": "nyu1", "flow": "nyu1", "steps": "slide1", "vs": "text-impact2", "terminal": "typewriter-1",
+    "chat": "message-display1", "bars": "data-display1", "big": "jajean1", "quote": "pa1", "title": "pa1",
+    "check": "decision22", "meter": "data-display1", "scatter": "data-analysis1", "image": "kira1",
+}
+
+
+def say_of(text: str) -> str:
+    s = re.sub(r"[{}]", "", text).replace("\n", "")
+    for a, b in READ:
+        s = s.replace(a, b)
+    return s
+
+
+def http(path, data=None, params=None):
+    url = VV + path + ("?" + urllib.parse.urlencode(params) if params else "")
+    req = urllib.request.Request(url, data=data, method="POST", headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return r.read()
+
+
+def synth(text: str, voice: dict, out: Path):
+    if out.exists():
+        return
+    q = json.loads(http("/audio_query", b"", {"text": text, "speaker": voice["speaker"]}))
+    q["speedScale"] = voice.get("speed", 1.15)
+    q["pitchScale"] = voice.get("pitch", 0.0)
+    q["intonationScale"] = voice.get("intonation", 1.15)
+    q["volumeScale"] = voice.get("volume", 1.0)
+    q["prePhonemeLength"] = 0.04
+    q["postPhonemeLength"] = 0.06
+    wav = http("/synthesis", json.dumps(q).encode(), {"speaker": voice["speaker"]})
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(wav)
+
+
+def wav_info(p: Path):
+    with wave.open(str(p)) as w:
+        n, sr, ch, sw = w.getnframes(), w.getframerate(), w.getnchannels(), w.getsampwidth()
+        raw = w.readframes(n)
+    samples = struct.unpack("<%dh" % (len(raw) // 2), raw)[::ch]
+    dur = n / sr
+    hop = sr // FPS
+    rms = []
+    for i in range(0, len(samples), hop):
+        seg = samples[i : i + hop]
+        rms.append(math.sqrt(sum(x * x for x in seg) / max(1, len(seg))) if seg else 0.0)
+    return dur, rms
+
+
+def mouth_of(rms):
+    if not rms:
+        return ""
+    peak = max(rms) or 1
+    on = [r > peak * 0.13 for r in rms]
+    out = []
+    run = 0
+    for v in on:
+        if v:
+            out.append("1" if (run // 2) % 2 == 0 else "0")  # 2フレーム開・2フレーム閉
+            run += 1
+        else:
+            out.append("0")
+            run = 0
+    return "".join(out)
+
+
+_LOUD = {}
+
+
+def sfx_vol(name: str, rel: float = 1.0) -> float:
+    """効果音ごとの音量差をならす（声より6〜8dB下が目安）"""
+    p = PUB / "sfx" / f"{name}.mp3"
+    if name not in _LOUD:
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(p), "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True)
+        m = re.search(r"max_volume: (-?[\d.]+) dB", r.stderr)
+        _LOUD[name] = float(m.group(1)) if m else -3.0
+    target_peak = -9.0  # 声のピーク(-1〜-3dB)より 6〜8dB 下
+    return round(min(1.0, 10 ** ((target_peak - _LOUD[name]) / 20) * rel), 3)
+
+
+def build(ep_id: str):
+    ep = json.loads((ROOT / "episodes" / f"{ep_id}.json").read_text(encoding="utf-8"))
+    voice = ep.get("voice", {"speaker": 8, "speed": 1.18})
+    vdir = PUB / "voice" / ep_id
+    audio, sfx, scenes = [], [], []
+    t = 0
+
+    def add_sfx(name, at, rel=1.0):
+        if name and (PUB / "sfx" / f"{name}.mp3").exists():
+            sfx.append({"src": f"sfx/{name}.mp3", "at": int(at), "volume": sfx_vol(name, rel)})
+
+    def make_line(spec, at, default_pose="idle"):
+        text = spec.get("text", "")
+        s = spec.get("say") or say_of(text)
+        key = hashlib.md5(json.dumps([s, voice], ensure_ascii=False).encode()).hexdigest()[:12]
+        wp = vdir / f"{key}.wav"
+        synth(s, voice, wp)
+        dur, rms = wav_info(wp)
+        frames = math.ceil(dur * FPS)
+        audio.append({"src": f"voice/{ep_id}/{key}.wav", "at": int(at), "volume": 1.0})
+        gap = spec.get("gap", 9 if re.search(r"[。？！?!]$", s) else 5)
+        line = {
+            "from": int(at), "dur": frames, "text": text, "pose": POSE_ALIAS.get(spec.get("pose", default_pose), spec.get("pose", default_pose)),
+            "mouth": mouth_of(rms), "visual": None, "fx": spec.get("fx"), "stamp": spec.get("stamp"),
+            "stampColor": spec.get("stampColor"),
+        }
+        if spec.get("stamp"):
+            add_sfx(spec.get("stampSfx", "surprise1"), at)
+        if spec.get("fx") == "shake":
+            add_sfx("shock1", at, 0.7)
+        if spec.get("sfx"):
+            for name in spec["sfx"] if isinstance(spec["sfx"], list) else [spec["sfx"]]:
+                add_sfx(name, at)
+        return line, frames + gap
+
+    # ---------- イントロ（文字カードを次々に） ----------
+    if ep.get("intro"):
+        sc = {"template": "intro", "from": t, "lines": [], "visuals": [], "cards": []}
+        for i, c in enumerate(ep["intro"]):
+            cf = t
+            if c.get("say") or c.get("speak", True):
+                ln, adv = make_line({"text": "", "say": c.get("say") or say_of(c["text"]), "pose": c.get("pose", "surprise"), "gap": 4}, t + 4)
+                sc["lines"].append(ln)
+                dur = max(c.get("min", 42), adv + 4)
+            else:
+                dur = c.get("min", 45)
+            add_sfx(c.get("sfx", ["text-impact1", "text-impact2", "sceneswitch1", "jean1"][i % 4]), cf)
+            sc["cards"].append({
+                "from": cf, "dur": dur, "text": c["text"], "sub": c.get("sub"), "pattern": c.get("pattern", "sunburst"),
+                "color": c.get("color", "#FF7F6E"), "textColor": c.get("textColor", "#FFFFFF"), "pose": POSE_ALIAS.get(c.get("pose", "surprise"), c.get("pose", "surprise")),
+                "image": c.get("image"),
+            })
+            t += dur
+        sc["dur"] = t - sc["from"]
+        scenes.append(sc)
+
+    # ---------- タイトル ----------
+    if ep.get("titleCard"):
+        tc = ep["titleCard"]
+        sc = {"template": "title", "from": t, "lines": [], "visuals": [], "title": ep["title"], "sub": ep.get("sub")}
+        add_sfx("jajean1", t)
+        ln, adv = make_line({"text": tc.get("text", ""), "say": tc.get("say"), "pose": tc.get("pose", "cheer")}, t + 12)
+        sc["lines"].append(ln)
+        sc["dur"] = 12 + adv + tc.get("hold", 18)
+        t += sc["dur"]
+        scenes.append(sc)
+
+    chapter, theme = None, ep.get("theme", "mustard")
+    for spec in ep["scenes"]:
+        kind = spec.get("t", "side")
+        if kind == "heading":
+            chapter = {"num": spec["num"], "title": spec.get("short", re.sub(r"[{}\n]", "", spec["title"]))}
+            theme = spec.get("theme", theme)
+            sc = {"template": "heading", "from": t, "lines": [], "visuals": [], "num": spec["num"], "title": spec["title"], "theme": theme}
+            add_sfx("machdash1", t - 7, 0.6)
+            add_sfx(spec.get("sfx", "title1"), t + 8)
+            ln, adv = make_line({"text": spec.get("text", ""), "say": spec.get("say") or say_of(spec["title"]), "pose": spec.get("pose", "cheer")}, t + 16)
+            sc["lines"].append(ln)
+            sc["dur"] = 16 + adv + 14
+            t += sc["dur"]
+            scenes.append(sc)
+            continue
+
+        template = {"side": "side", "bigtalk": "bigtalk", "outro": "outro"}[kind]
+        sc = {"template": template, "from": t, "lines": [], "visuals": [], "chapter": chapter if template == "side" else None,
+              "theme": spec.get("theme", theme), "bg": spec.get("bg")}
+        if template == "outro":
+            add_sfx("machdash1", t - 7, 0.6)
+        t += 4
+        cur = None
+        for li, l in enumerate(spec["lines"]):
+            v = l.get("visual")
+            if v is not None and v is not False and "type" in v:
+                if cur is not None:
+                    cur["to"] = t
+                cur = {**v, "from": t, "to": None, "keys": []}
+                sc["visuals"].append(cur)
+                add_sfx(v.get("sfx", SFX_ROLE.get(v["type"], "nyu1")), t)
+            elif v is False and cur is not None:
+                cur["to"] = t
+                cur = None
+            if cur is not None:
+                key = {"at": t}
+                for k in ("reveal", "active", "mark"):
+                    if k in l:
+                        key[k] = l[k]
+                prev = cur["keys"][-1] if cur["keys"] else {}
+                # 前の状態を引き継ぐ
+                for k in ("reveal", "active", "mark"):
+                    if k not in key and k in prev:
+                        key[k] = prev[k]
+                if cur["keys"] and "reveal" in l and prev.get("reveal") is not None and l["reveal"] > prev["reveal"]:
+                    add_sfx("puyon1", t, 1.0)
+                if cur["keys"] and "active" in l and l["active"] != prev.get("active") and l["active"] is not None:
+                    add_sfx("cursor9", t, 0.8)
+                if "mark" in l and l["mark"] and l["mark"] != prev.get("mark"):
+                    add_sfx("correct1" if cur["type"] == "vs" else "stunned1", t)
+                cur["keys"].append(key)
+            ln, adv = make_line(l, t, "idle")
+            ln["visual"] = (len(sc["visuals"]) - 1) if cur is not None else None
+            if l.get("pose") == "cheer" and not l.get("sfx"):
+                add_sfx("kira1", t, 0.7)
+            sc["lines"].append(ln)
+            t += adv
+        t += spec.get("tail", 8 if template != "outro" else 100)
+        if cur is not None:
+            cur["to"] = t
+        sc["dur"] = t - sc["from"]
+        scenes.append(sc)
+
+    tl = {
+        "id": ep_id, "title": ep["title"], "channel": ep.get("channel", ""), "fps": FPS, "width": 1920, "height": 1080,
+        "durationInFrames": t, "character": ep.get("character", "konoha"), "scenes": scenes, "audio": audio, "sfx": sfx,
+    }
+    (PUB / "timeline").mkdir(parents=True, exist_ok=True)
+    (PUB / "timeline" / f"{ep_id}.json").write_text(json.dumps(tl, ensure_ascii=False), encoding="utf-8")
+    print(f"[{ep_id}] {t} frames = {t / FPS:.1f}s, scenes {len(scenes)}, lines {len(audio)}, sfx {len(sfx)}")
+    return ep, tl
+
+
+def bgm_bed(ep, tl, out: Path):
+    b = ep.get("bgm")
+    if not b:
+        return None
+    src = PUB / b["file"]
+    total = tl["durationInFrames"] / FPS + 1
+    d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)]).strip())
+    n = max(1, math.ceil(total / (d - 3)) + 1)
+    inputs = []
+    for _ in range(n):
+        inputs += ["-i", str(src)]
+    chain = "[0:a]"
+    filt = []
+    for i in range(1, n):
+        o = f"[x{i}]"
+        filt.append(f"{chain}[{i}:a]acrossfade=d=3:c1=tri:c2=tri{o}")
+        chain = o
+    filt.append(f"{chain}atrim=0:{total:.2f},afade=t=in:d=1.0,afade=t=out:st={total - 3.5:.2f}:d=3.5,volume={b.get('volume', 0.16)}[bed]")
+    subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[bed]", "-ar", "48000", "-ac", "2", str(out)], check=True)
+    return out
+
+
+def render(ep, tl, frames=None):
+    ep_id = tl["id"]
+    outdir = ROOT / "out"
+    outdir.mkdir(exist_ok=True)
+    raw = outdir / f"{ep_id}-raw.mp4"
+    cmd = ["npx", "remotion", "render", "src/index.ts", "Episode", str(raw), "--props", json.dumps({"id": ep_id, "tl": None}),
+           f"--browser-executable={CHROME}", "--concurrency=4", "--crf=20", "--log=error"]
+    if frames:
+        cmd.append(f"--frames={frames}")
+    subprocess.run(cmd, cwd=ROOT, check=True)
+    if frames:
+        print("partial:", raw)
+        return raw
+    bed = bgm_bed(ep, tl, outdir / f"{ep_id}-bed.wav")
+    mixed = outdir / f"{ep_id}-mix.wav"
+    if bed:
+        fc = ("[0:a]aresample=48000,asplit=2[v1][v2];[1:a][v2]sidechaincompress=threshold=0.04:ratio=5:attack=25:release=450[duck];"
+              "[v1][duck]amix=inputs=2:normalize=0:duration=first[m]")
+        subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw), "-i", str(bed), "-filter_complex", fc, "-map", "[m]", "-ar", "48000", str(mixed)], check=True)
+    else:
+        subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw), "-vn", "-ar", "48000", str(mixed)], check=True)
+    # 2パス loudnorm で -14 LUFS
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mixed), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True)
+    js = json.loads(r.stderr[r.stderr.rfind("{"):])
+    ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:"
+          f"measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true")
+    final = outdir / f"{ep_id}.mp4"
+    subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw), "-i", str(mixed), "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-af", ln, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final)], check=True)
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(final), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True)
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
+    print(f"done: {final}  loudness {m[-1] if m else '?'} LUFS")
+    return final
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("id")
+    ap.add_argument("--render", action="store_true")
+    ap.add_argument("--frames")
+    a = ap.parse_args()
+    ep, tl = build(a.id)
+    if a.render:
+        render(ep, tl, a.frames)

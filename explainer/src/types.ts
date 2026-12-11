@@ -1,0 +1,64 @@
+// タイムライン（scripts/build.py が episodes/<id>.json から作る）の型
+
+export type Key = {at: number; reveal?: number; active?: number | null; mark?: string | null};
+
+export type VisualSpec = {
+  type: string;
+  from: number; // 絶対フレーム
+  to: number;
+  keys: Key[]; // reveal / active の変化
+  [k: string]: unknown;
+};
+
+export type Line = {
+  from: number;
+  dur: number;
+  text: string; // 字幕（{語} で強調、\n で改行）
+  pose: string;
+  mouth: string; // 1フレーム1文字 '0' | '1'
+  visual: number | null; // scene.visuals の添字
+  fx?: string | null; // shake / zoom / hop
+  stamp?: string | null; // 画面に大きく押すスタンプ文字
+  stampColor?: string | null;
+};
+
+export type IntroCard = {
+  from: number;
+  dur: number;
+  text: string;
+  sub?: string | null;
+  pattern: 'sunburst' | 'stripes' | 'dots' | 'confetti' | 'zoom';
+  color: string;
+  textColor: string;
+  pose: string;
+  image?: string | null;
+};
+
+export type Scene = {
+  template: 'intro' | 'title' | 'heading' | 'side' | 'bigtalk' | 'outro';
+  from: number;
+  dur: number;
+  chapter?: {num: number; title: string} | null;
+  theme?: string | null;
+  lines: Line[];
+  visuals: VisualSpec[];
+  cards?: IntroCard[];
+  num?: number;
+  title?: string;
+  sub?: string | null;
+  bg?: string | null;
+};
+
+export type Timeline = {
+  id: string;
+  title: string;
+  channel: string;
+  fps: number;
+  width: number;
+  height: number;
+  durationInFrames: number;
+  character: string; // public/chars/<character>/
+  scenes: Scene[];
+  audio: {src: string; at: number; volume: number}[];
+  sfx: {src: string; at: number; volume: number}[];
+};

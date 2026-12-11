@@ -1,0 +1,512 @@
+{
+  "id": "ep02",
+  "title": "ショートが{1,200回}で\n止まる理由",
+  "sub": "4チャンネルの実データで分かった",
+  "channel": "コノハのAI工作室",
+  "character": "konoha",
+  "voice": {
+    "speaker": 8,
+    "speed": 1.2,
+    "pitch": 0.0,
+    "intonation": 1.2
+  },
+  "bgm": {
+    "file": "bgm/ukiukilalala.mp3",
+    "volume": 0.2
+  },
+  "theme": "sky",
+  "intro": [
+    {
+      "text": "ジャンルが\nぜんぶ違う",
+      "say": "ジャンルがぜんぶ違う、4つのチャンネル。",
+      "pattern": "stripes",
+      "color": "#5AAEF0",
+      "pose": "point"
+    },
+    {
+      "text": "なのに…",
+      "say": "なのに、",
+      "pattern": "zoom",
+      "color": "#A98BFF",
+      "pose": "think",
+      "min": 30
+    },
+    {
+      "text": "再生数が\n{ほぼ同じ}",
+      "say": "ショートの再生数が、ほぼ同じでした。",
+      "pattern": "sunburst",
+      "color": "#FF7F6E",
+      "pose": "surprise"
+    },
+    {
+      "text": "{1,200回}の壁",
+      "say": "1200回の壁。",
+      "pattern": "dots",
+      "color": "#5DB873",
+      "pose": "trouble"
+    },
+    {
+      "text": "越える条件\n{データで見た}",
+      "say": "越える条件を、データで見てみました！",
+      "pattern": "confetti",
+      "color": "#F5B83D",
+      "pose": "cheer"
+    }
+  ],
+  "titleCard": {
+    "say": "コノハのエーアイ工作室です！",
+    "pose": "wave"
+  },
+  "scenes": [
+    {
+      "t": "bigtalk",
+      "bg": "bg/workshop.png",
+      "lines": [
+        {
+          "text": "この工作室では、AIで作ったショートを\n{4つのチャンネル}で投稿しています",
+          "say": "この工作室では、エーアイで作ったショートを、4つのチャンネルで投稿しています。",
+          "pose": "idle",
+          "visual": {
+            "type": "cards",
+            "items": [
+              {
+                "icon": "rocket",
+                "label": "物理の実験"
+              },
+              {
+                "icon": "heart",
+                "label": "感動の話"
+              },
+              {
+                "icon": "bulb",
+                "label": "数学"
+              },
+              {
+                "icon": "robot",
+                "label": "AIニュース"
+              }
+            ]
+          }
+        },
+        {
+          "text": "物理、感動の話、数学、AIニュース",
+          "say": "物理、感動の話、数学、エーアイニュース。",
+          "pose": "point"
+        },
+        {
+          "text": "見ている人も、作り方も{バラバラ}です",
+          "pose": "smug"
+        }
+      ]
+    },
+    {
+      "t": "heading",
+      "num": 1,
+      "title": "1,200回の壁",
+      "say": "1200回の壁。",
+      "theme": "sky"
+    },
+    {
+      "t": "side",
+      "lines": [
+        {
+          "text": "まず、ショートの再生数の{まん中の値}を見ます",
+          "say": "まず、ショートの再生数の、まん中の値を見てみます。",
+          "pose": "laptop",
+          "visual": {
+            "type": "bars",
+            "title": "ショート再生数のまん中（直近30本）",
+            "unit": "回",
+            "max": 1500,
+            "items": [
+              {
+                "label": "物理",
+                "value": 1241
+              },
+              {
+                "label": "感動の話",
+                "value": 1259
+              },
+              {
+                "label": "数学",
+                "value": 1213
+              },
+              {
+                "label": "AIニュース",
+                "value": 1214
+              }
+            ]
+          },
+          "reveal": 0
+        },
+        {
+          "text": "物理が{1,241回}、感動の話が{1,259回}",
+          "say": "物理が1241回、感動の話が1259回。",
+          "pose": "point",
+          "reveal": 2
+        },
+        {
+          "text": "数学が{1,213回}、AIニュースが{1,214回}",
+          "say": "数学が1213回、エーアイニュースが1214回。",
+          "pose": "point",
+          "reveal": 4
+        },
+        {
+          "text": "ジャンルが全然ちがうのに、{ほぼ同じ}！",
+          "pose": "surprise",
+          "stamp": "ほぼ同じ!?",
+          "fx": "shake"
+        },
+        {
+          "text": "ほとんどの動画が、{1,000〜1,300回}で止まっていました",
+          "say": "ほとんどの動画が、1000回から1300回で止まっていました。",
+          "pose": "trouble",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "icon": "play",
+                "label": "投稿"
+              },
+              {
+                "icon": "magnifier",
+                "label": "少しの人に\n試しに出る"
+              },
+              {
+                "icon": "chart_up",
+                "label": "反応がよければ\n広がる"
+              }
+            ]
+          },
+          "reveal": 1
+        },
+        {
+          "text": "新しいショートは、まず{少しの人}に試しに出て",
+          "pose": "explain",
+          "reveal": 2,
+          "active": 1
+        },
+        {
+          "text": "反応がよければ{もっと広がる}、と考えられます",
+          "pose": "finger",
+          "reveal": 3,
+          "active": 2
+        },
+        {
+          "text": "1,200回は、その{試しの段階}の天井なんです",
+          "say": "1200回は、その試しの段階の、天井なんです。",
+          "pose": "smug",
+          "active": null
+        }
+      ]
+    },
+    {
+      "t": "heading",
+      "num": 2,
+      "title": "タイトルは効かない？",
+      "say": "タイトルは、効かない？",
+      "theme": "coral"
+    },
+    {
+      "t": "side",
+      "lines": [
+        {
+          "text": "じゃあ、ショートは{どこから}見られているのか",
+          "pose": "think",
+          "visual": {
+            "type": "meter",
+            "title": "ショートの再生はどこから？",
+            "items": [
+              {
+                "label": "ショートフィード",
+                "value": 94,
+                "color": "accent",
+                "note": "90〜97%"
+              },
+              {
+                "label": "検索・チャンネルページなど",
+                "value": 3,
+                "note": "ほぼ0%"
+              }
+            ]
+          },
+          "reveal": 0
+        },
+        {
+          "text": "{90〜97%}が、ショートフィードからでした",
+          "say": "90から97パーセントが、ショートフィードからでした。",
+          "pose": "point",
+          "reveal": 1
+        },
+        {
+          "text": "検索やチャンネルページからは、{ほぼゼロ}",
+          "pose": "surprise",
+          "reveal": 2
+        },
+        {
+          "text": "スワイプで流れてきて、{一瞬で}見るか決める",
+          "say": "スワイプで流れてきて、一瞬で、見るか決める。",
+          "pose": "explain",
+          "visual": {
+            "type": "quote",
+            "icon": "phone",
+            "text": "タイトルより\n{最初の1〜2秒}",
+            "sub": "スワイプで流れてくるから"
+          }
+        },
+        {
+          "text": "だから、タイトルやサムネより{最初の1〜2秒}",
+          "say": "だから、タイトルやサムネより、最初の1、2秒。",
+          "pose": "finger"
+        }
+      ]
+    },
+    {
+      "t": "heading",
+      "num": 3,
+      "title": "壁を越えた動画の共通点",
+      "say": "壁を越えた動画の、共通点。",
+      "theme": "leaf"
+    },
+    {
+      "t": "side",
+      "lines": [
+        {
+          "text": "では、壁を越えた動画は{何がちがった}のか",
+          "pose": "think",
+          "visual": {
+            "type": "quote",
+            "icon": "question",
+            "text": "壁を越えた動画は\n{何がちがう}？"
+          }
+        },
+        {
+          "text": "答えは、{視聴維持率}",
+          "say": "答えは、視聴維持率。",
+          "pose": "finger",
+          "stamp": "維持率！",
+          "stampColor": "#FFE14D"
+        },
+        {
+          "text": "動画の{何%まで}見られたか、という数字です",
+          "say": "動画の、何パーセントまで見られたか、という数字です。",
+          "pose": "explain",
+          "visual": {
+            "type": "meter",
+            "title": "平均でどこまで見られたか",
+            "threshold": {
+              "value": 85,
+              "label": "85%"
+            },
+            "items": [
+              {
+                "label": "伸びた動画",
+                "value": 95,
+                "color": "accent",
+                "note": "85%以上"
+              },
+              {
+                "label": "説明が多い動画",
+                "value": 43,
+                "note": "35〜51%"
+              }
+            ]
+          },
+          "reveal": 0
+        },
+        {
+          "text": "伸びた動画は、どれも{85%以上}",
+          "say": "伸びた動画は、どれも85パーセント以上。",
+          "pose": "point",
+          "reveal": 1
+        },
+        {
+          "text": "説明が多い回は{40%前後}で、1,000回に届きませんでした",
+          "say": "説明が多い回は、40パーセント前後で、1000回に届きませんでした。",
+          "pose": "trouble",
+          "reveal": 2
+        },
+        {
+          "text": "{100%超え}もあるのは、くり返し見られているから",
+          "say": "100パーセント超えもあるのは、くり返し見られているから。",
+          "pose": "smug"
+        },
+        {
+          "text": "物理チャンネルでくらべると",
+          "pose": "laptop",
+          "visual": {
+            "type": "bars",
+            "title": "再生数のまん中（物理チャンネル）",
+            "unit": "回",
+            "max": 1800,
+            "items": [
+              {
+                "label": "維持率70%未満",
+                "value": 1108
+              },
+              {
+                "label": "維持率70%以上",
+                "value": 1483,
+                "color": "accent"
+              }
+            ]
+          },
+          "reveal": 0
+        },
+        {
+          "text": "維持率70%未満は{1,108回}",
+          "say": "維持率70パーセント未満は、1108回。",
+          "pose": "point",
+          "reveal": 1
+        },
+        {
+          "text": "70%以上は{1,483回}。はっきり差が出ました",
+          "say": "70パーセント以上は、1483回。はっきり差が出ました。",
+          "pose": "cheer",
+          "reveal": 2
+        }
+      ]
+    },
+    {
+      "t": "heading",
+      "num": 4,
+      "title": "伸びた実例",
+      "say": "伸びた実例を見てみます。",
+      "theme": "mustard"
+    },
+    {
+      "t": "side",
+      "lines": [
+        {
+          "text": "物理チャンネルで伸びたのが、{おにぎり形のコロ}",
+          "pose": "point",
+          "visual": {
+            "type": "big",
+            "icon": "rocket",
+            "label": "おにぎり形のコロ",
+            "value": 2788,
+            "suffix": "回",
+            "caption": "チャンネルのまん中の{2.2倍}"
+          }
+        },
+        {
+          "text": "最初の1秒で、{ありえない一言}を出しました",
+          "pose": "finger",
+          "visual": {
+            "type": "quote",
+            "text": "「まったく\n{上下しない}！」",
+            "sub": "0秒目に出した一言"
+          }
+        },
+        {
+          "text": "見たことのない形に、{身近な言葉}",
+          "pose": "explain",
+          "visual": {
+            "type": "check",
+            "title": "伸びた理由",
+            "items": [
+              "見たことのない{形}",
+              "「おにぎり」という{身近な言葉}",
+              "0秒目に{ありえない}主張",
+              "{絵だけで}答えが分かる"
+            ]
+          },
+          "reveal": 2
+        },
+        {
+          "text": "0秒目にありえない主張、そして{絵だけで分かる}",
+          "pose": "point",
+          "reveal": 4
+        },
+        {
+          "text": "「なんで？」が気になって、{最後まで}見てしまう",
+          "pose": "smug"
+        },
+        {
+          "text": "感動の話のチャンネルでも、0秒目に{きついセリフ}を出した回が",
+          "pose": "explain",
+          "visual": {
+            "type": "big",
+            "icon": "heart",
+            "label": "0秒目にきついセリフ",
+            "value": 4979,
+            "suffix": "回",
+            "caption": "13時間で{歴代1位}（まん中の約4倍）"
+          }
+        },
+        {
+          "text": "13時間で{歴代1位}になりました",
+          "say": "13時間で、歴代1位になりました。",
+          "pose": "cheer",
+          "stamp": "歴代1位!",
+          "stampSfx": "jajean1"
+        }
+      ]
+    },
+    {
+      "t": "outro",
+      "bg": "bg/desk_night.png",
+      "lines": [
+        {
+          "text": "まとめです！",
+          "pose": "finger",
+          "visual": {
+            "type": "check",
+            "title": "1,200回の壁を越えるには",
+            "items": [
+              "0秒目に{ありえない一言}",
+              "説明は少なく、{絵で分かる}",
+              "{最後まで}見られる長さ",
+              "タイトルより{最初の1秒}"
+            ]
+          },
+          "reveal": 0
+        },
+        {
+          "text": "0秒目にありえない一言、説明は少なく",
+          "pose": "point",
+          "reveal": 2
+        },
+        {
+          "text": "最後まで見られる長さで、{最初の1秒}に全力",
+          "pose": "point",
+          "reveal": 4
+        },
+        {
+          "text": "次は、{AIに採点}させたら再生数が当たるのか、試してみます",
+          "say": "次は、エーアイに採点させたら、再生数が当たるのか、試してみます。",
+          "pose": "cheer",
+          "visual": false
+        },
+        {
+          "text": "{チャンネル登録}して、待っていてくださいね",
+          "pose": "wave"
+        },
+        {
+          "text": "コノハでした！ {またね}！",
+          "say": "コノハでした！またね！",
+          "pose": "wave"
+        }
+      ]
+    }
+  ],
+  "thumb": {
+    "lines": [
+      "ショートは",
+      "{1,200回}で",
+      "止まる"
+    ],
+    "badge": "4チャンネルの実データ",
+    "pose": "surprise",
+    "color": "#FF7F6E",
+    "icon": "chart_up",
+    "pattern": "sunburst"
+  },
+  "description": "ジャンルがぜんぶ違う4つのチャンネルで、ショートの再生数のまん中がほぼ同じ「約1,200回」でした。壁を越えた動画の共通点を、実際のアナリティクスの数字で見ていきます。（数字は2026年12月時点、この工作室のチャンネルのものです）",
+  "tags": [
+    "#YouTubeショート",
+    "#ショート動画",
+    "#AI動画",
+    "#YouTube分析"
+  ]
+}

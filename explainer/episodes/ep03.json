@@ -1,0 +1,465 @@
+{
+  "id": "ep03",
+  "title": "AIに採点させたら\n{再生数}は当たる？",
+  "sub": "実際に運用してみた結果",
+  "channel": "コノハのAI工作室",
+  "character": "konoha",
+  "voice": {
+    "speaker": 8,
+    "speed": 1.2,
+    "pitch": 0.0,
+    "intonation": 1.2
+  },
+  "bgm": {
+    "file": "bgm/lovelyflower.mp3",
+    "volume": 0.2
+  },
+  "theme": "lilac",
+  "intro": [
+    {
+      "text": "AIに\n{動画を採点}",
+      "say": "エーアイに、動画を採点させたら、",
+      "pattern": "sunburst",
+      "color": "#A98BFF",
+      "pose": "laptop"
+    },
+    {
+      "text": "再生数\n{当てられる}？",
+      "say": "再生数を当てられるのか？",
+      "pattern": "dots",
+      "color": "#5AAEF0",
+      "pose": "think"
+    },
+    {
+      "text": "歴代1位の\n動画が…",
+      "say": "なんと、歴代1位の動画が、",
+      "pattern": "stripes",
+      "color": "#5DB873",
+      "pose": "point"
+    },
+    {
+      "text": "{6.1点}",
+      "say": "6.1点。",
+      "pattern": "zoom",
+      "color": "#FF7F6E",
+      "pose": "surprise",
+      "sfx": "shock1"
+    },
+    {
+      "text": "AI採点の\n{正しい使い方}",
+      "say": "エーアイ採点の、正しい使い方を話します！",
+      "pattern": "confetti",
+      "color": "#F5B83D",
+      "pose": "cheer"
+    }
+  ],
+  "titleCard": {
+    "say": "コノハのエーアイ工作室です！",
+    "pose": "wave"
+  },
+  "scenes": [
+    {
+      "t": "heading",
+      "num": 1,
+      "title": "8点ルールを作った",
+      "say": "8点ルールを作った。",
+      "theme": "lilac"
+    },
+    {
+      "t": "side",
+      "lines": [
+        {
+          "text": "この工作室では、動画を出す前に{AIに採点}させています",
+          "say": "この工作室では、動画を出す前に、エーアイに採点させています。",
+          "pose": "laptop",
+          "visual": {
+            "type": "chat",
+            "items": [
+              {
+                "who": "me",
+                "text": "この台本、10点満点で何点？"
+              },
+              {
+                "who": "ai",
+                "text": "7つの項目で採点します。\n{合計は…}"
+              }
+            ]
+          },
+          "reveal": 1
+        },
+        {
+          "text": "使っているのは{Gemini}",
+          "say": "使っているのは、ジェミニ。",
+          "pose": "point",
+          "reveal": 2
+        },
+        {
+          "text": "{7つの項目}で、10点満点",
+          "say": "7つの項目で、10点満点。",
+          "pose": "finger",
+          "visual": {
+            "type": "big",
+            "value": 10,
+            "suffix": "点満点",
+            "label": "7つの項目で採点",
+            "icon": "clipboard"
+          }
+        },
+        {
+          "text": "そして、{8点を超えたら投稿OK}というルールにしました",
+          "say": "そして、8点を超えたら投稿オーケー、というルールにしました。",
+          "pose": "smug",
+          "visual": {
+            "type": "quote",
+            "icon": "trophy",
+            "text": "{8点}超えたら\n投稿OK"
+          }
+        }
+      ]
+    },
+    {
+      "t": "heading",
+      "num": 2,
+      "title": "点数が上がらない",
+      "say": "ところが、点数が上がらない。",
+      "theme": "coral"
+    },
+    {
+      "t": "side",
+      "lines": [
+        {
+          "text": "書き直しても書き直しても、{点数が上がらない}",
+          "pose": "trouble",
+          "visual": {
+            "type": "big",
+            "icon": "scissors",
+            "label": "台本を書き直した回数",
+            "value": 12,
+            "suffix": "回"
+          }
+        },
+        {
+          "text": "12回書き直して、{6.9〜7.7点}を行ったり来たり",
+          "say": "12回書き直して、6.9点から7.7点のあいだを、行ったり来たり。",
+          "pose": "trouble",
+          "visual": {
+            "type": "quote",
+            "text": "{6.9点} ⇄ {7.7点}",
+            "sub": "12回書き直しても、8点に届かない"
+          }
+        },
+        {
+          "text": "しかも、{同じ台本}を何回か採点させると",
+          "pose": "think"
+        },
+        {
+          "text": "そのたびに{±0.5点}くらい、ぶれるんです",
+          "say": "そのたびに、プラスマイナス0.5点くらい、ぶれるんです。",
+          "pose": "surprise",
+          "fx": "shake",
+          "visual": {
+            "type": "big",
+            "value": 0.5,
+            "digits": 1,
+            "prefix": "±",
+            "suffix": "点",
+            "label": "同じ台本でも",
+            "caption": "採点するたびに{ぶれる}"
+          }
+        },
+        {
+          "text": "0.5点ぶれたら、8点のラインは{運しだい}",
+          "say": "0.5点ぶれたら、8点のラインは、運しだい。",
+          "pose": "trouble"
+        }
+      ]
+    },
+    {
+      "t": "heading",
+      "num": 3,
+      "title": "歴代1位が6.1点",
+      "say": "歴代1位が、6.1点。",
+      "theme": "sky"
+    },
+    {
+      "t": "side",
+      "lines": [
+        {
+          "text": "そこで、{もう出した動画}を採点させてみました",
+          "pose": "laptop",
+          "visual": {
+            "type": "big",
+            "icon": "heart",
+            "label": "感動の話チャンネル 歴代1位",
+            "value": 4979,
+            "suffix": "回",
+            "caption": "13時間でこの再生数"
+          }
+        },
+        {
+          "text": "選んだのは、チャンネルで{歴代1位}の動画",
+          "say": "選んだのは、チャンネルで、歴代1位の動画。",
+          "pose": "point"
+        },
+        {
+          "text": "結果は…",
+          "say": "結果は、",
+          "pose": "think",
+          "sfx": "drum-roll1",
+          "gap": 20,
+          "visual": {
+            "type": "quote",
+            "icon": "question",
+            "text": "AIの点数は…？"
+          }
+        },
+        {
+          "text": "{6.1点}",
+          "say": "6.1点。",
+          "pose": "surprise",
+          "stamp": "6.1点!?",
+          "stampColor": "#FF7F6E",
+          "stampSfx": "shock1",
+          "visual": {
+            "type": "big",
+            "value": 6.1,
+            "digits": 1,
+            "suffix": "点",
+            "label": "歴代1位の動画の点数",
+            "size": 260
+          }
+        },
+        {
+          "text": "8点ルールだったら、{出せなかった}動画です",
+          "pose": "trouble"
+        },
+        {
+          "text": "一方で、{大人気チャンネル}の動画を採点させると",
+          "pose": "explain",
+          "visual": {
+            "type": "vs",
+            "items": [
+              {
+                "icon": "trophy",
+                "label": "大人気チャンネル",
+                "sub": "8.6点"
+              },
+              {
+                "icon": "heart",
+                "label": "うちの歴代1位",
+                "sub": "6.1点"
+              }
+            ]
+          }
+        },
+        {
+          "text": "{8.6点}。点数だけなら、こっちの勝ち",
+          "say": "8.6点。点数だけなら、こっちの勝ち。",
+          "pose": "point",
+          "mark": "left"
+        },
+        {
+          "text": "点数は、{伸びるかどうか}までは当てられませんでした",
+          "pose": "finger",
+          "mark": null
+        }
+      ]
+    },
+    {
+      "t": "heading",
+      "num": 4,
+      "title": "AIが得意なこと",
+      "say": "じゃあ、エーアイが得意なことは？",
+      "theme": "leaf"
+    },
+    {
+      "t": "side",
+      "lines": [
+        {
+          "text": "じゃあAI採点は意味がない？ というと、{そうでもない}",
+          "say": "じゃあ、エーアイ採点は意味がない？というと、そうでもない。",
+          "pose": "finger",
+          "visual": {
+            "type": "check",
+            "title": "AIが見つけてくれたミス",
+            "items": [
+              "キャラが{画面からはみ出し}",
+              "0秒目に{つかみがない}",
+              "字幕の{位置}がよくない"
+            ]
+          },
+          "reveal": 0
+        },
+        {
+          "text": "キャラが画面から{はみ出している}",
+          "pose": "point",
+          "reveal": 1
+        },
+        {
+          "text": "0秒目に{つかみがない}",
+          "pose": "point",
+          "reveal": 2
+        },
+        {
+          "text": "字幕の{位置}がよくない",
+          "pose": "point",
+          "reveal": 3
+        },
+        {
+          "text": "こういう{具体的なミス}は、しっかり見つけてくれる",
+          "pose": "cheer"
+        },
+        {
+          "text": "つまり、{ミス探し}は得意で",
+          "pose": "explain",
+          "visual": {
+            "type": "vs",
+            "items": [
+              {
+                "icon": "magnifier",
+                "label": "ミス探し",
+                "sub": "得意"
+              },
+              {
+                "icon": "wand",
+                "label": "ヒットの予言",
+                "sub": "苦手"
+              }
+            ]
+          }
+        },
+        {
+          "text": "{ヒットの予言}は苦手",
+          "say": "ヒットの予言は、苦手。",
+          "pose": "trouble",
+          "mark": "left"
+        }
+      ]
+    },
+    {
+      "t": "heading",
+      "num": 5,
+      "title": "正しい使い方",
+      "say": "エーアイ採点の、正しい使い方。",
+      "theme": "mustard"
+    },
+    {
+      "t": "side",
+      "lines": [
+        {
+          "text": "わたしたちは、使い方を{3つ}変えました",
+          "say": "わたしたちは、使い方を3つ変えました。",
+          "pose": "finger",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "icon": "envelope",
+                "label": "点数より{指摘}を読む"
+              },
+              {
+                "icon": "gear",
+                "label": "合格ラインは{7点}にゆるめる"
+              },
+              {
+                "icon": "chart_up",
+                "label": "最後は{実際の再生数}で決める"
+              }
+            ]
+          },
+          "reveal": 0
+        },
+        {
+          "text": "ひとつめ、点数より{指摘}を読む",
+          "say": "ひとつめ。点数より、指摘を読む。",
+          "pose": "point",
+          "reveal": 1,
+          "active": 0
+        },
+        {
+          "text": "ふたつめ、合格ラインは{7点}にゆるめる",
+          "say": "ふたつめ。合格ラインは、7点にゆるめる。",
+          "pose": "point",
+          "reveal": 2,
+          "active": 1
+        },
+        {
+          "text": "みっつめ、最後は{実際の再生数}で決める",
+          "say": "みっつめ。最後は、実際の再生数で決める。",
+          "pose": "smug",
+          "reveal": 3,
+          "active": 2
+        },
+        {
+          "text": "出してみて、{数字で答え合わせ}するのが一番です",
+          "pose": "cheer",
+          "active": null
+        }
+      ]
+    },
+    {
+      "t": "outro",
+      "bg": "bg/desk_night.png",
+      "lines": [
+        {
+          "text": "まとめです！",
+          "pose": "finger",
+          "visual": {
+            "type": "check",
+            "title": "AI採点のポイント",
+            "items": [
+              "点数は{ぶれる}（±0.5点）",
+              "歴代1位でも{6.1点}",
+              "{ミス探し}はとても得意",
+              "最後は{再生数}で答え合わせ"
+            ]
+          },
+          "reveal": 0
+        },
+        {
+          "text": "点数はぶれるし、歴代1位でも6.1点",
+          "pose": "point",
+          "reveal": 2
+        },
+        {
+          "text": "でも、{ミス探し}には本当に使える",
+          "pose": "cheer",
+          "reveal": 4
+        },
+        {
+          "text": "AIは{予言者}じゃなくて、{すごく細かい先生}",
+          "say": "エーアイは予言者じゃなくて、すごく細かい先生、なんです。",
+          "pose": "smug",
+          "visual": false
+        },
+        {
+          "text": "{チャンネル登録}して、次の実験も見てくださいね",
+          "pose": "wave"
+        },
+        {
+          "text": "コノハでした！ {またね}！",
+          "say": "コノハでした！またね！",
+          "pose": "wave"
+        }
+      ]
+    }
+  ],
+  "thumb": {
+    "lines": [
+      "歴代1位が",
+      "{6.1点}？"
+    ],
+    "badge": "AIに採点させてみた",
+    "pose": "trouble",
+    "color": "#A98BFF",
+    "icon": "robot",
+    "pattern": "zoom"
+  },
+  "description": "動画を出す前に AI（Gemini）に10点満点で採点させるルールで運用してみたら、チャンネル歴代1位の動画が6.1点でした。AI採点が得意なこと・苦手なこと、そしてこの工作室の使い方を話します。",
+  "tags": [
+    "#Gemini",
+    "#AI活用",
+    "#YouTube",
+    "#AI動画"
+  ]
+}
