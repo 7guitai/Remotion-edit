@@ -664,26 +664,6 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "次の水曜\n病院の前で待った",
-   "speech": "つぎのすいよう、かえそうとおもって、びょういんのまえでまった",
-   "seconds": 1.4,
-   "bg": "bg_byoin_soto.jpg",
-   "layers": [
-    {
-     "src": "hi/unten_smile.png",
-     "x": 540,
-     "y": 891,
-     "w": 980,
-     "srcW": 950,
-     "char": true,
-     "enter": "none"
-    }
-   ],
-   "shot": "bust"
-  },
-  {
-   "type": "story",
-   "cap": "navy",
    "text": "次の水曜 病院前\nおばあさんは来ない",
    "speech": "つぎのすいよう、びょういんまえ。おばあさんは、こない",
    "seconds": 1.4,
