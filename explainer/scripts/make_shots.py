@@ -492,9 +492,9 @@ def gitlog():
     .hd { font-family: monospace; font-size: 28px; color: #8BE38B; margin-bottom: 8px; } .hd span { font-family: R; color: #A9ACBD; font-size: 22px; }
     .row { display: flex; gap: 16px; align-items: center; padding: 2px 6px; border-bottom: 2px solid #34364A; }
     .sc { width: 196px; flex-shrink: 0; white-space: nowrap; font-size: 44px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 34px; color: #A9ACBD; margin-left: 6px; }
-    .vv { width: 78px; flex-shrink: 0; font-family: monospace; font-size: 36px; font-weight: 700; color: #8BE38B; }
-    .meta { font-size: 17px; color: #A9ACBD; margin-top: 0; } .meta b { color: #FFD866; font-family: monospace; font-size: 19px; }
-    .sj { font-size: 30px; font-weight: 800; line-height: 1.12; color: #F2F3F8; white-space: nowrap; }"""
+    .vv { width: 84px; flex-shrink: 0; font-family: monospace; font-size: 33px; font-weight: 700; color: #8BE38B; }
+    .meta { font-size: 16px; color: #A9ACBD; margin-top: 0; line-height: 1.15; } .meta b { color: #FFD866; font-family: monospace; font-size: 17px; }
+    .sj { font-size: 28px; font-weight: 800; line-height: 1.08; color: #F2F3F8; white-space: nowrap; }"""
     return page("gitlog", body, css)
 
 

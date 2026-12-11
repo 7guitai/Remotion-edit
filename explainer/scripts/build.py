@@ -213,6 +213,7 @@ def build(ep_id: str):
 
     POSE_SFX = {"surprise": "surprise1", "trouble": "shrink1", "think": "question1", "finger": "pa1", "smug": "kira1", "cheer": "kira2"} if ep.get("poseSfx") else {}
     last_mood = [None]
+    in_body = [False]  # 本編（side/outro）だけで鳴らす。イントロ・見出しは専用の音がある
 
     def auto_sfx(name, at, rel=1.0, length=None, gap=AUTO_GAP):
         """図の切りかえ・赤枠などで自動で鳴らす音。前の自動音から gap フレーム以内なら鳴らさない（鳴らしすぎ防止）"""
@@ -261,7 +262,7 @@ def build(ep_id: str):
         lead0 = spec.get("_lead", 0)
         # 気持ちが変わったときの小さな効果音（驚き・困り・ひらめき…）。鳴らしすぎないよう自動音と同じ間隔制限
         mood = spec.get("pose", default_pose)
-        if POSE_SFX and mood != last_mood[0] and not spec.get("sfx") and not spec.get("silent") and mood in POSE_SFX:
+        if POSE_SFX and in_body[0] and mood != last_mood[0] and not spec.get("sfx") and not spec.get("silent") and mood in POSE_SFX:
             auto_sfx(POSE_SFX[mood], at - lead0, 0.6, 22)
         last_mood[0] = mood
         if spec.get("stamp"):
@@ -317,6 +318,7 @@ def build(ep_id: str):
     for spec in ep["scenes"]:
         kind = spec.get("t", "side")
         if kind == "heading":
+            in_body[0] = False
             chapter = {"num": spec["num"], "title": spec.get("short", re.sub(r"[{}\n]", "", spec["title"]))}
             theme = spec.get("theme", theme)
             sc = {"template": "heading", "from": t, "lines": [], "visuals": [], "num": spec["num"], "title": spec["title"], "theme": theme}
@@ -331,6 +333,7 @@ def build(ep_id: str):
             continue
 
         template = {"side": "side", "bigtalk": "bigtalk", "outro": "outro"}[kind]
+        in_body[0] = True
         sc = {"template": template, "from": t, "lines": [], "visuals": [], "chapter": chapter if template == "side" else None,
               "theme": spec.get("theme", theme), "bg": spec.get("bg"), "next": spec.get("next")}
         if template == "outro":
@@ -369,7 +372,7 @@ def build(ep_id: str):
                 for k in ("reveal", "active", "mark", "focus"):
                     if k not in key and k in prev:
                         key[k] = prev[k]
-                if cur["keys"] and "reveal" in l and prev.get("reveal") is not None and l["reveal"] > prev["reveal"]:
+                if cur["keys"] and "reveal" in l and prev.get("reveal") is not None and l["reveal"] > prev["reveal"] and not l.get("sfx"):
                     auto_sfx("puyon1", t, 0.9)
                 if "mark" in l and l["mark"] and l["mark"] not in ("line", "open") and l["mark"] != prev.get("mark"):
                     auto_sfx("correct1" if cur["type"] == "vs" else "stunned1", t, 0.9, 24)
