@@ -346,7 +346,7 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
   const its = items(v);
   const n = its.length;
   const max = Number(v.max ?? Math.max(...its.map((x) => x.value ?? 0)) * 1.12);
-  const chartH = h - 170;
+  const chartH = h - 200;
   const bw = Math.min(170, (w - 120) / n - 40);
   const unit = String(v.unit ?? '');
   const line = v.line as {value: number; label: string} | undefined;
@@ -354,7 +354,7 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
   return (
     <div style={{width: Math.min(w, 1100), height: h - 20, position: 'relative'}}>
       {v.title ? (
-        <T size={46} style={{position: 'absolute', top: 0, left: 0, right: 0}}>
+        <T size={46} style={{position: 'absolute', top: 34, left: 0, right: 0}}>
           <RichInk text={String(v.title)} hi={accent} />
         </T>
       ) : null}
