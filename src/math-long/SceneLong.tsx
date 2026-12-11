@@ -10,7 +10,7 @@ import { LongProps } from "./timeline";
 
 export type Scene =
   | { type: "chapter"; no: number; title: string }
-  | { type: "big"; main: string; sub?: string; revealLine?: number }
+  | { type: "big"; main: string; sub?: string; revealLine?: number; delay?: number }
   | { type: "quote"; quote: string; who?: string }
   | { type: "tex"; tex: string; caption?: string; revealLine?: number }
   | { type: "list"; title?: string; items: string[] }
@@ -287,10 +287,11 @@ const Diagram: React.FC<{ name: string; t: number }> = ({ name, t }) => {
     return (
       <svg width={W} height={860}>
         {rows.map(([label, v, txt], i) => {
-          const w = (Math.log10(v) / Math.log10(250000)) * 1000 * k;
+          const ki = ease((t - [0.2, 1.4, 4.2][i]) / 1.4);
+          const w = (Math.log10(v) / Math.log10(250000)) * 1000 * ki;
           const y = 200 + i * 200;
           return (
-            <g key={label}>
+            <g key={label} opacity={Math.min(1, ki * 3)}>
               <text x={300} y={y - 20} fontFamily={serif} fontWeight={700} fontSize={44} fill="#ddd">{label}</text>
               <rect x={300} y={y} width={Math.max(8, w)} height={70} rx={10} fill={i === 2 ? C.a : C.b} />
               <text x={320 + Math.max(8, w)} y={y + 52} fontFamily={serif} fontWeight={700} fontSize={48} fill={i === 2 ? C.a : C.b}>{txt}</text>
@@ -321,7 +322,7 @@ const Diagram: React.FC<{ name: string; t: number }> = ({ name, t }) => {
 };
 
 // ---------- 画面 ----------
-const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?: number; lineText?: string; lt?: number; heads?: { title: number; title2: number; sub: number } }> = ({
+const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?: number; lineText?: string; lt?: number; heads?: { title: number; title2: number; sub: number; labels?: number[] } }> = ({
   scene,
   t,
   reveal,
@@ -346,7 +347,7 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
     case "big":
       return (
         <div style={{ ...center, opacity: o }}>
-          {t < mainAt + 0.2 ? (
+          {t < mainAt + 0.2 && !scene.delay ? (
             <div style={{ position: "absolute", fontSize: 220, color: C.a, opacity: 0.35 * (1 - ease((t - mainAt) / 0.2)) * (0.7 + 0.3 * Math.sin(t * 3)) }}>？</div>
           ) : null}
           <div
@@ -359,7 +360,7 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
           >
             <Stagger text={scene.main} t={t - mainAt} step={Math.min(0.06, 0.6 / Math.max(1, scene.main.length))} />
           </div>
-          {scene.sub ? <div style={{ fontSize: 60, marginTop: 30, opacity: fadeIn(t - Math.max(mainAt + 0.4, heads.sub)), transform: `translateY(${(1 - ease((t - Math.max(mainAt + 0.4, heads.sub)) / 0.5)) * 16}px)` }}>{scene.sub}</div> : null}
+          {scene.sub ? <div style={{ fontSize: 60, marginTop: 30, opacity: fadeIn(t - (scene.delay ? 0.3 : Math.max(mainAt + 0.4, heads.sub))), transform: `translateY(${(1 - ease((t - (scene.delay ? 0.3 : Math.max(mainAt + 0.4, heads.sub))) / 0.5)) * 16}px)` }}>{scene.sub}</div> : null}
         </div>
       );
     case "quote":
@@ -416,7 +417,7 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
                 {h > 0 ? <circle cx={x} cy={430} r={16 + 22 * h} fill="none" stroke={C.a} strokeWidth={3} opacity={0.8 * h} /> : null}
                 <circle cx={x} cy={430} r={16 + 6 * h} fill={C.a} />
                 <text x={x} y={up ? 360 : 530} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={56 + 14 * h} fill={C.a} style={{ filter: h > 0 ? `drop-shadow(0 0 ${12 * h}px rgba(226,196,142,0.9))` : undefined }}>{year}</text>
-                <text x={x} y={up ? 290 : 600} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={label.length > 14 ? 30 : 38} fill="#ddd">{label}</text>
+                <text x={x} y={up ? 290 : 600} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={label.length > 14 ? 30 : 38} fill="#ddd" opacity={fadeIn(t - (heads.labels?.[i] ?? 0))}>{label}</text>
               </g>
             );
           })}
@@ -551,7 +552,7 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
     }
     return -1;
   };
-  const heads = { title: 0, title2: -1, sub: 0 };
+  const heads: { title: number; title2: number; sub: number; labels?: number[] } = { title: 0, title2: -1, sub: 0 };
   const revealItems = scene?.type === "list" ? scene.items : scene?.type === "flow" ? scene.steps : scene?.type === "compare" ? [...scene.left.items, ...scene.right.items] : null;
   if (scene && revealItems) {
     let nextScene = lines.length;
@@ -577,13 +578,14 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
       if (reveal.length && reveal[0] < heads.title) heads.title = Math.max(0, reveal[0] - 0.1);
     }
     if ((scene.type === "list" || scene.type === "flow") && reveal.length && reveal[0] < heads.title) heads.title = Math.max(0, reveal[0] - 0.1);
+    if (scene.type === "timeline") heads.labels = scene.items.map(([, lb], i) => Math.max(reveal[i] ?? 0, spokenAt(lb, 0.6)));
     const sb = scene.type === "big" ? scene.sub : scene.type === "tex" ? scene.caption : undefined;
-    const sa = spokenAt(sb, 0.45);
+    const sa = spokenAt(sb, 0.7);
     heads.sub = sa > 0 ? sa : 0;
   }
   // 答えを伏せる画面：その答えが読まれる文が始まるまで主役を出さない
   const rl = scene && (scene.type === "big" || scene.type === "tex") ? scene.revealLine : undefined;
-  const mainAt = rl !== undefined && rl > sceneIdx ? starts[rl] - starts[sceneIdx] - 0.15 : 0;
+  const mainAt = (rl !== undefined && rl > sceneIdx ? starts[rl] - starts[sceneIdx] - 0.15 : 0) + (scene && scene.type === "big" ? scene.delay ?? 0 : 0);
   // 年表：その年が読まれる文で点を出す（読まれない年は、前の点の0.6秒後）
   if (scene && scene.type === "timeline") {
     let nextScene = lines.length;
