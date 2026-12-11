@@ -505,7 +505,7 @@ def rule_doc():
         rows.append((t, "r" + l[0] if l[:1].isdigit() else ""))
     body = "<div class=doc>" + "".join(f"<p {'data-anchor=' + a if a else ''}>{t}</p>" for t, a in rows) + "</div>"
     # 縮小表示でも読めるよう、ルールは3つに絞って大きく
-    css = """body { background: #FFFFFF; font-family: R; color: #2F2A26; padding: 22px 36px; }
+    css = """body { background: #FFFFFF; font-family: R; color: #2F2A26; padding: 22px 36px; line-break: strict; }
     .doc p { font-size: 35px; font-weight: 700; line-height: 1.42; margin: 0 0 16px; } .h { font-size: 36px; font-weight: 900; }"""
     return page("ep02_rule", body, css)
 
@@ -537,12 +537,14 @@ def brief():
 
 def shorts_clips():
     """実際に公開したショートの冒頭（音つき）"""
-    for name, f, t in (("short_ichiban", "/mnt/project-files/chokotto/v4/1211-1900-ichiban-saigo.mp4", 3.6),
+    # 一番最後の患者は「また僕だけ…？」の直後（2.75秒）で切る（ナレーションの途中で切れないように）
+    for name, f, t in (("short_ichiban", "/mnt/project-files/chokotto/v4/1211-1900-ichiban-saigo.mp4", 2.75),
                        ("short_haken", "/mnt/project-files/chokotto/v5/1211-1940-haken-v12.mp4", 3.6)):
         out = SHOTS / f"{name}.mp4"
         if out.exists() or not Path(f).exists():
             continue
         subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", f, "-t", str(t), "-vf", "scale=540:960,fps=30",
+                        "-af", f"afade=t=out:st={t - 0.25:.2f}:d=0.25",
                         "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(out)], check=True)
     return {}
 

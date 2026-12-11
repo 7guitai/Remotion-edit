@@ -309,7 +309,7 @@ def build(ep_id: str):
 
         template = {"side": "side", "bigtalk": "bigtalk", "outro": "outro"}[kind]
         sc = {"template": template, "from": t, "lines": [], "visuals": [], "chapter": chapter if template == "side" else None,
-              "theme": spec.get("theme", theme), "bg": spec.get("bg")}
+              "theme": spec.get("theme", theme), "bg": spec.get("bg"), "next": spec.get("next")}
         if template == "outro":
             add_sfx("machdash1", t - 6, 0.5, 14)
         t += 4

@@ -155,14 +155,14 @@ export const BigTalk: React.FC<{scene: Scene; character: string; outro?: boolean
         </div>
       ))}
       <Character character={character} lines={scene.lines} x={hasVis ? 1520 : 960} y={1150} height={hasVis ? 900 : 1020} enterAt={0} />
-      {outro && f >= endAt ? <EndScreen at={endAt} /> : null}
+      {outro && f >= endAt ? <EndScreen at={endAt} next={scene.next ?? undefined} /> : null}
       {hasVis ? <Subtitle lines={scene.lines} left={30} maxWidth={1340} /> : <Subtitle lines={scene.lines} />}
     </AbsoluteFill>
   );
 };
 
 // 終了画面: YouTube の終了画面（動画カード・登録ボタン）を置く場所をあけておく
-const EndScreen: React.FC<{at: number}> = ({at}) => {
+const EndScreen: React.FC<{at: number; next?: string}> = ({at, next}) => {
   const f = useCurrentFrame();
   const a = pop(f, at, 11, 170);
   const b = pop(f, at + 8, 11, 170);
@@ -170,8 +170,13 @@ const EndScreen: React.FC<{at: number}> = ({at}) => {
     <>
       <div style={{position: 'absolute', left: 100, top: 120, transform: `scale(${a})`, transformOrigin: '30% 50%'}}>
         <div style={{fontFamily: FONT.round, fontWeight: 900, fontSize: 54, color: C.navy, marginBottom: 12, ...outlined(C.white, 10)}}>つぎの実験はこちら ▼</div>
-        <div style={{width: 800, height: 450, borderRadius: 26, border: `7px dashed ${C.ink}`, background: 'rgba(255,255,255,0.55)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-          <Icon name="play" size={170} />
+        <div style={{width: 800, height: 450, borderRadius: 26, border: `7px dashed ${C.ink}`, background: 'rgba(255,255,255,0.55)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 18}}>
+          {next ? (
+            <div style={{fontFamily: FONT.round, fontWeight: 900, fontSize: 50, lineHeight: 1.3, color: C.navy, textAlign: 'center', padding: '0 40px', whiteSpace: 'pre-line'}}>
+              <Rich text={next} hi={C.coral} />
+            </div>
+          ) : null}
+          <Icon name="play" size={next ? 120 : 170} />
         </div>
       </div>
       <div style={{position: 'absolute', left: 130, top: 770, display: 'flex', alignItems: 'center', gap: 18, transform: `scale(${b})`, transformOrigin: '20% 50%', background: C.cream, border: `6px solid ${C.ink}`, borderRadius: 30, padding: '12px 30px', boxShadow: `10px 12px 0 ${C.ink}33`}}>

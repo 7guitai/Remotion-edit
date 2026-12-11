@@ -62,6 +62,7 @@ export type Scene = {
   title?: string;
   sub?: string | null;
   bg?: string | null;
+  next?: string | null;
 };
 
 export type Timeline = {
