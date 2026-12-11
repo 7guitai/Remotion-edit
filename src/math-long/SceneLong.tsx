@@ -26,6 +26,50 @@ const ease = (x: number) => {
 };
 const fadeIn = (t: number, d = 0.5) => ease(t / d);
 
+// 1文字ずつ浮かび上がる
+const Stagger: React.FC<{ text: string; t: number; step?: number }> = ({ text, t, step = 0.04 }) => (
+  <>
+    {Array.from(text).map((ch, i) => {
+      const k = ease((t - i * step) / 0.35);
+      return (
+        <span key={i} style={{ display: "inline-block", opacity: k, transform: `translateY(${(1 - k) * 18}px)`, whiteSpace: "pre" }}>
+          {ch}
+        </span>
+      );
+    })}
+  </>
+);
+
+// ゆっくり漂う光の粒と周辺減光（真っ黒の静止画面に見えないように）
+const DUST = Array.from({ length: 46 }, (_, i) => {
+  const r = (n: number) => {
+    const x = Math.sin(i * 127.1 + n * 311.7) * 43758.5453;
+    return x - Math.floor(x);
+  };
+  return { x: r(1) * W, y: r(2) * H, s: 1.5 + r(3) * 3, v: 4 + r(4) * 10, a: 0.05 + r(5) * 0.12, ph: r(6) * 6.28 };
+});
+const Ambient: React.FC<{ t: number }> = ({ t }) => (
+  <svg width={W} height={H} style={{ position: "absolute", left: 0, top: 0 }}>
+    <defs>
+      <radialGradient id="vig" cx="50%" cy="45%" r="75%">
+        <stop offset="0%" stopColor="#141a24" />
+        <stop offset="100%" stopColor="#000000" />
+      </radialGradient>
+    </defs>
+    <rect width={W} height={H} fill="url(#vig)" />
+    {DUST.map((d, i) => (
+      <circle
+        key={i}
+        cx={(d.x + t * d.v) % W}
+        cy={(d.y - t * d.v * 0.4 + H * 10) % H}
+        r={d.s}
+        fill="#d9c08a"
+        opacity={d.a * (0.6 + 0.4 * Math.sin(t * 0.7 + d.ph))}
+      />
+    ))}
+  </svg>
+);
+
 const Tex: React.FC<{ src: string; size: number }> = ({ src, size }) => (
   <span style={{ fontSize: size }} dangerouslySetInnerHTML={{ __html: katex.renderToString(src, { throwOnError: false }) }} />
 );
@@ -177,7 +221,7 @@ const Diagram: React.FC<{ name: string; t: number }> = ({ name, t }) => {
           );
         })}
         </g>
-        <text x={960} y={840} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={34} fill="#888">
+        <text x={960} y={815} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={30} fill="#888">
           （イメージ。実際のコードではない）
         </text>
       </svg>
@@ -226,7 +270,7 @@ const Diagram: React.FC<{ name: string; t: number }> = ({ name, t }) => {
 };
 
 // ---------- 画面 ----------
-const SceneView: React.FC<{ scene: Scene; t: number }> = ({ scene, t }) => {
+const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[] }> = ({ scene, t, reveal }) => {
   const o = fadeIn(t);
   switch (scene.type) {
     case "chapter":
@@ -234,20 +278,24 @@ const SceneView: React.FC<{ scene: Scene; t: number }> = ({ scene, t }) => {
         <div style={{ ...center, opacity: o }}>
           <div style={{ fontSize: 56, color: C.a, letterSpacing: "0.3em" }}>第{scene.no}章</div>
           <div style={{ width: 120 * ease(t / 0.8), height: 3, background: C.a, margin: "34px 0" }} />
-          <div style={{ fontSize: 110 }}>{scene.title}</div>
+          <div style={{ fontSize: 110 }}>
+            <Stagger text={scene.title} t={t - 0.4} step={0.07} />
+          </div>
         </div>
       );
     case "big":
       return (
         <div style={{ ...center, opacity: o }}>
-          <div style={{ fontSize: scene.main.length > 8 ? 130 : 190, color: C.a, transform: `scale(${0.94 + 0.06 * ease(t / 0.6)})` }}>{scene.main}</div>
+          <div style={{ fontSize: scene.main.length > 8 ? 130 : 190, color: C.a, textShadow: "0 0 40px rgba(226,196,142,0.35)" }}>
+            <Stagger text={scene.main} t={t} step={Math.min(0.06, 0.6 / Math.max(1, scene.main.length))} />
+          </div>
           {scene.sub ? <div style={{ fontSize: 60, marginTop: 30, opacity: fadeIn(t - 0.4) }}>{scene.sub}</div> : null}
         </div>
       );
     case "quote":
       return (
         <div style={{ ...center, opacity: o, padding: "0 220px", boxSizing: "border-box" }}>
-          <div style={{ fontSize: 140, color: C.a, lineHeight: 0.6 }}>“</div>
+          <div style={{ fontSize: 140, color: C.a, lineHeight: 0.6, transform: `scale(${0.6 + 0.4 * ease(t / 0.5)})` }}>“</div>
           <div style={{ fontSize: scene.quote.length > 40 ? 58 : 72, lineHeight: 1.5 }}>{scene.quote}</div>
           {scene.who ? <div style={{ fontSize: 44, color: C.b, marginTop: 40, opacity: fadeIn(t - 0.5) }}>― {scene.who}</div> : null}
         </div>
@@ -264,7 +312,7 @@ const SceneView: React.FC<{ scene: Scene; t: number }> = ({ scene, t }) => {
         <div style={{ ...center, alignItems: "flex-start", paddingLeft: 420, boxSizing: "border-box", opacity: o }}>
           {scene.title ? <div style={{ fontSize: 68, color: C.a, marginBottom: 40 }}>{scene.title}</div> : null}
           {scene.items.map((it, i) => (
-            <div key={i} style={{ fontSize: 56, lineHeight: 1.7, opacity: fadeIn(t - 0.5 - i * 0.7), textAlign: "left" }}>
+            <div key={i} style={{ fontSize: 56, lineHeight: 1.7, opacity: fadeIn(t - (reveal?.[i] ?? 0.5 + i * 0.7)), transform: `translateX(${(1 - ease((t - (reveal?.[i] ?? 0.5 + i * 0.7)) / 0.5)) * -60}px)`, textAlign: "left" }}>
               <span style={{ color: C.b }}>・</span>
               {it}
             </div>
@@ -276,7 +324,7 @@ const SceneView: React.FC<{ scene: Scene; t: number }> = ({ scene, t }) => {
       const gap = 1100 / Math.max(1, n - 1);
       return (
         <svg width={W} height={860} opacity={o}>
-          <line x1={310} y1={430} x2={1610} y2={430} stroke="#555" strokeWidth={4} />
+          <line x1={310} y1={430} x2={310 + 1300 * ease(t / 1.2)} y2={430} stroke="#555" strokeWidth={4} />
           {scene.items.map(([year, label], i) => {
             const x = n === 1 ? 960 : 410 + i * gap;
             const k = fadeIn(t - 0.3 - i * 0.6);
@@ -321,12 +369,40 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
   }
   const scene = sceneIdx >= 0 ? ((lines[sceneIdx] as { scene?: Scene }).scene as Scene) : null;
   const st = sceneIdx >= 0 ? t - (starts[sceneIdx] - 0.15) : t;
+  // 箇条書きは、話す文に合わせて1行ずつ出す（画面の i 番目の項目 = 画面が始まってから i 番目の文）
+  const reveal: number[] = [];
+  if (scene && scene.type === "list") {
+    let nextScene = lines.length;
+    for (let i = sceneIdx + 1; i < lines.length; i++) if ((lines[i] as { scene?: Scene }).scene) { nextScene = i; break; }
+    const span = nextScene - sceneIdx;
+    scene.items.forEach((_, i) => {
+      const li = sceneIdx + Math.floor((i * span) / scene.items.length);
+      reveal.push(i === 0 ? 0.3 : starts[li] - starts[sceneIdx] + 0.2);
+    });
+  }
+  // 直前の画面（クロスフェード用）
+  let prevIdx = -1;
+  for (let i = sceneIdx - 1; i >= 0; i--) if ((lines[i] as { scene?: Scene }).scene) { prevIdx = i; break; }
+  const prevScene = prevIdx >= 0 && st < 0.4 ? ((lines[prevIdx] as { scene?: Scene }).scene as Scene) : null;
+  const pst = prevIdx >= 0 ? t - (starts[prevIdx] - 0.15) : 0;
+  // 画面ごとにゆっくり寄っていく（30秒で約4%）
+  const push = (x: number) => `scale(${1 + 0.04 * Math.min(1, x / 30)})`;
   const line = lines[cur];
   const lt = t - (starts[cur] - 0.15);
 
   return (
     <AbsoluteFill style={{ backgroundColor: C.bg }}>
-      {scene ? <SceneView key={sceneIdx} scene={scene} t={st} /> : null}
+      <Ambient t={t} />
+      {prevScene ? (
+        <AbsoluteFill style={{ opacity: 1 - ease(st / 0.35), transform: `${push(pst)} translateY(${-24 * ease(st / 0.35)}px)` }}>
+          <SceneView key={`p${prevIdx}`} scene={prevScene} t={pst} />
+        </AbsoluteFill>
+      ) : null}
+      {scene ? (
+        <AbsoluteFill style={{ transform: push(st), transformOrigin: "50% 42%" }}>
+          <SceneView key={sceneIdx} scene={scene} t={st - 0.3} reveal={reveal.length ? reveal : undefined} />
+        </AbsoluteFill>
+      ) : null}
 
       {chapter && scene?.type !== "chapter" ? (
         <div style={{ position: "absolute", left: 60, top: 40, fontFamily: serif, fontWeight: 700, fontSize: 34, color: "#8a8a8a" }}>{chapter}</div>
@@ -349,8 +425,13 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
           lineHeight: 1.45,
           color: C.white,
           textAlign: "center",
-          opacity: ease(lt / 0.2),
+          opacity: ease(lt / 0.25),
+          transform: `translateY(${(1 - ease(lt / 0.25)) * 10}px)`,
+          textShadow: "0 2px 12px rgba(0,0,0,0.9)",
+          wordBreak: "auto-phrase" as React.CSSProperties["wordBreak"],
+          lineBreak: "strict",
         }}
+        lang="ja"
       >
         {line?.text}
       </div>
