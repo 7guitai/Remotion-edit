@@ -74,7 +74,7 @@ for i, (s, (img, focus, z)) in enumerate(zip(ep["slides"], PLAN)):
     if img == "18":
         s["past"] = True
 # 付箋のカットだけ、付箋の文字を手前に重ねる
-ep["slides"][17]["layers"] = [{"src": "fusen_happyo.png", "x": 540, "y": 640, "w": 560, "srcW": 820, "char": False, "outline": True, "enter": "pop"}]
+ep["slides"][17]["layers"] = [{"src": "fusen_happyo.png", "x": 540, "y": 860, "w": 560, "srcW": 820, "char": False, "outline": True, "enter": "pop"}]
 ep["thumb"] = {"image": "scenes/kinyo/24.jpg", "text": "子持ちだから\n外すんですか！", "cap": "pink", "bg": "red"}
 ep["cast"]["thumbAt"] = 30.0
 src.write_text(json.dumps(ep, ensure_ascii=False, indent=1) + "\n")
