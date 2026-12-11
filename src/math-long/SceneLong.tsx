@@ -297,7 +297,23 @@ const Diagram: React.FC<{ name: string; t: number }> = ({ name, t }) => {
             </g>
           );
         })}
-        <text x={300} y={820} fontFamily={serif} fontWeight={700} fontSize={30} fill="#888">（長さは対数の目盛り）</text>
+        {[
+          [1, "1"],
+          [10, "10"],
+          [100, "100"],
+          [1000, "1000"],
+          [10000, "1万"],
+          [100000, "10万"],
+        ].map(([v, lb]) => {
+          const x = 300 + (Math.log10(v as number) / Math.log10(250000)) * 1000;
+          return (
+            <g key={lb as string} opacity={0.4 + 0.6 * k}>
+              <line x1={x} y1={150} x2={x} y2={740} stroke="#444" strokeWidth={2} strokeDasharray="6 8" />
+              <text x={x} y={775} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={30} fill="#999">{lb}</text>
+            </g>
+          );
+        })}
+        <text x={300} y={825} fontFamily={serif} fontWeight={700} fontSize={30} fill="#888">ページ数（目盛りが1つ進むごとに10倍）</text>
       </svg>
     );
   }
@@ -305,13 +321,14 @@ const Diagram: React.FC<{ name: string; t: number }> = ({ name, t }) => {
 };
 
 // ---------- 画面 ----------
-const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?: number; lineText?: string; lt?: number }> = ({
+const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?: number; lineText?: string; lt?: number; heads?: { title: number; title2: number; sub: number } }> = ({
   scene,
   t,
   reveal,
   mainAt = 0,
   lineText = "",
   lt = 99,
+  heads = { title: 0, title2: -1, sub: 0 },
 }) => {
   const o = fadeIn(t);
   const glow = (k: number) => (k > 0 ? `0 0 ${30 * k}px rgba(226,196,142,${0.7 * k})` : "none");
@@ -342,7 +359,7 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
           >
             <Stagger text={scene.main} t={t - mainAt} step={Math.min(0.06, 0.6 / Math.max(1, scene.main.length))} />
           </div>
-          {scene.sub ? <div style={{ fontSize: 60, marginTop: 30, opacity: fadeIn(t - mainAt - 0.4) }}>{scene.sub}</div> : null}
+          {scene.sub ? <div style={{ fontSize: 60, marginTop: 30, opacity: fadeIn(t - Math.max(mainAt + 0.4, heads.sub)), transform: `translateY(${(1 - ease((t - Math.max(mainAt + 0.4, heads.sub)) / 0.5)) * 16}px)` }}>{scene.sub}</div> : null}
         </div>
       );
     case "quote":
@@ -359,13 +376,13 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
           <div style={{ opacity: fadeIn(t - mainAt), transform: `scale(${0.92 + 0.08 * ease((t - mainAt) / 0.5)})` }}>
             <Tex src={scene.tex} size={96} />
           </div>
-          {scene.caption ? <div style={{ fontSize: 54, marginTop: 50, color: "#ccc", opacity: fadeIn(t - mainAt - 0.5) }}>{scene.caption}</div> : null}
+          {scene.caption ? <div style={{ fontSize: 54, marginTop: 50, color: "#ccc", opacity: fadeIn(t - Math.max(mainAt + 0.5, heads.sub)) }}>{scene.caption}</div> : null}
         </div>
       );
     case "list":
       return (
         <div style={{ ...center, alignItems: "flex-start", paddingLeft: 420, boxSizing: "border-box", opacity: o }}>
-          {scene.title ? <div style={{ fontSize: 68, color: C.a, marginBottom: 40 }}>{scene.title}</div> : null}
+          {scene.title ? <div style={{ fontSize: 68, color: C.a, marginBottom: 40, opacity: fadeIn(t - heads.title) }}>{scene.title}</div> : null}
           {scene.items.map((it, i) => {
             const at = reveal?.[i] ?? 0.5 + i * 0.7;
             // いちばん新しく出た項目を明るく、前の項目は少し暗くする
@@ -408,7 +425,7 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
     }
     case "flow": {
       const n = scene.steps.length;
-      const bw = Math.min(480, (1640 - (n - 1) * 90) / n);
+      const bw = Math.min(n === 2 ? 600 : 500, (1700 - (n - 1) * 90) / n);
       const x0 = 960 - (n * bw + (n - 1) * 90) / 2;
       const y = 450;
       let active = -1;
@@ -417,7 +434,7 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
       });
       return (
         <div style={{ ...center, opacity: o }}>
-          {scene.title ? <div style={{ position: "absolute", top: 170, fontSize: 68, color: C.a }}>{scene.title}</div> : null}
+          {scene.title ? <div style={{ position: "absolute", top: 170, fontSize: 68, color: C.a, opacity: fadeIn(t - heads.title) }}>{scene.title}</div> : null}
           <svg width={W} height={860} style={{ position: "absolute", left: 0, top: 0 }}>
             {scene.steps.map((st, i) => {
               const at = reveal?.[i] ?? 0.4 + i * 0.8;
@@ -434,7 +451,7 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
                   ) : null}
                   <rect x={x} y={y - 110 + (1 - k) * 30} width={bw} height={220} rx={20} fill={on ? "rgba(226,196,142,0.16)" : "rgba(255,255,255,0.04)"} stroke={on ? C.a : "#556"} strokeWidth={on ? 4 : 2} />
                   <foreignObject x={x + 14} y={y - 110 + (1 - k) * 30} width={bw - 28} height={220}>
-                    <div style={{ height: 220, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: serif, fontWeight: 700, fontSize: bw < 420 ? 50 : 58, lineHeight: 1.3, color: on ? C.white : "#bbb", textAlign: "center", wordBreak: "auto-phrase" as React.CSSProperties["wordBreak"] }} lang="ja">
+                    <div style={{ height: 220, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: serif, fontWeight: 700, fontSize: bw < 420 ? 50 : 58, lineHeight: 1.3, color: on ? C.white : "#bbb", textAlign: "center", wordBreak: "auto-phrase" as React.CSSProperties["wordBreak"], textWrap: "balance" as React.CSSProperties["textWrap"] }} lang="ja">
                       {st}
                     </div>
                   </foreignObject>
@@ -464,7 +481,7 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
     case "compare": {
       const col = (side: "l" | "r", data: { title: string; items: string[] }, color: string, left: number) => {
         const base = side === "l" ? 0 : scene.left.items.length;
-        const headAt = side === "l" ? 0.2 : (reveal?.[base] ?? 0.4 + base * 0.7) - 0.1;
+        const headAt = side === "l" ? heads.title : heads.title2 >= 0 ? heads.title2 : (reveal?.[base] ?? 0.4 + base * 0.7) - 0.1;
         return (
           <div style={{ position: "absolute", left, top: 230, width: 700, opacity: fadeIn(t - headAt), transform: `translateY(${(1 - ease((t - headAt) / 0.5)) * 20}px)` }}>
             <div style={{ fontSize: 70, color, borderBottom: `3px solid ${color}`, paddingBottom: 14, marginBottom: 30, textAlign: "center" }}>{data.title}</div>
@@ -483,7 +500,7 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
       return (
         <div style={{ position: "absolute", left: 0, top: 0, width: W, height: 860, fontFamily: serif, fontWeight: 700, color: C.white, opacity: o }}>
           {col("l", scene.left, C.b, 160)}
-          <div style={{ position: "absolute", left: 900, top: 400, width: 120, textAlign: "center", fontSize: 64, color: "#777", opacity: fadeIn(t - 0.6) }}>{scene.vs ?? "VS"}</div>
+          <div style={{ position: "absolute", left: 958, top: 240, width: 3, height: 420 * ease((t - 0.2) / 0.8), background: "linear-gradient(#555, rgba(85,85,85,0))" }} />
           {col("r", scene.right, C.a, 1060)}
         </div>
       );
@@ -519,6 +536,22 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
   const st = sceneIdx >= 0 ? t - (starts[sceneIdx] - 0.15) : t;
   // 箇条書きは、話す文に合わせて1行ずつ出す（画面の i 番目の項目 = 画面が始まってから i 番目の文）
   const reveal: number[] = [];
+  let nextSc = lines.length;
+  for (let i = sceneIdx + 1; i < lines.length; i++) if ((lines[i] as { scene?: Scene }).scene) { nextSc = i; break; }
+  // その言葉が読まれた（文字の並びの半分以上が、画面の始まりからの文に出てきた）時刻。読まれなければ -1
+  const spokenAt = (target: string | undefined, th = 0.5): number => {
+    if (!target || sceneIdx < 0) return -1;
+    const a = normJ(target).replace(/[（）()…・〜：:?？!！]/g, "");
+    const bi = Array.from({ length: Math.max(0, a.length - 1) }, (_, i) => a.slice(i, i + 2));
+    if (!bi.length) return -1;
+    let acc = "";
+    for (let j = sceneIdx; j < nextSc; j++) {
+      acc += normJ(lines[j].text);
+      if (bi.filter((x) => acc.includes(x)).length / bi.length >= th) return j === sceneIdx ? 0 : starts[j] - starts[sceneIdx] + 0.1;
+    }
+    return -1;
+  };
+  const heads = { title: 0, title2: -1, sub: 0 };
   const revealItems = scene?.type === "list" ? scene.items : scene?.type === "flow" ? scene.steps : scene?.type === "compare" ? [...scene.left.items, ...scene.right.items] : null;
   if (scene && revealItems) {
     let nextScene = lines.length;
@@ -526,10 +559,27 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
     const span = nextScene - sceneIdx;
     revealItems.forEach((_, i) => {
       const li = sceneIdx + Math.floor((i * span) / revealItems.length);
-      const at = i === 0 ? 0.3 : starts[li] - starts[sceneIdx] + 0.2;
+      const said = spokenAt(revealItems[i]);
+      const at = said >= 0 ? Math.max(0.3, said + 0.1) : i === 0 ? 0.3 : starts[li] - starts[sceneIdx] + 0.2;
       // 同じ文に複数の項目が当たるときは0.6秒ずつずらす
       reveal.push(i > 0 && at <= reveal[i - 1] + 0.6 ? reveal[i - 1] + 0.6 : at);
     });
+  }
+  // 見出し・サブ見出しも、読まれる前には出さない
+  if (scene) {
+    const tt = scene.type === "list" || scene.type === "flow" ? scene.title : scene.type === "compare" ? scene.left.title : undefined;
+    const ta = spokenAt(tt);
+    heads.title = ta > 0 ? ta : 0;
+    if (scene.type === "compare") {
+      const tb = spokenAt(scene.right.title);
+      const firstR = reveal[scene.left.items.length] ?? 0;
+      heads.title2 = tb > 0 ? Math.min(tb, firstR) : firstR - 0.1;
+      if (reveal.length && reveal[0] < heads.title) heads.title = Math.max(0, reveal[0] - 0.1);
+    }
+    if ((scene.type === "list" || scene.type === "flow") && reveal.length && reveal[0] < heads.title) heads.title = Math.max(0, reveal[0] - 0.1);
+    const sb = scene.type === "big" ? scene.sub : scene.type === "tex" ? scene.caption : undefined;
+    const sa = spokenAt(sb, 0.45);
+    heads.sub = sa > 0 ? sa : 0;
   }
   // 答えを伏せる画面：その答えが読まれる文が始まるまで主役を出さない
   const rl = scene && (scene.type === "big" || scene.type === "tex") ? scene.revealLine : undefined;
@@ -580,7 +630,7 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
       ) : null}
       {scene ? (
         <AbsoluteFill style={{ transform: push(st), transformOrigin: "50% 42%" }}>
-          <SceneView key={sceneIdx} scene={scene} t={st - 0.3} reveal={reveal.length ? reveal : undefined} mainAt={mainAt} lineText={line?.text ?? ""} lt={lt} />
+          <SceneView key={sceneIdx} scene={scene} t={st - 0.3} reveal={reveal.length ? reveal : undefined} mainAt={mainAt} lineText={line?.text ?? ""} lt={lt} heads={heads} />
         </AbsoluteFill>
       ) : null}
       {callout ? (
