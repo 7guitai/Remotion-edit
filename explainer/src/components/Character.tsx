@@ -24,6 +24,7 @@ export const Character: React.FC<{
   const f = useCurrentFrame();
   const {line, idx} = currentLine(lines, f);
   const pose = line?.pose ?? defaultPose;
+  const emote = line?.emote ?? null;
   let talking = false;
   if (line) {
     const k = f - line.from;
@@ -37,7 +38,12 @@ export const Character: React.FC<{
   const hopY = changed ? -Math.sin(Math.min(1, since / 9) * Math.PI) * 34 : 0;
   const squash = changed ? interpolate(jump, [0, 1], [0.9, 1]) : 1;
   const breathe = 1 + Math.sin(f / 13) * 0.012;
-  const sway = Math.sin(f / 37) * 1.4;
+  let sway = Math.sin(f / 37) * 1.4;
+  let jitterY = 0;
+  if (emote === 'think') sway = -4 + Math.sin(f / 20) * 1.5;
+  if (emote === 'wave') sway = Math.sin(f / 4) * 4;
+  if (emote === 'trouble') jitterY = since < 20 ? Math.sin(since * 2.5) * 3 : 0;
+  if (emote === 'smug') sway = 3 + Math.sin(f / 25) * 1;
   const enter = enterAt === undefined ? 1 : spring({frame: f - enterAt, fps: FPS, config: {damping: 12, stiffness: 140}});
   const base = staticFile(`chars/${character}/${pose}.png`);
   const talk = staticFile(`chars/${character}/${pose}_talk.png`);
@@ -55,7 +61,7 @@ export const Character: React.FC<{
       style={{
         position: 'absolute',
         left: x - w / 2,
-        top: y - height + hopY + (1 - enter) * 500,
+        top: y - height + hopY + jitterY + (1 - enter) * 500,
         width: w,
         height,
         transformOrigin: '50% 100%',
@@ -64,6 +70,51 @@ export const Character: React.FC<{
     >
       <Img src={base} style={{...imgStyle, opacity: talking ? 0 : 1}} />
       <Img src={talk} style={{...imgStyle, opacity: talking ? 1 : 0}} />
+      {emote ? <Emote kind={emote} since={since} f={f} flip={flip} /> : null}
     </div>
   );
+};
+
+// 立ち絵のない気持ちを、頭のまわりのマークで出す（座標は1024四方の立ち絵基準）
+const Emote: React.FC<{kind: string; since: number; f: number; flip: boolean}> = ({kind, since, f, flip}) => {
+  const p = spring({frame: since, fps: FPS, config: {damping: 10, stiffness: 180}});
+  const ink = '#3A3029';
+  const wrap = (children: React.ReactNode) => (
+    <svg viewBox="0 0 1024 1024" style={{position: 'absolute', inset: 0, width: '100%', height: '100%', overflow: 'visible', transform: flip ? 'scaleX(-1)' : undefined}}>
+      {children}
+    </svg>
+  );
+  if (kind === 'think') {
+    const b = Math.sin(f / 9) * 6;
+    return wrap(
+      <g opacity={p} transform={`translate(0 ${b})`}>
+        <text x={700} y={170} fontSize={130} fontWeight={900} fontFamily="MPRounded" fill="#A98BFF" stroke={ink} strokeWidth={8} paintOrder="stroke" transform={`rotate(12 700 170) scale(${p})`} style={{transformOrigin: '700px 170px'}}>?</text>
+        <text x={790} y={250} fontSize={80} fontWeight={900} fontFamily="MPRounded" fill="#A98BFF" stroke={ink} strokeWidth={6} paintOrder="stroke" transform="rotate(20 790 250)">?</text>
+      </g>,
+    );
+  }
+  if (kind === 'trouble') {
+    const drip = Math.min(1, since / 24) * 26;
+    return wrap(
+      <g opacity={p}>
+        <path d={`M690 ${200 + drip} C670 ${240 + drip} 668 ${275 + drip} 690 ${285 + drip} C712 ${275 + drip} 710 ${240 + drip} 690 ${200 + drip} Z`} fill="#8FD0FF" stroke={ink} strokeWidth={6} />
+        <path d={`M300 210 l40 18 M296 250 l44 4`} stroke={ink} strokeWidth={7} strokeLinecap="round" />
+      </g>,
+    );
+  }
+  if (kind === 'smug' || kind === 'wave') {
+    const tw = (o: number) => 0.6 + 0.4 * Math.abs(Math.sin((f + o) / 6));
+    const star = (x: number, y: number, r: number, o: number) => (
+      <path transform={`translate(${x} ${y}) scale(${(r / 10) * tw(o) * p})`} d="M0 -10 C1 -2 2 -1 10 0 C2 1 1 2 0 10 C-1 2 -2 1 -10 0 C-2 -1 -1 -2 0 -10Z" fill="#FFE14D" stroke={ink} strokeWidth={0.9} />
+    );
+    return wrap(<g>{star(720, 140, 46, 0)}{star(300, 180, 34, 7)}{star(780, 280, 26, 13)}</g>);
+  }
+  if (kind === 'finger') {
+    return wrap(
+      <g opacity={p} transform={`translate(720 180) scale(${p}) rotate(10)`}>
+        <text x={0} y={0} fontSize={140} fontWeight={900} fontFamily="MPRounded" fill="#FF7F6E" stroke={ink} strokeWidth={8} paintOrder="stroke">!</text>
+      </g>,
+    );
+  }
+  return null;
 };

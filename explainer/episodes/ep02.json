@@ -60,7 +60,6 @@
   "scenes": [
     {
       "t": "bigtalk",
-      "bg": "bg/workshop.png",
       "lines": [
         {
           "text": "この工作室では、AIで作ったショートを\n{4つのチャンネル}で投稿しています",
@@ -135,7 +134,11 @@
                 "label": "AIニュース",
                 "value": 1214
               }
-            ]
+            ],
+            "line": {
+              "value": 1200,
+              "label": "1,200回の壁"
+            }
           },
           "reveal": 0
         },
@@ -445,7 +448,6 @@
     },
     {
       "t": "outro",
-      "bg": "bg/desk_night.png",
       "lines": [
         {
           "text": "まとめです！",

@@ -151,7 +151,7 @@ export const Intro: React.FC<{scene: Scene; character: string}> = ({scene, chara
         const fallback: Line[] = lines.length ? lines : [{from: 0, dur: c.dur, text: '', pose: c.pose, mouth: '', visual: null}];
         return (
           <Sequence key={i} from={c.from - scene.from} durationInFrames={c.dur} layout="none">
-            <CardView card={c} character={character} lines={fallback.map((l) => ({...l, pose: c.pose}))} idx={i} />
+            <CardView card={c} character={character} lines={fallback.map((l) => ({...l, pose: c.pose, emote: c.emote}))} idx={i} />
           </Sequence>
         );
       })}

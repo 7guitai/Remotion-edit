@@ -8,6 +8,8 @@ import {Card, Icon, INK, RichInk, T, fmt} from './common';
 type Item = {icon?: string; label?: string; sub?: string; text?: string; who?: string; value?: number; color?: string; note?: string; x?: number; y?: number; cross?: boolean};
 type P = {v: VisualSpec; w: number; h: number; accent: string};
 
+const rowLen = (t?: string) => Math.max(1, ...String(t ?? '').replace(/[{}]/g, '').split('\n').map((r) => r.length));
+
 const items = (v: VisualSpec): Item[] =>
   ((v.items as (Item | string)[]) ?? []).map((it) => (typeof it === 'string' ? {label: it} : it));
 
@@ -41,7 +43,7 @@ const Cards: React.FC<P> = ({v, w, h, accent}) => {
           <div key={i} style={{transform: `scale(${s * emph(active, i)}) rotate(${(i % 2 ? 1 : -1) * 1.2}deg)`, opacity: Math.min(1, s * 1.5) * dim(active, i)}}>
             <Card w={cw} h={ch} fill={on ? '#FFF3C9' : C.cream} border={on ? accent : INK} pad={18}>
               <Icon name={it.icon} size={iconS} />
-              <T size={Math.min(50, (cw - 30) / Math.max(4, (it.label ?? '').length))} style={{marginTop: 8}}>
+              <T size={Math.min(50, (cw - 30) / Math.max(4, rowLen(it.label)))} style={{marginTop: 8}}>
                 <RichInk text={it.label ?? ''} hi={accent} />
               </T>
               {it.sub ? (
@@ -69,7 +71,7 @@ const Flow: React.FC<P> = ({v, w, accent}) => {
   const {f, active} = useKeyState(v);
   const its = items(v);
   const n = its.length;
-  const cw = Math.min(310, (w - 70 * (n - 1)) / n);
+  const cw = Math.min(340, (w - 70 * (n - 1)) / n);
   return (
     <div style={{display: 'flex', alignItems: 'center'}}>
       {its.map((it, i) => {
@@ -82,7 +84,7 @@ const Flow: React.FC<P> = ({v, w, accent}) => {
             <div style={{transform: `scale(${s * emph(active, i)})`, opacity: Math.min(1, s * 1.5) * dim(active, i)}}>
               <Card w={cw} h={cw * 1.4} fill={on ? '#FFF3C9' : C.cream} border={on ? accent : INK} pad={14}>
                 <Icon name={it.icon} size={cw * 0.78} />
-                <T size={Math.min(44, (cw - 20) / Math.max(3, (it.label ?? '').length))} style={{marginTop: 6}}>
+                <T size={Math.min(46, (cw - 24) / Math.max(3, rowLen(it.label)))} style={{marginTop: 6}}>
                   <RichInk text={it.label ?? ''} hi={accent} />
                 </T>
                 {it.sub ? (
@@ -104,9 +106,9 @@ const Steps: React.FC<P> = ({v, w, h, accent}) => {
   const {f, active} = useKeyState(v);
   const its = items(v);
   const n = its.length;
-  const rowH = Math.min(118, (h - 20) / n);
+  const rowH = Math.min(150, (h - 20) / n);
   return (
-    <div style={{display: 'flex', flexDirection: 'column', gap: rowH * 0.14, width: Math.min(w, 1060)}}>
+    <div style={{display: 'flex', flexDirection: 'column', gap: rowH * 0.14, width: Math.min(w, 1140)}}>
       {v.title ? (
         <T size={52} style={{textAlign: 'left', marginBottom: 6}}>
           <RichInk text={String(v.title)} hi={accent} />
@@ -154,7 +156,7 @@ const Steps: React.FC<P> = ({v, w, h, accent}) => {
               {i + 1}
             </div>
             {it.icon ? <Icon name={it.icon} size={rowH * 0.7} /> : null}
-            <T size={Math.min(54, rowH * 0.46)} style={{textAlign: 'left'}}>
+            <T size={Math.min(62, rowH * 0.44)} style={{textAlign: 'left'}}>
               <RichInk text={it.label ?? ''} hi={accent} />
             </T>
             {it.sub ? (
@@ -208,11 +210,11 @@ const Vs: React.FC<P> = ({v, w, h, accent}) => {
             <div style={{transform: `scale(${s * (win ? 1.06 : lose ? 0.92 : 1)})`, opacity: Math.min(1, s * 1.5) * (lose ? 0.5 : 1), position: 'relative'}}>
               <Card w={cw} h={ch} fill={win ? '#FFF3C9' : C.cream} border={win ? accent : INK}>
                 <Icon name={it.icon} size={cw * 0.55} />
-                <T size={Math.min(56, (cw - 30) / Math.max(3, (it.label ?? '').length))} style={{marginTop: 12}}>
+                <T size={Math.min(56, (cw - 80) / Math.max(3, rowLen(it.label)))} style={{marginTop: 12, whiteSpace: 'nowrap'}}>
                   <RichInk text={it.label ?? ''} hi={accent} />
                 </T>
                 {it.sub ? (
-                  <T size={32} weight={700} color="#6B5E52" style={{marginTop: 8}}>
+                  <T size={Math.min(72, (cw - 80) / Math.max(3, rowLen(it.sub)))} weight={900} color={win ? accent : '#6B5E52'} style={{marginTop: 10}}>
                     <RichInk text={it.sub} hi={accent} />
                   </T>
                 ) : null}
@@ -245,7 +247,7 @@ const Terminal: React.FC<P> = ({v, w, h}) => {
   const f = useCurrentFrame();
   const lines = items(v).map((x) => x.label ?? x.text ?? '');
   const n = lines.length;
-  const tw = Math.min(w, 1080);
+  const tw = Math.min(w, 1150);
   return (
     <div style={{width: tw, borderRadius: 22, overflow: 'hidden', border: `5px solid ${INK}`, boxShadow: `10px 12px 0 ${INK}33`, transform: `scale(${pop(f, v.from)})`}}>
       <div style={{height: 54, background: '#E9E2D6', display: 'flex', alignItems: 'center', gap: 12, padding: '0 20px', borderBottom: `4px solid ${INK}`}}>
@@ -271,8 +273,8 @@ const Terminal: React.FC<P> = ({v, w, h}) => {
               style={{
                 fontFamily: '"MPRounded", monospace',
                 fontWeight: 800,
-                fontSize: 40,
-                lineHeight: 1.6,
+                fontSize: 50,
+                lineHeight: 1.55,
                 color: isCmt ? '#8E96B8' : isCmd ? '#F4F1E8' : '#9BE3A6',
                 whiteSpace: 'pre',
                 opacity: isCmd ? 1 : fadeIn(f, at, 6),
@@ -294,9 +296,9 @@ const Chat: React.FC<P> = ({v, w, accent}) => {
   const f = useCurrentFrame();
   const its = items(v);
   const n = its.length;
-  const cw = Math.min(w, 1060);
+  const cw = Math.min(w, 1160);
   return (
-    <div style={{width: cw, display: 'flex', flexDirection: 'column', gap: 22}}>
+    <div style={{width: cw, display: 'flex', flexDirection: 'column', gap: 28}}>
       {its.map((it, i) => {
         const at = revealFrame(v.keys, i, n, 10);
         const s = pop(f, at);
@@ -316,7 +318,7 @@ const Chat: React.FC<P> = ({v, w, accent}) => {
                 boxShadow: `6px 8px 0 ${INK}22`,
               }}
             >
-              <T size={54} style={{textAlign: 'left'}}>
+              <T size={58} style={{textAlign: 'left'}}>
                 <RichInk text={it.label ?? it.text ?? ''} hi={accent} />
               </T>
             </div>
@@ -334,11 +336,11 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
   const its = items(v);
   const n = its.length;
   const max = Number(v.max ?? Math.max(...its.map((x) => x.value ?? 0)) * 1.12);
-  const chartH = h - 190;
+  const chartH = h - 170;
   const bw = Math.min(170, (w - 120) / n - 40);
   const unit = String(v.unit ?? '');
   const line = v.line as {value: number; label: string} | undefined;
-  const lineAt = (v.lineAt as number | undefined) ?? v.from;
+  const lineAt = (v.lineAt as number | undefined) ?? revealFrame(v.keys, n - 1, n, 6) + 18;
   return (
     <div style={{width: Math.min(w, 1100), height: h - 20, position: 'relative'}}>
       {v.title ? (
@@ -356,9 +358,9 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
           const on = active === i || it.color === 'accent';
           return (
             <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: bw + 40, opacity: f < at ? 0 : dim(active, i)}}>
-              <T size={40} color={on ? accent : INK}>
+              <T size={50} color={on ? accent : INK}>
                 {fmt(val, Number(v.digits ?? 0))}
-                <span style={{fontSize: 26}}>{unit}</span>
+                <span style={{fontSize: 30}}>{unit}</span>
               </T>
               <div
                 style={{
@@ -376,9 +378,9 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
           );
         })}
       </div>
-      <div style={{position: 'absolute', left: 60, right: 60, bottom: 10, display: 'flex', justifyContent: 'space-around'}}>
+      <div style={{position: 'absolute', left: 60, right: 60, bottom: 0, height: 74, display: 'flex', justifyContent: 'space-around', alignItems: 'flex-start'}}>
         {its.map((it, i) => (
-          <T key={i} size={Math.min(34, (bw + 40) / Math.max(3, (it.label ?? '').length) * 1.6)} weight={800} style={{width: bw + 40, opacity: f < revealFrame(v.keys, i, n, 6) ? 0 : 1}}>
+          <T key={i} size={Math.min(36, ((bw + 60) / Math.max(3, rowLen(it.label))) * 1.05)} weight={900} style={{width: bw + 60, lineHeight: 1.1, opacity: f < revealFrame(v.keys, i, n, 6) ? 0 : 1, whiteSpace: 'nowrap'}}>
             {it.label}
           </T>
         ))}
@@ -439,16 +441,17 @@ const Quote: React.FC<P> = ({v, w, accent}) => {
   const s = pop(f, v.from, 10, 170);
   const text = String(v.text ?? '');
   const longest = Math.max(...text.split('\n').map((r) => r.replace(/[{}]/g, '').length));
-  const cw = Math.min(w, 1060);
+  const fs = Math.min(116, (Math.min(w, 1100) - 130) / Math.max(4, longest));
+  const cw = Math.min(w, 1100, Math.max(640, longest * fs + 140));
   return (
     <div style={{transform: `scale(${s}) rotate(-1.5deg)`, position: 'relative'}}>
       <Card w={cw} pad={46} fill={C.cream}>
-        {v.icon ? <Icon name={String(v.icon)} size={170} style={{marginBottom: 6}} /> : null}
-        <T size={Math.min(84, (cw - 120) / Math.max(4, longest))}>
+        {v.icon ? <Icon name={String(v.icon)} size={200} style={{marginBottom: 6}} /> : null}
+        <T size={fs}>
           <RichInk text={text} hi={accent} />
         </T>
         {v.sub ? (
-          <T size={38} weight={700} color="#6B5E52" style={{marginTop: 14}}>
+          <T size={42} weight={800} color="#6B5E52" style={{marginTop: 14}}>
             <RichInk text={String(v.sub)} hi={accent} />
           </T>
         ) : null}

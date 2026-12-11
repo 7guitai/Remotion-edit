@@ -50,7 +50,7 @@ export const Side: React.FC<{scene: Scene; character: string}> = ({scene, charac
             </div>
           ))}
         </div>
-        <Character character={character} lines={scene.lines} x={1560} y={1075} height={800} />
+        <Character character={character} lines={scene.lines} x={1590} y={1090} height={900} />
       </AbsoluteFill>
       <ChapterTag scene={scene} />
       <Subtitle lines={scene.lines} />

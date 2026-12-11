@@ -15,6 +15,7 @@ export type Line = {
   dur: number;
   text: string; // 字幕（{語} で強調、\n で改行）
   pose: string;
+  emote?: string | null; // 立ち絵が無いポーズの代わりの感情マーク
   mouth: string; // 1フレーム1文字 '0' | '1'
   visual: number | null; // scene.visuals の添字
   fx?: string | null; // shake / zoom / hop
@@ -31,6 +32,7 @@ export type IntroCard = {
   color: string;
   textColor: string;
   pose: string;
+  emote?: string | null;
   image?: string | null;
 };
 

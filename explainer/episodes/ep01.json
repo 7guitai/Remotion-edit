@@ -60,7 +60,6 @@
   "scenes": [
     {
       "t": "bigtalk",
-      "bg": "bg/desk_day.png",
       "lines": [
         {
           "text": "こんにちは、{コノハ}です！",
@@ -389,19 +388,33 @@
           "mark": "right"
         },
         {
-          "text": "ポーズと口パク、あわせて{20枚}",
-          "say": "ポーズと口パク、あわせて20枚。",
+          "text": "立ち絵は{4ポーズ}、口パク用もあわせて{8枚}",
+          "say": "立ち絵は4ポーズ、口パク用もあわせて8枚。",
           "pose": "smug",
           "visual": {
-            "type": "big",
-            "value": 20,
-            "suffix": "枚",
-            "label": "立ち絵",
-            "caption": "10ポーズ × 口あり・なし"
+            "type": "cards",
+            "items": [
+              {
+                "icon": "chars/konoha/idle.png",
+                "label": "ふつう"
+              },
+              {
+                "icon": "chars/konoha/point.png",
+                "label": "指さし"
+              },
+              {
+                "icon": "chars/konoha/cheer.png",
+                "label": "よろこぶ"
+              },
+              {
+                "icon": "chars/konoha/surprise.png",
+                "label": "びっくり"
+              }
+            ]
           }
         },
         {
-          "text": "アイコンも背景も、{同じ絵柄}でそろえました",
+          "text": "足りないアイコンは、{同じ雰囲気}でプログラムで描き足し",
           "pose": "explain",
           "visual": {
             "type": "cards",
@@ -431,10 +444,11 @@
                 "label": ""
               }
             ]
-          }
+          },
+          "say": "足りないアイコンは、同じ雰囲気で、プログラムで描き足しました。"
         },
         {
-          "text": "絵柄がバラバラだと、{チグハグ}に見えるんです",
+          "text": "絵柄がバラバラだと、{チグハグ}に見えるからです",
           "pose": "trouble"
         }
       ]
@@ -579,7 +593,6 @@
     },
     {
       "t": "outro",
-      "bg": "bg/desk_night.png",
       "lines": [
         {
           "text": "まとめです！",

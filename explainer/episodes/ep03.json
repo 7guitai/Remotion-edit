@@ -399,7 +399,6 @@
     },
     {
       "t": "outro",
-      "bg": "bg/desk_night.png",
       "lines": [
         {
           "text": "まとめです！",

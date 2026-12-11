@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PUB = ROOT / "public"
+CHAR = "konoha"
 FPS = 30
 VV = os.environ.get("VOICEVOX_URL", "http://127.0.0.1:50021")
 CHROME = os.environ.get(
@@ -42,6 +43,21 @@ READ = [
 ]
 
 POSE_ALIAS = {"explain": "idle", "talk": "idle", "happy": "cheer", "sad": "trouble", "shock": "surprise"}
+# 立ち絵が無いポーズは近いポーズ＋感情マーク（？・汗・キラキラ等）で表す
+FALLBACK = {"think": "idle", "trouble": "surprise", "wave": "cheer", "smug": "idle", "finger": "point", "laptop": "point", "idle": "idle"}
+_AVAIL = {}
+
+
+def resolve_pose(character: str, pose: str):
+    """(使う立ち絵, 感情マーク) を返す"""
+    if character not in _AVAIL:
+        d = PUB / "chars" / character
+        _AVAIL[character] = {p.stem for p in d.glob("*.png") if not p.stem.endswith("_talk")} if d.exists() else set()
+    avail = _AVAIL[character]
+    p = POSE_ALIAS.get(pose, pose)
+    if p in avail:
+        return p, None
+    return FALLBACK.get(p, "idle"), p
 
 SFX_ROLE = {
     "cards": "nyu1", "flow": "nyu1", "steps": "slide1", "vs": "text-impact2", "terminal": "typewriter-1",
@@ -124,8 +140,16 @@ def sfx_vol(name: str, rel: float = 1.0) -> float:
     return round(min(1.0, 10 ** ((target_peak - _LOUD[name]) / 20) * rel), 3)
 
 
+def write_icon_list():
+    names = sorted(p.stem for p in (PUB / "icons").glob("*.png"))
+    (ROOT / "src" / "pngIcons.json").write_text(json.dumps(names), encoding="utf-8")
+
+
 def build(ep_id: str):
+    write_icon_list()
     ep = json.loads((ROOT / "episodes" / f"{ep_id}.json").read_text(encoding="utf-8"))
+    global CHAR
+    CHAR = ep.get("character", "konoha")
     voice = ep.get("voice", {"speaker": 8, "speed": 1.18})
     vdir = PUB / "voice" / ep_id
     audio, sfx, scenes = [], [], []
@@ -146,7 +170,8 @@ def build(ep_id: str):
         audio.append({"src": f"voice/{ep_id}/{key}.wav", "at": int(at), "volume": 1.0})
         gap = spec.get("gap", 9 if re.search(r"[。？！?!]$", s) else 5)
         line = {
-            "from": int(at), "dur": frames, "text": text, "pose": POSE_ALIAS.get(spec.get("pose", default_pose), spec.get("pose", default_pose)),
+            "from": int(at), "dur": frames, "text": text, "pose": resolve_pose(CHAR, spec.get("pose", default_pose))[0],
+            "emote": resolve_pose(CHAR, spec.get("pose", default_pose))[1],
             "mouth": mouth_of(rms), "visual": None, "fx": spec.get("fx"), "stamp": spec.get("stamp"),
             "stampColor": spec.get("stampColor"),
         }
@@ -173,7 +198,7 @@ def build(ep_id: str):
             add_sfx(c.get("sfx", ["text-impact1", "text-impact2", "sceneswitch1", "jean1"][i % 4]), cf)
             sc["cards"].append({
                 "from": cf, "dur": dur, "text": c["text"], "sub": c.get("sub"), "pattern": c.get("pattern", "sunburst"),
-                "color": c.get("color", "#FF7F6E"), "textColor": c.get("textColor", "#FFFFFF"), "pose": POSE_ALIAS.get(c.get("pose", "surprise"), c.get("pose", "surprise")),
+                "color": c.get("color", "#FF7F6E"), "textColor": c.get("textColor", "#FFFFFF"), "pose": resolve_pose(CHAR, c.get("pose", "surprise"))[0], "emote": resolve_pose(CHAR, c.get("pose", "surprise"))[1],
                 "image": c.get("image"),
             })
             t += dur
