@@ -1179,8 +1179,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "お茶くみ…？",
-   "speech": "おちゃくみ？",
+   "text": "すぐ消えろと…\n言われたのかね？",
+   "speech": "すぐきえろと、いわれたのかね？",
    "seconds": 1.4,
    "speaker": 53,
    "bg": "scenes/bg/20.jpg",
