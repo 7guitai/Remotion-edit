@@ -37,7 +37,11 @@
       "color": "#A98BFF",
       "pose": "trouble",
       "sfx": "incorrect1",
-      "bgmCut": true
+      "bgmCut": true,
+      "sub": "10点満点中",
+      "clip": "shots/clip_v1_intro.mp4",
+      "clipStart": 0,
+      "clipLabel": "最初のバージョン"
     },
     {
       "text": "直し方まで\n{全部見せます}",
@@ -47,7 +51,7 @@
       "pose": "point"
     }
   ],
-  "titleCard": {"say": "コノハのエーアイ工作室！", "pose": "wave"},
+  "titleCard": {"say": "コノハのエーアイ工作室！", "pose": "wave", "title": "{8点}をこえるまで\nAIが作り直す！"},
   "scenes": [
     {
       "t": "side",
@@ -104,16 +108,28 @@
           }
         },
         {
-          "text": "台本とプログラムは{Claude Code}、声は{VOICEVOX}",
-          "say": "台本とプログラムはクロードコード。声はボイスボックス。",
+          "text": "台本とプログラムは{Claude Code}",
+          "say": "台本とプログラムは、クロードコード。",
           "active": 0,
           "pose": "idle"
         },
         {
-          "text": "絵と採点は{Gemini}、映像は{Remotion}",
-          "say": "絵と採点はジェミニ。映像はリモーション。",
+          "text": "声は{VOICEVOX}",
+          "say": "声は、ボイスボックス。",
+          "active": 1,
+          "pose": "finger"
+        },
+        {
+          "text": "絵と採点は{Gemini}",
+          "say": "絵と採点は、ジェミニ。",
           "active": 2,
           "pose": "point"
+        },
+        {
+          "text": "映像の組み立ては{Remotion}",
+          "say": "映像の組み立ては、リモーション。",
+          "active": 3,
+          "pose": "idle"
         },
         {
           "text": "追加でかかったお金は、{0円}",
@@ -129,6 +145,11 @@
           }
         },
         {
+          "text": "いつものサブスクと、{無料ソフト}だけです",
+          "say": "いつものサブスクと、無料ソフトだけです。",
+          "pose": "point"
+        },
+        {
           "text": "作るときは、この{コマンド1回}だけ",
           "say": "作るときは、このコマンド1回だけ。",
           "pose": "finger",
@@ -142,8 +163,8 @@
           "box": "@cmd"
         },
         {
-          "text": "声づくりから仕上げまで、{約8分}で全自動",
-          "say": "声づくりから仕上げまで、約8分で全自動。",
+          "text": "声づくりから仕上げまで、{約9分}で全自動",
+          "say": "声づくりから仕上げまで、約9分で全自動。",
           "box": "@time",
           "pose": "cheer"
         }
@@ -191,17 +212,19 @@
           "pose": "cheer",
           "visual": {
             "type": "screen",
-            "src": "shots/studio.png",
-            "title": "Remotion Studio（実際の画面）",
+            "src": "shots/studio_rec.mp4",
+            "title": "Remotion Studio（実際の画面・再生中）",
             "theme": "dark",
-            "aspect": 0.5625
+            "aspect": 0.5625,
+            "drift": false,
+            "h": 720
           }
         },
         {
           "text": "下が{タイムライン}。手で並べる作業はゼロです",
           "say": "下がタイムライン。手で並べる作業はゼロです。",
-          "focus": "@timeline",
-          "box": "@timeline",
+          "focus": [0.32, 0.86, 1.5],
+          "box": [0.01, 0.765, 0.62, 0.225],
           "pose": "smug"
         },
         {
@@ -226,7 +249,8 @@
           "say": "大きいところで、口を開ける。",
           "focus": "@mouth",
           "box": "@mouth",
-          "pose": "point"
+          "pose": "point",
+          "hold": 12
         },
         {
           "text": "口を開けた絵は、{プログラムで描き足し}ました",
@@ -274,9 +298,10 @@
           "say": "まばたきも、目をぬって、線を1本引くだけ。",
           "pose": "cheer",
           "visual": {
-            "type": "gallery",
-            "fit": "contain",
-            "ratio": 1.12,
+            "type": "flip",
+            "seq": "0101010101012000101010102",
+            "step": 4,
+            "caption": "▶ じっさいの切りかえ",
             "items": [
               {
                 "img": "shots/face_closed.png",
@@ -291,7 +316,8 @@
                 "label": "まばたき"
               }
             ]
-          }
+          },
+          "hold": 10
         }
       ]
     },
@@ -334,10 +360,18 @@
           "pose": "trouble",
           "visual": {
             "type": "screen",
-            "src": "shots/leaf.png",
-            "title": "切り抜き後（拡大）"
-          },
-          "box": "@leaf"
+            "src": "shots/leaf_naive.png",
+            "title": "ふつうに緑を消すと…",
+            "aspect": 0.75,
+            "w": 900
+          }
+        },
+        {
+          "text": "ふつうに消すと、{葉っぱに穴}！",
+          "say": "ふつうに消すと、葉っぱに穴！",
+          "pose": "surprise",
+          "box": "@hole",
+          "sfx": "dizzy1"
         },
         {
           "text": "そこで、{まっ緑}に近い色だけを消しました",
@@ -355,7 +389,22 @@
         {
           "text": "葉っぱの{くすんだ緑}は、ちゃんと残ります",
           "say": "葉っぱのくすんだ緑は、ちゃんと残ります。",
-          "pose": "cheer"
+          "pose": "cheer",
+          "visual": {
+            "type": "vs",
+            "items": [
+              {
+                "img": "shots/leaf_naive.png",
+                "label": "ふつうに消す"
+              },
+              {
+                "img": "shots/leaf_good.png",
+                "label": "まっ緑だけ消す"
+              }
+            ]
+          },
+          "reveal": 2,
+          "mark": "right"
         },
         {
           "text": "こうして、{4つのポーズ}をそろえました",
@@ -411,10 +460,11 @@
           "say": "画像の上限で、ストップ！",
           "pose": "surprise",
           "fx": "shake",
-          "stamp": "ストップ!"
+          "stamp": "ストップ!",
+          "bgmCut": true
         },
         {
-          "text": "足りないアイコンは、プログラムで{手描き風}に",
+          "text": "足りないアイコンは、プログラムで{手描き風}に描きました",
           "say": "足りないアイコンは、プログラムで手描き風に描きました。",
           "pose": "idle",
           "visual": {
@@ -427,7 +477,9 @@
               {"icon": "hourglass", "label": "砂時計"},
               {"icon": "trophy", "label": "トロフィー"}
             ]
-          }
+          },
+          "bgmAlt": "bgm/yonhonnorecorder.mp3",
+          "bgmAltVolume": 0.08
         },
         {
           "text": "線の太さと色を、キャラに{合わせて}います",
@@ -441,7 +493,8 @@
       "num": 3,
       "title": "AIに採点させる",
       "say": "最後は、エーアイの採点。",
-      "theme": "coral"
+      "theme": "coral",
+      "bgmAlt": false
     },
     {
       "t": "side",
@@ -454,13 +507,16 @@
             "type": "screen",
             "src": "shots/review.png",
             "title": "Geminiの採点結果（最初のバージョン）"
-          }
+          },
+          "hold": 6
         },
         {
           "text": "最初のバージョンは…",
           "say": "最初のバージョンは、",
           "pose": "think",
-          "pre": 4
+          "pre": 4,
+          "bgmCut": true,
+          "sfx": [{"name": "drum-roll1", "len": 58, "rel": 0.75}]
         },
         {
           "text": "{5.2点}",
@@ -468,28 +524,79 @@
           "focus": "@total",
           "box": "@total",
           "pose": "surprise",
-          "pre": 10,
+          "pre": 14,
           "speed": 1.05,
           "bgmCut": true,
-          "sfx": "incorrect1"
+          "sfx": [{"name": "tin1", "len": 60, "rel": 1.0}],
+          "hold": 6
         },
         {
           "text": "いちばん怒られたのは、{BGMがうるさい}",
           "say": "いちばん怒られたのは、ビージーエムがうるさい。",
           "focus": "@bgm",
           "box": "@bgm",
-          "pose": "trouble"
+          "pose": "trouble",
+          "bgmCut": true
         },
         {
-          "text": "それと、{本物の画面}がひとつもない",
-          "say": "それと、本物の画面がひとつもない。",
-          "focus": "@screen",
-          "box": "@screen",
-          "pose": "trouble"
+          "text": "{実際の音}を聞いてください",
+          "say": "実際の音を、聞いてください。",
+          "pose": "point",
+          "bgmCut": true,
+          "visual": {
+            "type": "screen",
+            "src": "shots/clip_v1.mp4",
+            "title": "最初のバージョン（実際の映像と音）",
+            "aspect": 0.5625,
+            "start": 0,
+            "volume": 0.9,
+            "badge": "Before 5.2点",
+            "badgeColor": "#E5484D",
+            "drift": false,
+            "h": 720
+          }
         },
         {
-          "text": "なので、BGMを下げて、{本物の画面}を入れました",
-          "say": "なので、ビージーエムを下げて、本物の画面を入れました。",
+          "text": "（最初のバージョンの音）",
+          "silent": 84,
+          "pose": "think",
+          "bgmCut": true,
+          "gap": 4
+        },
+        {
+          "text": "声が、{BGMにうもれて}ます",
+          "say": "声が、ビージーエムにうもれてます。",
+          "pose": "trouble",
+          "bgmCut": true
+        },
+        {
+          "text": "直したあとは、こう",
+          "say": "直したあとは、こう。",
+          "pose": "point",
+          "bgmCut": true,
+          "visual": {
+            "type": "screen",
+            "src": "shots/clip_v3.mp4",
+            "title": "直したあと（3回目の映像と音）",
+            "aspect": 0.5625,
+            "start": 0,
+            "volume": 0.9,
+            "badge": "After",
+            "badgeColor": "#2FA36B",
+            "drift": false,
+            "h": 720
+          }
+        },
+        {
+          "text": "（直したあとの音）",
+          "silent": 102,
+          "pose": "cheer",
+          "bgmCut": true,
+          "gap": 4
+        },
+        {
+          "text": "声とBGMの差を、{8から14}デシベルに広げました",
+          "say": "声とビージーエムの差を、8から14デシベルに広げました。",
           "pose": "point",
           "visual": {
             "type": "bars",
@@ -503,52 +610,90 @@
                 "color": "accent"
               }
             ]
+          },
+          "hold": 4
+        },
+        {
+          "text": "もうひとつの指摘は、{本物の画面}がない",
+          "say": "もうひとつの指摘は、本物の画面がない。",
+          "pose": "trouble",
+          "visual": {
+            "type": "screen",
+            "src": "shots/review.png",
+            "title": "Geminiの採点結果（最初のバージョン）"
+          },
+          "focus": "@screen",
+          "box": "@screen"
+        },
+        {
+          "text": "なので、頼んだ文章や{本物のコード}を入れました",
+          "say": "なので、頼んだ文章や、本物のコードを入れました。",
+          "pose": "smug",
+          "visual": {
+            "type": "gallery",
+            "fit": "contain",
+            "ratio": 0.9,
+            "items": [
+              {
+                "img": "shots/prompt.png",
+                "label": "頼んだ文章"
+              },
+              {"img": "shots/terminal.png", "label": "ログ"},
+              {
+                "img": "shots/code_talk.png",
+                "label": "コード"
+              }
+            ]
           }
         },
         {
-          "text": "2回目の点数は…",
-          "say": "2回目の点数は、",
-          "pose": "think",
-          "pre": 6,
+          "text": "2回目は{6.4点}、3回目は{6.8点}",
+          "say": "2回目は、6.4点。3回目は、6.8点。",
+          "pose": "cheer",
+          "sfx": "correct1",
           "visual": {
             "type": "bars",
             "unit": "点",
             "title": "Geminiの採点（10点満点）",
+            "max": 10,
+            "digits": 1,
             "items": [
               {"label": "1回目", "value": 5.2},
+              {"label": "2回目", "value": 6.4},
               {
-                "label": "2回目",
-                "value": 6.4,
+                "label": "3回目",
+                "value": 6.8,
                 "color": "accent"
-              }
+              },
+              {"label": "4回目", "q": true, "value": 8}
             ],
-            "max": 10,
-            "digits": 1
-          }
+            "line": {"value": 8, "label": "ゴール 8点", "left": true}
+          },
+          "reveal": 3
         },
         {
-          "text": "{6.4点}！ 上がった！",
-          "say": "6.4点！上がった！",
-          "active": 1,
-          "pose": "cheer",
-          "sfx": "correct1"
+          "text": "でも、まだ{8点}に届かない…",
+          "say": "でも、まだ8点に届かない。",
+          "pose": "trouble",
+          "sfx": [{"name": "teardrop1", "len": 40, "rel": 0.9}],
+          "mark": "line"
         },
         {
-          "text": "でも、{作業画面}と{具体的なやり方}がまだ足りない",
-          "say": "でも、作業画面と、具体的なやり方が、まだ足りない。",
-          "pose": "trouble"
+          "text": "今見ているのは、そこを直した{4回目}です",
+          "say": "今見ているのは、そこを直した、4回目です。",
+          "pose": "point",
+          "reveal": 4
         },
         {
-          "text": "だから今回は、頼んだ文章や{本物のコード}まで見せました",
-          "say": "だから今回は、頼んだ文章や、本物のコードまで見せました。",
-          "pose": "smug",
-          "visual": false
+          "text": "{ビフォーアフター}や、{動く画面}を足しました",
+          "say": "ビフォーアフターや、動く画面を足しました。",
+          "pose": "smug"
         }
       ]
     },
     {
       "t": "outro",
-      "tail": 200,
+      "tail": 120,
       "lines": [
         {
           "text": "まとめると…",
@@ -571,14 +716,14 @@
           "pose": "point"
         },
         {
-          "text": "じゃあ、{AIの点数}が高いと、再生数も伸びるのか？",
-          "say": "じゃあ、エーアイの点数が高いと、再生数も伸びるのか？",
+          "text": "4回目は、{8点}を超えたのか？",
+          "say": "4回目は、8点を超えたのか？",
           "pose": "think",
           "visual": false
         },
         {
-          "text": "次の動画で、{本当のデータ}で確かめます",
-          "say": "次の動画で、本当のデータで確かめます。",
+          "text": "点数と{再生数}の関係といっしょに、次の動画で発表します",
+          "say": "点数と再生数の関係といっしょに、次の動画で発表します。",
           "pose": "point"
         },
         {
@@ -597,6 +742,6 @@
     "icon": "clapper",
     "pattern": "zoom"
   },
-  "description": "いま見ているこの動画は、台本ファイル1枚から AI が自動で作りました。実際に送った依頼文、使った道具（Claude Code / VOICEVOX / Gemini / Remotion）、台本ファイル、編集画面、声と口パク、キャラの切り抜き、本物のコード、そして Gemini に採点させて 5.2点 → 6.4点 と直していった過程まで、全部見せます。（2026年12月時点のやり方です）",
+  "description": "いま見ているこの動画は、台本ファイル1枚から AI が自動で作りました。実際に送った依頼文、使った道具（Claude Code / VOICEVOX / Gemini / Remotion）、台本ファイル、編集画面、声と口パク、キャラの切り抜き、本物のコード、そして Gemini に採点させて 5.2点 → 6.4点 → 6.8点 と直していった過程まで、全部見せます。最初のバージョンとのビフォーアフター（実際の音）も入っています。（2026年12月時点のやり方です）\n\n▼作り方のまとめ\n1. 台本を JSON ファイル1枚に書く（セリフ・ポーズ・図）\n2. コマンド1回で、声づくり→口パク→映像→音の仕上げまで自動\n3. できた動画を Gemini に10点満点で採点させ、指摘を直してもう一度",
   "tags": ["#AI動画編集", "#ClaudeCode", "#Remotion", "#VOICEVOX", "#Gemini"]
 }

@@ -220,6 +220,77 @@ def images():
     return {"shots/leaf.png": out}
 
 
+def leaf_fail():
+    """ふつうに「緑っぽい色」を全部消した失敗例と、今のやり方の成功例（葉っぱのまわりを拡大）"""
+    raw = np.asarray(Image.open("/mnt/project-files/newch/gen/chars/idle.png").convert("RGB")).astype(int)
+    r, g, b = raw[..., 0], raw[..., 1], raw[..., 2]
+    naive = g > np.maximum(r, b) + 15
+    bad = Image.fromarray(np.dstack([raw, np.where(naive, 0, 255)]).astype(np.uint8), "RGBA")
+    good = Image.open(PUB / "chars" / "konoha" / "idle.png").convert("RGBA")
+    box = (470, 150, 750, 360)
+
+    def on_checker(img):
+        c = img.crop(box)
+        w, h = c.size
+        yy, xx = np.mgrid[0:h, 0:w]
+        chk = (yy // 8 + xx // 8) % 2 == 0
+        bg = np.zeros((h, w, 4), np.uint8)
+        bg[..., :3] = np.where(chk[..., None], 170, 250)
+        bg[..., 3] = 255
+        out = Image.fromarray(bg, "RGBA")
+        out.alpha_composite(c)
+        return out.resize((w * 3, h * 3), Image.LANCZOS)
+
+    on_checker(bad).save(SHOTS / "leaf_naive.png")
+    on_checker(good).save(SHOTS / "leaf_good.png")
+    # 穴の位置（失敗例で消えた画素のうち、元が背景でない＝葉っぱの部分）
+    gd = np.asarray(good).astype(int)
+    leafpx = (gd[..., 1] > gd[..., 0] + 4) & (gd[..., 1] > gd[..., 2] + 25) & (gd[..., 3] > 250)
+    hole = naive & leafpx
+    sub = hole[box[1]:box[3], box[0]:box[2]]
+    ys, xs = np.nonzero(sub)
+    w, h = box[2] - box[0], box[3] - box[1]
+    pad = 8
+    x0, x1 = np.percentile(xs, 2) - pad, np.percentile(xs, 98) + pad
+    y0, y1 = np.percentile(ys, 2) - pad, np.percentile(ys, 98) + pad
+    return {"shots/leaf_naive.png": {"hole": [float(x0 / w), float(y0 / h), float((x1 - x0) / w), float((y1 - y0) / h)]}}
+
+
+def clips():
+    """ビフォーアフター用の実際の動画クリップ（音つき）: 最初のバージョンと3回目のバージョン"""
+    src = Path("/mnt/project-files/newch/review")
+    for name, f, ss, t in (("clip_v1", "ep01-v1-720p.mp4", 30.85, 2.75), ("clip_v1_intro", "ep01-v1-720p.mp4", 28.9, 4.5),
+                           ("clip_v3", "ep01-v3-720p.mp4", 24.1, 3.4)):
+        out = SHOTS / f"{name}.mp4"
+        if out.exists() or not (src / f).exists():
+            continue
+        subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-ss", str(ss), "-t", str(t), "-i", str(src / f),
+                        "-c:v", "libx264", "-crf", "18", "-preset", "fast", "-pix_fmt", "yuv420p", "-r", "30",
+                        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(out)], check=True)
+    return {}
+
+
+def studio_rec(sec=8.5):
+    """Remotion Studio で再生しているところを録画（public/shots/studio_rec.mp4）"""
+    import os
+    import urllib.request
+    try:
+        urllib.request.urlopen("http://localhost:3123", timeout=3)
+    except Exception:
+        print("studio not running: skip")
+        return {}
+    tmp = TMP / "rec"
+    subprocess.run(["rm", "-rf", str(tmp)])
+    tmp.mkdir(parents=True)
+    r = subprocess.run(["node", str(ROOT / "scripts" / "shots" / "studio_rec.js"), str(sec), str(tmp)], capture_output=True, text=True, check=True,
+                       env={**os.environ, "NODE_PATH": subprocess.check_output(["npm", "root", "-g"], text=True).strip()})
+    info = json.loads(r.stdout.strip().splitlines()[-1])
+    subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-ss", f"{info['play'] + 0.3:.2f}", "-t", str(sec - 0.5), "-i", info["video"],
+                    "-vf", "fps=30,scale=1600:900", "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-an", str(SHOTS / "studio_rec.mp4")], check=True)
+    a = {"timeline": [0.0, 0.755, 1.0, 0.245], "preview": [0.27, 0.04, 0.66, 0.66]}
+    return {"shots/studio_rec.mp4": a}
+
+
 # ---------- ep02: チャンネル別の中央値（実データ） ----------
 ANA = Path("/mnt/project-files/analysis/data")
 GENRE = {"zatsugaku": ("物理", "#5AAEF0"), "chokotto": ("感動の話", "#FF7F6E"), "math": ("数学", "#5DB873"), "zundamon": ("AIニュース", "#A98BFF")}
@@ -416,7 +487,11 @@ def main(ep_id):
     anchors = json.loads(r.stdout)
     if ep_id == "ep01":
         anchors.update(images())
+        anchors.update(leaf_fail())
+        anchors.update(clips())
         anchors.update(studio())
+        if "--rec" in sys.argv:
+            anchors.update(studio_rec())
     if ep_id == "ep03":
         anchors.update(v1_frame("ep03_v1_json", 50, {"comment": (66, 226, 290, 58)}))
         anchors.update(v1_frame("ep03_v1_steps", 71.5, {"wrap": (226, 356, 620, 110), "icon": (136, 270, 70, 80)}))

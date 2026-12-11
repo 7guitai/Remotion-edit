@@ -1,11 +1,11 @@
 import React from 'react';
-import {Img, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
+import {Freeze, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame} from 'remotion';
 import {C, FONT, THEMES} from '../theme';
 import {Key, VisualSpec} from '../types';
 import {fadeIn, pop, revealFrame, slide, stateAt} from '../lib/anim';
 import {Card, Icon, INK, RichInk, T, fmt} from './common';
 
-type Item = {img?: string; bg?: string; icon?: string; label?: string; sub?: string; text?: string; who?: string; value?: number; color?: string; note?: string; x?: number; y?: number; cross?: boolean};
+type Item = {q?: boolean; img?: string; bg?: string; icon?: string; label?: string; sub?: string; text?: string; who?: string; value?: number; color?: string; note?: string; x?: number; y?: number; cross?: boolean};
 type P = {v: VisualSpec; w: number; h: number; accent: string};
 
 const rowLen = (t?: string) => Math.max(1, ...String(t ?? '').replace(/[{}]/g, '').split('\n').map((r) => r.length));
@@ -350,7 +350,7 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
   const bw = Math.min(170, (w - 120) / n - 40);
   const unit = String(v.unit ?? '');
   const line = v.line as {value: number; label: string} | undefined;
-  const lineAt = (v.lineAt as number | undefined) ?? revealFrame(v.keys, n - 1, n, 6) + 18;
+  const lineAt = (v.lineAt as number | undefined) ?? v.keys.find((k) => k.mark === 'line')?.at ?? revealFrame(v.keys, n - 1, n, 6) + 18;
   return (
     <div style={{width: Math.min(w, 1100), height: h - 20, position: 'relative'}}>
       {v.title ? (
@@ -366,6 +366,17 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
           const val = (it.value ?? 0) * Math.min(1, g);
           const bh = (chartH - 70) * ((it.value ?? 0) / max) * g;
           const on = active === i || it.color === 'accent';
+          if (it.q) {
+            // まだ分からない値は「？」の点線の棒
+            const qh = (chartH - 70) * ((it.value ?? max * 0.8) / max) * Math.min(1, g);
+            const wob = Math.sin((f - at) / 5) * 4;
+            return (
+              <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: bw + 40, opacity: f < at ? 0 : 1}}>
+                <T size={64} color={C.coral} style={{transform: `translateY(${wob}px)`}}>？</T>
+                <div style={{width: bw, height: Math.max(0, qh), marginTop: 6, border: `5px dashed ${C.coral}`, borderBottom: 'none', borderRadius: '16px 16px 0 0', boxSizing: 'border-box', background: 'rgba(255,127,110,0.12)'}} />
+              </div>
+            );
+          }
           return (
             <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: bw + 40, opacity: f < at ? 0 : dim(active, i)}}>
               <T size={50} color={on ? accent : INK}>
@@ -406,7 +417,7 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
             opacity: fadeIn(f, lineAt, 10),
           }}
         >
-          <div style={{position: 'absolute', right: 0, top: -50, background: C.coral, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 30, padding: '4px 14px', borderRadius: 12}}>
+          <div style={{position: 'absolute', ...((line as {left?: boolean}).left ? {left: 0} : {right: 0}), top: -50, background: C.coral, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 30, padding: '4px 14px', borderRadius: 12}}>
             {line.label}
           </div>
         </div>
@@ -693,7 +704,9 @@ const Screen: React.FC<P> = ({v, w, h, accent}) => {
   const t = cur ? ease(f, cur.at, 18) : 1;
   const cx = a[0] + (b[0] - a[0]) * t;
   const cy = a[1] + (b[1] - a[1]) * t;
-  const sc = a[2] + (b[2] - a[2]) * t;
+  // 止まって見えないよう、ゆっくり寄っていく（1分で+4%）
+  const drift = v.drift === false ? 1 : interpolate(f - v.from, [0, 1800], [1, 1.04], {extrapolateRight: 'clamp'});
+  const sc = (a[2] + (b[2] - a[2]) * t) * drift;
   // 画像は横幅いっぱい（縦は比率どおり）。枠からはみ出す分は下が切れる
   const iw = cw;
   const ih = cw * Number(v.aspect ?? 640 / 1170);
@@ -714,14 +727,34 @@ const Screen: React.FC<P> = ({v, w, h, accent}) => {
           ))}
           <div style={{marginLeft: 16, fontFamily: FONT.round, fontWeight: 800, fontSize: 26, color: dark ? '#E8E8F0' : INK}}>{String(v.title ?? '')}</div>
           {v.badge ? (
-            <div style={{marginLeft: 'auto', background: accent, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 24, padding: '2px 14px', borderRadius: 10, border: `3px solid ${INK}`}}>
+            <div style={{marginLeft: 'auto', background: String(v.badgeColor ?? accent), color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 30, padding: '2px 18px', borderRadius: 10, border: `3px solid ${INK}`}}>
               {String(v.badge)}
             </div>
           ) : null}
         </div>
         <div style={{width: cw, height: ch, overflow: 'hidden', position: 'relative'}}>
           <div style={{position: 'absolute', left: 0, top: 0, width: iw, height: ih, transformOrigin: '0 0', transform: `translate(${tx}px, ${ty}px) scale(${sc})`}}>
-            <Img src={staticFile(String(v.src))} style={{width: iw, height: ih}} />
+            {String(v.src).endsWith('.mp4') ? (
+              (() => {
+                // delay までは最初のコマで止め、再生し終わったら最後のコマで止める
+                const st = Math.round(Number(v.start ?? 0) * 30);
+                const delay = Number(v.delay ?? 0);
+                const clen = Number(v.clipLen ?? 99999);
+                const rel = f - v.from - delay;
+                const vid = (muted: boolean) => (
+                  <OffthreadVideo src={staticFile(String(v.src))} startFrom={st} volume={Number(v.volume ?? 0)} muted={muted || !v.volume} style={{width: iw, height: ih, display: 'block'}} />
+                );
+                if (rel < 0) return <Freeze frame={0}>{vid(true)}</Freeze>;
+                if (rel >= clen) return <Freeze frame={clen - 1}>{vid(true)}</Freeze>;
+                return (
+                  <Sequence from={v.from + delay} layout="none">
+                    {vid(false)}
+                  </Sequence>
+                );
+              })()
+            ) : (
+              <Img src={staticFile(String(v.src))} style={{width: iw, height: ih}} />
+            )}
             {box ? (
               <div
                 style={{
@@ -772,7 +805,44 @@ const Screen: React.FC<P> = ({v, w, h, accent}) => {
   );
 };
 
+// ---------- flip: 絵を切りかえて動きを見せる（口パク・まばたきなど） ----------
+const Flip: React.FC<P> = ({v, w, h, accent}) => {
+  const f = useCurrentFrame();
+  const its = items(v);
+  const seq = String(v.seq ?? '0101010100200101');
+  const step = Number(v.step ?? 4);
+  const k = Math.floor(Math.max(0, f - v.from) / step) % seq.length;
+  const idx = Math.min(its.length - 1, Number(seq[k]));
+  const big = Math.min(h - 200, 560);
+  const s = pop(f, v.from, 12, 150);
+  return (
+    <div style={{display: 'flex', alignItems: 'center', gap: 40, transform: `scale(${s})`}}>
+      <Card w={big * 1.12} h={big + 70} pad={10} fill={C.cream} border={INK}>
+        <div style={{width: big * 1.12 - 30, height: big - 20, overflow: 'hidden', borderRadius: 14, background: C.white, position: 'relative'}}>
+          {its.map((it, i) => (
+            <Img key={i} src={staticFile(String(it.img))} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain', opacity: i === idx ? 1 : 0}} />
+          ))}
+        </div>
+        <T size={40} style={{marginTop: 6}}>
+          <RichInk text={String(v.caption ?? '▶ 再生中')} hi={accent} />
+        </T>
+      </Card>
+      <div style={{display: 'flex', flexDirection: 'column', gap: 16}}>
+        {its.map((it, i) => (
+          <div key={i} style={{display: 'flex', alignItems: 'center', gap: 14, transform: `scale(${i === idx ? 1.08 : 0.94})`, opacity: i === idx ? 1 : 0.55}}>
+            <div style={{width: 150, height: 118, borderRadius: 14, border: `4px solid ${i === idx ? accent : INK}`, overflow: 'hidden', background: C.white}}>
+              <Img src={staticFile(String(it.img))} style={{width: '100%', height: '100%', objectFit: 'contain'}} />
+            </div>
+            <T size={38} color={i === idx ? accent : INK} style={{whiteSpace: 'nowrap'}}>{it.label}</T>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
 const REG: Record<string, React.FC<P>> = {
+  flip: Flip,
   gallery: Gallery,
   screen: Screen,
   cards: Cards,

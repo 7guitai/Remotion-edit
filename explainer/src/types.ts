@@ -42,6 +42,9 @@ export type IntroCard = {
   pose: string;
   emote?: string | null;
   image?: string | null;
+  clip?: string | null; // 小さな窓で流す動画（public/ 内）
+  clipStart?: number; // 秒
+  clipLabel?: string | null;
 };
 
 export type Scene = {

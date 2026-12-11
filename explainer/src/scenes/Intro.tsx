@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, interpolate, Sequence, spring, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame} from 'remotion';
 import {C, FONT, outlined} from '../theme';
 import {IntroCard, Line, Scene} from '../types';
 import {pop, rand} from '../lib/anim';
@@ -117,7 +117,7 @@ const CardView: React.FC<{card: IntroCard; character: string; lines: Line[]; idx
   const s = spring({frame: f, fps: 30, config: {damping: 9, stiffness: 200, mass: 0.55}});
   const rows = card.text.split('\n');
   const longest = Math.max(...rows.map((r) => r.replace(/[{}]/g, '').length));
-  const fs = Math.min(210, Math.floor(1100 / Math.max(2, longest)));
+  const fs = Math.min(card.clip ? 160 : 210, Math.floor(1100 / Math.max(2, longest)));
   const tilt = idx % 2 ? 3 : -3;
   const shakeX = f < 8 ? Math.sin(f * 2.4) * (8 - f) * 1.6 : 0;
   const left = idx % 2 === 0;
@@ -127,6 +127,14 @@ const CardView: React.FC<{card: IntroCard; character: string; lines: Line[]; idx
       <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', transform: `translateX(${shakeX}px)`}}>
         <div style={{transform: `scale(${interpolate(s, [0, 1], [2.2, 1])}) rotate(${tilt * s}deg)`, opacity: Math.min(1, f / 3), display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: -60, marginLeft: left ? -300 : 300}}>
           {card.image ? <Icon name={card.image} size={260} style={{marginBottom: -10}} /> : null}
+          {card.clip ? (
+            <div style={{position: 'relative', width: 520, height: 293, marginBottom: 26, transform: `rotate(${-tilt * 1.3}deg)`, border: `7px solid ${C.navy}`, borderRadius: 18, overflow: 'hidden', background: C.navy, boxShadow: '10px 12px 0 rgba(34,48,92,0.35)'}}>
+              <OffthreadVideo src={staticFile(card.clip)} startFrom={Math.round((card.clipStart ?? 0) * 30)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+              {card.clipLabel ? (
+                <div style={{position: 'absolute', left: 12, top: 10, background: C.coral, color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 30, padding: '2px 16px', borderRadius: 10, border: `3px solid ${C.navy}`}}>{card.clipLabel}</div>
+              ) : null}
+            </div>
+          ) : null}
           {rows.map((r, i) => (
             <div key={i} style={{fontFamily: FONT.round, fontWeight: 900, fontSize: fs, lineHeight: 1.12, color: card.textColor, ...outlined(C.navy, Math.round(fs * 0.17)), filter: 'drop-shadow(0 12px 0 rgba(34,48,92,0.4))', whiteSpace: 'nowrap'}}>
               <Rich text={r} />
