@@ -389,7 +389,7 @@ def mistakes(md_path):
     items = re.findall(r"- \*\*([^*]+)\*\*：(.+)", sec)
     rows = "".join(f"<div class=it data-anchor=m{i}><b>{E(t)}</b><span>{E(x.replace('**', ''))}</span></div>" for i, (t, x) in enumerate(items))
     body = f"""<div class=hd>Geminiの指摘「うっかりミスを全部直す」（原文）</div>{rows}
-    <div class=ft>reviews/ep01-v1-score.md より（Gemini 4 Neon、初版の採点）</div>"""
+    <div class=ft>Gemini 4 Neon の採点より（この工作室の最初の動画・初版）</div>"""
     css = """body { background: #FFFFFF; font-family: R; color: #3A3029; padding: 28px 40px; }
     .hd { font-size: 30px; font-weight: 900; margin-bottom: 16px; }
     .it { display: flex; gap: 18px; font-size: 27px; font-weight: 800; line-height: 1.4; padding: 10px 12px; border-bottom: 2px solid #EFEAE0; }
@@ -491,9 +491,9 @@ def gitlog():
     .hd { font-family: monospace; font-size: 28px; color: #8BE38B; margin-bottom: 8px; } .hd span { font-family: R; color: #A9ACBD; font-size: 22px; }
     .row { display: flex; gap: 16px; align-items: center; padding: 2px 6px; border-bottom: 2px solid #34364A; }
     .sc { width: 196px; flex-shrink: 0; white-space: nowrap; font-size: 44px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 34px; color: #A9ACBD; margin-left: 6px; }
-    .vv { width: 78px; flex-shrink: 0; font-family: monospace; font-size: 40px; font-weight: 700; color: #8BE38B; }
-    .meta { font-size: 19px; color: #A9ACBD; margin-top: 0; } .meta b { color: #FFD866; font-family: monospace; font-size: 21px; }
-    .sj { font-size: 34px; font-weight: 800; line-height: 1.15; color: #F2F3F8; white-space: nowrap; }"""
+    .vv { width: 78px; flex-shrink: 0; font-family: monospace; font-size: 36px; font-weight: 700; color: #8BE38B; }
+    .meta { font-size: 17px; color: #A9ACBD; margin-top: 0; } .meta b { color: #FFD866; font-family: monospace; font-size: 19px; }
+    .sj { font-size: 30px; font-weight: 800; line-height: 1.12; color: #F2F3F8; white-space: nowrap; }"""
     return page("gitlog", body, css)
 
 
