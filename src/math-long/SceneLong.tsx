@@ -10,9 +10,9 @@ import { LongProps } from "./timeline";
 
 export type Scene =
   | { type: "chapter"; no: number; title: string }
-  | { type: "big"; main: string; sub?: string }
+  | { type: "big"; main: string; sub?: string; revealLine?: number }
   | { type: "quote"; quote: string; who?: string }
-  | { type: "tex"; tex: string; caption?: string }
+  | { type: "tex"; tex: string; caption?: string; revealLine?: number }
   | { type: "list"; title?: string; items: string[] }
   | { type: "timeline"; items: [string, string][] }
   | { type: "diagram"; name: string };
@@ -73,6 +73,39 @@ const Ambient: React.FC<{ t: number }> = ({ t }) => (
 const Tex: React.FC<{ src: string; size: number }> = ({ src, size }) => (
   <span style={{ fontSize: size }} dangerouslySetInnerHTML={{ __html: katex.renderToString(src, { throwOnError: false }) }} />
 );
+
+// 読み上げている文に出てくる数字・「」の言葉（字幕の色付けと、画面の強調に使う）
+const KEY_RE = /「[^」]{1,18}」|(?:約|およそ)?[0-9０-９][0-9０-９,.]*(?:万|億|兆)?(?:年前|年|行|ページ|人|%|％|桁|個|回|ドル|円|日|か月|ヶ月|分|秒|倍|歳|問|種類|兆個|億個|万個)?/g;
+const keyTokens = (text: string) => (text.match(KEY_RE) ?? []).filter((k) => k.startsWith("「") || /[^0-9０-９,.]/.test(k) || k.replace(/[^0-9]/g, "").length >= 3);
+const normJ = (x: string) => x.replace(/[\s　、。,・「」]/g, "");
+// 今の文がこの文字を含むとき、文の頭で一度ふわっと光らせる（0〜1）
+const hotness = (lineText: string, target: string, lt: number) => {
+  const a = normJ(target);
+  if (!a) return 0;
+  const toks = keyTokens(target).map(normJ).filter(Boolean);
+  const hit = normJ(lineText).includes(a) || toks.some((k) => normJ(lineText).includes(k));
+  return hit ? ease(lt / 0.35) : 0;
+};
+
+// 字幕：数字と「」の言葉を金色にする
+const SubText: React.FC<{ text: string }> = ({ text }) => {
+  const parts: React.ReactNode[] = [];
+  let last = 0;
+  const toks = new Set(keyTokens(text));
+  for (const m of text.matchAll(KEY_RE)) {
+    if (!m[0] || !toks.has(m[0])) continue;
+    const i = m.index ?? 0;
+    if (i > last) parts.push(text.slice(last, i));
+    parts.push(
+      <span key={i} style={{ color: C.a }}>
+        {m[0]}
+      </span>,
+    );
+    last = i + m[0].length;
+  }
+  parts.push(text.slice(last));
+  return <>{parts}</>;
+};
 
 const center: React.CSSProperties = {
   position: "absolute",
@@ -270,8 +303,16 @@ const Diagram: React.FC<{ name: string; t: number }> = ({ name, t }) => {
 };
 
 // ---------- 画面 ----------
-const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[] }> = ({ scene, t, reveal }) => {
+const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?: number; lineText?: string; lt?: number }> = ({
+  scene,
+  t,
+  reveal,
+  mainAt = 0,
+  lineText = "",
+  lt = 99,
+}) => {
   const o = fadeIn(t);
+  const glow = (k: number) => (k > 0 ? `0 0 ${30 * k}px rgba(226,196,142,${0.7 * k})` : "none");
   switch (scene.type) {
     case "chapter":
       return (
@@ -286,10 +327,20 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[] }> = ({ s
     case "big":
       return (
         <div style={{ ...center, opacity: o }}>
-          <div style={{ fontSize: scene.main.length > 8 ? 130 : 190, color: C.a, textShadow: "0 0 40px rgba(226,196,142,0.35)" }}>
-            <Stagger text={scene.main} t={t} step={Math.min(0.06, 0.6 / Math.max(1, scene.main.length))} />
+          {t < mainAt + 0.2 ? (
+            <div style={{ position: "absolute", fontSize: 220, color: C.a, opacity: 0.35 * (1 - ease((t - mainAt) / 0.2)) * (0.7 + 0.3 * Math.sin(t * 3)) }}>？</div>
+          ) : null}
+          <div
+            style={{
+              fontSize: scene.main.length > 8 ? 130 : 190,
+              color: C.a,
+              textShadow: "0 0 40px rgba(226,196,142,0.35)",
+              transform: `scale(${(t >= mainAt ? 1 + 0.12 * (1 - ease((t - mainAt) / 0.4)) : 1) * (1 + 0.04 * hotness(lineText, scene.main, lt) * (1 - ease((lt - 0.4) / 0.8)))})`,
+            }}
+          >
+            <Stagger text={scene.main} t={t - mainAt} step={Math.min(0.06, 0.6 / Math.max(1, scene.main.length))} />
           </div>
-          {scene.sub ? <div style={{ fontSize: 60, marginTop: 30, opacity: fadeIn(t - 0.4) }}>{scene.sub}</div> : null}
+          {scene.sub ? <div style={{ fontSize: 60, marginTop: 30, opacity: fadeIn(t - mainAt - 0.4) }}>{scene.sub}</div> : null}
         </div>
       );
     case "quote":
@@ -297,26 +348,37 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[] }> = ({ s
         <div style={{ ...center, opacity: o, padding: "0 220px", boxSizing: "border-box" }}>
           <div style={{ fontSize: 140, color: C.a, lineHeight: 0.6, transform: `scale(${0.6 + 0.4 * ease(t / 0.5)})` }}>“</div>
           <div style={{ fontSize: scene.quote.length > 40 ? 58 : 72, lineHeight: 1.5 }}>{scene.quote}</div>
-          {scene.who ? <div style={{ fontSize: 44, color: C.b, marginTop: 40, opacity: fadeIn(t - 0.5) }}>― {scene.who}</div> : null}
+          {scene.who ? <div style={{ fontSize: 44, color: C.b, marginTop: 40, opacity: fadeIn(t - 0.5), textShadow: glow(hotness(lineText, scene.who, lt)) }}>― {scene.who}</div> : null}
         </div>
       );
     case "tex":
       return (
         <div style={{ ...center, opacity: o }}>
-          <Tex src={scene.tex} size={96} />
-          {scene.caption ? <div style={{ fontSize: 54, marginTop: 50, color: "#ccc", opacity: fadeIn(t - 0.5) }}>{scene.caption}</div> : null}
+          <div style={{ opacity: fadeIn(t - mainAt), transform: `scale(${0.92 + 0.08 * ease((t - mainAt) / 0.5)})` }}>
+            <Tex src={scene.tex} size={96} />
+          </div>
+          {scene.caption ? <div style={{ fontSize: 54, marginTop: 50, color: "#ccc", opacity: fadeIn(t - mainAt - 0.5) }}>{scene.caption}</div> : null}
         </div>
       );
     case "list":
       return (
         <div style={{ ...center, alignItems: "flex-start", paddingLeft: 420, boxSizing: "border-box", opacity: o }}>
           {scene.title ? <div style={{ fontSize: 68, color: C.a, marginBottom: 40 }}>{scene.title}</div> : null}
-          {scene.items.map((it, i) => (
-            <div key={i} style={{ fontSize: 56, lineHeight: 1.7, opacity: fadeIn(t - (reveal?.[i] ?? 0.5 + i * 0.7)), transform: `translateX(${(1 - ease((t - (reveal?.[i] ?? 0.5 + i * 0.7)) / 0.5)) * -60}px)`, textAlign: "left" }}>
-              <span style={{ color: C.b }}>・</span>
-              {it}
-            </div>
-          ))}
+          {scene.items.map((it, i) => {
+            const at = reveal?.[i] ?? 0.5 + i * 0.7;
+            // いちばん新しく出た項目を明るく、前の項目は少し暗くする
+            let active = -1;
+            scene.items.forEach((_, j) => {
+              if (t >= (reveal?.[j] ?? 0.5 + j * 0.7)) active = j;
+            });
+            const dim = reveal && i < active ? 0.55 : 1;
+            return (
+              <div key={i} style={{ fontSize: 56, lineHeight: 1.7, opacity: fadeIn(t - at) * dim, transform: `translateX(${(1 - ease((t - at) / 0.5)) * -60}px)`, textAlign: "left" }}>
+                <span style={{ color: i === active && reveal ? C.a : C.b }}>{i === active && reveal ? "▶ " : "・"}</span>
+                {it}
+              </div>
+            );
+          })}
         </div>
       );
     case "timeline": {
@@ -329,10 +391,12 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[] }> = ({ s
             const x = n === 1 ? 960 : 410 + i * gap;
             const k = fadeIn(t - 0.3 - i * 0.6);
             const up = i % 2 === 0;
+            const h = hotness(lineText, year, lt);
             return (
               <g key={i} opacity={k}>
-                <circle cx={x} cy={430} r={16} fill={C.a} />
-                <text x={x} y={up ? 360 : 530} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={56} fill={C.a}>{year}</text>
+                {h > 0 ? <circle cx={x} cy={430} r={16 + 22 * h} fill="none" stroke={C.a} strokeWidth={3} opacity={0.8 * h} /> : null}
+                <circle cx={x} cy={430} r={16 + 6 * h} fill={C.a} />
+                <text x={x} y={up ? 360 : 530} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={56 + 14 * h} fill={C.a} style={{ filter: h > 0 ? `drop-shadow(0 0 ${12 * h}px rgba(226,196,142,0.9))` : undefined }}>{year}</text>
                 <text x={x} y={up ? 290 : 600} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={label.length > 14 ? 30 : 38} fill="#ddd">{label}</text>
               </g>
             );
@@ -380,6 +444,9 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
       reveal.push(i === 0 ? 0.3 : starts[li] - starts[sceneIdx] + 0.2);
     });
   }
+  // 答えを伏せる画面：その答えが読まれる文が始まるまで主役を出さない
+  const rl = scene && (scene.type === "big" || scene.type === "tex") ? scene.revealLine : undefined;
+  const mainAt = rl !== undefined && rl > sceneIdx ? starts[rl] - starts[sceneIdx] - 0.15 : 0;
   // 直前の画面（クロスフェード用）
   let prevIdx = -1;
   for (let i = sceneIdx - 1; i >= 0; i--) if ((lines[i] as { scene?: Scene }).scene) { prevIdx = i; break; }
@@ -389,6 +456,13 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
   const push = (x: number) => `scale(${1 + 0.04 * Math.min(1, x / 30)})`;
   const line = lines[cur];
   const lt = t - (starts[cur] - 0.15);
+  // 画面がしばらく変わらない文では、その文の数字・「」の言葉を下に小さく出す（画面にすでにある言葉は出さない）
+  let callout = "";
+  if (scene && cur !== sceneIdx && (scene.type === "big" || scene.type === "quote" || scene.type === "tex")) {
+    const onScreen = normJ(JSON.stringify(scene));
+    const tok = keyTokens(line?.text ?? "").find((k) => normJ(k).length >= 2 && !onScreen.includes(normJ(k)));
+    if (tok && (scene.type !== "big" || t >= starts[sceneIdx] - 0.15 + 0.3 + mainAt + 0.6)) callout = tok;
+  }
 
   return (
     <AbsoluteFill style={{ backgroundColor: C.bg }}>
@@ -400,8 +474,29 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
       ) : null}
       {scene ? (
         <AbsoluteFill style={{ transform: push(st), transformOrigin: "50% 42%" }}>
-          <SceneView key={sceneIdx} scene={scene} t={st - 0.3} reveal={reveal.length ? reveal : undefined} />
+          <SceneView key={sceneIdx} scene={scene} t={st - 0.3} reveal={reveal.length ? reveal : undefined} mainAt={mainAt} lineText={line?.text ?? ""} lt={lt} />
         </AbsoluteFill>
+      ) : null}
+      {callout ? (
+        <div style={{ position: "absolute", left: 0, width: W, top: 705, display: "flex", justifyContent: "center", pointerEvents: "none" }}>
+          <div
+            style={{
+              fontFamily: serif,
+              fontWeight: 700,
+              fontSize: 46,
+              color: C.a,
+              padding: "10px 34px",
+              border: `2px solid ${C.a}`,
+              borderRadius: 999,
+              background: "rgba(20,26,36,0.85)",
+              opacity: ease(lt / 0.25) * (1 - ease((lt - (durs[cur] ?? 3) - 0.1) / 0.2)),
+              transform: `scale(${0.7 + 0.3 * ease(lt / 0.3) + 0.06 * Math.sin(Math.min(1, lt / 0.3) * Math.PI)})`,
+              boxShadow: "0 0 24px rgba(226,196,142,0.35)",
+            }}
+          >
+            {callout}
+          </div>
+        </div>
       ) : null}
 
       {chapter && scene?.type !== "chapter" ? (
@@ -433,7 +528,9 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
         }}
         lang="ja"
       >
-        {line?.text}
+        <span>
+          <SubText text={line?.text ?? ""} />
+        </span>
       </div>
 
       {voices.map((v, i) =>

@@ -41,7 +41,9 @@ for i, line in enumerate(ep["slides"]):
     else:
         put(wh, t0, 0.22)
         if s["type"] == "big":
-            put(pop, t0 + 0.35, 0.18)
+            rl = s.get("revealLine")
+            # 答えを伏せた画面は、答えが出る瞬間に鳴らす
+            put(pop, (tm["starts"][rl] - 0.15 + 0.35) if rl else t0 + 0.35, 0.18 if not rl else 0.24)
 
 # BGM：A,B,A,B… を4秒クロスフェードでつなぐ
 # 声の帯域（1〜3kHz）を少し削って、ナレーションとぶつからないようにする
