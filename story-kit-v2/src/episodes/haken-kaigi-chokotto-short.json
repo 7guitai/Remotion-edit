@@ -63,8 +63,8 @@
   {
    "type": "story",
    "cap": "blue",
-   "text": "手柄は俺のもんだ\n派遣は会議室来るな",
-   "speech": "てがらは、おれのもんだ。はけんは、会議室に来るな",
+   "text": "作成者は俺に変えた\n派遣は会議室来るな",
+   "speech": "さくせいしゃは、おれに、かえた。はけんは、会議室に来るな",
    "seconds": 1.4,
    "speaker": 11,
    "bg": "scenes/bg/05.jpg",
@@ -773,22 +773,33 @@
   },
   {
    "type": "story",
-   "cap": "red",
-   "text": "そのとき私が\nお茶を運んだ",
-   "speech": "そのとき、わたしが、おちゃを運んだ",
+   "cap": "blue",
+   "text": "おい派遣、遅いぞ！\n置いたらすぐ消えろ",
+   "speech": "おい、はけん、おそいぞ！おいたら、すぐきえろ",
    "seconds": 1.4,
-   "speaker": 20,
+   "speaker": 11,
    "bg": "scenes/bg/20.jpg",
    "layers": [
     {
-     "src": "hi/businesswoman1_smile.png",
-     "x": 540,
-     "y": 860,
-     "w": 640,
+     "src": "hi/suit_man_angry.png",
+     "x": 800,
+     "y": 960,
+     "w": 580,
+     "char": true,
+     "enter": "pop",
+     "anim": "lunge",
+     "srcW": 900
+    },
+    {
+     "src": "hi/businesswoman1_cry.png",
+     "x": 250,
+     "y": 1040,
+     "w": 500,
      "char": true,
      "enter": "slideL",
-     "anim": "bob",
-     "srcW": 900
+     "anim": "sink",
+     "srcW": 900,
+     "at": 0.2
     }
    ],
    "z": [
@@ -799,7 +810,20 @@
     0.5,
     0.45
    ],
-   "shot": "bust"
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 900,
+     "y": 760,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
   },
   {
    "type": "story",
@@ -981,8 +1005,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "12年前\n潰れかけた店を",
-   "speech": "じゅうにねんまえ、つぶれかけた、うちの店を",
+   "text": "倒産寸前のうちの店\n救ったのが彼女だ！",
+   "speech": "とうさんすんぜんの、うちの店を、すくったのが、かのじょだ！",
    "seconds": 1.4,
    "speaker": 53,
    "bg": "scenes/bg/21.jpg",
@@ -1021,8 +1045,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "立て直した提案書に\n責任の二重丸を！",
-   "speech": "たてなおした、ていあんしょに、せきにんの、にじゅうまるを！",
+   "text": "必ず黒字にする証と\n二重丸をくれたんだ",
+   "speech": "かならず、くろじにする、あかしと、にじゅうまるを、くれたんだ",
    "seconds": 1.4,
    "speaker": 53,
    "bg": "scenes/bg/21.jpg",
@@ -1096,8 +1120,8 @@
   {
    "type": "story",
    "cap": "red",
-   "text": "手柄は課長のもの\nお茶だけで消えます",
-   "speech": "てがらは、課長のもの。おちゃだけで、きえます",
+   "text": "作成者は課長です\nお茶だけで消えます",
+   "speech": "さくせいしゃは、課長です。おちゃだけで、きえます",
    "seconds": 1.4,
    "speaker": 20,
    "bg": "scenes/bg/20.jpg",
@@ -1179,8 +1203,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "すぐ消えろと…\n言われたのかね？",
-   "speech": "すぐきえろと、いわれたのかね？",
+   "text": "誤字直しで二重丸？\nまだ嘘をつく気か！",
+   "speech": "ごじなおしで、にじゅうまる？まだ、うそをつく気か！",
    "seconds": 1.4,
    "speaker": 53,
    "bg": "scenes/bg/20.jpg",
@@ -1359,80 +1383,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "佐藤さん\nなぜ派遣に？",
-   "speech": "さとうさん、なぜはけんに？",
-   "seconds": 1.4,
-   "speaker": 53,
-   "bg": "scenes/bg/16.jpg",
-   "layers": [
-    {
-     "src": "hi/shacho_bust.png",
-     "x": 800,
-     "y": 1000,
-     "w": 580,
-     "char": true,
-     "enter": "pop",
-     "anim": "nod",
-     "srcW": 900
-    },
-    {
-     "src": "hi/businesswoman2_think.png",
-     "x": 250,
-     "y": 1040,
-     "w": 500,
-     "char": true,
-     "enter": "pop",
-     "anim": "breathe",
-     "srcW": 900,
-     "at": 0.2
-    }
-   ],
-   "z": [
-    1.0,
-    1.08
-   ],
-   "focus": [
-    0.5,
-    0.45
-   ],
-   "shot": "bust"
-  },
-  {
-   "type": "story",
-   "cap": "red",
-   "text": "30代後半の復帰は\n書類すら通らず…",
-   "speech": "さんじゅうだいこうはんの、ふっきは、しょるいすら、とおらず",
-   "seconds": 1.4,
-   "speaker": 20,
-   "bg": "scenes/bg/16.jpg",
-   "layers": [
-    {
-     "src": "hi/businesswoman1_cry.png",
-     "x": 540,
-     "y": 860,
-     "w": 640,
-     "char": true,
-     "enter": "none",
-     "anim": "sink",
-     "srcW": 900
-    }
-   ],
-   "z": [
-    1.0,
-    1.06
-   ],
-   "focus": [
-    0.5,
-    0.45
-   ],
-   "shot": "bust",
-   "fx": "gloom"
-  },
-  {
-   "type": "story",
-   "cap": "green",
-   "text": "契約満了のあと\nうちへ来てほしい",
-   "speech": "けいやくまんりょうのあと、うちへ来てほしい",
+   "text": "契約満了後、うちへ\n正社員で来てくれ！",
+   "speech": "けいやくまんりょうご、うちへ、せいしゃいんで、きてくれ！",
    "seconds": 1.4,
    "speaker": 53,
    "bg": "scenes/bg/16.jpg",
@@ -1478,8 +1430,8 @@
   {
    "type": "story",
    "cap": "red",
-   "text": "…ぜひ\nお願いします！",
-   "speech": "ぜひ、おねがいします！",
+   "text": "年齢で落とされた私\n涙目で即答した",
+   "speech": "ねんれいで、おとされた、わたし。なみだめで、そくとうした",
    "seconds": 1.4,
    "speaker": 20,
    "bg": "scenes/bg/16.jpg",
@@ -1522,57 +1474,32 @@
   {
    "type": "story",
    "cap": "red",
-   "text": "契約が終わり\n社長の会社へ",
-   "speech": "けいやくがおわり、社長の会社へ",
-   "seconds": 1.4,
-   "speaker": 20,
-   "bg": "scenes/bg/16.jpg",
-   "layers": [
-    {
-     "src": "hi/businesswoman1_laugh.png",
-     "x": 540,
-     "y": 860,
-     "w": 640,
-     "char": true,
-     "enter": "pop",
-     "anim": "jump",
-     "srcW": 900
-    }
-   ],
-   "z": [
-    1.0,
-    1.06
-   ],
-   "focus": [
-    0.5,
-    0.45
-   ],
-   "shot": "bust",
-   "fx": "burstYellow",
-   "se": {
-    "file": "chan-chan1.mp3",
-    "at": 0,
-    "volume": 0.6
-   }
-  },
-  {
-   "type": "story",
-   "cap": "red",
-   "text": "元同僚から連絡が\n課長は左遷されたと",
-   "speech": "もとどうりょうから、れんらくが。課長は、させんされたと",
+   "text": "翌月、課長は左遷\n私は社長の会社へ",
+   "speech": "よくげつ、課長は、させん。わたしは、社長の会社へ",
    "seconds": 1.4,
    "speaker": 20,
    "bg": "scenes/bg/12.jpg",
    "layers": [
     {
      "src": "hi/suit_man_cry.png",
-     "x": 540,
-     "y": 860,
-     "w": 640,
+     "x": 290,
+     "y": 980,
+     "w": 560,
      "char": true,
      "enter": "drop",
      "anim": "sink",
      "srcW": 900
+    },
+    {
+     "src": "hi/businesswoman1_laugh.png",
+     "x": 800,
+     "y": 960,
+     "w": 580,
+     "char": true,
+     "enter": "pop",
+     "anim": "jump",
+     "srcW": 900,
+     "at": 0.3
     }
    ],
    "z": [
