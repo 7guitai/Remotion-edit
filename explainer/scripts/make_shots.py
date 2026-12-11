@@ -466,11 +466,11 @@ def gitlog():
     fmt = "%h%x09%ct%x09%s"
     out = subprocess.check_output(["git", "log", f"--format={fmt}", "--", "."], cwd=ROOT, text=True).strip().splitlines()
     # 採点（直す前の点数）と、コミットの要点（英語のメッセージを日本語に要約）
-    before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.4", "v7": "7.3", "v8": "7.5"}
+    before = {"v2": "5.2", "v3": "6.4", "v4": "6.8", "v5": "7.3", "v6": "7.4", "v7": "7.3", "v8": "7.5", "v9": "7.6"}
     gist = {"v2": "音量バランス・本物の画面・まばたき", "v3": "本物の作業画面・BGMの「間」・音割れ対策",
             "v4": "直す前と後の映像・編集画面の録画・口パク", "v5": "8点の話の回収・直した記録・費用の内訳",
             "v6": "文字の見切れ・読み間違い・効果音を減らす", "v7": "章ごとのBGM・ズームの見切れ・点数の発表",
-            "v8": "声の読み・山場の間・終わり方"}
+            "v8": "声の読み・山場の間・終わり方", "v9": "読み間違い・グラフの数字・結論の言い切り"}
     rows = []
     for ln in reversed(out):
         h, ts, subj = ln.split("\t", 2)
@@ -484,15 +484,16 @@ def gitlog():
         rows.append((m.group(1), h, t.strftime("%m/%d %H:%M"), gist[m.group(1)], files.group(1) if files else "?", ins.group(1) if ins else "?", before[m.group(1)]))
     body = "<div class=hd>$ git log　<span>（Claude Code が採点を読んで直した記録・実物。要点は日本語に要約）</span></div>"
     for v, h, t, subj, nf, ni, sc in rows:
-        body += (f"<div class=row data-anchor=c_{v}><div class=sc>{sc}点<small>→</small></div><div class=vv>{v}</div>"
+        # 点数はグラフで発表するので、ここでは出さない（先に見せるとネタバレになる）
+        body += (f"<div class=row data-anchor=c_{v}><div class=vv>{v}</div>"
                  f"<div class=cm><div class=sj>{E(subj)}</div><div class=meta><b>{h}</b>　{t}　{nf}ファイル・+{ni}行</div></div></div>")
     css = """body { background: #1E1F26; font-family: R; color: #D8DAE5; padding: 22px 30px; }
     .hd { font-family: monospace; font-size: 28px; color: #8BE38B; margin-bottom: 8px; } .hd span { font-family: R; color: #A9ACBD; font-size: 22px; }
     .row { display: flex; gap: 16px; align-items: center; padding: 2px 6px; border-bottom: 2px solid #34364A; }
     .sc { width: 196px; flex-shrink: 0; white-space: nowrap; font-size: 44px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 34px; color: #A9ACBD; margin-left: 6px; }
-    .vv { width: 64px; flex-shrink: 0; font-family: monospace; font-size: 34px; font-weight: 700; color: #8BE38B; }
+    .vv { width: 78px; flex-shrink: 0; font-family: monospace; font-size: 40px; font-weight: 700; color: #8BE38B; }
     .meta { font-size: 19px; color: #A9ACBD; margin-top: 0; } .meta b { color: #FFD866; font-family: monospace; font-size: 21px; }
-    .sj { font-size: 33px; font-weight: 800; line-height: 1.15; color: #F2F3F8; white-space: nowrap; }"""
+    .sj { font-size: 34px; font-weight: 800; line-height: 1.15; color: #F2F3F8; white-space: nowrap; }"""
     return page("gitlog", body, css)
 
 
@@ -507,7 +508,7 @@ def rule_doc():
     body = "<div class=doc>" + "".join(f"<p {'data-anchor=' + a if a else ''}>{t}</p>" for t, a in rows) + "</div>"
     # 縮小表示でも読めるよう、ルールは3つに絞って大きく
     css = """body { background: #FFFFFF; font-family: R; color: #2F2A26; padding: 22px 36px; line-break: strict; }
-    .doc p { font-size: 35px; font-weight: 700; line-height: 1.42; margin: 0 0 16px; } .h { font-size: 36px; font-weight: 900; }"""
+    .doc p { font-size: 39px; font-weight: 700; line-height: 1.36; margin: 0 0 12px; } .h { font-size: 36px; font-weight: 900; }"""
     return page("ep02_rule", body, css)
 
 

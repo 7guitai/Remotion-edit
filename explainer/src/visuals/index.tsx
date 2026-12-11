@@ -410,12 +410,15 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
           }
           return (
             <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: bw + 40, opacity: f < at ? 0 : dim(active, i)}}>
-              <T size={50} color={on ? accent : INK} style={{background: 'rgba(255,250,240,0.95)', borderRadius: 12, padding: '0 8px', whiteSpace: 'nowrap'}}>
-                {fmt(val, Number(v.digits ?? 0))}
-                <span style={{fontSize: 30}}>{unit}</span>
-              </T>
+              {v.labelsIn ? null : (
+                <T size={50} color={on ? accent : INK} style={{background: 'rgba(255,250,240,0.95)', borderRadius: 12, padding: '0 8px', whiteSpace: 'nowrap'}}>
+                  {fmt(val, Number(v.digits ?? 0))}
+                  <span style={{fontSize: 30}}>{unit}</span>
+                </T>
+              )}
               <div
                 style={{
+                  position: 'relative',
                   width: bw,
                   height: Math.max(0, bh),
                   marginTop: 6,
@@ -425,7 +428,15 @@ const Bars: React.FC<P> = ({v, w, h, accent}) => {
                   borderRadius: '16px 16px 0 0',
                   boxSizing: 'border-box',
                 }}
-              />
+              >
+                {/* labelsIn: 数字を棒の中に入れて、棒の上（ゴール線のまわり）をあける */}
+                {v.labelsIn && bh > 60 ? (
+                  <T size={Math.min(36, bw * 0.42)} color={on ? C.white : INK} style={{position: 'absolute', top: 8, left: -10, right: -10, whiteSpace: 'nowrap', lineHeight: 1}}>
+                    {fmt(val, Number(v.digits ?? 0))}
+                    <span style={{fontSize: Math.min(22, bw * 0.26)}}>{unit}</span>
+                  </T>
+                ) : null}
+              </div>
             </div>
           );
         })}
