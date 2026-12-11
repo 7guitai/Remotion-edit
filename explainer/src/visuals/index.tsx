@@ -883,13 +883,16 @@ const Phones: React.FC<P> = ({v, w, h, accent}) => {
         const startF = Math.round(Number(it.start ?? 0) * 30);
         const len = Number(it.len ?? 999999);
         const rel = playAt === undefined ? -1 : f - playAt;
+        const vol = Number(it.volume ?? 0);
+        // 切れ目でブツッとならないよう、頭3フレーム・終わり8フレームでフェード
+        const volAt = (fr: number) => vol * Math.min(1, Math.max(0, fr / 3), Math.max(0, (len - fr) / 8));
         const vid = (muted: boolean) => (
-          <OffthreadVideo src={staticFile(String(it.src))} startFrom={startF} muted={muted || !it.volume} volume={Number(it.volume ?? 0)} style={{width: '100%', height: '100%', objectFit: 'cover', display: 'block'}} />
+          <OffthreadVideo src={staticFile(String(it.src))} startFrom={startF} muted={muted || !it.volume} volume={muted ? 0 : volAt} style={{width: '100%', height: '100%', objectFit: 'cover', display: 'block'}} />
         );
         const on = active === i;
         return (
           <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${s * (active === null ? 1 : on ? 1.04 : 0.94)}) rotate(${(i % 2 ? 1.5 : -1.5)}deg)`, opacity: Math.min(1, s * 1.5) * (active === null || on ? 1 : 0.6)}}>
-            <div style={{width: pw + 24, height: ph + 24, borderRadius: 36, background: INK, padding: 12, boxSizing: 'border-box', boxShadow: `12px 14px 0 ${INK}33`, border: `4px solid ${on ? accent : INK}`}}>
+            <div style={{position: 'relative', width: pw + 24, height: ph + 24, borderRadius: 36, background: INK, padding: 12, boxSizing: 'border-box', boxShadow: `12px 14px 0 ${INK}33`, border: `4px solid ${on ? accent : INK}`}}>
               <div style={{width: pw, height: ph, borderRadius: 26, overflow: 'hidden', background: '#000', position: 'relative'}}>
                 {it.img ? (
                   <Img src={staticFile(String(it.img))} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
@@ -900,10 +903,10 @@ const Phones: React.FC<P> = ({v, w, h, accent}) => {
                 ) : (
                   <Sequence from={playAt} layout="none">{vid(false)}</Sequence>
                 )}
-                {on && !it.img && rel >= 0 && rel < len ? (
-                  <div style={{position: 'absolute', left: 14, top: 14, background: '#E5484D', color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 26, padding: '2px 14px', borderRadius: 10}}>▶ 再生中</div>
-                ) : null}
               </div>
+              {on && !it.img && rel >= 0 && rel < len ? (
+                <div style={{position: 'absolute', left: '50%', top: -26, transform: 'translateX(-50%)', whiteSpace: 'nowrap', background: '#E5484D', color: C.white, fontFamily: FONT.round, fontWeight: 900, fontSize: 28, padding: '2px 16px', borderRadius: 10, border: `3px solid ${INK}`}}>▶ 再生中</div>
+              ) : null}
             </div>
             <T size={Math.min(44, (pw + 120) / Math.max(4, rowLen(it.label)))} style={{marginTop: 14, whiteSpace: 'nowrap'}}>
               <RichInk text={it.label ?? ''} hi={accent} />

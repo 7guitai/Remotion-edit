@@ -488,11 +488,11 @@ def gitlog():
                  f"<div class=cm><div class=sj>{E(subj)}</div><div class=meta><b>{h}</b>　{t}　{nf}ファイル・+{ni}行</div></div></div>")
     css = """body { background: #1E1F26; font-family: R; color: #D8DAE5; padding: 22px 30px; }
     .hd { font-family: monospace; font-size: 28px; color: #8BE38B; margin-bottom: 8px; } .hd span { font-family: R; color: #A9ACBD; font-size: 22px; }
-    .row { display: flex; gap: 16px; align-items: center; padding: 5px 6px; border-bottom: 2px solid #34364A; }
-    .sc { width: 196px; flex-shrink: 0; white-space: nowrap; font-size: 50px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 40px; color: #A9ACBD; margin-left: 6px; }
+    .row { display: flex; gap: 16px; align-items: center; padding: 2px 6px; border-bottom: 2px solid #34364A; }
+    .sc { width: 196px; flex-shrink: 0; white-space: nowrap; font-size: 44px; font-weight: 900; color: #FFB84D; } .sc small { font-size: 34px; color: #A9ACBD; margin-left: 6px; }
     .vv { width: 64px; flex-shrink: 0; font-family: monospace; font-size: 34px; font-weight: 700; color: #8BE38B; }
-    .meta { font-size: 21px; color: #A9ACBD; margin-top: 2px; } .meta b { color: #FFD866; font-family: monospace; font-size: 23px; }
-    .sj { font-size: 35px; font-weight: 800; line-height: 1.22; color: #F2F3F8; white-space: nowrap; }"""
+    .meta { font-size: 19px; color: #A9ACBD; margin-top: 0; } .meta b { color: #FFD866; font-family: monospace; font-size: 21px; }
+    .sj { font-size: 33px; font-weight: 800; line-height: 1.15; color: #F2F3F8; white-space: nowrap; }"""
     return page("gitlog", body, css)
 
 

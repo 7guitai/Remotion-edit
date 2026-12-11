@@ -96,8 +96,9 @@ def synth(text: str, voice: dict, out: Path):
             for m in ap["moras"]:
                 if m.get("consonant") and (m.get("consonant_length") or 0) < cmin:
                     m["consonant_length"] = cmin
-                if m["vowel"] not in ("N", "cl", "pau") and m["vowel_length"] < vmin:
-                    m["vowel_length"] = vmin
+                vm = vmin * 1.35 if len(m["text"]) > 1 else vmin  # ジェ・シュなどの小さい字の音は長めに
+                if m["vowel"] not in ("N", "cl", "pau") and m["vowel_length"] < vm:
+                    m["vowel_length"] = vm
     q["prePhonemeLength"] = 0.04
     q["postPhonemeLength"] = 0.06
     wav = http("/synthesis", json.dumps(q).encode(), {"speaker": voice["speaker"]})
