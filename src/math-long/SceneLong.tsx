@@ -15,7 +15,9 @@ export type Scene =
   | { type: "tex"; tex: string; caption?: string; revealLine?: number }
   | { type: "list"; title?: string; items: string[] }
   | { type: "timeline"; items: [string, string][] }
-  | { type: "diagram"; name: string };
+  | { type: "diagram"; name: string }
+  | { type: "flow"; title?: string; steps: string[]; loop?: boolean }
+  | { type: "compare"; left: { title: string; items: string[] }; right: { title: string; items: string[] }; vs?: string };
 
 const BGM_VOLUME = 0.05;
 const W = 1920;
@@ -75,7 +77,7 @@ const Tex: React.FC<{ src: string; size: number }> = ({ src, size }) => (
 );
 
 // 読み上げている文に出てくる数字・「」の言葉（字幕の色付けと、画面の強調に使う）
-const KEY_RE = /「[^」]{1,18}」|(?:約|およそ)?[0-9０-９][0-9０-９,.]*(?:万|億|兆)?(?:年前|年|行|ページ|人|%|％|桁|個|回|ドル|円|日|か月|ヶ月|分|秒|倍|歳|問|種類|兆個|億個|万個)?/g;
+const KEY_RE = /「[^」]{1,18}」|(?:約|およそ)?(?:[0-9０-９][0-9０-９,.]*(?:万|億|兆)?(?:年前|年|か月|ヶ月|カ月|月|日|週間|時間|行|ページ|人|%|％|桁|個|回|ドル|円|分|秒|倍|歳|問|種類|万個|兆個|億個|枚|本|点|件|語|文字)?)+(?:以上|以下|相当|ほど)?/g;
 const keyTokens = (text: string) => (text.match(KEY_RE) ?? []).filter((k) => k.startsWith("「") || /[^0-9０-９,.]/.test(k) || k.replace(/[^0-9]/g, "").length >= 3);
 const normJ = (x: string) => x.replace(/[\s　、。,・「」]/g, "");
 // 今の文がこの文字を含むとき、文の頭で一度ふわっと光らせる（0〜1）
@@ -240,10 +242,10 @@ const Diagram: React.FC<{ name: string; t: number }> = ({ name, t }) => {
       <svg width={W} height={860}>
         <defs>
           <clipPath id="leanclip">
-            <rect x={360} y={90} width={1200} height={680} />
+            <rect x={360} y={90} width={1200} height={640} />
           </clipPath>
         </defs>
-        <rect x={360} y={70} width={1200} height={720} rx={18} fill="#0d1117" stroke="#333" strokeWidth={3} />
+        <rect x={360} y={70} width={1200} height={680} rx={18} fill="#0d1117" stroke="#333" strokeWidth={3} />
         <g clipPath="url(#leanclip)">
         {Array.from({ length: 22 }, (_, i) => {
           const line = code[i % code.length];
@@ -254,7 +256,7 @@ const Diagram: React.FC<{ name: string; t: number }> = ({ name, t }) => {
           );
         })}
         </g>
-        <text x={960} y={815} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={30} fill="#888">
+        <text x={960} y={800} textAnchor="middle" fontFamily={serif} fontWeight={700} fontSize={30} fill="#888">
           （イメージ。実際のコードではない）
         </text>
       </svg>
@@ -404,6 +406,88 @@ const SceneView: React.FC<{ scene: Scene; t: number; reveal?: number[]; mainAt?:
         </svg>
       );
     }
+    case "flow": {
+      const n = scene.steps.length;
+      const bw = Math.min(330, (1600 - (n - 1) * 90) / n);
+      const x0 = 960 - (n * bw + (n - 1) * 90) / 2;
+      const y = 400;
+      let active = -1;
+      scene.steps.forEach((_, j) => {
+        if (t >= (reveal?.[j] ?? 0.4 + j * 0.8)) active = j;
+      });
+      return (
+        <div style={{ ...center, opacity: o }}>
+          {scene.title ? <div style={{ position: "absolute", top: 150, fontSize: 64, color: C.a }}>{scene.title}</div> : null}
+          <svg width={W} height={860} style={{ position: "absolute", left: 0, top: 0 }}>
+            {scene.steps.map((st, i) => {
+              const at = reveal?.[i] ?? 0.4 + i * 0.8;
+              const k = ease((t - at) / 0.45);
+              const x = x0 + i * (bw + 90);
+              const on = i === active;
+              return (
+                <g key={i} opacity={k}>
+                  {i > 0 ? (
+                    <g>
+                      <line x1={x - 80} y1={y} x2={x - 80 + 64 * k} y2={y} stroke={C.a} strokeWidth={5} />
+                      <polygon points={`${x - 16},${y} ${x - 34},${y - 13} ${x - 34},${y + 13}`} fill={C.a} opacity={k} />
+                    </g>
+                  ) : null}
+                  <rect x={x} y={y - 85 + (1 - k) * 30} width={bw} height={170} rx={20} fill={on ? "rgba(226,196,142,0.16)" : "rgba(255,255,255,0.04)"} stroke={on ? C.a : "#556"} strokeWidth={on ? 4 : 2} />
+                  <foreignObject x={x + 12} y={y - 85 + (1 - k) * 30} width={bw - 24} height={170}>
+                    <div style={{ height: 170, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: serif, fontWeight: 700, fontSize: bw < 250 ? 38 : 46, lineHeight: 1.3, color: on ? C.white : "#bbb", textAlign: "center", wordBreak: "auto-phrase" as React.CSSProperties["wordBreak"] }} lang="ja">
+                      {st}
+                    </div>
+                  </foreignObject>
+                </g>
+              );
+            })}
+            {scene.loop && n > 1 ? (
+              <path
+                d={`M ${x0 + (n - 1) * (bw + 90) + bw / 2} ${y + 95} C ${x0 + (n - 1) * (bw + 90) + bw / 2} ${y + 230}, ${x0 + bw / 2} ${y + 230}, ${x0 + bw / 2} ${y + 100}`}
+                fill="none"
+                stroke={C.b}
+                strokeWidth={4}
+                strokeDasharray="14 10"
+                opacity={ease((t - (reveal?.[n - 1] ?? n * 0.8) - 0.6) / 0.5)}
+                markerEnd="url(#arrB)"
+              />
+            ) : null}
+            <defs>
+              <marker id="arrB" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+                <path d="M0,0 L10,5 L0,10 z" fill={C.b} />
+              </marker>
+            </defs>
+          </svg>
+        </div>
+      );
+    }
+    case "compare": {
+      const col = (side: "l" | "r", data: { title: string; items: string[] }, color: string, left: number) => {
+        const base = side === "l" ? 0 : scene.left.items.length;
+        const headAt = side === "l" ? 0.2 : (reveal?.[base] ?? 0.4 + base * 0.7) - 0.1;
+        return (
+          <div style={{ position: "absolute", left, top: 150, width: 680, opacity: fadeIn(t - headAt), transform: `translateY(${(1 - ease((t - headAt) / 0.5)) * 20}px)` }}>
+            <div style={{ fontSize: 62, color, borderBottom: `3px solid ${color}`, paddingBottom: 14, marginBottom: 30, textAlign: "center" }}>{data.title}</div>
+            {data.items.map((it, i) => {
+              const at = reveal?.[base + i] ?? 0.5 + (base + i) * 0.7;
+              return (
+                <div key={i} style={{ fontSize: 48, lineHeight: 1.6, opacity: fadeIn(t - at), transform: `translateX(${(1 - ease((t - at) / 0.45)) * (side === "l" ? -40 : 40)}px)`, textAlign: "left", paddingLeft: 30 }}>
+                  <span style={{ color }}>・</span>
+                  {it}
+                </div>
+              );
+            })}
+          </div>
+        );
+      };
+      return (
+        <div style={{ position: "absolute", left: 0, top: 0, width: W, height: 860, fontFamily: serif, fontWeight: 700, color: C.white, opacity: o }}>
+          {col("l", scene.left, C.b, 180)}
+          <div style={{ position: "absolute", left: 900, top: 340, width: 120, textAlign: "center", fontSize: 64, color: "#777", opacity: fadeIn(t - 0.6) }}>{scene.vs ?? "VS"}</div>
+          {col("r", scene.right, C.a, 1060)}
+        </div>
+      );
+    }
     case "diagram":
       return (
         <div style={{ position: "absolute", left: 0, top: scene.name === "lean" ? 40 : 0, opacity: o }}>
@@ -435,12 +519,13 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
   const st = sceneIdx >= 0 ? t - (starts[sceneIdx] - 0.15) : t;
   // 箇条書きは、話す文に合わせて1行ずつ出す（画面の i 番目の項目 = 画面が始まってから i 番目の文）
   const reveal: number[] = [];
-  if (scene && scene.type === "list") {
+  const revealItems = scene?.type === "list" ? scene.items : scene?.type === "flow" ? scene.steps : scene?.type === "compare" ? [...scene.left.items, ...scene.right.items] : null;
+  if (scene && revealItems) {
     let nextScene = lines.length;
     for (let i = sceneIdx + 1; i < lines.length; i++) if ((lines[i] as { scene?: Scene }).scene) { nextScene = i; break; }
     const span = nextScene - sceneIdx;
-    scene.items.forEach((_, i) => {
-      const li = sceneIdx + Math.floor((i * span) / scene.items.length);
+    revealItems.forEach((_, i) => {
+      const li = sceneIdx + Math.floor((i * span) / revealItems.length);
       reveal.push(i === 0 ? 0.3 : starts[li] - starts[sceneIdx] + 0.2);
     });
   }
@@ -524,6 +609,7 @@ export const SceneLong: React.FC<LongProps> = ({ lines, starts, durs, voices, bg
           transform: `translateY(${(1 - ease(lt / 0.25)) * 10}px)`,
           textShadow: "0 2px 12px rgba(0,0,0,0.9)",
           wordBreak: "auto-phrase" as React.CSSProperties["wordBreak"],
+          textWrap: "balance" as React.CSSProperties["textWrap"],
           lineBreak: "strict",
         }}
         lang="ja"

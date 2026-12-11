@@ -22,11 +22,9 @@ for k in range(len(idx) - 1):
         continue
     js = [j for j in range(i, idx[k + 1]) if key in norm(S[j]["text"])]
     if js and js[0] > i:
-        if len(S[i]["text"]) + sum(len(S[j]["text"]) for j in range(i + 1, js[0])) > 40:
-            # 答えまでが長い（約6秒超）なら、画面ごと答えの文へ移す（それまでは前の画面のまま）
+        # 画面ごと答えの文へ移す（それまでは前の画面のまま。「？」だけの画面は表示ミスに見えるため使わない）
+        if "scene" not in S[js[0]]:
             S[js[0]]["scene"] = S[i].pop("scene")
-        else:
-            sc["revealLine"] = js[0]
         n += 1
 json.dump(ep, open(p, "w"), ensure_ascii=False, indent=1)
 print("revealLine を付けた画面:", n)

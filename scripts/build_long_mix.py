@@ -47,7 +47,7 @@ for i, line in enumerate(ep["slides"]):
 
 # BGM：A,B,A,B… を4秒クロスフェードでつなぐ
 # 声の帯域（1〜3kHz）を少し削って、ナレーションとぶつからないようにする
-EQ = "equalizer=f=1800:t=q:w=1.2:g=-6,equalizer=f=400:t=q:w=1:g=-2"
+EQ = "equalizer=f=1800:t=q:w=1.2:g=-6,equalizer=f=550:t=q:w=1.6:g=-5,equalizer=f=250:t=q:w=1:g=-2"
 a, b = load(bgmA, EQ), load(bgmB, EQ)
 X = 4 * SR
 bed = np.zeros(N + max(len(a), len(b)), np.float32)
@@ -67,11 +67,11 @@ bed[:fade] *= np.linspace(0, 1, fade)
 bed[-fade:] *= np.linspace(1, 0, fade)
 # BGMの大きさを約-30dB相当にそろえる（ナレーションの下に薄く）
 rms = np.sqrt(np.mean(bed[: 60 * SR] ** 2)) + 1e-9
-bed *= 0.018 / rms  # Neonの指摘で -5dB（旧 0.032）
+bed *= 0.013 / rms  # Neonの指摘で 2回下げた（0.032 → 0.018 → 0.013）
 # ナレーション中はさらに約4dB下げる（ダッキング、0.4秒でなめらかに）
 duck = np.ones(N, np.float32)
 for st, d in zip(tm["starts"], tm["durs"]):
-    duck[int(st * SR) : int((st + d) * SR)] = 0.63
+    duck[int(st * SR) : int((st + d) * SR)] = 0.5
 k = int(0.4 * SR)
 c = np.concatenate([[0.0], np.cumsum(duck, dtype=np.float64)])
 idx = np.arange(N)
