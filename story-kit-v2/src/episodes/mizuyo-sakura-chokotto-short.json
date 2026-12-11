@@ -57,8 +57,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "川ぞいの道で\nお願いね",
-   "speech": "かわぞいの道でお願いね",
+   "text": "川ぞいをゆっくり\nお願いできる？",
+   "speech": "かわぞいを、ゆっくり、おねがいできる？",
    "seconds": 1.4,
    "bg": "bg_kawazoi.jpg",
    "speaker": 14,
@@ -103,8 +103,8 @@
   {
    "type": "story",
    "cap": "pink",
-   "text": "また\n遠回りか…",
-   "speech": "またとおまわりか…",
+   "text": "また遠回りかよ…\n稼ぎ時なのに",
+   "speech": "また、とおまわりかよ。かせぎどきなのに",
    "seconds": 1.4,
    "fx": "gloom",
    "layers": [
@@ -136,8 +136,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "タクシー運転手\n38歳",
-   "speech": "タクシーうんてんしゅ、さんじゅうはっさい",
+   "text": "ノルマ未達の俺は\nメーターしか見ない",
+   "speech": "ノルマみたつの、おれは、メーターしか見ない",
    "seconds": 1.4,
    "bg": "bg_town_evening.jpg",
    "layers": [
@@ -170,92 +170,6 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "2年前 会社が\nつぶれた",
-   "speech": "にねんまえにかいしゃがつぶれて、このしごとをはじめた",
-   "seconds": 1.4,
-   "fx": "gloom",
-   "layers": [
-    {
-     "src": "hi/unten_cry.png",
-     "x": 540,
-     "y": 891,
-     "w": 980,
-     "srcW": 950,
-     "char": true,
-     "enter": "none"
-    }
-   ],
-   "shot": "bust"
-  },
-  {
-   "type": "story",
-   "cap": "navy",
-   "text": "売上は\nノルマの8割",
-   "speech": "うりあげは、ノルマのはちわり",
-   "seconds": 1.4,
-   "fx": "burstRed",
-   "layers": [
-    {
-     "src": "hi/unten_cry.png",
-     "x": 540,
-     "y": 891,
-     "w": 980,
-     "srcW": 950,
-     "char": true,
-     "enter": "none"
-    }
-   ],
-   "se": {
-    "file": "gogogogo1.mp3",
-    "at": 0,
-    "volume": 0.45
-   },
-   "camera": "shake",
-   "shot": "anger"
-  },
-  {
-   "type": "story",
-   "cap": "navy",
-   "text": "足りなければ\n昼の担当を外される",
-   "speech": "こんげつたりなければ、ひるのたんとうをはずされる",
-   "seconds": 1.4,
-   "fx": "gloom",
-   "layers": [
-    {
-     "src": "hi/unten_cry.png",
-     "x": 540,
-     "y": 891,
-     "w": 980,
-     "srcW": 950,
-     "char": true,
-     "enter": "none"
-    }
-   ],
-   "shot": "bust"
-  },
-  {
-   "type": "story",
-   "cap": "navy",
-   "text": "見ているのは\nメーターだけ",
-   "speech": "けしきなんてみたことがない。みているのはメーターだけだ",
-   "seconds": 1.4,
-   "bg": "bg_town_evening.jpg",
-   "layers": [
-    {
-     "src": "hi/unten_angry.png",
-     "x": 540,
-     "y": 891,
-     "w": 980,
-     "srcW": 950,
-     "char": true,
-     "enter": "none"
-    }
-   ],
-   "shot": "bust"
-  },
-  {
-   "type": "story",
-   "cap": "navy",
    "text": "毎週水曜の昼\n病院の前で",
    "speech": "そんなおれを、まいしゅうすいようのひる、びょういんのまえでまっているきゃくがいる",
    "seconds": 1.4,
@@ -281,8 +195,8 @@
   {
    "type": "story",
    "cap": "pink",
-   "text": "まっすぐなら10分\n川ぞいだと25分",
-   "speech": "まっすぐならじゅっぷんですよ。かわぞいだと、にじゅうごふんかかります",
+   "text": "10分の距離を\n徐行で30分",
+   "speech": "じゅっぷんの、きょりを、じょこうで、さんじゅっぷん",
    "seconds": 1.4,
    "bg": "bg_kawazoi.jpg",
    "layers": [
@@ -378,8 +292,8 @@
   {
    "type": "story",
    "cap": "pink",
-   "text": "駅前で回した方が\n稼げるのに…",
-   "speech": "かわぞいはこむ。えきまえでまわしたほうが、よっぽどかせげるのに…",
+   "text": "この時間で駅前なら\n3組は乗せられる",
+   "speech": "このじかんで、えきまえなら、さんくみは、のせられる",
    "seconds": 1.4,
    "fx": "gloom",
    "layers": [
@@ -469,8 +383,8 @@
   {
    "type": "story",
    "cap": "pink",
-   "text": "急いでるんで\nこっちが早いです",
-   "speech": "急いでるんでこっちが早いです",
+   "text": "今日 混んでるんで\nこっちにしますね",
+   "speech": "きょう、こんでるんで、こっちにしますね",
    "seconds": 1.4,
    "fx": "burstRed",
    "layers": [
@@ -770,8 +684,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "おばあさんは\n来なかった",
-   "speech": "でも、おばあさんはこなかった",
+   "text": "次の水曜 病院前\nおばあさんは来ない",
+   "speech": "つぎのすいよう、びょういんまえ。おばあさんは、こない",
    "seconds": 1.4,
    "bg": "bg_byoin_soto.jpg",
    "layers": [
@@ -794,9 +708,29 @@
   },
   {
    "type": "story",
+   "cap": "navy",
+   "text": "メモ帳を握りしめ\nロビーで探した",
+   "speech": "メモちょうを、にぎりしめ、ロビーで、さがした",
+   "seconds": 1.4,
+   "bg": "bg_byoin_soto.jpg",
+   "layers": [
+    {
+     "src": "hi/unten_cry.png",
+     "x": 540,
+     "y": 891,
+     "w": 980,
+     "srcW": 950,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
    "cap": "green",
-   "text": "あら…\n見られちゃったわね",
-   "speech": "あら…みられちゃったわね",
+   "text": "あら… 運転手さん\n見られちゃったのね",
+   "speech": "あら、うんてんしゅさん。見られちゃったのね",
    "seconds": 1.4,
    "bg": "bg_byoin_soto.jpg",
    "speaker": 14,
@@ -1198,8 +1132,37 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "自分の財布から\n払って",
-   "speech": "そのひ、おれはじぶんのさいふからりょうきんをだして、メーターをたおした",
+   "text": "小銭を出す手を\nそっと止めた",
+   "speech": "こぜにを、だす手を、そっと、とめた",
+   "seconds": 1.4,
+   "bg": "bg_sakura_namiki.jpg",
+   "layers": [
+    {
+     "src": "hi/unten_laugh.png",
+     "x": 600,
+     "y": 1017,
+     "w": 860,
+     "srcW": 950,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "taxi.png",
+     "x": 290,
+     "y": 620,
+     "w": 420,
+     "srcW": 987,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "先週の おわびです\n今日は ゆっくり",
+   "speech": "せんしゅうの、おわびです。きょうは、ゆっくり",
    "seconds": 1.4,
    "bg": "bg_sakura_namiki.jpg",
    "layers": [
@@ -1336,8 +1299,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "4月の水曜\n病院の前に…",
-   "speech": "しがつのすいよう。びょういんのまえに、もうおばあさんのすがたはなかった",
+   "text": "4月の水曜 病院前\nもう姿はなかった",
+   "speech": "しがつの、すいよう。びょういんまえに、もう、すがたはなかった",
    "seconds": 1.4,
    "bg": "bg_byoin_soto.jpg",
    "layers": [
@@ -1377,8 +1340,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "それでも水曜の昼\n少しだけ川ぞいを",
-   "speech": "それでもすいようのひる、きゃくがいないときだけ、すこしだけかわぞいをはしる",
+   "text": "それでも水曜の昼は\n回送にして川ぞいへ",
+   "speech": "それでも、すいようのひるは、かいそうにして、かわぞいへ",
    "seconds": 1.4,
    "bg": "bg_kawazoi.jpg",
    "layers": [
@@ -1397,8 +1360,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "葉桜の道を\nメーターを止めて",
-   "speech": "はざくらになったなみきみちを、メーターをとめたまま、ゆっくりぬけていく",
+   "text": "メーターじゃなく\n葉桜を見上げながら",
+   "speech": "メーターじゃなく、はざくらを、みあげながら",
    "seconds": 1.4,
    "bg": "bg_kawazoi.jpg",
    "fx": "sparkle",
