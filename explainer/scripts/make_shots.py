@@ -358,6 +358,7 @@ def scatter():
     <div data-anchor=top style='position:absolute;left:{px(85) - 10:.0f}px;top:{T:.0f}px;width:{px(X1) - px(85) + 20:.0f}px;height:{py(2500) - T:.0f}px'></div>
     <div data-anchor=low style='position:absolute;left:{px(20):.0f}px;top:{py(1300):.0f}px;width:{px(56) - px(20):.0f}px;height:{py(150) - py(1300):.0f}px'></div>
     <div data-anchor=xaxis style='position:absolute;left:{L:.0f}px;top:{T + PH + 6:.0f}px;width:{PW:.0f}px;height:80px'></div>
+    <div data-anchor=stall style='position:absolute;left:{px(85) - 10:.0f}px;top:{py(1800):.0f}px;width:{px(X1) - px(85) + 20:.0f}px;height:{py(700) - py(1800):.0f}px'></div>
     <div class=ft>再生数3,000回以上の{n_hi}本のうち{n_hi85}本が維持率85%以上 / YouTube Analytics（〜2026/12/8）</div>"""
     css = """body { background: #FFFFFF; font-family: R; color: #3A3029; }
     svg text { font-family: R; font-weight: 800; font-size: 20px; fill: #6B5E52; }
