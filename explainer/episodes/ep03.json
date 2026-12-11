@@ -76,24 +76,42 @@
               {"label": "1回目", "value": 5.2},
               {"label": "2回目", "value": 6.4},
               {"label": "3回目", "value": 6.8},
-              {"label": "4回目", "q": true, "value": 8}
+              {"label": "4回目", "value": 7.3},
+              {"label": "5回目", "value": 7.4},
+              {"label": "6回目", "value": 7.3},
+              {"label": "最終版", "q": true, "value": 7.1}
             ],
             "line": {"value": 8, "label": "ゴール 8点", "left": true}
           },
           "mark": "line"
         },
         {
-          "text": "{4回目}の点数は…",
-          "say": "4回目の点数は、",
+          "text": "{最終版}の点数は…",
+          "say": "最終版の点数は、",
           "pose": "think",
           "pre": 4,
           "bgmCut": true,
           "sfx": [{"name": "drum-roll1", "len": 56, "rel": 0.45}]
         },
         {
-          "text": "{4回目}の点数は、まだ採点中です",
-          "say": "4回目の点数は、まだ採点中です。",
-          "pose": "think"
+          "text": "{7.1点}",
+          "say": "7.1点。",
+          "pose": "surprise",
+          "pre": 12,
+          "mark": "open",
+          "bgmCut": true,
+          "sfx": [{"name": "tin1", "len": 50}],
+          "hold": 4
+        },
+        {
+          "text": "まだ{8点}には届きませんでした",
+          "say": "まだ、8点には届きませんでした。",
+          "pose": "trouble"
+        },
+        {
+          "text": "しかも減点の理由は「{最後に点数を言っていない}」",
+          "say": "しかも、減点の理由は、最後に点数を言っていない。",
+          "pose": "surprise"
         },
         {
           "text": "この工作室では、出す前に{AIに採点}させています",
@@ -109,7 +127,7 @@
         {
           "text": "8つの項目で、{10点満点}",
           "say": "8つの項目で、10点満点。",
-          "focus": "@total",
+          "focus": [0.25, 0.22, 1.9],
           "box": "@total",
           "pose": "finger"
         },
@@ -203,14 +221,14 @@
                 "label": "感動の話 {歴代1位}",
                 "sub": "公開22時間で10,488回",
                 "volume": 0.55,
-                "len": 105
+                "len": 82
               }
             ]
           }
         },
         {
           "text": "（実際のショートの冒頭）",
-          "silent": 104,
+          "silent": 84,
           "active": 0,
           "pose": "think",
           "bgmCut": true,
@@ -266,14 +284,14 @@
                 "label": "{7.2点}の台本",
                 "sub": "12回書き直した",
                 "volume": 0.55,
-                "len": 105
+                "len": 82
               },
               {
                 "src": "shots/short_ichiban.mp4",
                 "label": "{6.1点}の台本",
                 "sub": "歴代1位",
                 "volume": 0.55,
-                "len": 105
+                "len": 82
               }
             ]
           }
@@ -406,21 +424,21 @@
         {
           "text": "{8つの項目}を、10点満点でつけてもらう",
           "say": "8つの項目を、10点満点でつけてもらう。",
-          "focus": "@items",
+          "focus": [0.25, 0.7, 2.0],
           "box": "@items",
           "pose": "finger"
         },
         {
           "text": "コツは、{時刻つき}で直し方を出させること",
           "say": "コツは、時刻つきで、直し方を出させること。",
-          "focus": "@time",
+          "focus": [0.75, 0.66, 2.0],
           "box": "@time",
           "pose": "point"
         },
         {
           "text": "それと、「{甘くしないで}」と書くこと",
           "say": "それと、甘くしないで、と書くこと。",
-          "focus": "@strict",
+          "focus": [0.75, 0.58, 2.0],
           "box": "@strict",
           "pose": "smug"
         },
