@@ -86,6 +86,11 @@ def post(path, js=None):
     return urllib.request.urlopen(req, timeout=300).read()
 
 
+def vkey(text, v):
+    import hashlib
+    return hashlib.md5(json.dumps([text, v.get("speaker"), v.get("speed", 0.9), v.get("pitch", 0), v.get("intonation", 0.9)], ensure_ascii=False).encode()).hexdigest()[:16]
+
+
 def speak(text, v, out):
     if out.exists() and out.stat().st_size > 1000:
         return
@@ -193,7 +198,7 @@ def main():
         label = f"{sec['key']}　{sec['title']}" if sec["title"] else ""
         if sec["title"]:
             n += 1
-            items.append(dict(kind="title", text=f"{sec['key']}。{sec['title']}。", sec=sec, bg=bg, label="", wav=out / "voice" / f"{n:04d}.wav"))
+            items.append(dict(kind="title", text=f"{sec['key']}。{sec['title']}。", sec=sec, bg=bg, label="", wav=None))
         for kind, para in sec["paras"]:
             for kw, b in bgs[1:]:
                 if kw and kw in para:
@@ -201,8 +206,10 @@ def main():
             ss = sentences(para)
             for i, s in enumerate(ss):
                 n += 1
-                items.append(dict(kind=kind, text=s, sec=sec, bg=bg, label=label, wav=out / "voice" / f"{n:04d}.wav",
+                items.append(dict(kind=kind, text=s, sec=sec, bg=bg, label=label, wav=None,
                                   last=(i == len(ss) - 1)))
+    for it in items:
+        it["wav"] = out / "voice" / f"{vkey(it['text'], v)}.wav"
     print(len(items), "items,", sum(len(it["text"]) for it in items), "chars", flush=True)
     # 2) 声（2 本並行）
     def job(it):

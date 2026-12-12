@@ -1,0 +1,21 @@
+{"id": "kando-01", "script": "src/long/kando-01.md",
+ "bgm": "public/bgm/soshite_hoshi_245.mp3", "bgmCredit": "稿屋 隆「そして星になった」(OpenTracks 245)", "bgmVolume": 0.11,
+ "narrator": {"speaker": 20, "speed": 1.05, "pitch": -0.02, "intonation": 1.0},
+ "hero": "私",
+ "cast": {
+  "私": {"img": "setsu", "name": "節子", "speaker": 20, "speed": 1.05, "pitch": -0.02, "intonation": 1.1, "color": [255, 214, 170]},
+  "美穂": {"img": "miho", "speaker": 16, "speed": 1.05, "pitch": 0, "intonation": 1.1, "color": [255, 190, 210]},
+  "由美": {"img": "yumi", "speaker": 9, "speed": 1.05, "pitch": 0, "intonation": 1.1, "color": [200, 200, 255]},
+  "沙織": {"img": "saori", "speaker": 8, "speed": 1.08, "pitch": 0, "intonation": 1.1, "color": [190, 235, 200]},
+  "高橋": {"img": "taka", "speaker": 13, "speed": 1.0, "pitch": 0, "intonation": 1.0, "color": [180, 220, 255]}
+ },
+ "exprs": {"setsu": "smile cry laugh surprise", "miho": "smile angry cry surprise", "yumi": "angry surprise", "saori": "smile angry", "taka": "smile surprise"},
+ "sections": {
+  "つかみ": {"bgs": [["", "sl_mise.jpg"]], "other": "美穂"},
+  "第一章": {"bgs": [["", "sl_yugata.jpg"], ["面接の日に厨房", "sl_kitchen.jpg"], ["それから二年ほど", "sl_yugata.jpg"], ["引っ越す前の晩", "sl_living.jpg"], ["そしてきょねんの秋", "sl_mise.jpg"], ["私自身が若いころ", "sl_living.jpg"]]},
+  "第二章": {"bgs": [["", "sl_mise.jpg"], ["家でおまんじゅうを割る", "sl_living.jpg"], ["二度目に訪れた", "sl_mise.jpg"], ["商店街のベンチ", "sl_yugata.jpg"], ["あわてて戻って", "sl_mise.jpg"], ["厨房ののれんの奥", "sl_kitchen.jpg"], ["私は傘をそっと", "sl_yugata.jpg"]], "other": "沙織"},
+  "第三章": {"bgs": [["", "sl_living.jpg"]]},
+  "第四章": {"bgs": [["", "sl_yugata.jpg"], ["そっとガラス扉", "sl_mise.jpg"]], "other": "高橋"},
+  "第五章": {"bgs": [["", "sl_mise.jpg"], ["のれんをくぐりました", "sl_kitchen.jpg"]], "other": "美穂"},
+  "第六章": {"bgs": [["", "sl_yugata.jpg"], ["ある定休日", "sl_mise.jpg"]], "other": "美穂"}
+ }}

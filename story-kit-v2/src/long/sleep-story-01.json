@@ -1,0 +1,15 @@
+{"id": "sleep-story-01", "script": "src/long/sleep-story-01.md",
+ "bgm": "public/bgm/furishikiru_18041.mp3", "bgmCredit": "蒲鉾さちこ「降りしきる、白」(OpenTracks 18041)", "bgmVolume": 0.16,
+ "voice": {"speaker": 14, "speed": 0.9, "intonation": 0.9, "pitch": 0},
+ "sections": {
+  "オープニング": {"bgs": [["", "sl_yuki.jpg"]]},
+  "第一話": {"bgs": [["", "sl_kitchen.jpg"], ["昼休みの教室", "sl_kyoshitsu.jpg"], ["ある日の夕方、台所", "sl_kitchen.jpg"], ["次の日の昼休み", "sl_kyoshitsu.jpg"], ["梅雨が来て", "sl_kitchen.jpg"], ["障子から", "sl_living.jpg"], ["なつかしい台所に立ちました", "sl_kitchen.jpg"], ["お昼になり", "sl_living.jpg"]]},
+  "第二話": {"bgs": [["", "sl_eki.jpg"], ["都会でひとりぐらし", "sl_yoru.jpg"], ["次の朝、まだ空が暗い", "sl_densha.jpg"], ["ふるさとの駅に着いた", "sl_eki.jpg"], ["駅からの帰り道", "sl_tanbo.jpg"]]},
+  "第三話": {"bgs": [["", "sl_ame.jpg"], ["おとなになったある六月", "sl_nihonkaoku.jpg"], ["夕方になって祖母の家を出る", "sl_ame.jpg"]]},
+  "第四話": {"bgs": [["", "sl_yugata.jpg"], ["店のなかには", "sl_mise.jpg"], ["夜道を歩き", "sl_yoru.jpg"], ["次の日も、その次の日も", "sl_mise.jpg"], ["ある寒い冬の夜", "sl_yoru.jpg"], ["ガラス戸のなかに", "sl_mise.jpg"], ["はじめての給料日", "sl_yugata.jpg"], ["のれんをくぐり、ぼくは", "sl_mise.jpg"], ["のれんをくぐって通りへ", "sl_yugata.jpg"]]},
+  "第五話": {"bgs": [["", "sl_hatake.jpg"], ["都会でひとりぐらし", "sl_yoru.jpg"], ["父はむかしから農家", "sl_hatake.jpg"], ["子どものころは、実家の縁側", "sl_nihonkaoku.jpg"], ["ある夏の夜", "sl_yoru.jpg"], ["ひさしぶりに実家へ帰った", "sl_nihonkaoku.jpg"], ["母といっしょに畑", "sl_hatake.jpg"], ["電車の窓ぎわ", "sl_densha.jpg"], ["アパートにもどった", "sl_yoru.jpg"], ["いまも季節ごと", "sl_yoru.jpg"]]},
+  "第六話": {"bgs": [["", "sl_dote.jpg"], ["その遠回りの道のとちゅうに", "sl_take.jpg"], ["神社の木々がうしろへ", "sl_dote.jpg"], ["合格発表", "sl_gakko.jpg"], ["鳥居をくぐり", "sl_take.jpg"], ["帰りの車のなかで", "sl_yugata.jpg"], ["その夜、ふとんに入る", "sl_hoshizora.jpg"]]},
+  "第七話": {"bgs": [["", "sl_byoshitsu.jpg"], ["駅前にある洋菓子店", "sl_mise.jpg"], ["夕暮れの虫の声", "sl_byoin.jpg"], ["最初のうちは", "sl_byoshitsu.jpg"], ["次の夕方、わたしは駅前", "sl_byoshitsu.jpg"], ["無事に退院", "sl_living.jpg"]]},
+  "第八話": {"bgs": [["", "sl_kyoshitsu.jpg"], ["夕方、家の勉強机", "sl_shosai.jpg"], ["それでも先生は怒りません", "sl_kyoshitsu.jpg"], ["自分の机のうえで", "sl_shosai.jpg"], ["窓の外では、春の風", "sl_shosai.jpg"]]},
+  "エンディング": {"bgs": [["", "sl_hoshizora.jpg"]]}
+ }}
