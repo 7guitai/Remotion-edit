@@ -1,0 +1,385 @@
+{
+  "id": "db_index_v2",
+  "title": "データベースが速い理由。フルスキャンからB-Treeまで",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "speakerId": 13,
+  "speedScale": 1.12,
+  "bgmFile": "bgm/haguruma_no_yuuutsu.mp3",
+  "bgmVolume": 0.045,
+  "totalFrames": 0,
+  "thumbnail": {
+    "badge": "60秒 図解",
+    "topTitle": "DBが爆速な理由",
+    "subTitle": "フルスキャンからB-Treeまで",
+    "leftIcons": [
+      "disk",
+      "db"
+    ],
+    "leftLabels": [
+      "全件探索",
+      "B-Tree索引"
+    ],
+    "arrowLabel": "Index",
+    "kpiLabel": "100万件の検索回数",
+    "kpiBefore": "100万回",
+    "kpiAfter": "3回",
+    "kpiFootnote": "木の深さだけで一瞬で到達"
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "template": "TitleCover",
+      "sfx": "page",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "数百万件のデータから、なぜ一瞬で目的の行が見つかるのか？",
+          "speech": "数百万件のデータから、なぜ一瞬で目的の行が見つかるのか？",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "今回は、データベース高速化の核心「B-Treeインデックス」を図解します。",
+          "speech": "今回は、データベース高速化の核心、ビーツリーインデックスを図解します。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "eyebrow": "DATABASE ARCHITECTURE / 60s VISUAL",
+        "title": "データベースが速い理由",
+        "subtitle": "フルスキャンから B-Tree インデックスまで",
+        "badges": [
+          "フルスキャン",
+          "インデックス",
+          "B-Tree構造",
+          "ディスクI/O削減"
+        ]
+      }
+    },
+    {
+      "id": "S02",
+      "template": "TopologyFlow",
+      "chapter": "第1章 課題",
+      "heading": "インデックスがないと「全件スキャン」になる",
+      "sfx": "switch",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "索引がない表では、アプリからの検索ごとに先頭から1行ずつ確認します。",
+          "speech": "索引がない表では、アプリからの検索ごとに、先頭から1行ずつ確認します。",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "100万件あれば最悪100万回ディスクを読み、応答が極端に遅くなります。",
+          "speech": "100万件あれば、最悪100万回ディスクを読み、応答が極端に遅くなります。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "groups": [
+          {
+            "label": "Full Table Scan (O(N))",
+            "x": 540,
+            "y": 150,
+            "w": 920,
+            "h": 280,
+            "tone": "peach",
+            "beat": 1
+          }
+        ],
+        "nodes": [
+          {
+            "id": "app",
+            "icon": "server",
+            "label": "App Server",
+            "sublabel": "WHERE id = 782410",
+            "x": 220,
+            "y": 290,
+            "tone": "sky",
+            "beat": 1
+          },
+          {
+            "id": "db",
+            "icon": "db",
+            "label": "DB Engine",
+            "sublabel": "1行目から順に照合",
+            "x": 760,
+            "y": 290,
+            "tone": "peach",
+            "beat": 1
+          },
+          {
+            "id": "disk",
+            "icon": "disk",
+            "label": "Disk Storage",
+            "sublabel": "100万行を総当たり",
+            "x": 1280,
+            "y": 290,
+            "tone": "peach",
+            "beat": 2
+          }
+        ],
+        "edges": [
+          {
+            "from": "app",
+            "to": "db",
+            "label": "SQL Query",
+            "tone": "sky",
+            "packet": true,
+            "beat": 1
+          },
+          {
+            "from": "db",
+            "to": "disk",
+            "label": "全ページ読込み",
+            "tone": "peach",
+            "packet": true,
+            "beat": 2
+          }
+        ],
+        "thoughtBubble": {
+          "text": "データが増えるほど線形に遅くなる！",
+          "x": 1020,
+          "y": 84,
+          "beat": 2
+        },
+        "callout": {
+          "text": "ボトルネック：計算量 O(N) のディスク全件スキャン",
+          "tone": "peach",
+          "beat": 2
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "template": "AnatomyBox",
+      "chapter": "第2章 仕組み",
+      "heading": "B-Treeはデータを「多段の目次」に整理する",
+      "sfx": "pin",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "そこで登場するのが、キーを昇順に並べた多段の目次「B-Tree」です。",
+          "speech": "そこで登場するのが、キーを昇順に並べた多段の目次、ビーツリーです。",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "ルートから枝分かれをたどるだけで、不要な99%のデータを一気に除外できます。",
+          "speech": "ルートから枝分かれをたどるだけで、不要な99パーセントのデータを一気に除外できます。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "mode": "branchTree",
+        "rootLabel": "Root Page（全体の境界キー：200 / 500 / 800）",
+        "rootSublabel": "1ページあたり数百個の分岐キーを格納",
+        "rootTone": "peach",
+        "branches": [
+          {
+            "label": "Branch A（1〜200）",
+            "sublabel": "対象外のため即スキップ",
+            "metric": "読込なし",
+            "tone": "neutral",
+            "beat": 1
+          },
+          {
+            "label": "Branch B（201〜500）",
+            "sublabel": "対象外のため即スキップ",
+            "metric": "読込なし",
+            "tone": "neutral",
+            "beat": 1
+          },
+          {
+            "label": "Branch C（501〜800）",
+            "sublabel": "id=782410 が含まれる枝へ降下",
+            "metric": "Leafへ到達",
+            "tone": "mint",
+            "beat": 2
+          }
+        ],
+        "metricPill": "1回の分岐で探索範囲を 1/100 以下に絞り込む（計算量 O(log N)）"
+      }
+    },
+    {
+      "id": "S04",
+      "template": "SequenceDiagram",
+      "chapter": "第3章 探索フロー",
+      "heading": "100万件でもディスク読込みはわずか3回",
+      "sfx": "pon",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "実際の探索では、まずルート、次に中間ブランチ、最後にリーフページを読みます。",
+          "speech": "実際の探索では、まずルート、次に中間ブランチ、最後にリーフページを読みます。",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "たった3回のページ参照で、目的のレコード位置をピンポイントで特定します。",
+          "speech": "たった3回のページ参照で、目的のレコード位置をピンポイントで特定します。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "leftActor": {
+          "label": "DB Engine",
+          "sublabel": "Query Executor",
+          "icon": "db",
+          "tone": "sky"
+        },
+        "rightActor": {
+          "label": "B-Tree Storage",
+          "sublabel": "16KB Pages",
+          "icon": "disk",
+          "tone": "mint"
+        },
+        "phaseLabel": "Index Lookup",
+        "phaseTone": "sky",
+        "steps": [
+          {
+            "from": "left",
+            "to": "right",
+            "label": "1. Root Page を参照（500 < 782410）",
+            "sublabel": "1回目のI/O → 右のブランチへ",
+            "tone": "sky",
+            "beat": 1
+          },
+          {
+            "from": "left",
+            "to": "right",
+            "label": "2. Branch Page を参照（750 < 782410）",
+            "sublabel": "2回目のI/O → 該当リーフを特定",
+            "tone": "peach",
+            "beat": 1
+          },
+          {
+            "from": "left",
+            "to": "right",
+            "label": "3. Leaf Page から行ポインタを取得",
+            "sublabel": "3回目のI/O → 実データに即アクセス",
+            "tone": "mint",
+            "beat": 2
+          },
+          {
+            "from": "right",
+            "to": "left",
+            "label": "4. 目的レコードをミリ秒以下で返却",
+            "sublabel": "Result Row (1ms未満)",
+            "tone": "mint",
+            "dashed": true,
+            "beat": 2
+          }
+        ],
+        "statusNote": {
+          "text": "100万件の検索が「100万回 → 3回」のページ参照に劇的短縮",
+          "tone": "mint"
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "template": "PioneerProfile",
+      "chapter": "第4章 設計思想",
+      "heading": "ディスクの物理特性に合わせて生まれたB-Tree",
+      "sfx": "page",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "B-Treeは1970年にルドルフ・バイヤーらが、ディスクのページ単位読込みを最適化するため考案しました。",
+          "speech": "ビーツリーは1970年にルドルフバイヤーらが、ディスクのページ単位読込みを最適化するため考案しました。",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "木の深さを常に均一に保つため、データが増えても検索速度が安定します。",
+          "speech": "木の深さを常に均一に保つため、データが増えても検索速度が安定します。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "yearBadge": "1970 / Boeing Research",
+        "name": "Rudolf Bayer & Edward McCreight",
+        "role": "B-Tree インデックスの考案者",
+        "tone": "peach",
+        "bullets": [
+          "1ノードに数百キーを詰め、木の高さ（深さ）を3〜4段に抑える",
+          "全リーフが同じ深さに揃う平衡木で、最悪ケースの遅延を防止",
+          "実運用のB+Treeではリーフ同士を連結し、範囲検索も高速化"
+        ],
+        "diagramType": "btree_diagram",
+        "diagramCaption": "平衡多段構造（B+Tree）：深さ3段で数百万件をカバー"
+      }
+    },
+    {
+      "id": "S06",
+      "template": "SummaryTable",
+      "chapter": "まとめ",
+      "heading": "課題と解決策の整理",
+      "sfx": "pin",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "最後に整理しましょう。全件スキャンの遅さは、多段の目次であるB-Treeで解決します。",
+          "speech": "最後に整理しましょう。全件スキャンの遅さは、多段の目次であるビーツリーで解決します。",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "更新コストとのバランスを見つつ、検索条件の列に適切にインデックスを貼ることが鍵です。",
+          "speech": "更新コストとのバランスを見つつ、検索条件の列に適切にインデックスを貼ることが鍵です。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "columns": [
+          "課題（ボトルネック）",
+          "B-Treeの仕組み",
+          "得られる効果"
+        ],
+        "rows": [
+          {
+            "problem": "全件スキャン O(N)",
+            "mechanism": "昇順キーの多段分岐",
+            "effect": "計算量 O(log N)",
+            "tone": "mint"
+          },
+          {
+            "problem": "膨大なディスクI/O",
+            "mechanism": "ページ単位の広幅ノード",
+            "effect": "100万件でも約3回",
+            "tone": "sky"
+          },
+          {
+            "problem": "範囲検索の遅さ",
+            "mechanism": "リーフ間の双方向連結",
+            "effect": "連続スキャン高速化",
+            "tone": "peach"
+          }
+        ],
+        "synthesisPill": "B-Tree = 「木の深さを極限まで浅くする」データベース高速化の定石"
+      }
+    }
+  ]
+}
