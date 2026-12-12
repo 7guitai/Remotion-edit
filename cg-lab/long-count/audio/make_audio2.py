@@ -88,7 +88,7 @@ for i, (l, s_) in enumerate(zip(TL["lines"], S["lines"])):
     idx = np.clip((st * SR).astype(int), 0, len(x) - 1)
     fol[i0:i1] += np.where(ok, x[idx], 0.0)
 vo = vo / np.abs(vo).max() * 0.85
-mix = vo + bg + se * 0.42 + fol * 0.6
+mix = vo + bg + se * 0.32 + fol * 0.6
 mix /= max(1, np.abs(mix).max() / 0.95)
 (R / "audio/out").mkdir(parents=True, exist_ok=True)
 sf.write(R / "audio/out/mix2.wav", np.stack([mix, mix], 1), SR)
