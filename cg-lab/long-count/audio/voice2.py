@@ -12,7 +12,7 @@ for ln in S["lines"]:
     with urllib.request.urlopen(urllib.request.Request(f"{URL}/audio_query?{q}", method="POST")) as r:
         query = json.load(r)
     query.update(speedScale=v["speed"], pitchScale=v["pitch"], intonationScale=v["intonation"],
-                 prePhonemeLength=0.0, postPhonemeLength=0.05, outputSamplingRate=48000)
+                 prePhonemeLength=(0.45 if ln["text"].startswith("……") else 0.0), postPhonemeLength=0.05, outputSamplingRate=48000)
     req = urllib.request.Request(f"{URL}/synthesis?speaker={v['speaker']}", data=json.dumps(query).encode(),
                                  headers={"Content-Type": "application/json"}, method="POST")
     p = out / f"{ln['id']}.wav"

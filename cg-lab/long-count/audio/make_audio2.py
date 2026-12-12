@@ -29,7 +29,7 @@ for k, (l, s) in enumerate(zip(TL["lines"], S["lines"])):
         SEV.setdefault(l["id"], []).append([name, round(max(0, t0), 3)])
 # BGM: 章ごとに定番曲を切りかえる（OpenTracks）。章の頭で0.6秒クロスフェード。ツッコミ（fx "stop"）の瞬間は0.8秒止める
 CH_BGM = {"オープニング": "nandeshou", "01": "kaeru", "02": "honwaka", "03": "nandeshou", "まとめ": "kaeru"}
-LEV = {"nandeshou": 1.0, "kaeru": 1.0, "honwaka": 0.85, "oikake": 0.5}
+LEV = {"nandeshou": 1.0, "kaeru": 1.0, "honwaka": 0.7, "oikake": 0.5}
 segs = []
 for l, s_ in zip(TL["lines"], S["lines"]):
     key = s_["chapter"].split(" ")[0]
@@ -59,8 +59,29 @@ for j, (l, s_) in enumerate(zip(LN, S["lines"])):
         g = np.zeros(i1 - i0); f = int(0.12 * SR); g[:f] = np.linspace(1, 0, f); r = int(0.4 * SR); g[-r:] = np.linspace(0, 1, r)
         bg[i0:i1] *= g[: len(bg[i0:i1])]
 bg = bg * 0.9 * (1 - 0.6 * np.clip(env * 3, 0, 1)) * fade
+# 実験映像の物の音（ショートの音から BGM を抜いた sfx.wav）。映像と同じ時刻の対応でたどる。遅いスローは鳴らさない
+fol = np.zeros(N); FSRC = {}
+demo = None; demoA = 0.0
+for i, (l, s_) in enumerate(zip(TL["lines"], S["lines"])):
+    if s_["slide"] and s_["demo"] != "keep" and not s_["demo"]:
+        demo = None
+    if s_["demo"] and s_["demo"] != "keep":
+        demo = s_["demo"]; demoA = l["a"]
+    t1 = TL["lines"][i + 1]["a"] if i + 1 < len(TL["lines"]) else TL["duration"]
+    if not demo or demo.get("rate", 1) < 0.45:
+        continue
+    src = demo["src"]
+    if src not in FSRC:
+        FSRC[src] = load(R / f"../{src}/audio/out/sfx.wav")
+    x = FSRC[src]
+    i0, i1 = int(l["a"] * SR), min(N, int(t1 * SR))
+    tt_ = np.arange(i0, i1) / SR - demoA
+    st = demo["from"] + tt_ * demo.get("rate", 1)
+    ok = st < demo["to"]
+    idx = np.clip((st * SR).astype(int), 0, len(x) - 1)
+    fol[i0:i1] += np.where(ok, x[idx], 0.0)
 vo = vo / np.abs(vo).max() * 0.85
-mix = vo + bg + se * 0.5
+mix = vo + bg + se * 0.5 + fol * 0.32
 mix /= max(1, np.abs(mix).max() / 0.95)
 (R / "audio/out").mkdir(parents=True, exist_ok=True)
 sf.write(R / "audio/out/mix2.wav", np.stack([mix, mix], 1), SR)
