@@ -26,7 +26,8 @@ const ArtifactPanel: React.FC<{ lines: string[]; at?: number[]; narration: Narra
 );
 
 
-const IconArt: React.FC<{ kind: "gears" | "grid" | "plug"; frame: number; fps: number }> = ({ kind, frame, fps }) => {
+const IconArt: React.FC<{ kind: "gears" | "grid" | "plug"; frame: number; fps: number; cue: number }> = ({ kind, frame, fps, cue }) => {
+  const cp = spring({ frame: Math.max(0, frame - cue), fps, config: { damping: 12, stiffness: 150 } });
   const p = spring({ frame: Math.max(0, frame - 4), fps, config: { damping: 15, stiffness: 120 } });
   const rot = frame * 0.8;
   const gear = (cx: number, cy: number, r: number, teeth: number, dir: number, fill: string, stroke: string) => (
@@ -47,16 +48,16 @@ const IconArt: React.FC<{ kind: "gears" | "grid" | "plug"; frame: number; fps: n
           <g>
             <rect x={268} y={28} width={120} height={120} rx={8} fill="#fff" stroke={COLORS.frameStroke} strokeWidth={2} />
             {["1  1", "2  4", "3  9", "4 16", "5 52"].map((t, i) => (
-              <text key={i} x={290} y={52 + i * 22} fontFamily={FONTS.mono} fontSize={18} fill={i === 4 ? COLORS.peachText : COLORS.ink} fontWeight={i === 4 ? 700 : 500}>{t}</text>
+              <text key={i} x={278} y={50 + i * 23} fontFamily={FONTS.mono} fontSize={23} fill={i === 4 ? COLORS.peachText : COLORS.ink} fontWeight={i === 4 ? 700 : 500}>{t}</text>
             ))}
-            <line x1={330} y1={138} x2={372} y2={126} stroke={COLORS.peachStroke} strokeWidth={4} />
-            <line x1={330} y1={126} x2={372} y2={138} stroke={COLORS.peachStroke} strokeWidth={4} />
+            <circle cx={350} cy={134} r={20} fill="none" stroke="#c0392b" strokeWidth={4} opacity={cp} />
+            <text x={378} y={150} fontFamily={FONTS.sans} fontWeight={900} fontSize={30} fill="#c0392b" opacity={cp}>×</text>
           </g>
         </>
       )}
       {kind === "grid" && (
         <>
-          <rect x={30} y={20} width={250} height={132} rx={6} fill="#fff" stroke={COLORS.skyStroke} strokeWidth={2} />
+          <rect x={30} y={20} width={250} height={132} rx={6} fill="#fff" stroke={COLORS.skyStroke} strokeWidth={3} />
           {[0, 1, 2, 3].map((r) => (
             <line key={r} x1={30} y1={53 + r * 33} x2={280} y2={53 + r * 33} stroke={COLORS.gridLine} strokeWidth={1.5} />
           ))}
@@ -64,13 +65,18 @@ const IconArt: React.FC<{ kind: "gears" | "grid" | "plug"; frame: number; fps: n
             <line key={x} x1={x} y1={20} x2={x} y2={152} stroke={COLORS.gridLine} strokeWidth={1.5} />
           ))}
           {["1", "2", "3"].map((t, i) => (
-            <text key={i} x={52} y={78 + i * 33} fontFamily={FONTS.mono} fontSize={18} fill={COLORS.skyText}>{t}</text>
+            <text key={i} x={50} y={81 + i * 33} fontFamily={FONTS.mono} fontSize={26} fontWeight={700} fill={COLORS.skyText}>{t}</text>
           ))}
           {["×", "+", "÷"].map((t, i) => (
-            <text key={i} x={122} y={78 + i * 33} fontFamily={FONTS.mono} fontSize={20} fill={COLORS.ink}>{t}</text>
+            <text key={i} x={118} y={82 + i * 33} fontFamily={FONTS.mono} fontSize={30} fontWeight={700} fill={COLORS.ink}>{t}</text>
           ))}
-          <text x={300} y={80} fontSize={56} fill={COLORS.skyStroke}>♪</text>
-          <text x={350} y={120} fontSize={44} fill={COLORS.mintStroke}>♫</text>
+          {["B1", "B3", "B5"].map((t, i) => (
+            <text key={i} x={196} y={81 + i * 33} fontFamily={FONTS.mono} fontSize={24} fill={COLORS.ink}>{t}</text>
+          ))}
+          <g opacity={cp} transform={`translate(0 ${(1 - cp) * 20})`}>
+            <text x={300} y={80} fontSize={64} fill={COLORS.skyStroke}>♪</text>
+            <text x={350} y={124} fontSize={52} fill={COLORS.mintStroke}>♫</text>
+          </g>
         </>
       )}
       {kind === "plug" && (
@@ -82,7 +88,8 @@ const IconArt: React.FC<{ kind: "gears" | "grid" | "plug"; frame: number; fps: n
             ))
           )}
           <path d={`M 66 44 C 120 ${10 + 30 * Math.sin(frame / 20)}, 200 140, 230 100`} stroke={COLORS.peachStroke} strokeWidth={5} fill="none" strokeLinecap="round" />
-          <path d="M 148 72 C 200 20, 280 40, 312 128" stroke={COLORS.skyStroke} strokeWidth={5} fill="none" strokeLinecap="round" />
+          <path d={`M 148 72 C 200 20, 280 40, ${312 + 41 * cp} ${128 - 84 * cp}`} stroke={COLORS.skyStroke} strokeWidth={6} fill="none" strokeLinecap="round" />
+          <circle cx={312 + 41 * cp} cy={128 - 84 * cp} r={10} fill={COLORS.skyStroke} />
           <path d="M 107 128 C 160 160, 300 150, 353 72" stroke={COLORS.mintStroke} strokeWidth={5} fill="none" strokeLinecap="round" />
         </>
       )}
@@ -418,7 +425,7 @@ export const PioneerProfile: React.FC<Props> = ({ data, beat2Frame, narration })
             <BTreeMiniDiagram frame={frame} beat2Frame={beat2Frame} />
           ) : data.diagramType !== "cdn_map" ? (
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
-              {data.icon && <IconArt kind={data.icon} frame={frame} fps={fps} />}
+              {data.icon && <IconArt kind={data.icon} frame={frame} fps={fps} cue={data.iconAt !== undefined ? atFrame(narration ?? [], data.iconAt, 0) + 6 : 99999} />}
               <ArtifactPanel lines={data.artifact?.lines ?? [data.yearBadge, "↓", data.name]} at={data.artifact?.at} narration={narration ?? []} frame={frame} fps={fps} />
             </div>
           ) : (

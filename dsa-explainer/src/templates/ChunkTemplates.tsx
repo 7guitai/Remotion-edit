@@ -302,7 +302,7 @@ export const SearchHook: React.FC<{ data: SearchHookData; narration: NarrationCh
 
 // ---------------- NumeralCompare ----------------
 export interface NumeralCompareData {
-  left: { title: string; lines: string[]; note: string; at?: number };
+  left: { title: string; lines: string[]; note: string; at?: number; countAt?: number };
   right: { title: string; lines: string[]; note: string; at?: number };
   takeaway?: { text: string; at?: number };
 }
@@ -321,7 +321,17 @@ export const NumeralCompare: React.FC<{ data: NumeralCompareData; narration: Nar
           {side.lines.map((l, i) => {
             const lp = stepLines ? interpolate(frame, [start + 10 + i * 9, start + 18 + i * 9], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 1;
             if (l === "---") return <div key={i} style={{ width: 230, height: 3, backgroundColor: COLORS.ink, margin: "6px 0", opacity: lp }} />;
-            return <div key={i} style={{ fontFamily: FONTS.mono, fontSize: 56, lineHeight: 1.12, color: COLORS.ink, whiteSpace: "pre", opacity: lp }}>{l}</div>;
+            const sc = (side as { countAt?: number }).countAt;
+            let hi = false;
+            if (sc !== undefined) {
+              const cs = atFrame(narration, sc, 0);
+              if (frame >= cs) {
+                const seq = side.lines.map((x, k) => (x.trim() === "…" ? -1 : k)).filter((k) => k >= 0);
+                const step = Math.floor((frame - cs) / 12);
+                hi = step < seq.length * 3 ? seq[step % seq.length] === i : i === seq[seq.length - 1];
+              }
+            }
+            return <div key={i} style={{ fontFamily: FONTS.mono, fontSize: 56, lineHeight: 1.12, color: hi ? t.text : COLORS.ink, backgroundColor: hi ? t.bg : "transparent", borderRadius: 8, padding: "0 14px", whiteSpace: "pre", opacity: lp }}>{l}</div>;
           })}
         </div>
         <div style={{ borderTop: `1.5px dashed ${t.stroke}`, padding: "14px 20px", fontFamily: FONTS.sans, fontWeight: 700, fontSize: 30, color: t.text, textAlign: "center" }}>{side.note}</div>

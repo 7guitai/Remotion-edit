@@ -149,6 +149,7 @@ export interface AnatomyBoxData {
 export interface PioneerProfileData {
   bulletsAt?: number[];
   icon?: "gears" | "grid" | "plug";
+  iconAt?: number;
   yearBadge: string;
   name: string;
   role: string;
