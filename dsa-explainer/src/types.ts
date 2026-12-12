@@ -181,7 +181,9 @@ export type SceneTemplateType =
   | "BigStatement"
   | "Timeline"
   | "StepTrace"
-  | "BruteCount";
+  | "BruteCount"
+  | "SearchHook"
+  | "NumeralCompare";
 
 export interface SceneItem {
   id: string;

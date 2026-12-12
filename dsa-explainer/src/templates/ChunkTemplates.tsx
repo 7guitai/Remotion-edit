@@ -217,7 +217,7 @@ export const BruteCount: React.FC<{ data: BruteCountData; narration: NarrationCh
         </div>
       </div>
       <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", gap: 16, opacity: frame >= start ? 1 : 0 }}>
-        <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 32, color: COLORS.muted }}>割り算した回数</div>
+        <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 32, color: COLORS.muted }}>試した候補の数</div>
         <div style={{ fontFamily: FONTS.mono, fontSize: 150, lineHeight: 1, color: done ? TONES.mint.text : TONES.peach.text }}>{tried}</div>
         <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 30, color: COLORS.ink, textAlign: "center", lineHeight: 1.5 }}>
           {data.a} ÷ <span style={{ fontFamily: FONTS.mono }}>{Math.max(current, data.to)}</span>
@@ -226,10 +226,119 @@ export const BruteCount: React.FC<{ data: BruteCountData; narration: NarrationCh
         </div>
         {done && (
           <div style={{ marginTop: 10, fontFamily: FONTS.black, fontWeight: 900, fontSize: 38, color: TONES.mint.text, backgroundColor: TONES.mint.bg, border: `2.5px solid ${TONES.mint.stroke}`, borderRadius: 12, padding: "10px 28px", transform: `scale(${interpolate(dp, [0, 1], [0.8, 1])})`, opacity: dp, textAlign: "center" }}>
-            {total}回目でやっと「{data.to}」
+            {total}個目でやっと「{data.to}」
           </div>
         )}
       </div>
+    </div>
+  );
+};
+
+// ---------------- SearchHook ----------------
+export interface SearchHookData {
+  query: string;
+  time: string;
+  pages: string;
+  pagesAt?: number;
+  teaser: { label: string; before: string; after: string; at?: number };
+  footer?: { text: string; at?: number };
+}
+
+export const SearchHook: React.FC<{ data: SearchHookData; narration: NarrationChunk[] }> = ({ data, narration }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const typed = Math.floor(interpolate(frame, [6, 6 + data.query.length * 3], [0, data.query.length], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+  const doneTyping = 6 + data.query.length * 3;
+  const resP = spring({ frame: Math.max(0, frame - doneTyping - 6), fps, config: { damping: 14, stiffness: 150 } });
+  const pagesStart = atFrame(narration, data.pagesAt ?? 1, 1);
+  const pp = interpolate(frame, [pagesStart, pagesStart + 40], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const tStart = atFrame(narration, data.teaser.at ?? 3, 3);
+  const tp = spring({ frame: Math.max(0, frame - tStart), fps, config: { damping: 14, stiffness: 140 } });
+  const strike = interpolate(frame, [tStart + 30, tStart + 45], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const ap = spring({ frame: Math.max(0, frame - tStart - 40), fps, config: { damping: 10, stiffness: 170 } });
+  const fStart = data.footer ? atFrame(narration, data.footer.at ?? 4, 4) : 99999;
+  const fp = spring({ frame: Math.max(0, frame - fStart), fps, config: { damping: 15, stiffness: 140 } });
+  const cursorOn = Math.floor(frame / 15) % 2 === 0;
+  // page grid (stacked docs)
+  const docs = 40;
+  const shownDocs = Math.round(pp * docs);
+  return (
+    <div style={{ position: "absolute", top: 110, bottom: 230, left: 130, right: 130, display: "flex", gap: 50, alignItems: "center" }}>
+      <div style={{ flex: 1.2, display: "flex", flexDirection: "column", gap: 26 }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 18, backgroundColor: COLORS.white, border: `2.5px solid ${COLORS.ink}`, borderRadius: 999, padding: "20px 34px", boxShadow: "0 5px 0 rgba(42,39,36,0.1)" }}>
+          <svg width={40} height={40} viewBox="0 0 40 40"><circle cx={17} cy={17} r={11} stroke={COLORS.ink} strokeWidth={3.5} fill="none" /><line x1={25} y1={25} x2={35} y2={35} stroke={COLORS.ink} strokeWidth={4} strokeLinecap="round" /></svg>
+          <span style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 44, color: COLORS.ink }}>{data.query.slice(0, typed)}<span style={{ opacity: cursorOn && typed < data.query.length + 1 ? 1 : 0 }}>|</span></span>
+        </div>
+        <div style={{ display: "flex", alignItems: "baseline", gap: 18, opacity: resP, transform: `translateY(${interpolate(resP, [0, 1], [10, 0])}px)`, paddingLeft: 20 }}>
+          <span style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 30, color: COLORS.muted }}>検索結果まで</span>
+          <span style={{ fontFamily: FONTS.black, fontWeight: 900, fontSize: 96, color: TONES.mint.text }}>{data.time}</span>
+        </div>
+        <div style={{ display: "flex", alignItems: "center", gap: 24, opacity: pp > 0 ? 1 : 0, paddingLeft: 20 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(10, 22px)", gap: 6 }}>
+            {Array.from({ length: docs }).map((_, i) => (
+              <div key={i} style={{ width: 22, height: 28, borderRadius: 3, border: `1.5px solid ${TONES.sky.stroke}`, backgroundColor: i < shownDocs ? TONES.sky.bg : "transparent", opacity: i < shownDocs ? 1 : 0.15 }} />
+            ))}
+          </div>
+          <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 38, color: TONES.sky.text }}>{data.pages}<br /><span style={{ fontSize: 26, color: COLORS.muted }}>から一瞬で選ぶ</span></div>
+        </div>
+      </div>
+      <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", gap: 22, opacity: tp, transform: `scale(${interpolate(tp, [0, 1], [0.92, 1])})`, backgroundColor: COLORS.white, border: `2px solid ${COLORS.frameStroke}`, borderRadius: 16, padding: "30px 24px", boxShadow: "0 5px 0 rgba(42,39,36,0.08)" }}>
+        <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 30, color: COLORS.muted, textAlign: "center" }}>{data.teaser.label}</div>
+        <div style={{ position: "relative", fontFamily: FONTS.black, fontWeight: 900, fontSize: 84, color: TONES.peach.text }}>
+          {data.teaser.before}
+          <div style={{ position: "absolute", left: -6, right: -6, top: "52%", height: 7, backgroundColor: TONES.peach.stroke, transformOrigin: "left", transform: `scaleX(${strike})` }} />
+        </div>
+        <div style={{ fontFamily: FONTS.sans, fontSize: 40, color: COLORS.muted, opacity: ap }}>↓</div>
+        <div style={{ fontFamily: FONTS.black, fontWeight: 900, fontSize: 120, color: TONES.mint.text, opacity: ap, transform: `scale(${interpolate(ap, [0, 1], [0.7, 1])})` }}>{data.teaser.after}</div>
+      </div>
+      {data.footer && (
+        <div style={{ position: "absolute", bottom: -36, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: fp, transform: `translateY(${interpolate(fp, [0, 1], [12, 0])}px)` }}>
+          <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 34, color: TONES.peach.text, backgroundColor: TONES.peach.bg, border: `2px solid ${TONES.peach.stroke}`, borderRadius: 999, padding: "10px 34px" }}>{data.footer.text}</div>
+        </div>
+      )}
+    </div>
+  );
+};
+
+// ---------------- NumeralCompare ----------------
+export interface NumeralCompareData {
+  left: { title: string; lines: string[]; note: string; at?: number };
+  right: { title: string; lines: string[]; note: string; at?: number };
+  takeaway?: { text: string; at?: number };
+}
+
+export const NumeralCompare: React.FC<{ data: NumeralCompareData; narration: NarrationChunk[] }> = ({ data, narration }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const panel = (side: NumeralCompareData["left"], tone: AccentTone, idx: number, stepLines: boolean) => {
+    const start = atFrame(narration, side.at, idx);
+    const p = spring({ frame: Math.max(0, frame - start), fps, config: { damping: 15, stiffness: 140 } });
+    const t = TONES[tone];
+    return (
+      <div style={{ flex: 1, backgroundColor: COLORS.white, border: `2.5px solid ${t.stroke}`, borderRadius: 14, overflow: "hidden", opacity: p, transform: `translateY(${interpolate(p, [0, 1], [16, 0])}px)`, boxShadow: "0 5px 0 rgba(42,39,36,0.08)", display: "flex", flexDirection: "column" }}>
+        <div style={{ backgroundColor: t.bg, borderBottom: `2px solid ${t.stroke}`, padding: "16px 28px", fontFamily: FONTS.sans, fontWeight: 700, fontSize: 36, color: t.text, textAlign: "center" }}>{side.title}</div>
+        <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "18px 0" }}>
+          {side.lines.map((l, i) => {
+            const lp = stepLines ? interpolate(frame, [start + 10 + i * 9, start + 18 + i * 9], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 1;
+            if (l === "---") return <div key={i} style={{ width: 230, height: 3, backgroundColor: COLORS.ink, margin: "6px 0", opacity: lp }} />;
+            return <div key={i} style={{ fontFamily: FONTS.mono, fontSize: 56, lineHeight: 1.12, color: COLORS.ink, whiteSpace: "pre", opacity: lp }}>{l}</div>;
+          })}
+        </div>
+        <div style={{ borderTop: `1.5px dashed ${t.stroke}`, padding: "14px 20px", fontFamily: FONTS.sans, fontWeight: 700, fontSize: 30, color: t.text, textAlign: "center" }}>{side.note}</div>
+      </div>
+    );
+  };
+  const tkStart = data.takeaway ? atFrame(narration, data.takeaway.at, 3) : 99999;
+  const tk = spring({ frame: Math.max(0, frame - tkStart), fps, config: { damping: 15, stiffness: 140 } });
+  return (
+    <div style={{ position: "absolute", top: 120, bottom: 200, left: 200, right: 200, display: "flex", flexDirection: "column", gap: 22 }}>
+      <div style={{ flex: 1, display: "flex", gap: 40 }}>
+        {panel(data.left, "peach", 0, false)}
+        {panel(data.right, "mint", 1, true)}
+      </div>
+      {data.takeaway && (
+        <div style={{ alignSelf: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: 32, color: TONES.mint.text, backgroundColor: TONES.mint.bg, border: `2px solid ${TONES.mint.stroke}`, borderRadius: 999, padding: "10px 34px", opacity: tk }}>{data.takeaway.text}</div>
+      )}
     </div>
   );
 };

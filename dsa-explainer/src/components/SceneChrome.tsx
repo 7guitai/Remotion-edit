@@ -75,6 +75,15 @@ export const SubtitleBox: React.FC<SubtitleBoxProps> = ({ narration }) => {
     (c) => frame >= c.startFrame && frame < c.startFrame + c.durationFrames
   );
   if (!active) return null;
+  let shown = active.text;
+  if (shown.length > 28 && !shown.includes("\n")) {
+    const mid = shown.length / 2;
+    let best = -1;
+    for (let i = 6; i < shown.length - 6; i++) {
+      if ("、。！？".includes(shown[i]) && (best < 0 || Math.abs(i - mid) < Math.abs(best - mid))) best = i;
+    }
+    if (best > 0 && Math.abs(best - mid) < shown.length * 0.3) shown = shown.slice(0, best + 1) + "\n" + shown.slice(best + 1);
+  }
 
   return (
     <div
@@ -106,11 +115,12 @@ export const SubtitleBox: React.FC<SubtitleBoxProps> = ({ narration }) => {
             color: COLORS.ink,
             lineHeight: 1.4,
             textAlign: "center",
+            whiteSpace: "pre-line",
             wordBreak: "keep-all",
             overflowWrap: "anywhere",
           }}
         >
-          {active.text}
+          {shown}
         </div>
       </div>
     </div>

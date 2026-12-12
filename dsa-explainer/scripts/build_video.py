@@ -125,7 +125,28 @@ def init_voicevox_core():
     return synth
 
 
+def register_user_dict():
+    f = ROOT / "voicevox_dict.json"
+    if not f.exists() or not is_voicevox_http_available():
+        return
+    try:
+        with urllib.request.urlopen(f"{VOICEVOX_API_URL}/user_dict", timeout=5) as r:
+            existing = {v["surface"] for v in json.loads(r.read()).values()}
+    except Exception:
+        existing = set()
+    for w in json.loads(f.read_text(encoding="utf-8")):
+        # VOICEVOX stores surfaces as full-width
+        q = urllib.parse.urlencode({"surface": w["surface"], "pronunciation": w["pronunciation"], "accent_type": w.get("accent", 0), "word_type": "PROPER_NOUN"})
+        if w["surface"] in existing:
+            continue
+        try:
+            urllib.request.urlopen(urllib.request.Request(f"{VOICEVOX_API_URL}/user_dict_word?{q}", method="POST"), timeout=5)
+        except Exception as e:
+            print("[DICT] failed", w, e)
+
+
 def synth_narration(brief: dict) -> dict:
+    register_user_dict()
     vid = brief["id"]
     fps = int(brief.get("fps", 30))
     speaker_id = int(brief.get("speakerId", 13))
@@ -217,7 +238,7 @@ def loudnorm_two_pass(in_mp4: Path, out_mp4: Path):
         "-i",
         str(in_mp4),
         "-af",
-        "loudnorm=I=-14.0:TP=-1.5:LRA=11:print_format=json",
+        "loudnorm=I=-14.0:TP=-2.0:LRA=11:print_format=json",
         "-f",
         "null",
         "-",
@@ -233,7 +254,7 @@ def loudnorm_two_pass(in_mp4: Path, out_mp4: Path):
     )
 
     af = (
-        f"loudnorm=I=-14.0:TP=-1.5:LRA=11:linear=true:"
+        f"loudnorm=I=-14.0:TP=-2.0:LRA=11:linear=true:"
         f"measured_I={stats['input_i']}:"
         f"measured_TP={stats['input_tp']}:"
         f"measured_LRA={stats['input_lra']}:"
