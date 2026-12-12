@@ -147,6 +147,8 @@ export interface AnatomyBoxData {
 }
 
 export interface PioneerProfileData {
+  bulletsAt?: number[];
+  icon?: "gears" | "grid" | "plug";
   yearBadge: string;
   name: string;
   role: string;
@@ -167,6 +169,8 @@ export interface SummaryTableRow {
 export interface SummaryTableData {
   columns: [string, string, string];
   rows: SummaryTableRow[];
+  rowsAt?: number[];
+  pillAt?: number;
   synthesisPill: string;
 }
 

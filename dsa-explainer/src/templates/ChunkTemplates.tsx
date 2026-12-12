@@ -358,6 +358,7 @@ export interface ArrayStripData {
   mode?: "array" | "tape";
   ops?: ArrayOp[];
   caption?: string;
+  hideIndex?: boolean;
 }
 
 export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationChunk[] }> = ({ data, narration }) => {
@@ -413,10 +414,11 @@ export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationCh
         let dy = 0;
         let tone = TONES.sky;
         if (ins) {
-          const lp = interpolate(frame - ins.start, [0, 24], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-          if (i > ins.index) x = x - (cellW + gap) * (1 - lp); // slide right into place
-          if (i === ins.index) { dy = -120 * (1 - lp); op = lp; tone = TONES.mint; }
-          if (i > ins.index && lp < 1) tone = TONES.peach;
+          const shift = interpolate(frame - ins.start, [0, 30], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          const drop = interpolate(frame - ins.start, [36, 56], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          if (i > ins.index) x = x - (cellW + gap) * (1 - shift); // phase 1: slide right
+          if (i === ins.index) { dy = -160 * (1 - drop); op = drop; tone = TONES.mint; } // phase 2: drop in
+          if (i > ins.index && shift < 1) tone = TONES.peach;
         }
         const isPtr = i === ptrIndex;
         const scanned = a && a.op.type === "scan" && i < ptrIndex;
@@ -424,7 +426,7 @@ export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationCh
         return (
           <React.Fragment key={i + c}>
             <div style={{ position: "absolute", left: x, top: y0 + dy - (isPtr && a?.op.type === "access" ? 26 * ptrP : 0), width: cellW, height: cellW * 0.9, borderRadius: 10, border: `${isPtr ? 3.5 : 2.5}px solid ${tone.stroke}`, backgroundColor: isPtr || (ins && i >= ins.index) ? tone.bg : scanned ? COLORS.neutralBg : COLORS.white, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: Math.min(54, cellW * 0.42), color: COLORS.ink, opacity: op * enter, boxShadow: "0 4px 0 rgba(42,39,36,0.08)" }}>{c}</div>
-            {data.mode !== "tape" && <div style={{ position: "absolute", left: x, width: cellW, top: y0 + cellW * 0.9 + 14, textAlign: "center", fontFamily: FONTS.mono, fontSize: 26, color: COLORS.muted, opacity: enter }}>{base + i}</div>}
+            {data.mode !== "tape" && !data.hideIndex && <div style={{ position: "absolute", left: x0 + i * (cellW + gap), width: cellW, top: y0 + cellW * 0.9 + 14, textAlign: "center", fontFamily: FONTS.mono, fontSize: 26, color: COLORS.muted, opacity: enter }}>{base + i}</div>}
           </React.Fragment>
         );
       })}

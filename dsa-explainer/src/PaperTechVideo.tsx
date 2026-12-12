@@ -101,6 +101,7 @@ const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
           <SummaryTable
             data={scene.data as SummaryTableData}
             beat2Frame={scene.beat2Frame}
+            narration={scene.narration}
           />
         );
       case "BigStatement":

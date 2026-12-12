@@ -25,6 +25,71 @@ const ArtifactPanel: React.FC<{ lines: string[]; at?: number[]; narration: Narra
   </div>
 );
 
+
+const IconArt: React.FC<{ kind: "gears" | "grid" | "plug"; frame: number; fps: number }> = ({ kind, frame, fps }) => {
+  const p = spring({ frame: Math.max(0, frame - 4), fps, config: { damping: 15, stiffness: 120 } });
+  const rot = frame * 0.8;
+  const gear = (cx: number, cy: number, r: number, teeth: number, dir: number, fill: string, stroke: string) => (
+    <g transform={`rotate(${rot * dir} ${cx} ${cy})`}>
+      {Array.from({ length: teeth }).map((_, i) => (
+        <rect key={i} x={cx - 7} y={cy - r - 12} width={14} height={18} rx={3} fill={fill} stroke={stroke} strokeWidth={2} transform={`rotate(${(360 / teeth) * i} ${cx} ${cy})`} />
+      ))}
+      <circle cx={cx} cy={cy} r={r} fill={fill} stroke={stroke} strokeWidth={2.5} />
+      <circle cx={cx} cy={cy} r={r * 0.32} fill="#fff" stroke={stroke} strokeWidth={2} />
+    </g>
+  );
+  return (
+    <svg width={540} height={218} viewBox="0 0 420 170" style={{ opacity: p, transform: `scale(${interpolate(p, [0, 1], [0.9, 1])})` }}>
+      {kind === "gears" && (
+        <>
+          {gear(120, 88, 46, 10, 1, COLORS.peachBg, COLORS.peachStroke)}
+          {gear(205, 70, 30, 8, -1.5, COLORS.skyBg, COLORS.skyStroke)}
+          <g>
+            <rect x={268} y={28} width={120} height={120} rx={8} fill="#fff" stroke={COLORS.frameStroke} strokeWidth={2} />
+            {["1  1", "2  4", "3  9", "4 16", "5 52"].map((t, i) => (
+              <text key={i} x={290} y={52 + i * 22} fontFamily={FONTS.mono} fontSize={18} fill={i === 4 ? COLORS.peachText : COLORS.ink} fontWeight={i === 4 ? 700 : 500}>{t}</text>
+            ))}
+            <line x1={330} y1={138} x2={372} y2={126} stroke={COLORS.peachStroke} strokeWidth={4} />
+            <line x1={330} y1={126} x2={372} y2={138} stroke={COLORS.peachStroke} strokeWidth={4} />
+          </g>
+        </>
+      )}
+      {kind === "grid" && (
+        <>
+          <rect x={30} y={20} width={250} height={132} rx={6} fill="#fff" stroke={COLORS.skyStroke} strokeWidth={2} />
+          {[0, 1, 2, 3].map((r) => (
+            <line key={r} x1={30} y1={53 + r * 33} x2={280} y2={53 + r * 33} stroke={COLORS.gridLine} strokeWidth={1.5} />
+          ))}
+          {[90, 170].map((x) => (
+            <line key={x} x1={x} y1={20} x2={x} y2={152} stroke={COLORS.gridLine} strokeWidth={1.5} />
+          ))}
+          {["1", "2", "3"].map((t, i) => (
+            <text key={i} x={52} y={78 + i * 33} fontFamily={FONTS.mono} fontSize={18} fill={COLORS.skyText}>{t}</text>
+          ))}
+          {["×", "+", "÷"].map((t, i) => (
+            <text key={i} x={122} y={78 + i * 33} fontFamily={FONTS.mono} fontSize={20} fill={COLORS.ink}>{t}</text>
+          ))}
+          <text x={300} y={80} fontSize={56} fill={COLORS.skyStroke}>♪</text>
+          <text x={350} y={120} fontSize={44} fill={COLORS.mintStroke}>♫</text>
+        </>
+      )}
+      {kind === "plug" && (
+        <>
+          <rect x={30} y={16} width={360} height={140} rx={8} fill={COLORS.neutralBg} stroke={COLORS.frameStroke} strokeWidth={2} />
+          {Array.from({ length: 4 }).map((_, r) =>
+            Array.from({ length: 8 }).map((__, c) => (
+              <circle key={`${r}-${c}`} cx={66 + c * 41} cy={44 + r * 28} r={7} fill="#fff" stroke={COLORS.frameStroke} strokeWidth={2} />
+            ))
+          )}
+          <path d={`M 66 44 C 120 ${10 + 30 * Math.sin(frame / 20)}, 200 140, 230 100`} stroke={COLORS.peachStroke} strokeWidth={5} fill="none" strokeLinecap="round" />
+          <path d="M 148 72 C 200 20, 280 40, 312 128" stroke={COLORS.skyStroke} strokeWidth={5} fill="none" strokeLinecap="round" />
+          <path d="M 107 128 C 160 160, 300 150, 353 72" stroke={COLORS.mintStroke} strokeWidth={5} fill="none" strokeLinecap="round" />
+        </>
+      )}
+    </svg>
+  );
+};
+
 const BTreeMiniDiagram: React.FC<{ frame: number; beat2Frame: number }> = ({
   frame,
   beat2Frame,
@@ -288,7 +353,7 @@ export const PioneerProfile: React.FC<Props> = ({ data, beat2Frame, narration })
 
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
           {data.bullets.map((b, idx) => {
-            const start = idx === 2 ? beat2Frame : 10 + idx * 10;
+            const start = data.bulletsAt && data.bulletsAt[idx] !== undefined ? atFrame(narration ?? [], data.bulletsAt[idx], idx) + (idx === 0 ? 8 : 0) : idx === 2 ? beat2Frame : 10 + idx * 10;
             const p = spring({
               frame: Math.max(0, frame - start),
               fps,
@@ -352,7 +417,10 @@ export const PioneerProfile: React.FC<Props> = ({ data, beat2Frame, narration })
           {data.diagramType === "btree_diagram" ? (
             <BTreeMiniDiagram frame={frame} beat2Frame={beat2Frame} />
           ) : data.diagramType !== "cdn_map" ? (
-            <ArtifactPanel lines={data.artifact?.lines ?? [data.yearBadge, "↓", data.name]} at={data.artifact?.at} narration={narration ?? []} frame={frame} fps={fps} />
+            <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
+              {data.icon && <IconArt kind={data.icon} frame={frame} fps={fps} />}
+              <ArtifactPanel lines={data.artifact?.lines ?? [data.yearBadge, "↓", data.name]} at={data.artifact?.at} narration={narration ?? []} frame={frame} fps={fps} />
+            </div>
           ) : (
             <CdnMapMiniDiagram frame={frame} beat2Frame={beat2Frame} />
           )}

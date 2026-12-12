@@ -1,19 +1,21 @@
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { SummaryTableData } from "../types";
+import { NarrationChunk, SummaryTableData } from "../types";
+import { atFrame } from "./ChunkTemplates";
 import { COLORS, FONTS, TONES } from "../theme";
 
 interface Props {
   data: SummaryTableData;
   beat2Frame: number;
+  narration?: NarrationChunk[];
 }
 
-export const SummaryTable: React.FC<Props> = ({ data, beat2Frame }) => {
+export const SummaryTable: React.FC<Props> = ({ data, beat2Frame, narration }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
   const pillPop = spring({
-    frame: Math.max(0, frame - (beat2Frame + 4)),
+    frame: Math.max(0, frame - (data.pillAt !== undefined ? atFrame(narration ?? [], data.pillAt, 0) : beat2Frame + 4)),
     fps,
     config: { damping: 16, stiffness: 130 },
   });
@@ -70,7 +72,7 @@ export const SummaryTable: React.FC<Props> = ({ data, beat2Frame }) => {
 
         {/* Sequential Rows */}
         {data.rows.map((row, idx) => {
-          const start = idx < 2 ? 6 + idx * 12 : Math.min(beat2Frame - 8, 30 + (idx - 2) * 10);
+          const start = data.rowsAt && data.rowsAt[idx] !== undefined ? atFrame(narration ?? [], data.rowsAt[idx], idx) : idx < 2 ? 6 + idx * 12 : Math.min(beat2Frame - 8, 30 + (idx - 2) * 10);
           const p = spring({
             frame: Math.max(0, frame - start),
             fps,

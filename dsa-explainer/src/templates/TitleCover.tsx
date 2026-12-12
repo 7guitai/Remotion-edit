@@ -22,7 +22,7 @@ export const TitleCover: React.FC<Props> = ({ data, beat2Frame }) => {
     extrapolateRight: "clamp",
   });
 
-  const badgeTones = [TONES.peach, TONES.sky, TONES.mint, TONES.neutral];
+  const badgeTones = [TONES.sky];
 
   return (
     <div
