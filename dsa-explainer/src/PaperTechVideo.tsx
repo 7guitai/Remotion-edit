@@ -31,7 +31,7 @@ import { SequenceDiagram } from "./templates/SequenceDiagram";
 import { AnatomyBox } from "./templates/AnatomyBox";
 import { PioneerProfile } from "./templates/PioneerProfile";
 import { SummaryTable } from "./templates/SummaryTable";
-import { SearchHook, SearchHookData, NumeralCompare, NumeralCompareData, BruteCount, BruteCountData, BigStatement, BigStatementData, StepTrace, StepTraceData, Timeline, TimelineData } from "./templates/ChunkTemplates";
+import { ArrayStrip, ArrayStripData, SearchHook, SearchHookData, NumeralCompare, NumeralCompareData, BruteCount, BruteCountData, BigStatement, BigStatementData, StepTrace, StepTraceData, Timeline, TimelineData } from "./templates/ChunkTemplates";
 
 const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
   const frame = useCurrentFrame();
@@ -107,6 +107,8 @@ const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
         return <BigStatement data={scene.data as unknown as BigStatementData} narration={scene.narration} />;
       case "Timeline":
         return <Timeline data={scene.data as unknown as TimelineData} narration={scene.narration} />;
+      case "ArrayStrip":
+        return <ArrayStrip data={scene.data as unknown as ArrayStripData} narration={scene.narration} />;
       case "SearchHook":
         return <SearchHook data={scene.data as unknown as SearchHookData} narration={scene.narration} />;
       case "NumeralCompare":

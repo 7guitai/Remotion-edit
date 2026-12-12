@@ -342,3 +342,99 @@ export const NumeralCompare: React.FC<{ data: NumeralCompareData; narration: Nar
     </div>
   );
 };
+
+// ---------------- ArrayStrip ----------------
+export interface ArrayOp {
+  type: "access" | "insert" | "scan";
+  index?: number;
+  to?: number;
+  value?: string;
+  at?: number;
+}
+export interface ArrayStripData {
+  title?: string;
+  cells: string[];
+  startAddress?: number;
+  mode?: "array" | "tape";
+  ops?: ArrayOp[];
+  caption?: string;
+}
+
+export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationChunk[] }> = ({ data, narration }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const ops = data.ops ?? [];
+  const base = data.startAddress ?? 0;
+  // find active op (latest started)
+  let active: { op: ArrayOp; start: number } | null = null;
+  ops.forEach((op, i) => {
+    const st = atFrame(narration, op.at, i + 1);
+    if (frame >= st) active = { op, start: st };
+  });
+  // apply inserts that have started to get current cell list
+  let cells = [...data.cells];
+  let insertInfo: { index: number; start: number } | null = null;
+  ops.forEach((op, i) => {
+    const st = atFrame(narration, op.at, i + 1);
+    if (op.type === "insert" && frame >= st && op.index !== undefined) {
+      cells.splice(op.index, 0, op.value ?? "?");
+      insertInfo = { index: op.index, start: st };
+    }
+  });
+  const n = Math.max(cells.length, data.cells.length + ops.filter((o) => o.type === "insert").length);
+  const cellW = Math.min(150, Math.floor(1500 / n) - 12);
+  const gap = 12;
+  const totalW = n * cellW + (n - 1) * gap;
+  const x0 = (1920 - totalW) / 2;
+  const y0 = 430;
+  const enter = spring({ frame: Math.max(0, frame - 4), fps, config: { damping: 15, stiffness: 140 } });
+  const a = active as { op: ArrayOp; start: number } | null;
+  // pointer position
+  let ptrIndex = -1;
+  let ptrP = 0;
+  if (a) {
+    const local = frame - a.start;
+    if (a.op.type === "access") {
+      ptrIndex = a.op.index ?? 0;
+      ptrP = spring({ frame: Math.max(0, local), fps, config: { damping: 12, stiffness: 170 } });
+    } else if (a.op.type === "scan") {
+      const to = a.op.to ?? cells.length - 1;
+      ptrIndex = Math.min(to, Math.floor(local / 12));
+      ptrP = 1;
+    }
+  }
+  const ins = insertInfo as { index: number; start: number } | null;
+  return (
+    <div style={{ position: "absolute", inset: 0 }}>
+      {data.title && <div style={{ position: "absolute", top: 230, left: 0, right: 0, textAlign: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: 34, color: COLORS.muted, opacity: enter }}>{data.title}</div>}
+      {cells.map((c, i) => {
+        let x = x0 + i * (cellW + gap);
+        let op = 1;
+        let dy = 0;
+        let tone = TONES.sky;
+        if (ins) {
+          const lp = interpolate(frame - ins.start, [0, 24], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          if (i > ins.index) x = x - (cellW + gap) * (1 - lp); // slide right into place
+          if (i === ins.index) { dy = -120 * (1 - lp); op = lp; tone = TONES.mint; }
+          if (i > ins.index && lp < 1) tone = TONES.peach;
+        }
+        const isPtr = i === ptrIndex;
+        const scanned = a && a.op.type === "scan" && i < ptrIndex;
+        if (isPtr) tone = a && a.op.type === "scan" ? TONES.peach : TONES.mint;
+        return (
+          <React.Fragment key={i + c}>
+            <div style={{ position: "absolute", left: x, top: y0 + dy - (isPtr && a?.op.type === "access" ? 26 * ptrP : 0), width: cellW, height: cellW * 0.9, borderRadius: 10, border: `${isPtr ? 3.5 : 2.5}px solid ${tone.stroke}`, backgroundColor: isPtr || (ins && i >= ins.index) ? tone.bg : scanned ? COLORS.neutralBg : COLORS.white, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: Math.min(54, cellW * 0.42), color: COLORS.ink, opacity: op * enter, boxShadow: "0 4px 0 rgba(42,39,36,0.08)" }}>{c}</div>
+            {data.mode !== "tape" && <div style={{ position: "absolute", left: x, width: cellW, top: y0 + cellW * 0.9 + 14, textAlign: "center", fontFamily: FONTS.mono, fontSize: 26, color: COLORS.muted, opacity: enter }}>{base + i}</div>}
+          </React.Fragment>
+        );
+      })}
+      {ptrIndex >= 0 && (
+        <div style={{ position: "absolute", left: x0 + ptrIndex * (cellW + gap) + cellW / 2 - 60, width: 120, top: y0 - 150, textAlign: "center", opacity: ptrP }}>
+          <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 28, color: a?.op.type === "scan" ? TONES.peach.text : TONES.mint.text, whiteSpace: "nowrap" }}>{a?.op.type === "scan" ? `${ptrIndex + 1}つ目` : `${base + ptrIndex}番地`}</div>
+          <div style={{ fontSize: 44, color: a?.op.type === "scan" ? TONES.peach.stroke : TONES.mint.stroke, lineHeight: 1 }}>▼</div>
+        </div>
+      )}
+      {data.caption && <div style={{ position: "absolute", top: y0 + cellW + 70, left: 0, right: 0, display: "flex", justifyContent: "center" }}><div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 32, color: COLORS.ink, backgroundColor: COLORS.white, border: `1.5px solid ${COLORS.frameStroke}`, borderRadius: 8, padding: "10px 28px", opacity: enter }}>{data.caption}</div></div>}
+    </div>
+  );
+};

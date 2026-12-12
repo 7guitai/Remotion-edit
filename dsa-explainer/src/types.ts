@@ -183,7 +183,8 @@ export type SceneTemplateType =
   | "StepTrace"
   | "BruteCount"
   | "SearchHook"
-  | "NumeralCompare";
+  | "NumeralCompare"
+  | "ArrayStrip";
 
 export interface SceneItem {
   id: string;
