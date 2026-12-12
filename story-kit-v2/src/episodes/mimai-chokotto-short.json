@@ -1,0 +1,1584 @@
+{
+ "id": "mimai-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "入院中の祖父が僕の見舞いだけ追い返す→最終面接の前日に怒鳴って飛び出した結果...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "見舞いはいらん"
+ ],
+ "voice": {
+  "speaker": 12,
+  "speed": 1.3,
+  "name": "白上虎太郎"
+ },
+ "voiceNames": [
+  "麒ヶ島宗麟"
+ ],
+ "bgm": {
+  "file": "hoshi_hasen.mp3",
+  "title": "星の破線",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/119",
+  "opentracks": 119
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "mask",
+  "type": "teen-boy",
+  "others": [
+   "jii2"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "mask_angry.png",
+  "text": "なんで\n僕だけ！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "大学4年の冬、就活は全滅で残るは最終面接だけ。育ててくれた祖父が入院したのに、なぜか僕の見舞いだけ毎回追い返される。面接の前日、ついに怒鳴って病室を飛び出し――。\n忘れ物を取りに戻った病室の棚で見つけた、古い手帳とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "祖父",
+  "就活",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お前の見舞いは\nもういらん",
+   "speech": "おまえのみまいはもういらん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_cry.png",
+     "x": 270,
+     "y": 930,
+     "w": 520,
+     "keep": true,
+     "srcW": 1072,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/jii2_angry.png",
+     "x": 760,
+     "y": 880,
+     "w": 620,
+     "keep": true,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "speaker": 53,
+   "intonation": 0.7,
+   "marks": [
+    {
+     "type": "anger",
+     "x": 958.4,
+     "y": 970,
+     "size": 130
+    },
+    {
+     "type": "accent",
+     "x": 760,
+     "y": 1030,
+     "size": 341
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また\n僕だけ…？",
+   "speech": "またぼくだけ…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_cry.png",
+     "x": 540,
+     "y": 658,
+     "w": 980,
+     "srcW": 1072,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 853.6,
+     "y": 748,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "大学4年の冬\n就活は全滅",
+   "speech": "だいがくよねんのふゆ、就活はぜんめつ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_cry.png",
+     "x": 540,
+     "y": 980,
+     "w": 640,
+     "keep": true,
+     "srcW": 1072,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 744.8,
+     "y": 1070,
+     "size": 120,
+     "text": "ズーン",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "残るは1社\n最終面接だけ",
+   "speech": "残るはいっしゃさいしゅうめんせつだけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_surprise.png",
+     "x": 600,
+     "y": 960,
+     "w": 600,
+     "keep": true,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 792.0,
+     "y": 1050,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "育ててくれた\nじいちゃんが入院",
+   "speech": "育ててくれたじいちゃんが入院",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_smile.png",
+     "x": 540,
+     "y": 860,
+     "w": 720,
+     "keep": true,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "両親は共働き\n見舞いは僕の役目",
+   "speech": "両親はともばたらき、みまいはぼくの役目",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 600,
+     "keep": true,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoin_soto.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 732.0,
+     "y": 1030,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに僕だけ\n毎回 追い返す",
+   "speech": "なのにぼくだけ毎回 追い返す",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_cry.png",
+     "x": 270,
+     "y": 930,
+     "w": 520,
+     "keep": true,
+     "srcW": 1072,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/jii2_angry.png",
+     "x": 760,
+     "y": 880,
+     "w": 620,
+     "keep": true,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "来るな\n帰って寝ろ",
+   "speech": "来るな帰って寝ろ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_angry.png",
+     "x": 540,
+     "y": 830,
+     "w": 980,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 53,
+   "intonation": 1.2,
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 920,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "母や叔母には\n笑って話すのに",
+   "speech": "ははやおばには笑って話すのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_laugh.png",
+     "x": 540,
+     "y": 860,
+     "w": 720,
+     "keep": true,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 770.4,
+     "y": 950,
+     "size": 120,
+     "text": "ハハハ",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "僕が来るのが\nそんなに嫌か…",
+   "speech": "ぼくが来るのがそんなに嫌か…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_cry.png",
+     "x": 540,
+     "y": 658,
+     "w": 980,
+     "srcW": 1072,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "面接の前日\nそれでも病院へ",
+   "speech": "面接の前日それでも病院へ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_smile.png",
+     "x": 700,
+     "y": 980,
+     "w": 520,
+     "keep": true,
+     "enter": "none",
+     "srcW": 1070,
+     "char": true
+    }
+   ],
+   "bg": "bg_byoin_soto.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "好物のみかんを\n買って行った",
+   "speech": "好物のみかんを買って行った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "mimai_mikan.png",
+     "x": 470,
+     "y": 600,
+     "w": 760,
+     "outline": false,
+     "enter": "drop",
+     "srcW": 900,
+     "char": false
+    },
+    {
+     "src": "hi/mask_smile.png",
+     "x": 820,
+     "y": 1240,
+     "w": 320,
+     "keep": true,
+     "at": 0.2,
+     "enter": "none",
+     "srcW": 1070,
+     "char": true
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "なんで来た\n帰れと言ったろ",
+   "speech": "なんで来た帰れと言ったろ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_angry.png",
+     "x": 540,
+     "y": 830,
+     "w": 980,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 53,
+   "intonation": 1.3,
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 920,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "speed": 1.25,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "僕だけ嫌う\n理由を言ってよ！",
+   "speech": "ぼくだけ嫌う理由を言ってよ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_angry.png",
+     "x": 540,
+     "y": 663,
+     "w": 980,
+     "srcW": 1074,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 753,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.45,
+   "pitch": 0.04,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……\n帰れ",
+   "speech": "……帰れ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_cry.png",
+     "x": 540,
+     "y": 832,
+     "w": 980,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 53,
+   "intonation": 0.8,
+   "fx": "gloom",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう二度と\n来ないから！",
+   "speech": "もう二度と来ないから！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_angry.png",
+     "x": 540,
+     "y": 663,
+     "w": 980,
+     "srcW": 1074,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.05,
+   "speed": 1.2,
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "みかんを置いて\n病室を飛び出した",
+   "speech": "みかんを置いて病室を飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "at": 0.2,
+     "enter": "none",
+     "srcW": 1072,
+     "char": true
+    },
+    {
+     "src": "mimai_mikan.png",
+     "x": 300,
+     "y": 1150,
+     "w": 440,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 900,
+     "char": false
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "エレベーターで\nスマホがない",
+   "speech": "エレベーターでスマホがない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_surprise.png",
+     "x": 540,
+     "y": 960,
+     "w": 640,
+     "keep": true,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoin_soto.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 744.8,
+     "y": 1050,
+     "size": 130,
+     "text": "あっ",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.15,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "戻ると祖父は\nリハビリ中で留守",
+   "speech": "戻ると祖父はリハビリ中で留守",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_cry.png",
+     "x": 760,
+     "y": 980,
+     "w": 440,
+     "keep": true,
+     "enter": "none",
+     "srcW": 1072,
+     "char": true
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "棚の上に\n古い手帳",
+   "speech": "棚の上に古いてちょう",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "mimai_techo.png",
+     "x": 470,
+     "y": 600,
+     "w": 700,
+     "outline": false,
+     "enter": "fade",
+     "srcW": 1000,
+     "char": false
+    },
+    {
+     "src": "hi/mask_cry.png",
+     "x": 800,
+     "y": 1199,
+     "w": 560,
+     "srcW": 1072,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "開くと 僕の\n説明会の日に赤丸",
+   "speech": "開くと ぼくのせつめいかいの日に赤丸",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "mimai_techo.png",
+     "x": 540,
+     "y": 700,
+     "w": 1000,
+     "outline": false,
+     "enter": "pop",
+     "keep": true,
+     "srcW": 1000,
+     "char": false
+    },
+    {
+     "src": "hi/mask_surprise.png",
+     "x": 860,
+     "y": 1380,
+     "w": 300,
+     "keep": true,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "bgBlur": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 860,
+     "y": 1530,
+     "size": 165
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…！？\nじいちゃんが？",
+   "speech": "えっ…！？じいちゃんが？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_surprise.png",
+     "x": 540,
+     "y": 658,
+     "w": 980,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.3,
+   "hold": 0.4,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 808,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "最後のページに\n震える字",
+   "speech": "最後のページにふるえるじ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "mimai_last.png",
+     "x": 470,
+     "y": 600,
+     "w": 900,
+     "outline": false,
+     "enter": "drop",
+     "srcW": 900,
+     "char": false
+    },
+    {
+     "src": "hi/mask_surprise.png",
+     "x": 800,
+     "y": 1360,
+     "w": 560,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "わしの見舞いで\n夢を捨てさせるな",
+   "speech": "わしのみまいで夢を捨てさせるな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "mimai_last.png",
+     "x": 540,
+     "y": 720,
+     "w": 980,
+     "outline": false,
+     "keep": true,
+     "srcW": 900,
+     "char": false
+    },
+    {
+     "src": "hi/mask_cry.png",
+     "x": 860,
+     "y": 1420,
+     "w": 280,
+     "keep": true,
+     "at": 0.3,
+     "srcW": 1072,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 949.6,
+     "y": 1510,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "説明会を休んで\n来てたの…",
+   "speech": "せつめいかいを休んで来てたの…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_cry.png",
+     "x": 540,
+     "y": 658,
+     "w": 980,
+     "srcW": 1072,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 808,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……\n見たのか",
+   "speech": "……見たのか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_cry.png",
+     "x": 540,
+     "y": 840,
+     "w": 760,
+     "keep": true,
+     "enter": "none",
+     "srcW": 1448,
+     "char": true
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "speaker": 53,
+   "intonation": 0.9,
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "母さんに\n全部聞いた",
+   "speech": "かあさんに全部聞いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_cry.png",
+     "x": 540,
+     "y": 832,
+     "w": 980,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "speaker": 53,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お前 説明会を\n何度も休んだな",
+   "speech": "おまえ せつめいかいを何度も休んだな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_cry.png",
+     "x": 540,
+     "y": 832,
+     "w": 980,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 53,
+   "intonation": 1.0,
+   "fx": "gloom",
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "わしのせいで\n落ちたら困る",
+   "speech": "わしのせいで落ちたら困る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_cry.png",
+     "x": 540,
+     "y": 832,
+     "w": 980,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "speaker": 53,
+   "intonation": 1.05,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "リハビリを\n一日2回に増やした",
+   "speech": "リハビリをいちにちにかいに増やした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_smile.png",
+     "x": 540,
+     "y": 860,
+     "w": 720,
+     "keep": true,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "speaker": 53,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "早く歩いて\n家に帰るためだ",
+   "speech": "早く歩いて家に帰るためだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_smile.png",
+     "x": 540,
+     "y": 830,
+     "w": 980,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "speaker": 53,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "だから来るな\n面接に行け",
+   "speech": "だから来るな面接に行け",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/jii2_cry.png",
+     "x": 540,
+     "y": 832,
+     "w": 980,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 53,
+   "intonation": 0.95,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 853.6,
+     "y": 922,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.1,
+   "hold": 0.4,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ひどいこと言って\nごめん…",
+   "speech": "ひどいこと言ってごめん…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 560,
+     "keep": true,
+     "srcW": 1072,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1050,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "speed": 1.05,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いい 言わなかった\nわしが悪い",
+   "speech": "いい 言わなかったわしが悪い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_cry.png",
+     "x": 270,
+     "y": 930,
+     "w": 520,
+     "keep": true,
+     "srcW": 1072,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/jii2_smile.png",
+     "x": 760,
+     "y": 880,
+     "w": 620,
+     "keep": true,
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "speaker": 53,
+   "intonation": 1.15,
+   "speed": 1.1,
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "次の日\n最終面接",
+   "speech": "つぎのひ、さいしゅうめんせつ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_smile.png",
+     "x": 540,
+     "y": 960,
+     "w": 640,
+     "keep": true,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一週間後\n内定の電話",
+   "speech": "いっしゅうかんご、ないていの電話",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_laugh.png",
+     "x": 540,
+     "y": 654,
+     "w": 980,
+     "srcW": 1068,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "word",
+     "x": 853.6,
+     "y": 744,
+     "size": 140,
+     "text": "やった！",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "すぐ病院へ\n走った",
+   "speech": "すぐ病院へ走った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_smile.png",
+     "x": 700,
+     "y": 980,
+     "w": 520,
+     "keep": true,
+     "enter": "none",
+     "srcW": 1070,
+     "char": true
+    }
+   ],
+   "bg": "bg_byoin_soto.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "病室は\n空っぽだった",
+   "speech": "病室は空っぽだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_smile.png",
+     "x": 600,
+     "y": 812,
+     "w": 860,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "mimai_memo.png",
+     "x": 540,
+     "y": 1150,
+     "w": 380,
+     "outline": false,
+     "keep": true,
+     "at": 0.6,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "flash": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 600,
+     "y": 962,
+     "size": 473
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "じいちゃん…？",
+   "speech": "じいちゃん…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_surprise.png",
+     "x": 540,
+     "y": 658,
+     "w": 980,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.2,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 808,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ベッドの上に\n一枚のメモ",
+   "speech": "ベッドの上に一枚のメモ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "mimai_memo.png",
+     "x": 470,
+     "y": 600,
+     "w": 860,
+     "outline": false,
+     "enter": "drop",
+     "srcW": 760,
+     "char": false
+    },
+    {
+     "src": "hi/mask_surprise.png",
+     "x": 800,
+     "y": 1218,
+     "w": 560,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_byoshitsu_v.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 979.2,
+     "y": 1308,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "家に走ると\n玄関に祖父の靴",
+   "speech": "家に走ると玄関に祖父の靴",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "mimai_kutsu.png",
+     "x": 470,
+     "y": 600,
+     "w": 699,
+     "outline": false,
+     "enter": "pop",
+     "srcW": 608,
+     "char": false
+    },
+    {
+     "src": "hi/mask_surprise.png",
+     "x": 860,
+     "y": 1300,
+     "w": 300,
+     "keep": true,
+     "at": 0.2,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お前の見舞いは\nもういらん",
+   "speech": "おまえのみまいはもういらん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_surprise.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 1070,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "mimai_kutsu.png",
+     "x": 300,
+     "y": 1100,
+     "w": 440,
+     "outline": false,
+     "keep": true,
+     "srcW": 608,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "speaker": 53,
+   "intonation": 1.35,
+   "bgBlur": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "pitch": 0.02,
+   "speed": 1.0,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "これからは\n毎日 家に来い",
+   "speech": "これからは毎日 家に来い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_laugh.png",
+     "x": 540,
+     "y": 654,
+     "w": 980,
+     "srcW": 1068,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 53,
+   "intonation": 1.3,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 853.6,
+     "y": 744,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "いちばん不器用な\n応援団だった",
+   "speech": "いちばん不器用なおうえんだんだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mask_laugh.png",
+     "x": 760,
+     "y": 940,
+     "w": 500,
+     "keep": true,
+     "srcW": 1068,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "mimai_kutsu.png",
+     "x": 300,
+     "y": 1100,
+     "w": 440,
+     "outline": false,
+     "keep": true,
+     "srcW": 608,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 920.0,
+     "y": 1030,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "bust"
+  }
+ ]
+}

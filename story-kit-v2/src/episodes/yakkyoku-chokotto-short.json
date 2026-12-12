@@ -1,0 +1,1474 @@
+{
+ "id": "yakkyoku-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "毎月、私の薬だけ「今日は出せません」と言う薬剤師→仕事を抜けた朝に怒鳴った結果...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "今日は出せません"
+ ],
+ "voice": {
+  "speaker": 14,
+  "speed": 1.3,
+  "name": "冥鳴ひまり"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "shumatsu_kyoto.mp3",
+  "title": "週末京都現実逃避",
+  "credit": "しゃろう",
+  "page": "https://opentracks.com/bgm/detail/10943",
+  "opentracks": 10943
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "pmom",
+  "type": "woman-50s",
+  "others": [
+   "yaku"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "pmom_angry.png",
+  "text": "なんで\n私だけ！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "ぜんそくの息子を一人で育てる42歳。次に休んだらクビと言われているのに、近所の薬局はなぜか毎月、私の薬だけ「今日は出せません」。仕事を抜けた朝、ついに怒鳴って店を飛び出し――。\n封筒からひらりと落ちた、黄色い付箋とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "薬局",
+  "シングルマザー",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたの薬だけ\n今日は出せません",
+   "speech": "あなたのくすりだけ今日は出せません",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/yaku_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "speaker": 2,
+   "intonation": 0.7,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また\n私だけ…？",
+   "speech": "またわたしだけ…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 853.6,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "42歳\nシングルマザー",
+   "speech": "よんじゅうにさい、シングルマザー",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 620,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "6歳の息子は\nぜんそく持ち",
+   "speech": "ろくさいのむすこはぜんそく持ち",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yk_boy_kyunyu.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 665,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "パートの仕事は\n休めない",
+   "speech": "パートの仕事は休めない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 620,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "次に休んだら\nクビだと言われた",
+   "speech": "次に休んだらクビだと言われた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 853.6,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに毎月\nこの薬局だけ",
+   "speech": "なのに毎月このやっきょくだけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_smile.png",
+     "x": 760,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/pmom_angry.png",
+     "x": 280,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 862,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "後の人は先に\n薬をもらって帰る",
+   "speech": "後の人は先にくすりをもらって帰る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_angry.png",
+     "x": 760,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 862,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "yk_envelope.png",
+     "x": 300,
+     "y": 840,
+     "w": 420,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "anger",
+     "x": 926.4,
+     "y": 1050,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "明日の朝\n取りに来てください",
+   "speech": "あしたのあさ、取りに来てください",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "speaker": 2,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 847.52,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "シングルの私は\n後回しってこと？",
+   "speech": "シングルのわたしは後回しってこと？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 862,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 630,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その夜\n息子がせきこんだ",
+   "speech": "その夜むすこがせきこんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yk_boy_kyunyu.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 665,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 820,
+     "y": 1150,
+     "size": 130,
+     "text": "ゴホッ",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "吸入薬は\nあと少ししかない",
+   "speech": "きゅうにゅうやくはあと少ししかない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌朝 仕事を\n抜けて薬局へ",
+   "speech": "よくあさ 仕事を抜けてやっきょくへ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_angry.png",
+     "x": 720,
+     "y": 940,
+     "w": 520,
+     "keep": true,
+     "enter": "none",
+     "srcW": 862,
+     "char": true
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "すみません\nもう少しだけ…",
+   "speech": "すみませんもう少しだけ…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "speaker": 2,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 847.52,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "speed": 1.25,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "いつも私だけ！\n何なんですか！",
+   "speech": "いつもわたしだけ！何なんですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 862,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 630,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.45,
+   "pitch": 0.04,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう\nよそで出します！",
+   "speech": "もうよそで出します！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 862,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.05,
+   "speed": 1.2,
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "封筒をつかんで\n店を飛び出した",
+   "speech": "封筒をつかんで店を飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "at": 0.2,
+     "enter": "none",
+     "srcW": 864,
+     "char": true
+    },
+    {
+     "src": "yk_envelope.png",
+     "x": 300,
+     "y": 1000,
+     "w": 440,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "駅前の薬局で\n封筒を開けると",
+   "speech": "駅前のやっきょくで封筒を開けると",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 600,
+     "y": 540,
+     "w": 860,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "yk_envelope.png",
+     "x": 290,
+     "y": 620,
+     "w": 440,
+     "outline": false,
+     "enter": "fade",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "黄色い付箋が\nひらりと落ちた",
+   "speech": "黄色いふせんがひらりと落ちた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yk_fusen.png",
+     "x": 540,
+     "y": 860,
+     "w": 760,
+     "outline": false,
+     "enter": "drop",
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    },
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 800,
+     "y": 1504,
+     "w": 560,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 979.2,
+     "y": 1594,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "量が大人と同じ？\n病院に確認中",
+   "speech": "量がおとなと同じ？病院に確認中",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yk_fusen.png",
+     "x": 540,
+     "y": 720,
+     "w": 900,
+     "outline": false,
+     "enter": "pop",
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    },
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 280,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 860,
+     "y": 1550,
+     "size": 154
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…！？\n大人の量？",
+   "speech": "えっ…！？おとなの量？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.3,
+   "hold": 0.4,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "裏には\n毎月の日付",
+   "speech": "裏には毎月の日付",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yk_fusen_ura.png",
+     "x": 470,
+     "y": 600,
+     "w": 900,
+     "outline": false,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    },
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 800,
+     "y": 1374,
+     "w": 560,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 979.2,
+     "y": 1464,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "毎月 病院に\n確認してくれてた…",
+   "speech": "毎月 病院に確認してくれてた…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "走って\n薬局に戻った",
+   "speech": "走ってやっきょくに戻った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 720,
+     "y": 940,
+     "w": 520,
+     "keep": true,
+     "enter": "none",
+     "srcW": 864,
+     "char": true
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "…見ちゃい\nましたか",
+   "speech": "…見ちゃいましたか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 880,
+     "w": 640,
+     "keep": true,
+     "enter": "none",
+     "srcW": 836,
+     "char": true
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "speaker": 2,
+   "intonation": 0.9,
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "子どもの量に\n直し忘れが続いて",
+   "speech": "子どもの量に直し忘れが続いて",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "speaker": 2,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "病院の返事は\nいつも夕方なの",
+   "speech": "病院の返事はいつも夕方なの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 760,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "yk_techo.png",
+     "x": 300,
+     "y": 900,
+     "w": 420,
+     "outline": false,
+     "keep": true,
+     "srcW": 868,
+     "char": false
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "speaker": 2,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "どうして\n言ってくれないの",
+   "speech": "どうして言ってくれないの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "intonation": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "夜も診てくれる\n病院はあそこだけ",
+   "speech": "夜も診てくれる病院はあそこだけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "speaker": 2,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "先生を疑ったら\n通えなくなるでしょ",
+   "speech": "先生を疑ったら通えなくなるでしょ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "speaker": 2,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "閉店後も\n残って電話してた",
+   "speech": "閉店後も残って電話してた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "うちの子も\nぜんそくだったの",
+   "speech": "うちの子もぜんそくだったの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_city_rain.jpg",
+   "speaker": 2,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "past": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "量の間違いで\n一度 入院させた",
+   "speech": "量の間違いで一度 入院させた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 2,
+   "intonation": 0.95,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 847.52,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.1,
+   "hold": 0.4,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "怒鳴って\nごめんなさい",
+   "speech": "怒鳴ってごめんなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1030,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "speed": 1.05,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいの 黙ってた\n私が悪いの",
+   "speech": "いいの 黙ってたわたしが悪いの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/yaku_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "speaker": 2,
+   "intonation": 1.15,
+   "speed": 1.1,
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その夜\n息子のせきが止んだ",
+   "speech": "その夜むすこのせきがやんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "yk_boy_kyunyu.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 665,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 820,
+     "y": 1150,
+     "size": 120,
+     "text": "すやぁ",
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.1,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一か月後\n仕事も続いている",
+   "speech": "いっかげつご、仕事も続いている",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_laugh.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 732.0,
+     "y": 1010,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたの薬だけ…",
+   "speech": "あなたのくすりだけ…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "speaker": 2,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ\nまた…？",
+   "speech": "えっまた…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.2,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "間違えたまま\n出したりしません",
+   "speech": "間違えたまま出したりしません",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 2,
+   "intonation": 1.35,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 848.1600000000001,
+     "y": 630,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "だから\n安心して",
+   "speech": "だから安心して",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "speaker": 2,
+   "intonation": 1.3,
+   "bgBlur": true,
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "いちばん慎重な\n味方だった",
+   "speech": "いちばん慎重な味方だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pmom_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/yaku_laugh.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 838,
+     "char": true
+    }
+   ],
+   "bg": "yk_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "panR"
+  }
+ ]
+}

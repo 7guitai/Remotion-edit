@@ -92,7 +92,7 @@ def main():
         for l in chars:
             c, e = char_of(l["src"])
             last_expr[c] = e
-        if not chars:
+        if not chars and not s.get("noChar"):  # noChar: 物だけ見せるカット（話し手を足さない）
             others = ep.get("cast", {}).get("others") or []
             # ナレーション（navy）と私（pink）は主人公、相手（green など）は相手
             who = prot if s.get("cap") in ("navy", "pink", None) else (others[0] if others else cap2char.get(s.get("cap")) or prot)
