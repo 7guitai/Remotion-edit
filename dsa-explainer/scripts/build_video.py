@@ -136,7 +136,7 @@ def register_user_dict():
         existing = set()
     for w in json.loads(f.read_text(encoding="utf-8")):
         # VOICEVOX stores surfaces as full-width
-        q = urllib.parse.urlencode({"surface": w["surface"], "pronunciation": w["pronunciation"], "accent_type": w.get("accent", 0), "word_type": "PROPER_NOUN"})
+        q = urllib.parse.urlencode({"surface": w["surface"], "pronunciation": w["pronunciation"], "accent_type": w.get("accent", 0), "word_type": "PROPER_NOUN", "priority": 10})
         if w["surface"] in existing:
             continue
         try:
