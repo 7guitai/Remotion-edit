@@ -151,7 +151,8 @@ export interface PioneerProfileData {
   name: string;
   role: string;
   bullets: string[];
-  diagramType: "btree_diagram" | "cdn_map";
+  diagramType: "btree_diagram" | "cdn_map" | "none" | "artifact";
+  artifact?: { lines: string[]; at?: number[] };
   diagramCaption: string;
   tone?: AccentTone;
 }
@@ -176,7 +177,10 @@ export type SceneTemplateType =
   | "SequenceDiagram"
   | "AnatomyBox"
   | "PioneerProfile"
-  | "SummaryTable";
+  | "SummaryTable"
+  | "BigStatement"
+  | "Timeline"
+  | "StepTrace";
 
 export interface SceneItem {
   id: string;
@@ -195,7 +199,8 @@ export interface SceneItem {
     | SequenceDiagramData
     | AnatomyBoxData
     | PioneerProfileData
-    | SummaryTableData;
+    | SummaryTableData
+    | Record<string, unknown>;
 }
 
 export interface ThumbConfig {

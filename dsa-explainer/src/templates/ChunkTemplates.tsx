@@ -1,0 +1,167 @@
+import React from "react";
+import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { AccentTone, NarrationChunk } from "../types";
+import { COLORS, FONTS, TONES } from "../theme";
+
+// Frame at which narration chunk `at` starts (fallback: staggered by index)
+export const atFrame = (narration: NarrationChunk[], at: number | undefined, idx: number) => {
+  if (at === undefined || at === null) return 8 + idx * 12;
+  const c = narration[Math.max(0, Math.min(narration.length - 1, at))];
+  return c ? c.startFrame : 8 + idx * 12;
+};
+
+const usePop = (start: number) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  return spring({ frame: Math.max(0, frame - start), fps, config: { damping: 15, stiffness: 140 } });
+};
+
+const jp: React.CSSProperties = { wordBreak: "keep-all", overflowWrap: "anywhere" };
+
+// ---------------- BigStatement ----------------
+export interface BigStatementData {
+  kicker?: string;
+  text: string;
+  sub?: string;
+  tone?: AccentTone;
+  subAt?: number;
+}
+
+export const BigStatement: React.FC<{ data: BigStatementData; narration: NarrationChunk[] }> = ({ data, narration }) => {
+  const frame = useCurrentFrame();
+  const tone = TONES[data.tone ?? "sky"];
+  const p = usePop(4);
+  const subStart = atFrame(narration, data.subAt ?? (narration.length > 1 ? 1 : undefined), 2);
+  const ps = usePop(subStart);
+  // gentle push-in for the whole scene
+  const zoom = interpolate(frame, [0, 600], [1, 1.04], { extrapolateRight: "clamp" });
+  const underline = interpolate(frame, [10, 34], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <div style={{ position: "absolute", top: 150, bottom: 170, left: 140, right: 140, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 28, transform: `scale(${zoom})` }}>
+      {data.kicker && (
+        <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 30, color: tone.text, backgroundColor: tone.bg, border: `1.5px solid ${tone.stroke}`, borderRadius: 999, padding: "8px 28px", opacity: p }}>
+          {data.kicker}
+        </div>
+      )}
+      <div style={{ position: "relative", opacity: p, transform: `translateY(${interpolate(p, [0, 1], [18, 0])}px)` }}>
+        <div style={{ fontFamily: FONTS.black, fontWeight: 900, fontSize: 84, lineHeight: 1.28, color: COLORS.ink, textAlign: "center", whiteSpace: "pre-line", ...jp }}>
+          {data.text}
+        </div>
+        <div style={{ height: 10, marginTop: 14, backgroundColor: tone.bg, border: `1.5px solid ${tone.stroke}`, borderRadius: 6, transformOrigin: "left", transform: `scaleX(${underline})` }} />
+      </div>
+      {data.sub && (
+        <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 36, color: COLORS.muted, textAlign: "center", maxWidth: 1300, lineHeight: 1.45, whiteSpace: "pre-line", opacity: ps, transform: `translateY(${interpolate(ps, [0, 1], [12, 0])}px)`, ...jp }}>
+          {data.sub}
+        </div>
+      )}
+    </div>
+  );
+};
+
+// ---------------- Timeline ----------------
+export interface TimelineEvent {
+  year: string;
+  label: string;
+  sub?: string;
+  tone?: AccentTone;
+  at?: number;
+}
+export interface TimelineData {
+  events: TimelineEvent[];
+  highlight?: number;
+}
+
+export const Timeline: React.FC<{ data: TimelineData; narration: NarrationChunk[] }> = ({ data, narration }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const n = data.events.length;
+  const left = 330;
+  const right = 1590;
+  const axisY = 520;
+  const lastStart = atFrame(narration, data.events[n - 1]?.at, n - 1);
+  const axisP = interpolate(frame, [4, Math.max(30, lastStart + 10)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <div style={{ position: "absolute", inset: 0 }}>
+      <svg width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
+        <line x1={left - 40} y1={axisY} x2={left - 40 + (right - left + 80) * axisP} y2={axisY} stroke={COLORS.ink} strokeWidth={3} />
+        <polygon points={`${right + 52},${axisY} ${right + 36},${axisY - 9} ${right + 36},${axisY + 9}`} fill={COLORS.ink} opacity={axisP > 0.98 ? 1 : 0} />
+      </svg>
+      {data.events.map((ev, i) => {
+        const x = n === 1 ? (left + right) / 2 : left + ((right - left) * i) / (n - 1);
+        const start = atFrame(narration, ev.at, i);
+        const p = spring({ frame: Math.max(0, frame - start), fps, config: { damping: 15, stiffness: 140 } });
+        const tone = TONES[ev.tone ?? "sky"];
+        const up = i % 2 === 0;
+        const hi = data.highlight === i;
+        const cardW = Math.min(330, (right - left) / Math.max(1, n - 1) + 120);
+        return (
+          <React.Fragment key={i}>
+            <div style={{ position: "absolute", left: x - 13, top: axisY - 13, width: 26, height: 26, borderRadius: 13, backgroundColor: hi ? tone.stroke : COLORS.white, border: `3px solid ${tone.stroke}`, transform: `scale(${p})` }} />
+            <div style={{ position: "absolute", left: x - 1, top: up ? axisY - 60 : axisY + 14, width: 2, height: 46 * p, backgroundColor: tone.stroke }} />
+            <div style={{ position: "absolute", left: x - cardW / 2, width: cardW, top: up ? undefined : axisY + 64, bottom: up ? 1080 - axisY + 64 : undefined, display: "flex", flexDirection: "column", alignItems: "center", opacity: p, transform: `translateY(${interpolate(p, [0, 1], [up ? 14 : -14, 0])}px)` }}>
+              <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 24, color: tone.text, backgroundColor: tone.bg, border: `1.5px solid ${tone.stroke}`, borderRadius: 6, padding: "4px 14px", marginBottom: 10, whiteSpace: "nowrap" }}>{ev.year}</div>
+              <div style={{ backgroundColor: COLORS.white, border: `${hi ? 3 : 2}px solid ${tone.stroke}`, borderRadius: 10, padding: "14px 18px", width: "100%", boxSizing: "border-box", boxShadow: "0 4px 0 rgba(42,39,36,0.08)", textAlign: "center" }}>
+                <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 29, color: COLORS.ink, lineHeight: 1.3, ...jp }}>{ev.label}</div>
+                {ev.sub && <div style={{ fontFamily: FONTS.sans, fontSize: 22, color: COLORS.muted, marginTop: 6, lineHeight: 1.35, ...jp }}>{ev.sub}</div>}
+              </div>
+            </div>
+          </React.Fragment>
+        );
+      })}
+    </div>
+  );
+};
+
+// ---------------- StepTrace ----------------
+export interface StepRow {
+  expr: string;
+  note?: string;
+  tone?: AccentTone;
+  at?: number;
+}
+export interface StepTraceData {
+  title?: string;
+  rows: StepRow[];
+  result?: { text: string; at?: number; tone?: AccentTone };
+}
+
+export const StepTrace: React.FC<{ data: StepTraceData; narration: NarrationChunk[] }> = ({ data, narration }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const rows = data.rows;
+  const big = rows.length <= 4;
+  const resStart = data.result ? atFrame(narration, data.result.at, rows.length + 1) : 0;
+  const pr = spring({ frame: Math.max(0, frame - resStart), fps, config: { damping: 12, stiffness: 160 } });
+  // index of the most recently revealed row (for highlight)
+  let current = -1;
+  rows.forEach((r, i) => {
+    if (frame >= atFrame(narration, r.at, i)) current = i;
+  });
+  return (
+    <div style={{ position: "absolute", top: 140, bottom: 160, left: 220, right: 220, display: "flex", flexDirection: "column", justifyContent: "center", gap: big ? 22 : 14 }}>
+      {data.title && (
+        <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 30, color: COLORS.muted, textAlign: "center", marginBottom: 6 }}>{data.title}</div>
+      )}
+      {rows.map((r, i) => {
+        const start = atFrame(narration, r.at, i);
+        const p = spring({ frame: Math.max(0, frame - start), fps, config: { damping: 15, stiffness: 140 } });
+        const tone = TONES[r.tone ?? "sky"];
+        const active = i === current && !(data.result && frame >= resStart);
+        return (
+          <div key={i} style={{ display: "flex", alignItems: "center", gap: 22, opacity: p * (active || current < 0 ? 1 : 0.62) + (1 - p) * 0, transform: `translateX(${interpolate(p, [0, 1], [-24, 0])}px)` }}>
+            <div style={{ width: 54, height: 54, borderRadius: 27, backgroundColor: active ? tone.stroke : tone.bg, border: `2px solid ${tone.stroke}`, color: active ? COLORS.white : tone.text, fontFamily: FONTS.mono, fontSize: 26, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{i + 1}</div>
+            <div style={{ flex: 1, backgroundColor: COLORS.white, border: `${active ? 3 : 2}px solid ${tone.stroke}`, borderRadius: 10, padding: big ? "18px 28px" : "12px 26px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 20, boxShadow: "0 4px 0 rgba(42,39,36,0.08)" }}>
+              <span style={{ fontFamily: FONTS.mono, fontSize: big ? 46 : 38, color: COLORS.ink, fontWeight: 500, whiteSpace: "nowrap" }}>{r.expr}</span>
+              {r.note && <span style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: big ? 28 : 25, color: tone.text, backgroundColor: tone.bg, borderRadius: 6, padding: "6px 14px", ...jp }}>{r.note}</span>}
+            </div>
+          </div>
+        );
+      })}
+      {data.result && (
+        <div style={{ alignSelf: "center", marginTop: 10, fontFamily: FONTS.black, fontWeight: 900, fontSize: 52, color: TONES[data.result.tone ?? "mint"].text, backgroundColor: TONES[data.result.tone ?? "mint"].bg, border: `2.5px solid ${TONES[data.result.tone ?? "mint"].stroke}`, borderRadius: 12, padding: "10px 40px", opacity: pr, transform: `scale(${interpolate(pr, [0, 1], [0.8, 1])})` }}>
+          {data.result.text}
+        </div>
+      )}
+    </div>
+  );
+};

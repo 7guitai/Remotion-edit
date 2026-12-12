@@ -31,6 +31,7 @@ import { SequenceDiagram } from "./templates/SequenceDiagram";
 import { AnatomyBox } from "./templates/AnatomyBox";
 import { PioneerProfile } from "./templates/PioneerProfile";
 import { SummaryTable } from "./templates/SummaryTable";
+import { BigStatement, BigStatementData, StepTrace, StepTraceData, Timeline, TimelineData } from "./templates/ChunkTemplates";
 
 const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
   const frame = useCurrentFrame();
@@ -92,6 +93,7 @@ const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
           <PioneerProfile
             data={scene.data as PioneerProfileData}
             beat2Frame={scene.beat2Frame}
+            narration={scene.narration}
           />
         );
       case "SummaryTable":
@@ -101,6 +103,12 @@ const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
             beat2Frame={scene.beat2Frame}
           />
         );
+      case "BigStatement":
+        return <BigStatement data={scene.data as unknown as BigStatementData} narration={scene.narration} />;
+      case "Timeline":
+        return <Timeline data={scene.data as unknown as TimelineData} narration={scene.narration} />;
+      case "StepTrace":
+        return <StepTrace data={scene.data as unknown as StepTraceData} narration={scene.narration} />;
     }
   };
 

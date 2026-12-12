@@ -339,6 +339,9 @@ def main():
     props_path.write_text(json.dumps({"brief": resolved}, ensure_ascii=False, indent=2), encoding="utf-8")
 
     remotion_bin = str(ROOT / "node_modules" / ".bin" / "remotion")
+    if os.environ.get("STILLS_ONLY"):
+        run_cmd(["node", "scripts/stills.mjs", str(props_path), str(OUT_DIR / f"{vid}-stills")])
+        return
 
     thumb_png = OUT_DIR / f"{vid}-thumb.png"
     bx = os.environ.get("REMOTION_BROWSER", "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell")

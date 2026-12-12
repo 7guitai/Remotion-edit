@@ -1,12 +1,29 @@
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { PioneerProfileData } from "../types";
+import { NarrationChunk, PioneerProfileData } from "../types";
+import { atFrame } from "./ChunkTemplates";
 import { COLORS, FONTS, TONES } from "../theme";
 
 interface Props {
   data: PioneerProfileData;
   beat2Frame: number;
+  narration?: NarrationChunk[];
 }
+
+const ArtifactPanel: React.FC<{ lines: string[]; at?: number[]; narration: NarrationChunk[]; frame: number; fps: number }> = ({ lines, at, narration, frame, fps }) => (
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
+    {lines.map((l, i) => {
+      const start = at && at[i] !== undefined ? atFrame(narration, at[i], i) : 10 + i * 14;
+      const p = spring({ frame: Math.max(0, frame - start), fps, config: { damping: 15, stiffness: 140 } });
+      const arrow = l === "↓";
+      return (
+        <div key={i} style={{ opacity: p, transform: `translateY(${interpolate(p, [0, 1], [10, 0])}px)`, fontFamily: arrow ? FONTS.sans : i === lines.length - 1 ? FONTS.black : FONTS.mono, fontWeight: i === lines.length - 1 ? 900 : 500, fontSize: arrow ? 34 : i === lines.length - 1 ? 64 : 40, color: arrow ? COLORS.muted : COLORS.ink, textAlign: "center", wordBreak: "keep-all" }}>
+          {l}
+        </div>
+      );
+    })}
+  </div>
+);
 
 const BTreeMiniDiagram: React.FC<{ frame: number; beat2Frame: number }> = ({
   frame,
@@ -190,7 +207,7 @@ const CdnMapMiniDiagram: React.FC<{ frame: number; beat2Frame: number }> = ({
   );
 };
 
-export const PioneerProfile: React.FC<Props> = ({ data, beat2Frame }) => {
+export const PioneerProfile: React.FC<Props> = ({ data, beat2Frame, narration }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const tone = TONES[data.tone ?? "peach"];
@@ -334,6 +351,8 @@ export const PioneerProfile: React.FC<Props> = ({ data, beat2Frame }) => {
         <div style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center" }}>
           {data.diagramType === "btree_diagram" ? (
             <BTreeMiniDiagram frame={frame} beat2Frame={beat2Frame} />
+          ) : data.diagramType !== "cdn_map" ? (
+            <ArtifactPanel lines={data.artifact?.lines ?? [data.yearBadge, "↓", data.name]} at={data.artifact?.at} narration={narration ?? []} frame={frame} fps={fps} />
           ) : (
             <CdnMapMiniDiagram frame={frame} beat2Frame={beat2Frame} />
           )}
