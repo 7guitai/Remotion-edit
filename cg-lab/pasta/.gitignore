@@ -7,3 +7,4 @@ data/*.blend*
 blender/_local5.py
 remotion/node_modules
 fonts/
+assets_bgm/

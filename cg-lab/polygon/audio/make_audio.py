@@ -55,9 +55,14 @@ for i, n in enumerate(plan.SIDES):
         add(bell(mf(scale[i] + 12 + m)), te + 0.05 + 0.07 * k2, 0.10, pan)
 # 小さなパッド
 tt = np.arange(N) / SR
-pad = sum(np.sin(2 * math.pi * mf(m) * tt) for m in (48, 55, 64)) * 0.012 * (0.6 + 0.4 * np.sin(2 * math.pi * 0.1 * tt))
-fade = np.minimum(1, np.minimum(tt / 0.02, (plan.DURATION - tt) / 0.15))
-mix = np.stack([L_ + pad, R_ + pad], 1) * fade[:, None]
+# BGM: OpenTracks（旧DOVA）しゃろう「10℃」。assets_bgm/bgm.wav（48kHz、git に入れない。/mnt/project-files/tools/otget.sh で取得）
+_b, _sr = sf.read(R / "assets_bgm/bgm.wav")
+_b = _b[int(1.5 * _sr): int(1.5 * _sr) + N]
+bgmL = np.zeros(N); bgmR = np.zeros(N); bgmL[: len(_b)] = _b[:, 0]; bgmR[: len(_b)] = _b[:, 1]
+BG = 0.13
+bgmL *= BG * np.minimum(1, tt / 0.3); bgmR *= BG * np.minimum(1, tt / 0.3)
+fade = np.minimum(1, np.minimum(tt / 0.02, (plan.DURATION - tt) / 0.4))
+mix = np.stack([L_ + bgmL, R_ + bgmR], 1) * fade[:, None]
 mix /= max(1, np.abs(mix).max() / 0.95)
 (R / "audio/out").mkdir(parents=True, exist_ok=True)
 sf.write(R / "audio/out/mix.wav", mix, SR)
