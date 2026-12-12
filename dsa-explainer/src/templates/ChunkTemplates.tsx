@@ -165,3 +165,71 @@ export const StepTrace: React.FC<{ data: StepTraceData; narration: NarrationChun
     </div>
   );
 };
+
+// ---------------- BruteCount ----------------
+export interface BruteCountData {
+  a: number;
+  b: number;
+  from: number;
+  to: number;
+  startAt?: number;
+  question?: string;
+}
+
+export const BruteCount: React.FC<{ data: BruteCountData; narration: NarrationChunk[]; dur: number }> = ({ data, narration, dur }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const start = atFrame(narration, data.startAt ?? 1, 1);
+  const end = Math.max(start + 30, dur - 40);
+  const total = data.from - data.to + 1;
+  // ease-in: slow at first so viewers see the idea, then fast
+  const t = interpolate(frame, [start, end], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const eased = t * t;
+  const tried = frame < start ? 0 : Math.max(1, Math.round(eased * total));
+  const current = data.from - tried + 1;
+  const done = tried >= total;
+  const qp = spring({ frame: Math.max(0, frame - 4), fps, config: { damping: 15, stiffness: 140 } });
+  const cols = 12;
+  const rows = 5;
+  const windowSize = cols * rows;
+  const firstShown = Math.max(data.to, current) ; // current is the latest tried
+  const cells: number[] = [];
+  for (let i = 0; i < Math.min(tried, windowSize); i++) cells.push(firstShown + Math.min(tried, windowSize) - 1 - i);
+  const dp = spring({ frame: Math.max(0, frame - end), fps, config: { damping: 11, stiffness: 160 } });
+  return (
+    <div style={{ position: "absolute", top: 150, bottom: 160, left: 150, right: 150, display: "flex", gap: 40, alignItems: "center" }}>
+      <div style={{ flex: 1.55, display: "flex", flexDirection: "column", gap: 18 }}>
+        <div style={{ fontFamily: FONTS.black, fontWeight: 900, fontSize: 52, color: COLORS.ink, opacity: qp, textAlign: "center" }}>
+          {data.question ?? `${data.a} と ${data.b} を割り切る最大の数は？`}
+        </div>
+        <div style={{ display: "grid", gridTemplateColumns: `repeat(${cols}, 1fr)`, gap: 8, minHeight: rows * 64 }}>
+          {cells.map((n, i) => {
+            const hit = data.a % n === 0 && data.b % n === 0;
+            const latest = i === cells.length - 1;
+            const tone = hit ? TONES.mint : latest ? TONES.sky : TONES.peach;
+            return (
+              <div key={n} style={{ height: 56, borderRadius: 8, border: `2px solid ${tone.stroke}`, backgroundColor: hit ? tone.bg : latest ? tone.bg : COLORS.white, display: "flex", alignItems: "center", justifyContent: "center", gap: 4, fontFamily: FONTS.mono, fontSize: 24, color: hit ? tone.text : latest ? tone.text : COLORS.muted, opacity: hit || latest ? 1 : 0.75 }}>
+                {n}
+                <span style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 20, color: hit ? TONES.mint.stroke : TONES.peach.stroke }}>{hit ? "✓" : latest ? "?" : "✕"}</span>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+      <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", gap: 16, opacity: frame >= start ? 1 : 0 }}>
+        <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 32, color: COLORS.muted }}>割り算した回数</div>
+        <div style={{ fontFamily: FONTS.mono, fontSize: 150, lineHeight: 1, color: done ? TONES.mint.text : TONES.peach.text }}>{tried}</div>
+        <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 30, color: COLORS.ink, textAlign: "center", lineHeight: 1.5 }}>
+          {data.a} ÷ <span style={{ fontFamily: FONTS.mono }}>{Math.max(current, data.to)}</span>
+          <br />
+          {data.b} ÷ <span style={{ fontFamily: FONTS.mono }}>{Math.max(current, data.to)}</span>
+        </div>
+        {done && (
+          <div style={{ marginTop: 10, fontFamily: FONTS.black, fontWeight: 900, fontSize: 38, color: TONES.mint.text, backgroundColor: TONES.mint.bg, border: `2.5px solid ${TONES.mint.stroke}`, borderRadius: 12, padding: "10px 28px", transform: `scale(${interpolate(dp, [0, 1], [0.8, 1])})`, opacity: dp, textAlign: "center" }}>
+            {total}回目でやっと「{data.to}」
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};

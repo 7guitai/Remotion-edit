@@ -42,7 +42,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
               textAlign: "center",
               fontFamily: FONTS.sans,
               fontWeight: 700,
-              fontSize: 28,
+              fontSize: 32,
               color: TONES[data.rootTone ?? "neutral"].text,
               wordBreak: "keep-all",
               overflowWrap: "anywhere",
@@ -91,7 +91,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
                   style={{
                     fontFamily: FONTS.sans,
                     fontWeight: 700,
-                    fontSize: 27,
+                    fontSize: 31,
                     color: tone.text,
                     textAlign: "center",
                     wordBreak: "keep-all",
@@ -104,7 +104,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
                   <div
                     style={{
                       fontFamily: FONTS.mono,
-                      fontSize: 19,
+                      fontSize: 23,
                       color: COLORS.muted,
                       textAlign: "center",
                     }}
@@ -122,7 +122,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
             style={{
               fontFamily: FONTS.sans,
               fontWeight: 700,
-              fontSize: 25,
+              fontSize: 29,
               color: COLORS.muted,
               textAlign: "center",
               wordBreak: "keep-all",
@@ -178,7 +178,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
           style={{
             fontFamily: FONTS.sans,
             fontWeight: 700,
-            fontSize: 30,
+            fontSize: 36,
             color: rootTone.text,
             wordBreak: "keep-all",
             overflowWrap: "anywhere",
@@ -190,7 +190,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
           <div
             style={{
               fontFamily: FONTS.mono,
-              fontSize: 19,
+              fontSize: 23,
               color: COLORS.muted,
               marginTop: 6,
             }}
@@ -266,7 +266,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
                   padding: "14px 20px",
                   fontFamily: FONTS.sans,
                   fontWeight: 700,
-                  fontSize: 25,
+                  fontSize: 29,
                   color: tone.text,
                   textAlign: "center",
                   wordBreak: "keep-all",
@@ -288,7 +288,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
                   <div
                     style={{
                       fontFamily: FONTS.sans,
-                      fontSize: 21,
+                      fontSize: 25,
                       color: COLORS.ink,
                       textAlign: "center",
                       lineHeight: 1.45,
@@ -303,7 +303,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
                   <div
                     style={{
                       fontFamily: FONTS.mono,
-                      fontSize: 21,
+                      fontSize: 25,
                       fontWeight: 500,
                       color: tone.text,
                       backgroundColor: tone.bg,
@@ -338,7 +338,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
               padding: "12px 30px",
               fontFamily: FONTS.sans,
               fontWeight: 700,
-              fontSize: 24,
+              fontSize: 28,
               color: COLORS.mintText,
               opacity: p,
               wordBreak: "keep-all",

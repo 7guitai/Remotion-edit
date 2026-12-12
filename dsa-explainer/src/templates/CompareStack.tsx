@@ -56,7 +56,7 @@ export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
               style={{
                 backgroundColor: tone.bg,
                 borderBottom: `1.5px solid ${tone.stroke}`,
-                padding: "14px 28px",
+                padding: "18px 32px",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "space-between",
@@ -72,7 +72,7 @@ export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
                       borderRadius: 6,
                       padding: "4px 14px",
                       fontFamily: FONTS.mono,
-                      fontSize: 18,
+                      fontSize: 22,
                       fontWeight: 500,
                       color: tone.text,
                     }}
@@ -84,7 +84,7 @@ export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
                   style={{
                     fontFamily: FONTS.sans,
                     fontWeight: 700,
-                    fontSize: 28,
+                    fontSize: 40,
                     color: tone.text,
                   }}
                 >
@@ -94,7 +94,7 @@ export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
                   <span
                     style={{
                       fontFamily: FONTS.sans,
-                      fontSize: 21,
+                      fontSize: 27,
                       color: COLORS.muted,
                     }}
                   >
@@ -108,7 +108,7 @@ export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
                   style={{
                     fontFamily: FONTS.mono,
                     fontWeight: 500,
-                    fontSize: 24,
+                    fontSize: 31,
                     color: tone.text,
                     backgroundColor: COLORS.white,
                     border: `1.5px solid ${tone.stroke}`,
@@ -124,7 +124,7 @@ export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
             {/* Points body */}
             <div
               style={{
-                padding: cardCount >= 3 ? "16px 28px" : "22px 28px",
+                padding: cardCount >= 3 ? "20px 32px" : "28px 32px",
                 display: "flex",
                 flexWrap: "wrap",
                 gap: "12px 36px",
@@ -138,7 +138,7 @@ export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
                     alignItems: "center",
                     gap: 12,
                     fontFamily: FONTS.sans,
-                    fontSize: 24,
+                    fontSize: 31,
                     color: COLORS.ink,
                     lineHeight: 1.4,
                     wordBreak: "keep-all",
@@ -165,7 +165,7 @@ export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
                   right: 18,
                   bottom: 12,
                   fontFamily: FONTS.mono,
-                  fontSize: 16,
+                  fontSize: 20,
                   color: COLORS.muted,
                 }}
               >
@@ -194,7 +194,7 @@ export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
               padding: "12px 32px",
               fontFamily: FONTS.sans,
               fontWeight: 700,
-              fontSize: 25,
+              fontSize: 31,
               color: tone.text,
               opacity: p,
               transform: `translateY(${interpolate(p, [0, 1], [12, 0])}px)`,

@@ -317,7 +317,7 @@ export const PioneerProfile: React.FC<Props> = ({ data, beat2Frame, narration })
                 <span
                   style={{
                     fontFamily: FONTS.sans,
-                    fontSize: 25,
+                    fontSize: 30,
                     color: COLORS.ink,
                     lineHeight: 1.48,
                     wordBreak: "keep-all",

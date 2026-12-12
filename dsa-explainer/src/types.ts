@@ -180,7 +180,8 @@ export type SceneTemplateType =
   | "SummaryTable"
   | "BigStatement"
   | "Timeline"
-  | "StepTrace";
+  | "StepTrace"
+  | "BruteCount";
 
 export interface SceneItem {
   id: string;
