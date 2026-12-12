@@ -72,7 +72,7 @@ const Answer: React.FC<{ t: number }> = ({ t }) => {
   const o = interpolate(t, [T_ANS, T_ANS + 0.25], [0, 1], clamp);
   if (o <= 0) return null;
   return (
-    <div style={{ position: "absolute", left: 70, right: 70, top: 560, opacity: o, transform: `scale(${0.9 + 0.1 * o})`, fontFamily: FONT,
+    <div style={{ position: "absolute", left: 70, right: 70, top: 1010, opacity: o, transform: `scale(${0.9 + 0.1 * o})`, fontFamily: FONT,
       background: "rgba(10,10,12,0.8)", borderRadius: 34, padding: "22px 30px", textAlign: "center", color: "#fff", border: `3px solid ${GREEN}` }}>
       <div style={{ fontSize: 88, fontWeight: 900, color: GREEN, lineHeight: 1.15 }}>16枚で受け止めた！</div>
       <div style={{ fontSize: 40, fontWeight: 700, marginTop: 6 }}>直径4cm・263gの鉄球を 32cmの高さから</div>

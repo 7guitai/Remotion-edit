@@ -31,8 +31,8 @@ const Header: React.FC<{ t: number }> = ({ t }) => {
           {s.n}<span style={{ fontSize: 90 }}>本</span>
         </div>
         {broke && (
-          <div style={{ position: "absolute", left: 0, right: 0, top: 150, fontSize: 64, fontWeight: 900, color: RED, opacity: bo,
-            transform: `scale(${1.4 - 0.4 * bo}) rotate(-4deg)` }}>ポキッ！ 折れた</div>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 560, fontSize: 96, fontWeight: 900, color: RED, opacity: bo, lineHeight: 1.05,
+            transform: `scale(${1.4 - 0.4 * bo}) rotate(-6deg)` }}>ポキッ！</div>
         )}
       </div>
     </div>
@@ -40,18 +40,18 @@ const Header: React.FC<{ t: number }> = ({ t }) => {
 };
 
 const Chips: React.FC<{ t: number }> = ({ t }) => (
-  <div style={{ position: "absolute", left: 0, right: 0, top: 1560, display: "flex", justifyContent: "center", gap: 12, fontFamily: FONT }}>
+  <div style={{ position: "absolute", left: 0, right: 0, top: 545, display: "flex", justifyContent: "center", gap: 10, fontFamily: FONT }}>
     {ST.map((s, i) => {
-      if (t < s.t0) return <div key={i} style={{ width: 176 }} />;
+      if (t < s.t0) return null;
       const broke = s.t_break !== null && t >= s.t_break;
       const ok = s.t_break === null && t >= T_ANS;
       const c = broke ? RED : ok ? GREEN : "#fff";
       const p = interpolate(t, [s.t0, s.t0 + 0.2], [0, 1], clamp);
       return (
-        <div key={i} style={{ width: 176, padding: "8px 0 6px", borderRadius: 18, textAlign: "center", opacity: p,
+        <div key={i} style={{ width: 150, padding: "4px 0 2px", borderRadius: 14, display: "flex", justifyContent: "center", gap: 6, textAlign: "center", opacity: p,
           background: broke ? "rgba(60,0,0,0.55)" : ok ? "rgba(0,50,10,0.55)" : "rgba(0,0,0,0.42)", border: `3px solid ${broke ? RED : ok ? GREEN : "rgba(255,255,255,0.5)"}` }}>
-          <div style={{ fontSize: 40, fontWeight: 900, color: c, textShadow: SHADOW }}>{s.n}本</div>
-          <div style={{ fontSize: 40, fontWeight: 900, color: c, height: 52 }}>{broke ? "×" : ok ? "○" : "…"}</div>
+          <div style={{ fontSize: 32, fontWeight: 900, color: c, textShadow: SHADOW }}>{s.n}本</div>
+          <div style={{ fontSize: 32, fontWeight: 900, color: c }}>{broke ? "×" : ok ? "○" : "…"}</div>
         </div>
       );
     })}
