@@ -11,12 +11,12 @@ CH = None
 SAME = object()
 
 
-def ln(who, text, emo="normal", slide=None, demo=None, se=(), fx=(), pop=None, chapter=None, speech=None, fxat=0.0):
+def ln(who, text, emo="normal", slide=None, demo=None, se=(), fx=(), pop=None, chapter=None, speech=None, fxat=0.0, pre=0.0):
     global CH
     if chapter:
         CH = chapter
     L.append({"id": f"c{len(L)+1:02d}", "who": who, "emo": emo, "text": text, "speech": speech or text.replace("\n", ""),
-              "slide": slide, "demo": demo, "se": list(se), "fx": list(fx), "pop": pop, "fxat": fxat, "chapter": CH})
+              "slide": slide, "demo": demo, "se": list(se), "fx": list(fx), "pop": pop, "fxat": fxat, "pre": pre, "chapter": CH})
 
 
 def Z(*a, **k): ln("z", *a, **k)
@@ -30,43 +30,43 @@ TITLE = {"type": "title", "title": "数で勝負！ 何本・何枚クイズ", "
 FZP = {"src": "pasta", "from": 0.0, "to": 0.03, "rate": 0.01, "quiet": True}       # おもりが落ちる直前で止める
 FZT = {"src": "tissue", "from": 0.08, "to": 0.1, "rate": 0.01, "quiet": True}
 M("ずんだもん、クイズよ。本の山のあいだにパスタを渡して、1kgのおもりを落とすの。", "normal",
-  {"type": "question", "q": "パスタ何本で\n1kgのおもりを\n支えられる？"}, {"src": "pasta", "from": 7.9, "to": 10.55, "rate": 0.5, "quiet": True}, se=["quiz_q"], chapter="オープニング",
+  {"type": "question", "q": "パスタ何本で\n1kgのおもりを\n支えられる？"}, {"src": "pasta", "from": 4.8, "to": 6.0, "rate": 0.3, "quiet": True}, se=["quiz_q"], chapter="オープニング",
   speech="ずんだもん、クイズよ。本の山のあいだに、パスタを渡して、1キロの、おもりを落とすの。")
-Z("1本で十分なのだ。パスタはかたいのだ！", "wink", demo="keep", se=["piko"], speech="1本で、十分なのだ。パスタは、かたいのだ！")
+Z("1本で十分なのだ。パスタはかたいのだ！", "wink", demo={"src": "pasta", "from": 6.0, "to": 7.8, "rate": 0.6, "quiet": True}, se=["piko"], speech="1本で、十分なのだ。パスタは、かたいのだ！")
 M("ブッブー。1本だと、一瞬でポキッ。", "happy", {"type": "big", "value": "1本 ×", "note": "落ちた瞬間に、ポキッ", "at": 0.2}, D("pasta", 0.0, 2.2, 0.6),
   fx=["zoom"], fxat=0.2, speech="ブッブー。1本だと、一瞬で、ポキッ。")
-Z("1本じゃダメなのだ！？ じゃあ、どれだけいるのだ！？", "alert", {"type": "big", "value": "？本", "note": "1kgを支えるには？"}, {"src": "pasta", "from": 13.2, "to": 13.22, "rate": 0.01, "quiet": True},
+Z("1本じゃダメなのだ！？ じゃあ、どれだけいるのだ！？", "alert", {"type": "big", "value": "？本", "note": "1kgを支えるには？"}, {"src": "pasta", "from": 13.12, "to": 13.5, "rate": 0.1, "quiet": True},
   se=["shock"], fx=["shake", "lines"], pop="何本！？", speech="1本じゃ、ダメなのだ！？ じゃあ、どれだけ、いるのだ！？")
 M("もう1問。ティッシュを張ったびんに、鉄球を落とすわ。", "think",
-  {"type": "question", "q": "ティッシュ何枚で\n鉄球を\n受け止められる？"}, {"src": "tissue", "from": 9.9, "to": 10.12, "rate": 0.08, "quiet": True}, se=["pa"],
+  {"type": "question", "q": "ティッシュ何枚で\n鉄球を\n受け止められる？"}, {"src": "tissue", "from": 0.0, "to": 0.17, "rate": 0.06, "quiet": True}, se=["pa"],
   speech="もう1問。ティッシュを張ったびんに、鉄球を落とすわ。")
-M("1枚だと、スポッと突きぬける。", "normal", demo={"src": "tissue", "from": 0.12, "to": 1.9, "rate": 0.8, "quiet": True}, speech="1枚だと、スポッと、突きぬける。")
+M("1枚だと、スポッと突きぬける。", "normal", demo={"src": "tissue", "from": 0.17, "to": 1.9, "rate": 0.8, "quiet": True}, speech="1枚だと、スポッと、突きぬける。")
 M("今日は「数で勝負」。2問とも、3DCGの実験で確かめるわよ。", "happy", TITLE, None, se=["jajan"],
   speech="今日は、数で勝負。2問とも、3DCGの実験で、確かめるわよ。")
 Z("2問とも当てて、ずんだ餅をおごってもらうのだ！", "happy", se=["kira"], speech="2問とも当てて、ずんだもちを、おごってもらうのだ！")
 
 # ===== 1 パスタ =====
 M("まずはパスタ。すき間は20cm。スパゲッティを並べて、\n4.5cmの高さから、1kgのおもりを落とすわ。", "normal",
-  {"type": "chapter", "no": 1, "title": "パスタ何本で1kgを支えられる？"}, {"src": "pasta", "from": 5.4, "to": 7.8, "rate": 0.5, "quiet": True}, se=["switch"],
+  {"type": "chapter", "no": 1, "title": "パスタ何本で1kgを支えられる？"}, {"src": "pasta", "from": 7.9, "to": 9.2, "rate": 0.2, "quiet": True}, se=["switch"],
   chapter="01 パスタ何本で1kgを支えられる？", speech="まずは、パスタ。すき間は、20センチ。スパゲッティを並べて、4.5センチの高さから、1キロの、おもりを落とすわ。")
-M("1本はダメだった。ずんだもん、何本だと思う？", "think", {"type": "question", "q": "1kgを支えるには\nパスタ何本？"}, "keep", se=["quiz_q"],
+M("1本はダメだった。ずんだもん、何本だと思う？", "think", {"type": "question", "q": "1kgを支えるには\nパスタ何本？"}, {"src": "pasta", "from": 0.0, "to": 0.6, "rate": 0.2, "quiet": True}, se=["quiz_q"],
   speech="1本は、ダメだった。ずんだもん、なんぼんだと、思う？")
-Z("んー……5本！ 5本あれば、ぼくの体重だって支えられるのだ！", "wink", demo="keep", se=["piko"], speech="んー、、ごほん！ ごほんあれば、ぼくの体重だって、支えられるのだ！")
+Z("んー……5本！ 5本あれば、ぼくの体重だって支えられるのだ！", "wink", demo={"src": "pasta", "from": 0.6, "to": 2.2, "rate": 0.5, "quiet": True}, se=["piko"], speech="んー、、ごほん！ ごほんあれば、ぼくの体重だって、支えられるのだ！")
 M("じゃあ、ずんだもんの5本。", "think", {"type": "big", "value": "5本 …", "note": "1kgを落とすと…"}, {"src": "pasta", "from": 2.3, "to": 2.38, "rate": 0.05, "quiet": True}, se=["pa"],
   speech="じゃあ、ずんだもんの、ごほん。")
-Z("あっ、ダメなのだ……", "question", {"type": "big", "value": "5本 ×", "note": "0.2秒しかもたない", "at": 0.25}, D("pasta", 2.38, 4.7, 0.8), se=["manuke"], pop="ダメ…", fxat=0.25,
+Z("あっ、ダメなのだ……", "question", {"type": "big", "value": "5本 ×", "note": "0.2秒しかもたない", "at": 0.25}, D("pasta", 2.38, 4.7, 0.8), pop="ダメ…", fxat=0.25, pre=0.5,
   speech="あっ、ダメなのだ、、")
 M("ずんだもんの体重どころか、1kgも無理ね。", "happy", demo=D("pasta", 2.5, 4.0, 0.6), se=["tsukkomi"], fx=["shake", "stop"], pop="1kgも無理！",
   speech="ずんだもんの、体重どころか、1キロも、無理ね。")
 M("10本だと……", "think", {"type": "big", "value": "10本 …", "note": "少しだけ耐えて…"}, {"src": "pasta", "from": 4.8, "to": 5.3, "rate": 0.4, "quiet": True}, se=["pa"],
   speech="じゅっぽんだと、、")
-Z("やっぱり折れたのだ！", "alert", {"type": "big", "value": "10本 ×", "note": "0.6秒で折れた", "at": 0.15}, D("pasta", 5.35, 7.8), fx=["shake"], pop="ポキッ！", fxat=0.15,
+Z("やっぱり折れたのだ！", "alert", {"type": "big", "value": "10本 ×", "note": "0.6秒で折れた", "at": 0.15}, D("pasta", 5.35, 7.8), fx=["shake"], pop="ポキッ！", fxat=0.15, pre=0.5,
   speech="やっぱり、折れたのだ！")
 M("20本。今度は、しなりながら耐えているわ。", "normal", {"type": "big", "value": "20本 …", "note": "しなって、ミシミシ"}, {"src": "pasta", "from": 7.9, "to": 9.6, "rate": 0.7, "quiet": True},
   speech="にじゅっぽん。今度は、しなりながら、耐えているわ。")
 Z("耐えるのだ、がんばるのだー！", "alert", demo={"src": "pasta", "from": 9.6, "to": 10.6, "rate": 0.4, "quiet": True}, se=["drumroll"], fx=["lines"], speech="耐えるのだ！ がんばるのだあー！")
 Z("ああっ、3秒もって折れたのだ！", "alert", {"type": "big", "value": "20本 ×", "note": "3秒耐えて、ポキッ", "at": 0.05}, D("pasta", 10.62, 13.05, 0.9),
-  fx=["zoom", "shake"], pop="ポキッ！", fxat=0.05, speech="ああっ！ 3秒もって、折れたのだ！")
+  fx=["zoom", "shake"], pop="ポキッ！", fxat=0.05, pre=0.5, speech="ああっ！ 3秒もって、折れたのだ！")
 M("そして25本……", "think", {"type": "big", "value": "25本 …", "note": "これでどうだ"}, {"src": "pasta", "from": 13.1, "to": 13.2, "rate": 0.06, "quiet": True}, se=["drumroll"], speech="そして、25本、、")
 Z("1秒……2秒……3秒……！", "alert", demo=D("pasta", 13.2, 16.6), fx=["lines"], speech="いちびょう、、にびょう、、さんびょう、、！")
 Z("耐えたのだー！！", "happy", {"type": "big", "value": "25本 ○", "note": "1kgを支えた！"}, D("pasta", 16.6, 18.5), se=["@end:correct"],
@@ -84,10 +84,12 @@ M("いい質問。折れにくさは、太さの3乗で増えるの。太さが2
   {"type": "twobox", "a": ["太さ 2倍", "折れにくさ 8倍"], "b": ["本数 2倍", "折れにくさ 2倍"]}, None, se=["hirameki"],
   speech="いい質問。折れにくさは、太さの、3乗で増えるの。太さが2倍なら、8倍よ。")
 Z("8倍！？ 2倍じゃないのだ！？", "alert", se=["shock"], pop="8倍！？", speech="8倍！？ 2倍じゃ、ないのだ！？")
-M("4本ぶんをまとめると、太さはおよそ2倍。だから、ぴったりくっつけた4本は、\nばらばらの4本より、ずっと強くなるのよ。", "normal",
-  {"type": "twobox", "a": ["ばらばら4本", "強さ 4本ぶん"], "b": ["くっつけた4本", "強さ 8本ぶん"]}, None,
-  speech="4本ぶんを、まとめると、太さは、およそ2倍。だから、ぴったり、くっつけた4本は、ばらばらの4本より、ずっと、強くなるのよ。")
-Z("わかったのだ！ パスタをのりでくっつけて、ラザニアにするのだ！", "wink", se=["piko"], speech="わかったのだ！ パスタを、のりでくっつけて、ラザニアにするのだ！")
+M("4本をたばねると、太さはおよそ2倍になるの。", "normal",
+  {"type": "twobox", "a": ["ばらばら4本", "強さ 4本ぶん"], "b": ["たばねた4本", "強さ 8本ぶん"]}, None,
+  speech="4本を、たばねると、太さは、およそ2倍に、なるの。")
+M("だから、たばねた4本は、\nばらばらの4本より、ずっと強いのよ。", "happy",
+  speech="だから、たばねた4本は、ばらばらの4本より、ずっと、強いのよ。")
+Z("わかったのだ！ パスタをのりでくっつけて、ラザニアにするのだ！", "wink", se=["piko"], speech="わかったのだ！ スパゲッティを、のりで、くっつけて、ラザニアにするのだ！")
 M("ラザニアは最初から板よ！", "think", se=["tsukkomi"], fx=["shake", "stop"], pop="最初から板！", speech="ラザニアは、最初から、板よ！")
 M("でも考え方は正解。細い板をはり合わせた「集成材」も、\nくっつけて1つの太い木にして、強くしているの。", "happy",
   {"type": "formula", "f": "細い材料をくっつける → 太い部材", "note": "集成材（はり合わせた木）・橋のけた"}, None,
@@ -95,23 +97,23 @@ M("でも考え方は正解。細い板をはり合わせた「集成材」も�
 
 # ===== 2 ティッシュ =====
 M("次はティッシュ。びんの口に張って、32cmの高さから、\n直径4cm、263gの鉄球を落とすわ。", "normal",
-  {"type": "chapter", "no": 2, "title": "ティッシュ何枚で鉄球を受け止める？"}, {"src": "tissue", "from": 4.2, "to": 6.4, "rate": 0.5, "quiet": True}, se=["switch"],
+  {"type": "chapter", "no": 2, "title": "ティッシュ何枚で鉄球を受け止める？"}, {"src": "tissue", "from": 6.54, "to": 7.0, "rate": 0.06, "quiet": True}, se=["switch"],
   chapter="02 ティッシュ何枚で鉄球を受け止める？", speech="次は、ティッシュ。びんの口に張って、32センチの高さから、直径4センチ、263グラムの、鉄球を落とすわ。")
-M("1枚は突きぬけた。今度は、何枚だと思う？", "think", {"type": "question", "q": "鉄球を受け止めるには\nティッシュ何枚？"}, "keep", se=["quiz_q"], speech="1枚は、突きぬけた。今度は、何枚だと思う？")
-Z("さっきの失敗で学んだのだ。多めに……100枚なのだ！", "wink", demo="keep", se=["piko"], speech="さっきの失敗で、学んだのだ。多めに、、、100枚なのだ！")
-M("箱ごと使う気ね。まずは2枚。", "happy", {"type": "big", "value": "2枚 …", "note": "32cmから落とすと…"}, {"src": "tissue", "from": 2.0, "to": 2.12, "rate": 0.05, "quiet": True}, se=["pa"],
+M("1枚は突きぬけた。今度は、何枚だと思う？", "think", {"type": "question", "q": "鉄球を受け止めるには\nティッシュ何枚？"}, {"src": "tissue", "from": 0.17, "to": 0.6, "rate": 0.15, "quiet": True}, se=["quiz_q"], speech="1枚は、突きぬけた。今度は、何枚だと思う？")
+Z("さっきの失敗で学んだのだ。多めに……100枚なのだ！", "wink", demo={"src": "tissue", "from": 0.6, "to": 1.9, "rate": 0.4, "quiet": True}, se=["piko"], speech="さっきの失敗で、学んだのだ。多めに、、、100枚なのだ！")
+M("箱ごと使う気ね。まずは2枚。", "happy", {"type": "big", "value": "2枚 …", "note": "32cmから落とすと…"}, {"src": "tissue", "from": 2.0, "to": 2.02, "rate": 0.01, "quiet": True}, se=["pa"],
   speech="箱ごと、使う気ね。まずは、2枚。")
-Z("ビリッ！ 2枚もダメなのだ！", "alert", {"type": "big", "value": "2枚 ×", "note": "一瞬でビリッ", "at": 0.15}, {"src": "tissue", "from": 2.12, "to": 4.0, "rate": 1.0}, fx=["shake"], pop="ビリッ！", fxat=0.15,
+Z("ビリッ！ 2枚もダメなのだ！", "alert", {"type": "big", "value": "2枚 ×", "note": "一瞬でビリッ", "at": 0.15}, {"src": "tissue", "from": 2.02, "to": 4.0, "rate": 1.0}, fx=["shake"], pop="ビリッ！", fxat=0.3, pre=0.55,
   speech="ビリッ！ 2枚も、ダメなのだ！")
-M("4枚だと……", "think", {"type": "big", "value": "4枚 …", "note": "少し減速して…"}, {"src": "tissue", "from": 4.1, "to": 4.22, "rate": 0.06, "quiet": True}, se=["pa"], speech="4枚だと、、")
-Z("また破れたのだ！", "alert", {"type": "big", "value": "4枚 ×", "note": "少し遅くなっただけ", "at": 0.4}, {"src": "tissue", "from": 4.22, "to": 6.4, "rate": 1.0}, fx=["shake"], pop="ビリッ！", fxat=0.4,
+M("4枚だと……", "think", {"type": "big", "value": "4枚 …", "note": "少し減速して…"}, {"src": "tissue", "from": 4.14, "to": 4.16, "rate": 0.01, "quiet": True}, se=["pa"], speech="4枚だと、、")
+Z("またやぶれたのだ！", "alert", {"type": "big", "value": "4枚 ×", "note": "少し遅くなっただけ", "at": 0.4}, {"src": "tissue", "from": 4.16, "to": 6.4, "rate": 1.0}, fx=["shake"], pop="ビリッ！", fxat=0.3, pre=0.55,
   speech="また、やぶれたのだ！")
-M("8枚にすると、一度、止まりかけて……", "think", {"type": "big", "value": "8枚 …", "note": "止まりかけて…"}, {"src": "tissue", "from": 6.5, "to": 6.95, "rate": 0.2, "quiet": True}, se=["pa"],
+M("8枚にすると、一度、止まりかけて……", "think", {"type": "big", "value": "8枚 …", "note": "止まりかけて…"}, {"src": "tissue", "from": 6.54, "to": 6.95, "rate": 0.2, "quiet": True}, se=["pa"],
   speech="8枚にすると、一度、止まりかけて、、")
 Z("やぶれたのだー！ おしいのだ！", "alert", {"type": "big", "value": "8枚 ×", "note": "止まりかけて、ビリッ", "at": 0.45}, {"src": "tissue", "from": 6.95, "to": 8.4, "rate": 1.0}, 
-  fx=["zoom", "shake"], pop="ビリッ！", fxat=0.45, speech="やぶれたのだあー！ おしいのだ！")
-M("じゃあ倍にして、16枚。", "think", {"type": "big", "value": "16枚 …", "note": "倍にすると…"}, {"src": "tissue", "from": 9.9, "to": 10.08, "rate": 0.08, "quiet": True}, se=["drumroll"], speech="じゃあ、倍にして、16枚。")
-Z("受け止めたのだー！！", "happy", {"type": "big", "value": "16枚 ○", "note": "鉄球を受け止めた！", "at": 0.2}, D("tissue", 10.08, 13.0), se=["@end:correct"],
+  fx=["zoom", "shake"], pop="ビリッ！", fxat=0.45, pre=0.5, speech="やぶれたのだあー！ おしいのだ！")
+M("じゃあ倍にして、16枚。", "think", {"type": "big", "value": "16枚 …", "note": "倍にすると…"}, {"src": "tissue", "from": 9.96, "to": 9.98, "rate": 0.01, "quiet": True}, se=["drumroll"], speech="じゃあ、倍にして、16枚。")
+Z("受け止めたのだー！！", "happy", {"type": "big", "value": "16枚 ○", "note": "鉄球を受け止めた！", "at": 0.2}, D("tissue", 9.98, 13.0), se=["@end:correct"],
   fx=["zoom", "lines"], pop="受け止めた！！", fxat=0.2, speech="受け止めたのだあー！！")
 M("ぐーっと沈んで、はね返って、ちゃんと止まったわね。", "happy", demo=D("tissue", 10.2, 13.6, 0.7), speech="ぐーっと沈んで、はね返って、ちゃんと、止まったわね。")
 Z("……100枚って言ったから、ぼくの勝ちなのだ！", "wink", demo=D("tissue", 13.6, 16.4), se=["piko"], speech="100枚って、言ったから、ぼくの、勝ちなのだ！")
@@ -136,18 +138,25 @@ Z("じゃあ、距離を長くしたらどうなるのだ？", "question", speec
 M("同じエネルギーを、小さな力で受け止められる。\nそれがエアバッグ。ふくらんで、ゆっくりちぢんで止めるの。", "happy",
   {"type": "twobox", "a": ["ティッシュ", "距離そのまま\n力を大きく"], "b": ["エアバッグ", "距離を長く\n力を小さく"]}, None,
   speech="同じエネルギーを、小さな力で、受け止められる。それが、エアバッグ。ふくらんで、ゆっくり、ちぢんで、止めるの。")
+Z("だから、ぶつかっても、ケガしにくいのだ！", "hirameki", {"type": "formula", "f": "止まる距離 長い → 体にかかる力 小さい", "note": "エアバッグ・クッション・着地でひざを曲げる"}, None, se=["hirameki"],
+  speech="だから、ぶつかっても、ケガしにくいのだ！")
+M("そう。ひざを曲げて着地するのも、同じしくみよ。", "happy", speech="そう。ひざを曲げて、着地するのも、同じしくみよ。")
 
 # ===== まとめ =====
-SUM = ["パスタは本数に比例して強くなる（1kgに20本以上）", "くっつけて太くすると、もっと強い（太さ2倍で8倍）",
-       "ティッシュは枚数ぶんエネルギーを吸う"]
-M("まとめ！ パスタは並べると、数に比例して強くなる。\nくっつけて太くすると、もっと強い。", "happy", {"type": "summary", "items": SUM, "n": 2}, None,
-  se=["switch"], chapter="まとめ", speech="まとめ！ パスタは、並べると、数に、比例して、強くなる。くっつけて、太くすると、もっと強い。")
-Z("ティッシュは、枚数ぶんエネルギーを吸うのだ！", "happy", {"type": "summary", "items": SUM, "n": 3, "cont": True}, None, se=["pa"],
-  speech="ティッシュは、枚数ぶん、エネルギーを、吸うのだ！")
+SUM = ["パスタは並べた数に比例（落とすと25本で耐えた）", "たばねて太くすると、もっと強い（太さ2倍で8倍）",
+       "ティッシュは枚数ぶん勢いを吸う（落とすと16枚）", "止まる距離が長いと、力は小さい（エアバッグ）"]
+M("まとめ！ パスタは並べると、数に比例して強くなる。\n落とした1kgは、25本で耐えたわ。", "happy", {"type": "summary", "items": SUM, "n": 1}, None,
+  se=["switch"], chapter="まとめ", speech="まとめ！ パスタは、並べると、数に、比例して、強くなる。落とした1キロは、25本で、耐えたわ。")
+M("たばねて太くすると、もっと強い。", "normal", {"type": "summary", "items": SUM, "n": 2, "cont": True}, None, se=["pa"],
+  speech="たばねて、太くすると、もっと強い。")
+Z("ティッシュは、枚数ぶん勢いを吸うのだ！ 落とすと16枚いったのだ！", "happy", {"type": "summary", "items": SUM, "n": 3, "cont": True}, None, se=["pa"],
+  speech="ティッシュは、枚数ぶん、勢いを、吸うのだ！ 落とすと、16枚、いったのだ！")
+M("止まる距離を長くすると、力は小さくなる。それがエアバッグね。", "normal", {"type": "summary", "items": SUM, "n": 4, "cont": True}, None, se=["pa"],
+  speech="止まる距離を、長くすると、力は、小さくなる。それが、エアバッグね。")
 Z("そっとのせる問題は当たったから、ずんだ餅をおごってほしいのだ！", "wink", se=["piko"], speech="そっとのせる問題は、当たったから、ずんだもちを、おごってほしいのだ！")
-M("本番の2問は、どっちも外れよね。", "think", se=["tsukkomi"], fx=["shake", "stop"], pop="2問とも外れ！", speech="本番の2問は、どっちも、はずれよね。")
-Z("……ずんだ餅、1個だけでいいのだ。", "question", se=["manuke"], speech="ずんだもち、1個だけで、いいのだ。")
-M("……しかたないわね。1個だけよ。", "happy", se=["kira"], speech="しかたないわね。1個だけよ。")
+M("本番の2問は、どっちも外れよね。", "think", {"type": "big", "value": "2問とも ×", "note": "5本 → 25本 ／ 100枚 → 16枚"}, None, se=["tsukkomi"], fx=["shake", "stop"], pop="2問とも外れ！", speech="本番の2問は、どっちも、はずれよね。")
+Z("……ずんだ餅、1個だけでいいのだ。", "question", {"type": "big", "value": "ずんだ餅 ×1", "note": "……1個だけでいいのだ"}, None, se=["manuke"], speech="ずんだもち、1個だけで、いいのだ。")
+M("……しかたないわね。1個だけよ。", "happy", {"type": "big", "value": "ずんだ餅 ×1 ○", "note": "しかたないわね"}, None, se=["kira"], speech="しかたないわね。1個だけよ。")
 Z("やったのだー！", "happy", pop="やった！", speech="やったのだあー！")
 M("みんなは何本、何枚だと思った？ コメントで教えてね。", "happy", {"type": "question", "q": "何本・何枚だと思った？\nコメント欄で教えて！"}, None, se=["kira"],
   speech="みんなは、なんぼん、何枚だと思った？ コメントで、教えてね。")
