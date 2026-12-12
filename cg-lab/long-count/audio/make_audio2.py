@@ -58,6 +58,13 @@ for j, (l, s_) in enumerate(zip(LN, S["lines"])):
         i0, i1 = int(max(0, l["b"] - 1.7) * SR), int((LN[j + 1]["a"] + 0.4) * SR)
         g = np.zeros(i1 - i0); f = int(0.12 * SR); g[:f] = np.linspace(1, 0, f); r = int(0.4 * SR); g[-r:] = np.linspace(0, 1, r)
         bg[i0:i1] *= g[: len(bg[i0:i1])]
+# 結果を待つ行（スライドが「…」で終わる）は BGM を下げて実験音を聞かせる
+for j, (l, s_) in enumerate(zip(LN, S["lines"])):
+    sl = s_["slide"] or {}
+    if str(sl.get("value", "")).endswith("…") or "1秒" in s_["text"]:
+        i0, i1 = int(l["a"] * SR), int(min(TL["duration"], (LN[j + 1]["a"] if j + 1 < len(LN) else l["b"]) + 0.2) * SR)
+        g = np.full(i1 - i0, 0.35); f = int(0.15 * SR); g[:f] = np.linspace(1, 0.35, f); g[-f:] = np.linspace(0.35, 1, f)
+        bg[i0:i1] *= g[: len(bg[i0:i1])]
 bg = bg * 0.9 * (1 - 0.6 * np.clip(env * 3, 0, 1)) * fade
 # 実験映像の物の音（ショートの音から BGM を抜いた sfx.wav）。映像と同じ時刻の対応でたどる。遅いスローは鳴らさない
 fol = np.zeros(N); FSRC = {}
@@ -81,7 +88,7 @@ for i, (l, s_) in enumerate(zip(TL["lines"], S["lines"])):
     idx = np.clip((st * SR).astype(int), 0, len(x) - 1)
     fol[i0:i1] += np.where(ok, x[idx], 0.0)
 vo = vo / np.abs(vo).max() * 0.85
-mix = vo + bg + se * 0.5 + fol * 0.32
+mix = vo + bg + se * 0.42 + fol * 0.6
 mix /= max(1, np.abs(mix).max() / 0.95)
 (R / "audio/out").mkdir(parents=True, exist_ok=True)
 sf.write(R / "audio/out/mix2.wav", np.stack([mix, mix], 1), SR)
