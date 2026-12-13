@@ -1,0 +1,1319 @@
+{
+ "id": "suizoku-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "新人飼育員の私だけ「あんたは裏方だけして」とプールに立たせない先輩→辞めると叫んだ日、作業台の小皿に...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "私だけ裏方"
+ ],
+ "voice": {
+  "speaker": 20,
+  "speed": 1.3,
+  "name": "もち子さん"
+ },
+ "voiceNames": [
+  "波音リツ"
+ ],
+ "bgm": {
+  "file": "sharou_10do.mp3",
+  "title": "10℃",
+  "credit": "しゃろう",
+  "page": "https://opentracks.com/bgm/detail/12420",
+  "opentracks": 12420
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "sw",
+  "type": "woman-20s",
+  "others": [
+   "yaku"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "sw_angry.png",
+  "text": "なんで\n私だけ！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "イルカと組むのが夢だった新人飼育員。ショーのデビュー枠は同期で一人だけなのに、先輩は私にだけ「あんたは裏方だけして」。毎日バケツ洗いと魚の仕分けばかり――。辞めると叫んだ日、作業台の小皿に並んでいたものとは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "水族館",
+  "イルカ",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたは\n裏方だけして",
+   "speech": "あんたはうらかただけして",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/yaku_angry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "speaker": 9,
+   "intonation": 0.7,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また\n私だけ…？",
+   "speech": "またわたしだけ…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_cry.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 767.2,
+     "y": 1148,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "水族館の新人\n飼育員の私",
+   "speech": "水族館の新人しいくいんのわたし",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "来月のショーの\nデビュー枠は",
+   "speech": "らいげつのショーのデビュー枠は",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sz_show.png",
+     "x": 540,
+     "y": 800,
+     "w": 720,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 800,
+     "char": false
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "同期の中で\n一人だけ",
+   "speech": "どうきの中で一人だけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_smile.png",
+     "x": 620,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに先輩は\n私をプールに",
+   "speech": "なのに先輩はわたしをプールに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_angry.png",
+     "x": 760,
+     "y": 900,
+     "w": 540,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sw_surprise.png",
+     "x": 280,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "立たせて\nくれない",
+   "speech": "立たせてくれない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_cry.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "同期は合図の練習\nあんたは魚を切れ",
+   "speech": "どうきは合図の練習あんたは魚を切れ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "speaker": 9,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私だって\nイルカと組みたい",
+   "speech": "わたしだってイルカと組みたい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_cry.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 767.2,
+     "y": 1148,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいから\n裏方だけして",
+   "speech": "いいからうらかただけして",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "speaker": 9,
+   "intonation": 0.8,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎日バケツ洗いと\n餌の仕分けばかり",
+   "speech": "毎日バケツ洗いと餌の仕分けばかり",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sz_bucket.png",
+     "x": 540,
+     "y": 860,
+     "w": 560,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 600,
+     "char": false
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "悔しさが溢れ\nついに叫んだ",
+   "speech": "悔しさが溢れついに叫んだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_angry.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう無理です！\n辞めます！",
+   "speech": "もう無理です！辞めます！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_angry.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.05,
+   "speed": 1.2,
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "バケツを置いて\n裏口へ向かった",
+   "speech": "バケツを置いて裏口へ向かった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 618,
+     "char": true
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "だが作業台の\n小皿に目が止まる",
+   "speech": "だが作業台の小皿に目が止まる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sz_sara.png",
+     "x": 540,
+     "y": 900,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "enter": "fade",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私がさばいた\n魚から外された",
+   "speech": "わたしがさばいた魚から外された",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sz_sara.png",
+     "x": 540,
+     "y": 900,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "細い硬い骨が\n何本も並んでいた",
+   "speech": "細い硬い骨が何本も並んでいた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sz_sara.png",
+     "x": 540,
+     "y": 900,
+     "w": 900,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    },
+    {
+     "src": "sw_surprise.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 860,
+     "y": 1550,
+     "size": 165
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…！？\nこれ私の…？",
+   "speech": "えっ…！？これわたしの…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_surprise.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.3,
+   "hold": 0.4,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1208,
+     "size": 390
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "…見ちゃったか",
+   "speech": "…見ちゃったか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 880,
+     "w": 640,
+     "keep": true,
+     "enter": "none",
+     "srcW": 836,
+     "char": true
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "speaker": 9,
+   "intonation": 0.9,
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "先輩の手は\n冷水で真っ赤だった",
+   "speech": "先輩の手は冷水で真っ赤だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたの骨取り\nまだ甘いんだ",
+   "speech": "あんたの骨取りまだ甘いんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "speaker": 9,
+   "intonation": 1.05,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "私ね 新人の頃\nそれを見落として",
+   "speech": "わたしね 新人の頃それを見落として",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_city_rain.jpg",
+   "speaker": 9,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "past": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "イルカの喉を\n傷つけたの",
+   "speech": "イルカの喉を傷つけたの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 9,
+   "intonation": 0.95,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 847.52,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.1,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "半年間 プールから\n外されたわ",
+   "speech": "はんとしかん プールから外されたわ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_city_rain.jpg",
+   "speaker": 9,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "past": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "自信を奪いたく\nなかったの",
+   "speech": "自信を奪いたくなかったの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "speaker": 9,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "毎日あんたの魚を\n手で確かめてた",
+   "speech": "毎日あんたの魚を手で確かめてた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 320,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sz_bucket.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "outline": false,
+     "keep": true,
+     "srcW": 600,
+     "char": false
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "speaker": 9,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "noChar": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "軽率でした\nごめんなさい",
+   "speech": "軽率でしたごめんなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1030,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "speed": 1.05,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その日から\n一匹ずつ確かめた",
+   "speech": "その日からいっぴきずつ確かめた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_smile.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg_back.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして\n選考テスト当日",
+   "speech": "そして選考テスト当日",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sz_show.png",
+     "x": 540,
+     "y": 800,
+     "w": 720,
+     "outline": false,
+     "keep": true,
+     "srcW": 800,
+     "char": false
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "給餌の途中\n指先に硬い感触",
+   "speech": "給餌の途中指先に硬い感触",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_surprise.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1208,
+     "size": 390
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "危ない…\n骨が残ってる！",
+   "speech": "危ない…骨が残ってる！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_surprise.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "とっさに取り除き\n無事に与え終えた",
+   "speech": "とっさに取り除き無事に与え終えた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sz_iruka.png",
+     "x": 540,
+     "y": 900,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 1246,
+     "char": false
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 760,
+     "size": 120,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その丁寧さが\n館長の目に留まった",
+   "speech": "その丁寧さがかんちょうの目に留まった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_smile.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ショーの担当に\n選ばれた",
+   "speech": "ショーの担当に選ばれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_laugh.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 732.0,
+     "y": 1010,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "初舞台のあと\n涙ぐむ私に",
+   "speech": "はつぶたいのあと涙ぐむわたしに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sz_show.png",
+     "x": 540,
+     "y": 800,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "srcW": 800,
+     "char": false
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたは\n裏方だけして…",
+   "speech": "あんたはうらかただけして…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "speaker": 9,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ\nまた…？",
+   "speech": "えっまた…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_surprise.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.2,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1208,
+     "size": 390
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "裏方だけの\n毎日は終わり",
+   "speech": "うらかただけの毎日は終わり",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 9,
+   "intonation": 1.3,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 848.1600000000001,
+     "y": 630,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "次は私が\n裏方だけするよ",
+   "speech": "次はわたしがうらかただけするよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/yaku_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "speaker": 9,
+   "intonation": 1.3,
+   "bgBlur": true,
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "いちばん命を\n守る先輩だった",
+   "speech": "いちばん命を守る先輩だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sw_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/yaku_laugh.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 838,
+     "char": true
+    }
+   ],
+   "bg": "sz_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "panL"
+  }
+ ]
+}

@@ -1,0 +1,1492 @@
+{
+ "id": "hoiku-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "新人の男性保育士の僕だけ「子どもたちだけ見て」と親と話させてもらえない→辞めると言った日に落ちたファイル...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "僕だけ親と話せない"
+ ],
+ "voice": {
+  "speaker": 11,
+  "speed": 1.3,
+  "name": "玄野武宏"
+ },
+ "voiceNames": [
+  "春日部つむぎ"
+ ],
+ "bgm": {
+  "file": "hirusagari.mp3",
+  "title": "昼下がり気分",
+  "credit": "KK",
+  "page": "https://opentracks.com/bgm/detail/4695",
+  "opentracks": 4695
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "am",
+  "type": "man-20s",
+  "others": [
+   "aw"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "am_angry.png",
+  "text": "なんで\n僕だけ！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "子どもが好きで夢を叶えた新人の男性保育士。なのにお迎えの時間になると、主任は僕にだけ「あなたは子どもたちだけ見て」。同期は笑顔で親と話しているのに――。辞めると名札を置いたとき、机から落ちた赤いファイルとは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "保育士",
+  "保育園",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたは\n子どもたちだけ見て",
+   "speech": "あなたは子どもたちだけ見て",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "aw_angry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "speaker": 8,
+   "intonation": 0.7,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "親と話すな\nってこと…？",
+   "speech": "親と話すなってこと…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_cry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 771.36,
+     "y": 1120,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "23歳\n新人の男性保育士",
+   "speech": "にじゅうさんさい、新人の男性ほいくし",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "子どもが好きで\n夢を叶えた",
+   "speech": "子どもが好きで夢を叶えた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_kids.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 1267,
+     "char": false
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "来春の担任を目指す\n必死な1年目",
+   "speech": "らいしゅんのたんにんを目指す必死ないちねんめ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_smile.png",
+     "x": 620,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに朝夕の\nお迎えの時間は",
+   "speech": "なのに朝夕のお迎えの時間は",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_angry.png",
+     "x": 760,
+     "y": 900,
+     "w": 540,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "am_surprise.png",
+     "x": 280,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたは\n子どもたちだけ見て",
+   "speech": "あなたは子どもたちだけ見て",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_angry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "speaker": 8,
+   "intonation": 0.8,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "同期は笑顔で\n親と話すのに",
+   "speech": "どうきは笑顔で親と話すのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_smile.png",
+     "x": 760,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "am_cry.png",
+     "x": 280,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "僕だけ毎回\n奥の部屋へ",
+   "speech": "ぼくだけ毎回奥の部屋へ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_cry.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "男だから僕だけ\n信用ないのか…",
+   "speech": "男だからぼくだけ信用ないのか…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_cry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 771.36,
+     "y": 1120,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "保護者からも\n避けられる気がした",
+   "speech": "保護者からも避けられる気がした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_cry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ある夕方 母親に\n話しかけられ",
+   "speech": "ある夕方 母親に話しかけられ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_smile.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "答えた瞬間\n主任が割り込んだ",
+   "speech": "答えた瞬間しゅにんが割り込んだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_angry.png",
+     "x": 760,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "enter": "none",
+     "srcW": 629,
+     "char": true
+    },
+    {
+     "src": "am_surprise.png",
+     "x": 280,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "anger",
+     "x": 433.6,
+     "y": 1050,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "奥の片付けを\nお願いね",
+   "speech": "奥の片付けをお願いね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_angry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "speaker": 8,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "お迎えが終わり\n我慢が切れた",
+   "speech": "お迎えが終わり我慢が切れた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_angry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "同期はみんな\n任されてるのに！",
+   "speech": "どうきはみんな任されてるのに！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_angry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 771.36,
+     "y": 1120,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "男だから僕だけ\n邪魔なんですか！",
+   "speech": "男だからぼくだけ邪魔なんですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_angry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 771.36,
+     "y": 1120,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.45,
+   "pitch": 0.04,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう\n辞めます！",
+   "speech": "もう辞めます！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_angry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.05,
+   "speed": 1.2,
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "職員室で\n名札を机に置いた",
+   "speech": "職員室でなふだを机に置いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_nafuda.png",
+     "x": 540,
+     "y": 900,
+     "w": 620,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 620,
+     "char": false
+    }
+   ],
+   "bg": "hk_bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "名札が当たり\nファイルが落下",
+   "speech": "なふだが当たりファイルが落下",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_file.png",
+     "x": 540,
+     "y": 820,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "hk_bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "苦情対応記録\n僕の名前があった",
+   "speech": "苦情対応記録ぼくの名前があった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_file_open.png",
+     "x": 540,
+     "y": 800,
+     "w": 820,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 860,
+     "char": false
+    },
+    {
+     "src": "am_surprise.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 860,
+     "y": 1550,
+     "size": 165
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "2か月前\n保護者からの抗議",
+   "speech": "にかげつ前保護者からの抗議",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_file_open.png",
+     "x": 540,
+     "y": 800,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "hk_bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "男の先生は不安\n名前をネットに書く",
+   "speech": "男の先生は不安名前をネットに書く",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_file_open.png",
+     "x": 540,
+     "y": 800,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "hk_bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 250,
+     "y": 760,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…！？\nそんなことが…",
+   "speech": "えっ…！？そんなことが…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_surprise.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.3,
+   "hold": 0.4,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1180,
+     "size": 397
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "主任の字で\n本人には伏せる",
+   "speech": "しゅにんの字で本人には伏せる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_file_open.png",
+     "x": 540,
+     "y": 800,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "hk_bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "どの家庭かも伏せる\nその子のために",
+   "speech": "どの家庭かも伏せるその子のために",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_file_open.png",
+     "x": 540,
+     "y": 800,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "hk_bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "間には\n21時台の退勤打刻",
+   "speech": "間にはにじゅういちじ台のたいきんだこく",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_dakoku.png",
+     "x": 540,
+     "y": 800,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 700,
+     "char": false
+    }
+   ],
+   "bg": "hk_bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 760,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "2か月間 主任は\nひとりで門に立ち",
+   "speech": "にかげつ間 しゅにんはひとりで門に立ち",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 620,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "怒鳴られながら\n僕の保育を伝え",
+   "speech": "怒鳴られながらぼくの保育を伝え",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_cry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "遅れた事務を\n毎晩残ってしていた",
+   "speech": "遅れた事務を毎晩残ってしていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "最後のページに\n昨日の日付",
+   "speech": "最後のページに昨日の日付",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_shazai.png",
+     "x": 540,
+     "y": 800,
+     "w": 820,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "hk_bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "保護者より謝罪\n来週から制限解除",
+   "speech": "保護者より謝罪来週から制限解除",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_shazai.png",
+     "x": 540,
+     "y": 800,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "hk_bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 760,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "僕はずっと\n守られてたんだ…",
+   "speech": "ぼくはずっと守られてたんだ…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_cry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1180,
+     "size": 397
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌朝\n声が震えた",
+   "speech": "翌朝声が震えた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "aw_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "enter": "none",
+     "srcW": 629,
+     "char": true
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "何も知らずに\n怒鳴ってしまって",
+   "speech": "何も知らずに怒鳴ってしまって",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1030,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "speed": 1.05,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいのよ\nあなたの保育が一番",
+   "speech": "いいのよあなたの保育が一番",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_smile.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "speaker": 8,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "それを伝える\n時間が欲しかったの",
+   "speech": "それを伝える時間が欲しかったの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_cry.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "speaker": 8,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "夕方 ある母親が\n深く頭を下げた",
+   "speech": "夕方 ある母親が深く頭を下げた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_surprise.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "うちの子 先生が\n一番好きなんです",
+   "speech": "うちの子 先生が一番好きなんです",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hk_kids.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 1267,
+     "char": false
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 820,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "春 僕はついに\n担任を任された",
+   "speech": "春 ぼくはついにたんにんを任された",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_laugh.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 624,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 732.0,
+     "y": 1010,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "緊張する僕に\n主任がそっと笑う",
+   "speech": "緊張するぼくにしゅにんがそっと笑う",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_surprise.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "aw_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "enter": "none",
+     "srcW": 629,
+     "char": true
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "大変な大人は\n私が引き受ける",
+   "speech": "大変な大人はわたしが引き受ける",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_smile.png",
+     "x": 540,
+     "y": 1030,
+     "w": 723,
+     "srcW": 629,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "speaker": 8,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたは\n子どもたちだけ見て",
+   "speech": "あなたは子どもたちだけ見て",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "aw_laugh.png",
+     "x": 540,
+     "y": 1030,
+     "w": 717,
+     "srcW": 624,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 8,
+   "intonation": 1.3,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 769.44,
+     "y": 1120,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "僕を守る\n一番強い言葉",
+   "speech": "ぼくを守る一番強い言葉",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "am_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 624,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "aw_laugh.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 624,
+     "char": true
+    }
+   ],
+   "bg": "hk_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "panL"
+  }
+ ]
+}

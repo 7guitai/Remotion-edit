@@ -1,0 +1,1573 @@
+{
+ "id": "kami-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "ペーパーレスの職場で64歳の俺だけ「紙で出して」→辞めると飛び出した夜、誰もいない机で見たもの...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "俺だけ紙で出せ"
+ ],
+ "voice": {
+  "speaker": 53,
+  "speed": 1.3,
+  "name": "麒ヶ島宗麟"
+ },
+ "voiceNames": [
+  "九州そら"
+ ],
+ "bgm": {
+  "file": "kuchibue.mp3",
+  "title": "口笛は遠くへ",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/55",
+  "opentracks": 55
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "oj",
+  "type": "man-60s",
+  "others": [
+   "pc_w"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "oj_angry.png",
+  "text": "なんで\n俺だけ！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "工場一筋40年、定年後の再雇用で本社の事務へ。毎晩家で練習してやっと入力したのに、26歳のリーダーは俺の分だけ「紙で出して」。ついに辞めると飛び出した夜、社員証を取りに戻ると――。\n誰もいない机に残っていた、俺の伝票の束とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "再雇用",
+  "職場",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたの分だけ\n紙で出して",
+   "speech": "あなたの分だけ紙で出して",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/pc_w_angry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "speaker": 16,
+   "intonation": 0.7,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また\n俺だけか…",
+   "speech": "またおれだけか…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_cry.png",
+     "x": 540,
+     "y": 730,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 853.6,
+     "y": 820,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "64歳\n工場一筋40年",
+   "speech": "ろくじゅうよんさい、工場一筋よんじゅうねん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 866,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "定年後の再雇用で\n本社の事務へ",
+   "speech": "定年後の再雇用で本社の事務へ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_surprise.png",
+     "x": 620,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "妻の通院費のため\nあと1年は働きたい",
+   "speech": "妻の通院費のためあといちねんは働きたい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_smile.png",
+     "x": 540,
+     "y": 735,
+     "w": 980,
+     "srcW": 866,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "だが画面は\n極小の文字ばかり",
+   "speech": "だが画面は極小の文字ばかり",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_screen.png",
+     "x": 540,
+     "y": 760,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 900,
+     "char": false
+    },
+    {
+     "src": "hi/oj_surprise.png",
+     "x": 860,
+     "y": 1380,
+     "w": 300,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "老眼の目を\n目薬で隠した",
+   "speech": "ろうがんの目を目薬で隠した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_cry.png",
+     "x": 540,
+     "y": 730,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 853.6,
+     "y": 820,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "弱音は吐けない\n雇い止めが怖い",
+   "speech": "弱音は吐けないやといどめが怖い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_cry.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "更新の条件は\nデジタル対応",
+   "speech": "更新の条件はデジタル対応",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_screen.png",
+     "x": 540,
+     "y": 760,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 900,
+     "char": false
+    },
+    {
+     "src": "hi/oj_cry.png",
+     "x": 860,
+     "y": 1380,
+     "w": 300,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎晩 家で練習し\nやっと入力したのに",
+   "speech": "毎晩 家で練習しやっと入力したのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_smile.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 866,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "26歳のリーダーは\n画面を閉じた",
+   "speech": "にじゅうろくさいのリーダーは画面を閉じた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pc_w_angry.png",
+     "x": 760,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/oj_surprise.png",
+     "x": 280,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたの分だけ\n紙で出して",
+   "speech": "あなたの分だけ紙で出して",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pc_w_angry.png",
+     "x": 540,
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "speaker": 16,
+   "intonation": 0.8,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "年寄りはPCを\n触るなってことか",
+   "speech": "年寄りはパソコンを触るなってことか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_angry.png",
+     "x": 540,
+     "y": 730,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 820,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "若手はみんな\nシステムで送信",
+   "speech": "若手はみんなシステムで送信",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pc_w_smile.png",
+     "x": 760,
+     "y": 900,
+     "w": 540,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/oj_cry.png",
+     "x": 280,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "俺だけ毎回\n手書きの紙伝票",
+   "speech": "おれだけ毎回手書きの紙でんぴょう",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_denpyo.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 820,
+     "char": false
+    },
+    {
+     "src": "hi/oj_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "anger",
+     "x": 956.0,
+     "y": 1490,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "更新面談まで\nあと2週間",
+   "speech": "更新面談まであとにしゅうかん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_cry.png",
+     "x": 540,
+     "y": 730,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "2時間かけた表を\nまた止められた",
+   "speech": "にじかんかけた表をまた止められた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_screen.png",
+     "x": 540,
+     "y": 760,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 900,
+     "char": false
+    },
+    {
+     "src": "hi/pc_w_angry.png",
+     "x": 860,
+     "y": 1380,
+     "w": 320,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "言いましたよね\n紙で出してって",
+   "speech": "言いましたよね紙で出してって",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pc_w_angry.png",
+     "x": 540,
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "speaker": 16,
+   "intonation": 0.9,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 655,
+     "size": 120
+    }
+   ],
+   "speed": 1.25,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "毎晩練習したのに\nなんで俺だけ！",
+   "speech": "毎晩練習したのになんでおれだけ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_angry.png",
+     "x": 540,
+     "y": 730,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 820,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.45,
+   "pitch": 0.04,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "邪魔なら今日で\n辞めます！",
+   "speech": "邪魔なら今日で辞めます！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_angry.png",
+     "x": 540,
+     "y": 730,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.05,
+   "speed": 1.2,
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "荷物をまとめ\n会社を飛び出した",
+   "speech": "荷物をまとめ会社を飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 864,
+     "char": true
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "駅で気づいた\n社員証がない",
+   "speech": "駅で気づいた社員証がない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_surprise.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 732.0,
+     "y": 1010,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "夜8時 無人の\nオフィスへ戻ると",
+   "speech": "よるはちじ 無人のオフィスへ戻ると",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_cry.png",
+     "x": 720,
+     "y": 940,
+     "w": 520,
+     "keep": true,
+     "enter": "none",
+     "srcW": 864,
+     "char": true
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "リーダーの机だけ\n明かりがついていた",
+   "speech": "リーダーの机だけ明かりがついていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_screen.png",
+     "x": 540,
+     "y": 760,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "enter": "fade",
+     "srcW": 900,
+     "char": false
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 700,
+     "size": 120,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "机の上に\n俺の伝票の束",
+   "speech": "机の上におれのでんぴょうの束",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_denpyo.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "画面には\n俺の数字の入力跡",
+   "speech": "画面にはおれの数字の入力跡",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_screen.png",
+     "x": 540,
+     "y": 760,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 900,
+     "char": false
+    },
+    {
+     "src": "hi/oj_surprise.png",
+     "x": 860,
+     "y": 1380,
+     "w": 300,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 860,
+     "y": 1530,
+     "size": 165
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…！？\n打ち直してた？",
+   "speech": "えっ…！？打ち直してた？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_surprise.png",
+     "x": 540,
+     "y": 732,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.3,
+   "hold": 0.4,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 882,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "横に承認済みの\n稟議書",
+   "speech": "横に承認済みのりんぎしょ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_ringi.png",
+     "x": 540,
+     "y": 800,
+     "w": 760,
+     "outline": false,
+     "enter": "drop",
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "大型画面と\n新端末の導入",
+   "speech": "大型画面と新端末の導入",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_ringi.png",
+     "x": 540,
+     "y": 800,
+     "w": 820,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 760,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "付箋には\n老眼は絶対伏せて",
+   "speech": "付箋にはろうがんは絶対伏せて",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_memo.png",
+     "x": 540,
+     "y": 780,
+     "w": 860,
+     "outline": false,
+     "enter": "drop",
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "導入まで全部\n私が打ち直す",
+   "speech": "導入まで全部わたしが打ち直す",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_memo.png",
+     "x": 540,
+     "y": 780,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    },
+    {
+     "src": "hi/oj_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "俺のために\n毎晩残って…",
+   "speech": "おれのために毎晩残って…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_cry.png",
+     "x": 540,
+     "y": 730,
+     "w": 980,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 880,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "彼女が戻り\n目が合った",
+   "speech": "彼女が戻り目が合った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/pc_w_cry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "年甲斐もなく\n怒鳴ってしまった",
+   "speech": "としがいもなく怒鳴ってしまった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1030,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "speed": 1.05,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "違うんです\nこれを見てください",
+   "speech": "違うんですこれを見てください",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pc_w_cry.png",
+     "x": 540,
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "speaker": 16,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "俺の伝票の余白に\n走り書き",
+   "speech": "おれのでんぴょうの余白に走り書き",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_denpyo_m.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "Bライン 軸の異音\n梅雨前に点検",
+   "speech": "ビーライン 軸の異音梅雨前に点検",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "km_denpyo_m.png",
+     "x": 540,
+     "y": 820,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 700,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "この一言で\n事故ゼロでした",
+   "speech": "この一言で事故ゼロでした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pc_w_smile.png",
+     "x": 540,
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office_night.jpg",
+   "speaker": 16,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたの現場の目が\n一番必要なんです",
+   "speech": "あなたの現場の目が一番必要なんです",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pc_w_smile.png",
+     "x": 540,
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 16,
+   "intonation": 1.3,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 853.6,
+     "y": 655,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌月 画面が大きく\n契約も更新された",
+   "speech": "翌月 画面が大きく契約も更新された",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_laugh.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 732.0,
+     "y": 1010,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "機械の異変に\n気づいた日",
+   "speech": "機械の異変に気づいた日",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_surprise.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "彼女が笑って\n机に紙を置いた",
+   "speech": "彼女が笑って机に紙を置いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_surprise.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/pc_w_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "大事な気づきは…",
+   "speech": "大事な気づきは…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pc_w_smile.png",
+     "x": 540,
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "speaker": 16,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたの分だけ\n紙で出して",
+   "speech": "あなたの分だけ紙で出して",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pc_w_smile.png",
+     "x": 540,
+     "y": 565,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 16,
+   "intonation": 1.3,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 853.6,
+     "y": 655,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "年寄り扱いじゃない\n誇りを守る言葉",
+   "speech": "年寄り扱いじゃない誇りを守る言葉",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/oj_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 864,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/pc_w_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "panR"
+  }
+ ]
+}
