@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 STORY = ROOT / "public" / "story"
 F9 = str(ROOT / "public" / "fonts" / "NotoSansJP-900.ttf")
 CAP = {"red": "#e8121e", "blue": "#1a4fd6", "green": "#12872c", "orange": "#f07800", "navy": "#1d3aa6", "pink": "#e2307c", "black": "#222222"}
-BG = {"red": ((255, 70, 60), (200, 0, 20)), "blue": ((90, 150, 255), (20, 50, 170)), "yellow": ((255, 230, 80), (250, 150, 0))}
+BG = {"red": ((255, 70, 60), (200, 0, 20)), "blue": ((90, 150, 255), (20, 50, 170)), "yellow": ((255, 230, 80), (250, 150, 0)), "teal": ((40, 150, 150), (10, 80, 90)), "navy": ((50, 70, 150), (15, 25, 80)), "green": ((60, 150, 70), (15, 80, 30))}
 W, H, BAND = 1080, 1920, 330
 
 
@@ -171,7 +171,7 @@ def vs(ep, t, eid):
     q = t["quote"].split("\n")
     size = min(150, int(940 / max(len(l) for l in q)))
     f = ImageFont.truetype(F9, size)
-    top = BAND + 60
+    top = BAND + (110 if t.get("label") else 60)
     bh = int(len(q) * size * 1.2 + 80)
     d.rounded_rectangle([40, top, W - 40, top + bh], 60, fill="white", outline="#111", width=12)
     d.polygon([(220, top + bh - 6), (150, top + bh + 120), (330, top + bh - 6)], fill="white", outline="#111")
@@ -184,7 +184,18 @@ def vs(ep, t, eid):
         fs = min(96, int(1000 / len(t["hook"])))
         f = ImageFont.truetype(F9, fs)
         d.rectangle([0, H - 190, W, H - 40], fill=(0, 0, 0, 255))
-        d.text((W / 2, H - 115), t["hook"], font=f, fill="#ffe600", anchor="mm")
+        a, _, b = t["hook"].partition("、")
+        if b:
+            wa = d.textlength(a + "、", font=f); wb = d.textlength(b, font=f); x0 = (W - wa - wb) / 2
+            d.text((x0, H - 115), a + "、", font=f, fill="#ffe600", anchor="lm")
+            d.text((x0 + wa, H - 115), b, font=f, fill="white", anchor="lm")
+        else:
+            d.text((W / 2, H - 115), t["hook"], font=f, fill="#ffe600", anchor="mm")
+    if t.get("label"):
+        f = ImageFont.truetype(F9, 56)
+        tw = d.textlength(t["label"], font=f)
+        d.rounded_rectangle([W / 2 - tw / 2 - 24, BAND + 10, W / 2 + tw / 2 + 24, BAND + 90], 14, fill="#111")
+        d.text((W / 2, BAND + 50), t["label"], font=f, fill="white", anchor="mm")
     d.rectangle([0, 0, W, BAND], fill="black")
     if ep.get("seriesLabel"):
         f = ImageFont.truetype(F9, 44)
