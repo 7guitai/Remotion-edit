@@ -208,7 +208,7 @@ export const Comic: React.FC = () => {
               boxShadow: "0 18px 40px rgba(0,0,0,0.45)", transform: `scale(${(0.75 + 0.25 * dIn) * zs}) rotate(${(1 - dIn) * 5}deg)` }}>
               <Img src={staticFile(`${demo.src}/f${pad(df)}.png`)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
               <div style={{ position: "absolute", top: 14, right: 14, fontSize: 30, fontWeight: 900, color: "#fff", background: "#e03131", padding: "4px 16px", borderRadius: 10 }}>
-                {(demo.rate ?? 1) < 1 && !(demo as any).quiet ? "スロー" : "実験映像"}
+                {((demo.rate ?? 1) < 1 && !(demo as any).quiet) || (demo as any).slow ? "スロー" : "実験映像"}
               </div>
             </div>
             {slide ? (
