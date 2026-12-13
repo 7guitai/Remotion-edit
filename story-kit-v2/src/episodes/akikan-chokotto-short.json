@@ -1,0 +1,1377 @@
+{
+ "id": "akikan-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "嫁の私のお土産だけ「二度と買うな」と突き返す義母→泣いて帰った夜、夫が見せた一枚の写真...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "お土産は買うな"
+ ],
+ "voice": {
+  "speaker": 14,
+  "speed": 1.3,
+  "name": "冥鳴ひまり"
+ },
+ "voiceNames": [
+  "小夜/SAYO"
+ ],
+ "bgm": {
+  "file": "shumatsu_kyoto.mp3",
+  "title": "週末京都現実逃避",
+  "credit": "しゃろう",
+  "page": "https://opentracks.com/bgm/detail/10943",
+  "opentracks": 10943
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "business_woman1",
+  "type": "woman-30s",
+  "others": [
+   "gb"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "business_woman1_2_angry.png",
+  "text": "なんで\n私だけ！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "結婚2年目。義母と仲良くなりたくて、毎回デパ地下で高いお菓子を選ぶ私。なのに義母は私のお土産だけ「二度と買うな」と突き返す。義姉のお土産は受け取るのに――。泣いて帰った夜、夫が見せた一枚の写真とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "義母",
+  "嫁姑",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お土産は\n二度と買うな",
+   "speech": "お土産は二度と買うな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "gb_angry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 524,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "speaker": 46,
+   "intonation": 0.7,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また\n私だけ…？",
+   "speech": "またわたしだけ…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 540,
+     "y": 1547,
+     "w": 227,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 612.64,
+     "y": 1637,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "結婚2年目の\n30代の私",
+   "speech": "結婚にねんめのさんじゅうだいのわたし",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_1_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "義母と仲良くなり\n正月を迎えたい",
+   "speech": "ぎぼと仲良くなり正月を迎えたい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_1_smile.png",
+     "x": 620,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎回デパ地下で\n高い菓子を選ぶ",
+   "speech": "毎回デパちかで高い菓子を選ぶ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_1_smile.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ak_bag.png",
+     "x": 540,
+     "y": 820,
+     "w": 560,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 600,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに毎回\n受け取ってもらえず",
+   "speech": "なのに毎回受け取ってもらえず",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_angry.png",
+     "x": 760,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 524,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 280,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "有名な店の\n焼き菓子なんです",
+   "speech": "有名な店の焼き菓子なんです",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ak_kan.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "intonation": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "高い物はいらない\n持って帰って",
+   "speech": "高い物はいらない持って帰って",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_angry.png",
+     "x": 540,
+     "y": 1260,
+     "w": 602,
+     "srcW": 524,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "speaker": 46,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "anger",
+     "x": 732.64,
+     "y": 1350,
+     "size": 120
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "義姉のお土産は\n受け取るのに",
+   "speech": "ぎしのお土産は受け取るのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_smile.png",
+     "x": 760,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 280,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私が選んだ物が\n嫌なんですか！",
+   "speech": "わたしが選んだ物が嫌なんですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_2_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 847.52,
+     "y": 630,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.45,
+   "pitch": 0.04,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……もう\n買ってこないで",
+   "speech": "……もう買ってこないで",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_angry.png",
+     "x": 540,
+     "y": 1260,
+     "w": 602,
+     "srcW": 524,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 46,
+   "intonation": 0.8,
+   "fx": "gloom",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "涙をこらえて\n義実家を飛び出した",
+   "speech": "涙をこらえてぎじっかを飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 540,
+     "y": 1547,
+     "w": 227,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "帰宅後 夫に\n愚痴をこぼした",
+   "speech": "帰宅後 夫に愚痴をこぼした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "すると夫が\n一枚の写真を見せた",
+   "speech": "すると夫が一枚の写真を見せた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ak_phone.png",
+     "x": 540,
+     "y": 760,
+     "w": 560,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 620,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "義母の部屋の\n古びた裁縫箱",
+   "speech": "ぎぼの部屋の古びたさいほうばこ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ak_phone.png",
+     "x": 540,
+     "y": 760,
+     "w": 620,
+     "outline": false,
+     "keep": true,
+     "srcW": 620,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "結婚当初に私が\n贈った菓子の缶だ",
+   "speech": "結婚当初にわたしが贈った菓子の缶だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ak_saiho.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "これ 私の\nお土産の缶…？",
+   "speech": "これ わたしのお土産の缶…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 540,
+     "y": 1547,
+     "w": 227,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.3,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1697,
+     "size": 124
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "母さんは昔\n苦労したんだと夫",
+   "speech": "母さんは昔苦労したんだと夫",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_1_smile.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日 一人で\n義実家を訪ねた",
+   "speech": "翌日 一人でぎじっかを訪ねた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 720,
+     "y": 940,
+     "w": 520,
+     "keep": true,
+     "enter": "none",
+     "srcW": 198,
+     "char": true
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "お義母さん\nあの缶のこと…",
+   "speech": "おかあさんあの缶のこと…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "gb_cry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "intonation": 1.1,
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……見られたのね",
+   "speech": "……見られたのね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_cry.png",
+     "x": 540,
+     "y": 880,
+     "w": 640,
+     "keep": true,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "speaker": 46,
+   "intonation": 0.9,
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "昔 私も嫁ぎ先の\n手土産で泣いたの",
+   "speech": "昔 わたしもとつぎさきのてみやげで泣いたの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_cry.png",
+     "x": 540,
+     "y": 1259,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_city_rain.jpg",
+   "speaker": 46,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "past": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "高い物を選び続け\n家計が苦しかった",
+   "speech": "高い物を選び続け家計が苦しかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_cry.png",
+     "x": 540,
+     "y": 1259,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 46,
+   "intonation": 0.95,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 727.52,
+     "y": 1349,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.1,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "義姉は地元だから\n安い野菜だけなの",
+   "speech": "ぎしは地元だから安い野菜だけなの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_smile.png",
+     "x": 540,
+     "y": 1259,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "speaker": 46,
+   "intonation": 1.05,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたには無理を\nさせたくなくて",
+   "speech": "あなたには無理をさせたくなくて",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_cry.png",
+     "x": 540,
+     "y": 1259,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "speaker": 46,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "お義母さんの\n気持ちも知らず",
+   "speech": "おかあさんの気持ちも知らず",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 540,
+     "y": 1547,
+     "w": 227,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "intonation": 1.0,
+   "hold": 0.2,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1697,
+     "size": 124
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "勝手な誤解を\nしてました",
+   "speech": "勝手な誤解をしてました",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1030,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして迎えた\n正月の帰省の日",
+   "speech": "そして迎えた正月のきせいの日",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_1_smile.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "勇気を出して\n手ぶらで向かった",
+   "speech": "勇気を出しててぶらで向かった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_1_smile.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "親戚も集まる日\n玄関で足がすくむ",
+   "speech": "親戚も集まる日玄関で足がすくむ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 540,
+     "y": 1547,
+     "w": 227,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 612.64,
+     "y": 1637,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "やっぱり手ぶらは\n失礼だったかも…",
+   "speech": "やっぱりてぶらは失礼だったかも…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 540,
+     "y": 1547,
+     "w": 227,
+     "srcW": 198,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "引き返そうとした\nその時",
+   "speech": "引き返そうとしたその時",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_3_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 198,
+     "char": true
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "玄関が開き\n義母が駆け出てきた",
+   "speech": "玄関が開きぎぼが駆け出てきた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_laugh.png",
+     "x": 540,
+     "y": 880,
+     "w": 640,
+     "keep": true,
+     "enter": "none",
+     "srcW": 509,
+     "char": true
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1030,
+     "size": 352
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "よく来たわね！\n待ってたのよ",
+   "speech": "よく来たわね！待ってたのよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_laugh.png",
+     "x": 540,
+     "y": 1260,
+     "w": 585,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 46,
+   "intonation": 1.3,
+   "fx": "burstYellow",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "手ぶらが一番\nうれしいのよ",
+   "speech": "てぶらが一番うれしいのよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_smile.png",
+     "x": 540,
+     "y": 1259,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "speaker": 46,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そしてあの缶を\n開けてくれた",
+   "speech": "そしてあの缶を開けてくれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ak_kan.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "中には私への\n手作りの巾着",
+   "speech": "中にはわたしへの手作りのきんちゃく",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ak_kinchaku.png",
+     "x": 540,
+     "y": 820,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 640,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 760,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "お義母さん…！\nうれしいです",
+   "speech": "おかあさん…！うれしいです",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_4_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 847.52,
+     "y": 630,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "張り詰めていた\n肩の力が抜けた",
+   "speech": "張り詰めていた肩の力が抜けた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_4_laugh.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "さあ上がって\nゆっくりしてね",
+   "speech": "さあ上がってゆっくりしてね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_smile.png",
+     "x": 540,
+     "y": 1259,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "speaker": 46,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お土産は\n顔だけでいい",
+   "speech": "お土産は顔だけでいい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "gb_laugh.png",
+     "x": 540,
+     "y": 1260,
+     "w": 585,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 46,
+   "intonation": 1.3,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 727.2,
+     "y": 1350,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "いちばん気楽な\n実家になった",
+   "speech": "いちばん気楽な実家になった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/business_woman1_4_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "gb_laugh.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 509,
+     "char": true
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "panL"
+  }
+ ]
+}

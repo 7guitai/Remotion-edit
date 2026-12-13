@@ -1,0 +1,1340 @@
+{
+ "id": "ochakumi-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "40代パートの私だけ「お茶汲みはあなただけ」と言う支店長→悔しくて飛び出した翌朝、ポストに届いた封筒...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "お茶汲みは私だけ"
+ ],
+ "voice": {
+  "speaker": 10,
+  "speed": 1.3,
+  "name": "雨晴はう"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "mata_ashita.mp3",
+  "title": "また、あした",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/62",
+  "opentracks": 62
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "of",
+  "type": "woman-40s",
+  "others": [
+   "businesswoman1"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "of_angry.png",
+  "text": "なんで\n私だけ！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "地方銀行で働く40代のパート。来月の正社員試験が人生の賭けなのに、後輩が融資を学ぶ横で、支店長は私にだけ「お茶汲みはあなただけよ」。悔しくて支店を飛び出した翌朝、ポストに届いていた封筒とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "銀行",
+  "パート",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お茶汲みは\nあなただけよ",
+   "speech": "お茶汲みはあなただけよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/businesswoman1_angry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 702,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "speaker": 2,
+   "intonation": 0.7,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また\n私だけ…？",
+   "speech": "またわたしだけ…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_cry.png",
+     "x": 540,
+     "y": 903,
+     "w": 715,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 768.8,
+     "y": 993,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "地方銀行で働く\n40代のパート",
+   "speech": "ちほうぎんこうで働くよんじゅうだいのパート",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "来月の正社員試験が\n人生の賭けだった",
+   "speech": "来月のせいしゃいん試験が人生の賭けだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_smile.png",
+     "x": 620,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "後輩は窓口で\n融資を学んでいる",
+   "speech": "後輩は窓口でゆうしを学んでいる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_smile.png",
+     "x": 760,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 700,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "of_cry.png",
+     "x": 280,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私だけ毎日\n応接室のお茶汲み",
+   "speech": "わたしだけ毎日おうせつしつのお茶汲み",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "bk_cha.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "bk_osetsu.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私にも融資の\n勉強をさせて！",
+   "speech": "わたしにもゆうしの勉強をさせて！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_angry.png",
+     "x": 540,
+     "y": 903,
+     "w": 715,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいから早く\nお茶を運んで",
+   "speech": "いいから早くお茶を運んで",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_angry.png",
+     "x": 540,
+     "y": 668,
+     "w": 807,
+     "srcW": 702,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "speaker": 2,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "anger",
+     "x": 798.24,
+     "y": 758,
+     "size": 120
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "今日も大事なお客の\n応接室へ",
+   "speech": "今日も大事なお客のおうせつしつへ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "bk_cha.png",
+     "x": 540,
+     "y": 820,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "bk_osetsu.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "便利な雑用扱い\nですか！",
+   "speech": "便利な雑用扱いですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_angry.png",
+     "x": 540,
+     "y": 903,
+     "w": 715,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 768.8,
+     "y": 993,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.45,
+   "pitch": 0.04,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……今日は\n帰っていいわ",
+   "speech": "……今日は帰っていいわ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_angry.png",
+     "x": 540,
+     "y": 668,
+     "w": 807,
+     "srcW": 702,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 2,
+   "intonation": 0.8,
+   "fx": "gloom",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "悔しくて\n支店を飛び出した",
+   "speech": "悔しくてしてんを飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_cry.png",
+     "x": 540,
+     "y": 903,
+     "w": 715,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌朝 ポストに\n封筒が届いた",
+   "speech": "翌朝 ポストに封筒が届いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bk_tsuchi.png",
+     "x": 540,
+     "y": 820,
+     "w": 560,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "銀行本部からの\n正式な通知",
+   "speech": "銀行ほんぶからの正式な通知",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bk_tsuchi.png",
+     "x": 540,
+     "y": 820,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "開くとそこには\n特別推薦の通知",
+   "speech": "開くとそこには特別推薦の通知",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bk_tsuchi.png",
+     "x": 540,
+     "y": 820,
+     "w": 820,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "推薦先はなんと\n法人営業部",
+   "speech": "推薦先はなんとほうじんえいぎょうぶ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bk_tsuchi.png",
+     "x": 540,
+     "y": 820,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 760,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "え…どうして\n私が？",
+   "speech": "え…どうしてわたしが？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_cry.png",
+     "x": 540,
+     "y": 903,
+     "w": 715,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.3,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1053,
+     "size": 393
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "封筒を握り\n支店へ走った",
+   "speech": "封筒を握りしてんへ走った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_cry.png",
+     "x": 720,
+     "y": 940,
+     "w": 520,
+     "keep": true,
+     "enter": "none",
+     "srcW": 622,
+     "char": true
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "支店長 これ\n間違いですよね",
+   "speech": "してんちょう これ間違いですよね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/businesswoman1_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 700,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "intonation": 1.1,
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "昔 私も女だからと\n営業を外された",
+   "speech": "昔 わたしも女だからと営業を外された",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_cry.png",
+     "x": 540,
+     "y": 669,
+     "w": 804,
+     "srcW": 700,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_city_rain.jpg",
+   "speaker": 2,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "past": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "悔しくて10年\nお茶汲みをしたわ",
+   "speech": "悔しくてじゅうねんお茶汲みをしたわ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_cry.png",
+     "x": 540,
+     "y": 669,
+     "w": 804,
+     "srcW": 700,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 2,
+   "intonation": 0.95,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 797.28,
+     "y": 759,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.1,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "でもそれで社長の\n顔を全部覚えたの",
+   "speech": "でもそれで社長の顔を全部覚えたの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_smile.png",
+     "x": 540,
+     "y": 669,
+     "w": 804,
+     "srcW": 700,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_osetsu.jpg",
+   "speaker": 2,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたを一番の\n近道に乗せたのよ",
+   "speech": "あなたを一番の近道に乗せたのよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_smile.png",
+     "x": 540,
+     "y": 669,
+     "w": 804,
+     "srcW": 700,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "speaker": 2,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "融資の勉強より\n大事な武器よ",
+   "speech": "ゆうしの勉強より大事な武器よ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_smile.png",
+     "x": 860,
+     "y": 1400,
+     "w": 320,
+     "keep": true,
+     "srcW": 700,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "bk_cha.png",
+     "x": 540,
+     "y": 820,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "bk_osetsu.jpg",
+   "speaker": 2,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "noChar": true,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "決めつけて\nごめんなさい",
+   "speech": "決めつけてごめんなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1030,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ずっと守られて\nいたんですね",
+   "speech": "ずっと守られていたんですね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_cry.png",
+     "x": 540,
+     "y": 903,
+     "w": 715,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "intonation": 1.0,
+   "hold": 0.2,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1053,
+     "size": 393
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その時 気難しい\n大口の社長が来店",
+   "speech": "その時 気難しいおおぐちの社長が来店",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_cry.png",
+     "x": 540,
+     "y": 903,
+     "w": 715,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1053,
+     "size": 393
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "解約をにおわせ\n応接室が凍る",
+   "speech": "解約をにおわせおうせつしつが凍る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bk_cha.png",
+     "x": 540,
+     "y": 820,
+     "w": 560,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "bk_osetsu.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "まずい…私は\n別件で動けない",
+   "speech": "まずい…わたしは別件で動けない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_cry.png",
+     "x": 540,
+     "y": 669,
+     "w": 804,
+     "srcW": 700,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "speaker": 2,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 797.28,
+     "y": 759,
+     "size": 120
+    }
+   ],
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私に お茶を\n運ばせてください",
+   "speech": "わたしに お茶を運ばせてください",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_angry.png",
+     "x": 540,
+     "y": 903,
+     "w": 715,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "社長好みの\nぬるめの緑茶を",
+   "speech": "社長好みのぬるめのりょくちゃを",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bk_cha.png",
+     "x": 540,
+     "y": 820,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "bk_osetsu.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "お疲れですか？\n今日はぬるめに",
+   "speech": "お疲れですか？今日はぬるめに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_smile.png",
+     "x": 540,
+     "y": 903,
+     "w": 715,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_osetsu.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "社長の険しい顔が\nふっと緩んだ",
+   "speech": "社長の険しい顔がふっと緩んだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_smile.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_osetsu.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 732.0,
+     "y": 1010,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "自然な会話の中で\n本音を聞き出し",
+   "speech": "自然な会話の中で本音を聞き出し",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_smile.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_osetsu.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "解約は\n白紙に戻った",
+   "speech": "解約は白紙に戻った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_laugh.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 732.0,
+     "y": 1010,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "支店長…\nつながりました！",
+   "speech": "してんちょう…つながりました！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_laugh.png",
+     "x": 540,
+     "y": 903,
+     "w": 715,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "支店長は誇らしげに\nうなずいた",
+   "speech": "してんちょうは誇らしげにうなずいた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_laugh.png",
+     "x": 540,
+     "y": 900,
+     "w": 620,
+     "keep": true,
+     "srcW": 702,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "社長の心を\n開けるのは",
+   "speech": "社長の心を開けるのは",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_smile.png",
+     "x": 540,
+     "y": 669,
+     "w": 804,
+     "srcW": 700,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "speaker": 2,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "この支店で\nあなただけ",
+   "speech": "このしてんであなただけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_laugh.png",
+     "x": 540,
+     "y": 668,
+     "w": 807,
+     "srcW": 702,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "speaker": 2,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お茶を任せるのは\nあなただけよ",
+   "speech": "お茶を任せるのはあなただけよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/businesswoman1_laugh.png",
+     "x": 540,
+     "y": 668,
+     "w": 807,
+     "srcW": 702,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 2,
+   "intonation": 1.3,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 798.24,
+     "y": 758,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "いちばん誇らしい\nお茶汲みだった",
+   "speech": "いちばん誇らしいお茶汲みだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "of_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 622,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/businesswoman1_laugh.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 702,
+     "char": true
+    }
+   ],
+   "bg": "bk_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "panR"
+  }
+ ]
+}
