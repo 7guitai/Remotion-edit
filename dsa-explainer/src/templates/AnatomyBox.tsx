@@ -1,14 +1,16 @@
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { AnatomyBoxData } from "../types";
+import { AnatomyBoxData , NarrationChunk } from "../types";
+import { atFrame } from "./ChunkTemplates";
 import { COLORS, FONTS, TONES } from "../theme";
 
 interface Props {
   data: AnatomyBoxData;
   beat2Frame: number;
+  narration?: NarrationChunk[];
 }
 
-export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
+export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame, narration }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -204,7 +206,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
       <svg width={svgW} height={96} viewBox={`0 0 ${svgW} 96`} style={{ overflow: "visible" }}>
         {branches.map((br, idx) => {
           const bx = ((idx + 0.5) / count) * svgW;
-          const start = br.beat === 2 ? beat2Frame : 10 + idx * 5;
+          const start = (br as { at?: number }).at !== undefined ? atFrame(narration ?? [], (br as { at?: number }).at, idx) : br.beat === 2 ? beat2Frame : 10 + idx * 5;
           const prog = interpolate(frame, [start, start + 16], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
@@ -238,7 +240,7 @@ export const AnatomyBox: React.FC<Props> = ({ data, beat2Frame }) => {
         }}
       >
         {branches.map((br, idx) => {
-          const start = br.beat === 2 ? beat2Frame + 4 : 16 + idx * 6;
+          const start = (br as { at?: number }).at !== undefined ? atFrame(narration ?? [], (br as { at?: number }).at, idx) + 6 : br.beat === 2 ? beat2Frame + 4 : 16 + idx * 6;
           const p = spring({
             frame: Math.max(0, frame - start),
             fps,

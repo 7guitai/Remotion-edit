@@ -86,6 +86,7 @@ const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
           <AnatomyBox
             data={scene.data as AnatomyBoxData}
             beat2Frame={scene.beat2Frame}
+            narration={scene.narration}
           />
         );
       case "PioneerProfile":

@@ -374,6 +374,7 @@ export interface ArrayStripData {
   caption?: string;
   captionAt?: number;
   hideIndex?: boolean;
+  vertical?: boolean;
 }
 
 export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationChunk[] }> = ({ data, narration }) => {
@@ -492,7 +493,7 @@ export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationCh
         if (isPtr) tone = a && a.op.type === "scan" ? TONES.peach : TONES.mint;
         return (
           <React.Fragment key={i + c}>
-            <div style={{ position: "absolute", left: x, top: y0 + dy - (isPtr && a?.op.type === "access" ? 26 * ptrP : 0), width: cellW, height: cellW * 0.9, borderRadius: 10, border: `${isPtr ? 3.5 : 2.5}px solid ${tone.stroke}`, backgroundColor: isPtr || (stS && (stS.hi?.includes(i) || stS.done?.includes(i))) || (b2 && (i === b2.mid || i < b2.lo || i > b2.hi)) || (ins && i >= ins.index) ? tone.bg : scanned ? COLORS.neutralBg : COLORS.white, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: Math.min(54, cellW * 0.42), color: COLORS.ink, opacity: op * enter, boxShadow: "0 4px 0 rgba(42,39,36,0.08)" }}>{c}</div>
+            <div style={{ position: "absolute", left: data.vertical ? 960 - 210 + (dy !== 0 ? 0 : 0) : x, top: data.vertical ? 640 - i * 100 + dy : y0 + dy - (isPtr && a?.op.type === "access" ? 26 * ptrP : 0), width: data.vertical ? 420 : cellW, height: data.vertical ? 88 : cellW * 0.9, borderRadius: 10, border: `${isPtr ? 3.5 : 2.5}px solid ${tone.stroke}`, backgroundColor: isPtr || (stS && (stS.hi?.includes(i) || stS.done?.includes(i))) || (b2 && (i === b2.mid || i < b2.lo || i > b2.hi)) || (ins && i >= ins.index) ? tone.bg : scanned ? COLORS.neutralBg : COLORS.white, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: data.vertical ? 40 : Math.min(54, cellW * 0.42), color: COLORS.ink, opacity: op * enter, boxShadow: "0 4px 0 rgba(42,39,36,0.08)" }}>{c}</div>
             {data.mode !== "tape" && !data.hideIndex && <div style={{ position: "absolute", left: x0 + i * (cellW + gap), width: cellW, top: y0 + cellW * 0.9 + 14, textAlign: "center", fontFamily: FONTS.mono, fontSize: 26, color: COLORS.muted, opacity: enter }}>{base + i}</div>}
           </React.Fragment>
         );
@@ -509,7 +510,7 @@ export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationCh
           <div style={{ fontSize: 44, color: a?.op.type === "scan" ? TONES.peach.stroke : TONES.mint.stroke, lineHeight: 1 }}>▼</div>
         </div>
       )}
-      {data.caption && <div style={{ position: "absolute", top: y0 + cellW + 70, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: data.captionAt === undefined ? 1 : spring({ frame: Math.max(0, frame - atFrame(narration, data.captionAt, 0)), fps, config: { damping: 15, stiffness: 140 } }) }}><div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 32, color: COLORS.ink, backgroundColor: COLORS.white, border: `1.5px solid ${COLORS.frameStroke}`, borderRadius: 8, padding: "10px 28px", opacity: enter }}>{data.caption}</div></div>}
+      {data.caption && <div style={{ position: "absolute", top: data.vertical ? 745 : y0 + cellW + 70, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: data.captionAt === undefined ? 1 : spring({ frame: Math.max(0, frame - atFrame(narration, data.captionAt, 0)), fps, config: { damping: 15, stiffness: 140 } }) }}><div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 32, color: COLORS.ink, backgroundColor: COLORS.white, border: `1.5px solid ${COLORS.frameStroke}`, borderRadius: 8, padding: "10px 28px", opacity: enter }}>{data.caption}</div></div>}
     </div>
   );
 };
