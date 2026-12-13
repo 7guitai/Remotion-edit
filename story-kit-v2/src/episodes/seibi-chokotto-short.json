@@ -1,0 +1,1334 @@
+{
+ "id": "seibi-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "予約しても毎回私の車だけ「一番最後だ」と後回しにする整備士→怒って帰った夜、助手席の紙に...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "一番最後の車"
+ ],
+ "voice": {
+  "speaker": 16,
+  "speed": 1.3,
+  "name": "九州そら"
+ },
+ "voiceNames": [
+  "玄野武宏"
+ ],
+ "bgm": {
+  "file": "tegami_sayonara.mp3",
+  "title": "手紙のさよなら",
+  "credit": "もっぴーさうんど",
+  "page": "https://opentracks.com/bgm/detail/1773",
+  "opentracks": 1773
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "mai",
+  "type": "woman-30s",
+  "others": [
+   "sm",
+   "kiku"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "mai_angry.png",
+  "text": "なんで\n私だけ！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "母の介護で地元に戻った38歳。毎朝母を送る古い軽自動車のブレーキから嫌な音が――。なのに町の整備工場は、予約しても毎回私の車だけ「一番最後だ」。怒って鍵をひったくった夜、助手席に置かれていた一枚の紙とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "介護",
+  "整備工場",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お前の車は\n一番最後だ",
+   "speech": "お前の車はいちばんさいごだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sm_angry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "speaker": 11,
+   "intonation": 0.75,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また\n私だけ…？",
+   "speech": "またわたしだけ…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 540,
+     "y": 625,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 853.6,
+     "y": 715,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "38歳\n母の介護で帰郷",
+   "speech": "さんじゅうはっさい、母のかいごで帰郷",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎朝 母を\nデイサービスへ送る",
+   "speech": "毎朝 母をデイサービスへ送る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kiku_smile.png",
+     "x": 760,
+     "y": 920,
+     "w": 520,
+     "keep": true,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/mai_smile.png",
+     "x": 280,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "頼りは\n古い軽自動車",
+   "speech": "頼りは古いけいじどうしゃ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb_car.png",
+     "x": 540,
+     "y": 900,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 809,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ブレーキから\n嫌な音がする",
+   "speech": "ブレーキから嫌な音がする",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb_car_bad.png",
+     "x": 540,
+     "y": 900,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "srcW": 804,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "burstRed",
+   "camera": "shake",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "母を乗せるのが\n怖くなった",
+   "speech": "母を乗せるのが怖くなった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 540,
+     "y": 625,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "町の小さな\n整備工場へ",
+   "speech": "町の小さなせいびこうじょうへ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_smile.png",
+     "x": 280,
+     "y": 1000,
+     "w": 440,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎回ちゃんと\n予約してるのに",
+   "speech": "毎回ちゃんと予約してるのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_smile.png",
+     "x": 600,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "次の車…\nお前のは最後だ",
+   "speech": "次の車…お前のは最後だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sm_angry.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "speaker": 11,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "後から来た車が\n先に出ていく",
+   "speech": "後から来た車が先に出ていく",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 260,
+     "y": 1000,
+     "w": 420,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sb_car.png",
+     "x": 700,
+     "y": 900,
+     "w": 620,
+     "outline": false,
+     "keep": true,
+     "srcW": 809,
+     "char": false
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "bgBlur": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 260,
+     "y": 1150,
+     "size": 231
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "女だから\nなめられてる？",
+   "speech": "女だからなめられてる？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_angry.png",
+     "x": 540,
+     "y": 625,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 715,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "母の送迎は\n明日も朝7時",
+   "speech": "母の送迎は明日もあさしちじ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kiku_cry.png",
+     "x": 700,
+     "y": 920,
+     "w": 520,
+     "keep": true,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "工場の前で\nまた私だけ待つ",
+   "speech": "こうじょうの前でまたわたしだけ待つ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 540,
+     "y": 625,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "どうして私だけ\nいつも最後！",
+   "speech": "どうしてわたしだけいつも最後！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_angry.png",
+     "x": 540,
+     "y": 625,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "camera": "shake",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.06,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう二度と\n頼みません！",
+   "speech": "もう二度と頼みません！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_angry.png",
+     "x": 540,
+     "y": 625,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "pitch": 0.06,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 775,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "整備士は黙って\n油の手を拭いた",
+   "speech": "せいびしは黙って油の手を拭いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sm_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 620,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "鍵をひったくり\n家に帰った",
+   "speech": "鍵をひったくり家に帰った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "車に乗ると\n助手席に一枚の紙",
+   "speech": "車に乗ると助手席に一枚の紙",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb_memo.png",
+     "x": 540,
+     "y": 820,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ブレーキは\nすり減って限界",
+   "speech": "ブレーキはすり減って限界",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb_memo.png",
+     "x": 540,
+     "y": 820,
+     "w": 820,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "部品を取り寄せ\n夜に交換済み",
+   "speech": "部品を取り寄せ夜に交換済み",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb_memo.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "代金は\n部品代だけ",
+   "speech": "だいきんはぶひんだいだけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb_memo.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 880,
+     "y": 760,
+     "size": 130,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "裏返すと\n小さな字",
+   "speech": "裏返すと小さな字",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb_memo_ura.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一番最後に\n一番長く見る",
+   "speech": "いちばんさいごに一番長く見る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb_memo_ura.png",
+     "x": 540,
+     "y": 820,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "sparkle",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "だから私だけ\n時間がかかった…",
+   "speech": "だからわたしだけ時間がかかった…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 540,
+     "y": 625,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 775,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "謝れないまま\n夜が明けた",
+   "speech": "謝れないまま夜が明けた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 600,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌朝 謝りに\n行くと",
+   "speech": "翌朝 謝りに行くと",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 720,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "シャッターに\n張り紙",
+   "speech": "シャッターに張り紙",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "年内で\n廃業します",
+   "speech": "年内ではいぎょうします",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 800,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "…見たか",
+   "speech": "…見たか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sm_cry.png",
+     "x": 540,
+     "y": 880,
+     "w": 640,
+     "keep": true,
+     "enter": "none",
+     "srcW": 618,
+     "char": true
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "speaker": 11,
+   "intonation": 0.9,
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "俺も昔 お袋を\n毎朝送ってた",
+   "speech": "おれも昔 お袋を毎朝送ってた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sm_cry.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_city_rain.jpg",
+   "speaker": 11,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "past": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ブレーキの故障で\n事故を起こした",
+   "speech": "ブレーキの故障で事故を起こした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sm_cry.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 11,
+   "intonation": 0.95,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 767.2,
+     "y": 1148,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.1,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "同じ思いは\nさせたくなくてな",
+   "speech": "同じ思いはさせたくなくてな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sm_cry.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "speaker": 11,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私 そんな人に…",
+   "speech": "わたし そんな人に…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 540,
+     "y": 625,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "intonation": 1.0,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ひどいこと言って\nすみません",
+   "speech": "ひどいこと言ってすみません",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 560,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1050,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いや 黙ってた\n俺が悪い",
+   "speech": "いや 黙ってたおれが悪い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sm_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "speaker": 11,
+   "intonation": 1.15,
+   "speed": 1.1,
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "廃業の日\nもう一度預けた",
+   "speech": "はいぎょうの日もう一度預けた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb_car.png",
+     "x": 540,
+     "y": 900,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 809,
+     "char": false
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "母が助手席で\nいい音ねと笑った",
+   "speech": "母が助手席でいい音ねと笑った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kiku_laugh.png",
+     "x": 700,
+     "y": 920,
+     "w": 520,
+     "keep": true,
+     "srcW": 1485,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_jutaku_yoru.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "heart",
+     "x": 866.4,
+     "y": 1010,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お前の車は――",
+   "speech": "お前の車は――",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sm_smile.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "speaker": 11,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "この工場の\n一番最後の車だ",
+   "speech": "このこうじょうのいちばんさいごの車だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sm_laugh.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 11,
+   "intonation": 1.25,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 767.2,
+     "y": 1148,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "急がなくていい\nゆっくり帰れ",
+   "speech": "急がなくていいゆっくり帰れ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sm_laugh.png",
+     "x": 540,
+     "y": 1058,
+     "w": 710,
+     "srcW": 618,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "speaker": 11,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "いちばん長く\n向き合う工場だった",
+   "speech": "いちばん長く向き合うこうじょうだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/mai_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sm_laugh.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 618,
+     "char": true
+    }
+   ],
+   "bg": "sb_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "panR"
+  }
+ ]
+}
