@@ -1,0 +1,1635 @@
+{
+ "id": "haisha-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "予約しても毎回私だけ「一番古い椅子」に回す歯医者→怒って出ていった翌日、入口の張り紙には...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "一番古い椅子"
+ ],
+ "voice": {
+  "speaker": 14,
+  "speed": 1.3,
+  "name": "冥鳴ひまり"
+ },
+ "voiceNames": [
+  "青山龍星"
+ ],
+ "bgm": {
+  "file": "itsukanoyume.mp3",
+  "title": "いつかの夢",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/78",
+  "opentracks": 78
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "sw2",
+  "type": "woman-30s",
+  "others": [
+   "isha"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "sw2_angry.png",
+  "text": "なんで\n私だけ！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "32歳、事務職。来週は憧れの会社の最終面接なのに、歯ぎしりで顎と奥歯に激痛が――。駆け込んだ近所の歯医者は、予約しても毎回私だけ一番奥の黄ばんだ古い椅子。怒って診察券を叩きつけた翌日、入口のガラスに貼られていた一枚の張り紙とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "歯医者",
+  "面接",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたは\n一番古い椅子だ",
+   "speech": "あなたはいちばんふるい椅子だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/isha_think.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.75,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n私だけ！？",
+   "speech": "えっ…またわたしだけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 675,
+     "w": 972,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 851.04,
+     "y": 765,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "32歳\n事務職の私",
+   "speech": "さんじゅうにさい、じむしょくのわたし",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 850,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "来週は憧れの会社の\n最終面接",
+   "speech": "来週は憧れの会社のさいしゅうめんせつ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 850,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "これで落ちたら\nもう後がない",
+   "speech": "これで落ちたらもう後がない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 675,
+     "w": 972,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "プレッシャーで\n歯ぎしりが悪化",
+   "speech": "プレッシャーではぎしりが悪化",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "fx": "burstRed",
+   "camera": "shake",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "口を開けるたび\n顎に激痛が走る",
+   "speech": "口を開けるたびあごに激痛が走る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 675,
+     "w": 972,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "camera": "shake",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "面接までに\n治さないと…",
+   "speech": "面接までに治さないと…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 675,
+     "w": 972,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "駆け込んだのは\n近所の古い歯医者",
+   "speech": "駆け込んだのは近所の古い歯医者",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_build.png",
+     "x": 540,
+     "y": 900,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 729,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "最新式の診察台が\n4台並んでいる",
+   "speech": "最新式のしんさつだいが4台並んでいる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_chiryo.png",
+     "x": 540,
+     "y": 900,
+     "w": 720,
+     "outline": false,
+     "keep": true,
+     "srcW": 933,
+     "char": false
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一番奥にだけ\n黄ばんだ古い椅子",
+   "speech": "一番奥にだけ黄ばんだ古い椅子",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_old.png",
+     "x": 540,
+     "y": 900,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "はい次の方\n奥の5番台へ",
+   "speech": "はい次の方奥のごばんだいへ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/isha_smile.png",
+     "x": 540,
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "予約したのに\nまたあそこですか？",
+   "speech": "予約したのにまたあそこですか？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 675,
+     "w": 972,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 851.04,
+     "y": 765,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "君はあそこだ\nさあ座って",
+   "speech": "君はあそこださあ座って",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/isha_think.png",
+     "x": 540,
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "他の患者さんは\nみんな綺麗な最新台",
+   "speech": "他の患者さんはみんな綺麗な最新台",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 420,
+     "keep": true,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hs_chiryo.png",
+     "x": 700,
+     "y": 900,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "srcW": 933,
+     "char": false
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私だけ毎回\nギシギシ鳴る椅子",
+   "speech": "わたしだけ毎回ギシギシ鳴る椅子",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_old.png",
+     "x": 540,
+     "y": 900,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "anim": "shake",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "camera": "shake",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎回座る前に10分\n院長がネジを回す",
+   "speech": "毎回座る前に10分いんちょうがネジを回す",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/isha_think.png",
+     "x": 320,
+     "y": 920,
+     "w": 520,
+     "keep": true,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hs_old.png",
+     "x": 800,
+     "y": 980,
+     "w": 440,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "いい加減\n新しくていいのに…",
+   "speech": "いい加減新しくていいのに…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_angry.png",
+     "x": 540,
+     "y": 672,
+     "w": 975,
+     "srcW": 848,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 852.0,
+     "y": 762,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "面接まであと5日\n痛みは少し減った",
+   "speech": "面接まであと5日痛みは少し減った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_smile.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 850,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "この日も予約したのに\n30分待たされた",
+   "speech": "この日も予約したのに30分待たされた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_angry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 848,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたは\n一番古い椅子だ",
+   "speech": "あなたはいちばんふるい椅子だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/isha_think.png",
+     "x": 540,
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.75,
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私の中で\nついに何かが切れた",
+   "speech": "わたしの中でついに何かが切れた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_angry.png",
+     "x": 540,
+     "y": 672,
+     "w": 975,
+     "srcW": 848,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "いい加減に\nしてください！",
+   "speech": "いい加減にしてください！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_angry.png",
+     "x": 540,
+     "y": 672,
+     "w": 975,
+     "srcW": 848,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "camera": "shake",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.06,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "毎回予約してるのに\nなんで私だけ！",
+   "speech": "毎回予約してるのになんでわたしだけ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_angry.png",
+     "x": 540,
+     "y": 672,
+     "w": 975,
+     "srcW": 848,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "intonation": 1.5,
+   "pitch": 0.05,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 822,
+     "size": 536
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ボロい椅子に回して\n見下してるんですか！",
+   "speech": "ボロい椅子に回して見下してるんですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_angry.png",
+     "x": 540,
+     "y": 672,
+     "w": 975,
+     "srcW": 848,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "pitch": 0.06,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 822,
+     "size": 536
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "待合室が\nシーンと静まり返る",
+   "speech": "待合室がシーンと静まり返る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/isha_surprise.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "bgBlur": true,
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……いや\nそれは",
+   "speech": "……いやそれは",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/isha_surprise.png",
+     "x": 540,
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.9,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう来ません！\n別の病院に行きます！",
+   "speech": "もう来ません！別の病院に行きます！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_angry.png",
+     "x": 540,
+     "y": 672,
+     "w": 975,
+     "srcW": 848,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "診察券を叩きつけ\n医院を飛び出した",
+   "speech": "しんさつけんを叩きつけいいんを飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 846,
+     "char": true
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "けれど翌日\n痛む顎を押さえて",
+   "speech": "けれど翌日痛むあごを押さえて",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "紹介状をもらいに\n仕方なく医院へ",
+   "speech": "しょうかいじょうをもらいに仕方なくいいんへ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 300,
+     "y": 1000,
+     "w": 420,
+     "keep": true,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hs_build.png",
+     "x": 760,
+     "y": 860,
+     "w": 520,
+     "outline": false,
+     "keep": true,
+     "srcW": 729,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "入口のガラスに\n1枚の張り紙",
+   "speech": "入口のガラスに1枚の張り紙",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "5番台の旧型チェア\n撤去見送りのお知らせ",
+   "speech": "ごばんだいのきゅうがたチェア撤去見送りのお知らせ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "部品供給終了で\n廃棄予定でしたが",
+   "speech": "部品供給終了で廃棄予定でしたが",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 800,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "角度を1ミリ単位で\n手動調整できる唯一の台",
+   "speech": "角度をいちミリ単位で手動調整できる唯一の台",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "顎の痛みが強い方の\n負担を減らすため",
+   "speech": "あごの痛みが強い方の負担を減らすため",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎朝の手動点検で\n開始が遅れる場合あり",
+   "speech": "毎朝の手動点検で開始が遅れる場合あり",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "お待たせする事\nどうかご容赦ください",
+   "speech": "お待たせする事どうかご容赦ください",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "……っ！",
+   "speech": "……っ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 675,
+     "w": 972,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 825,
+     "size": 534
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎回10分いじってた\nあの時間も",
+   "speech": "毎回10分いじってたあの時間も",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/isha_think.png",
+     "x": 540,
+     "y": 900,
+     "w": 620,
+     "keep": true,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "bgBlur": true,
+   "past": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎朝の早出も\n全部 私のためだった",
+   "speech": "毎朝の早出も全部 わたしのためだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 675,
+     "w": 972,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 825,
+     "size": 534
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "震える手でドアを開け\n頭を下げた",
+   "speech": "震える手でドアを開け頭を下げた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 560,
+     "keep": true,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "先生 昨日は\nごめんなさい！",
+   "speech": "先生 昨日はごめんなさい！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 560,
+     "keep": true,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1050,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……いいんだ\n黙ってた私が悪い",
+   "speech": "……いいんだ黙ってたわたしが悪い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/isha_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.15,
+   "speed": 1.1,
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "面接近いんだろ\nしっかり治すぞ",
+   "speech": "面接近いんだろしっかり治すぞ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/isha_laugh.png",
+     "x": 540,
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして迎えた\n最終面接の日",
+   "speech": "そして迎えたさいしゅうめんせつの日",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 580,
+     "keep": true,
+     "srcW": 850,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "顎の痛みは消え\n笑顔で話し切れた",
+   "speech": "あごの痛みは消え笑顔で話し切れた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_laugh.png",
+     "x": 540,
+     "y": 673,
+     "w": 977,
+     "srcW": 850,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "fx": "sparkle",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "1週間後\n届いた採用通知",
+   "speech": "1週間後届いたさいようつうち",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hs_saiyo.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "お礼を言いに\nあの歯医者へ",
+   "speech": "お礼を言いにあの歯医者へ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_laugh.png",
+     "x": 300,
+     "y": 1000,
+     "w": 420,
+     "keep": true,
+     "srcW": 850,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hs_build.png",
+     "x": 760,
+     "y": 860,
+     "w": 520,
+     "outline": false,
+     "keep": true,
+     "srcW": 729,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "先生！\n受かりました！",
+   "speech": "先生！受かりました！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_laugh.png",
+     "x": 540,
+     "y": 673,
+     "w": 977,
+     "srcW": 850,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 852.64,
+     "y": 763,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.4,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "おお そうか！\nなら座れ",
+   "speech": "おお そうか！なら座れ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/isha_laugh.png",
+     "x": 540,
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.3,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたは\n一番古い椅子だ",
+   "speech": "あなたはいちばんふるい椅子だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/isha_smile.png",
+     "x": 540,
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…先生？",
+   "speech": "えっ…先生？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_cry.png",
+     "x": 540,
+     "y": 675,
+     "w": 972,
+     "srcW": 846,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 851.04,
+     "y": 765,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "祝いのクリーニングだ\nもう痛まない角度でな",
+   "speech": "祝いのクリーニングだもう痛まない角度でな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/isha_laugh.png",
+     "x": 540,
+     "y": 701,
+     "w": 980,
+     "srcW": 1132,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 13,
+   "intonation": 1.2,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 853.6,
+     "y": 791,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一番古い椅子は\n一番優しい席だった",
+   "speech": "いちばんふるい椅子は一番優しい席だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sw2_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 850,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/isha_laugh.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 1132,
+     "char": true
+    }
+   ],
+   "bg": "hs_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "panL"
+  }
+ ]
+}

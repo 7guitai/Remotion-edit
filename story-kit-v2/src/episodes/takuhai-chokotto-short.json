@@ -1,0 +1,1565 @@
+{
+ "id": "takuhai-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "列に並んでも毎回俺だけ「裏口」に回す宅配の営業所→怒って出ていった翌日、入口の張り紙には...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "裏口の約束"
+ ],
+ "voice": {
+  "speaker": 12,
+  "speed": 1.3,
+  "name": "白上虎太郎"
+ },
+ "voiceNames": [
+  "剣崎雌雄"
+ ],
+ "bgm": {
+  "file": "erica.mp3",
+  "title": "Erica",
+  "credit": "もっぴーさうんど",
+  "page": "https://opentracks.com/bgm/detail/1545",
+  "opentracks": 1545
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "hn",
+  "type": "man-40s",
+  "others": [
+   "td"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "hn_angry.png",
+  "text": "なんで\n俺だけ！？",
+  "cap": "navy",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "脱サラして開いた小さな陶器工房。初出荷のオープン日を前に、近所の宅配営業所に通うけれど、列に並んでも毎回俺だけ「裏口」に回される。怒って営業所を飛び出した翌日、ガラス扉に貼られていた一枚の張り紙とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "宅配",
+  "陶芸",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんただけ\n裏口に回ってくれ",
+   "speech": "あんただけうらぐちに回ってくれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "td_nimotsu.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "anim": "none",
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "speaker": 21,
+   "intonation": 0.75,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 290,
+     "y": 1050,
+     "size": 308
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n俺だけ！？",
+   "speech": "えっ…またおれだけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 965,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 848.8,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "脱サラして始めた\n小さな陶器工房",
+   "speech": "だつさらして始めた小さなとうきこうぼう",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_tougei.png",
+     "x": 540,
+     "y": 900,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 867,
+     "char": false
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "今度の日曜が\n初出荷のオープン日",
+   "speech": "今度の日曜がはつしゅっかのオープン日",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_laugh.png",
+     "x": 540,
+     "y": 940,
+     "w": 580,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "試作品の発送で\n近所の営業所に通った",
+   "speech": "しさくひんの発送で近所のえいぎょうしょに通った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_smile.png",
+     "x": 300,
+     "y": 980,
+     "w": 440,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "td_box.png",
+     "x": 780,
+     "y": 1000,
+     "w": 420,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに班長の佐藤さんは\n俺を正面で受け付けない",
+   "speech": "なのにはんちょうのさとうさんはおれを正面で受け付けない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_smile.png",
+     "x": 600,
+     "y": 540,
+     "w": 860,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "td_nimotsu.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "他の客はみんな\nきれいな正面窓口",
+   "speech": "他の客はみんなきれいな正面窓口",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 260,
+     "y": 1000,
+     "w": 420,
+     "keep": true,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "td_nimotsu.png",
+     "x": 780,
+     "y": 920,
+     "w": 460,
+     "keep": true,
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "俺も普通に\n並んでるのに…",
+   "speech": "おれも普通に並んでるのに…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 965,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "呼ばれるのはいつも\n薄暗い搬入用の裏口",
+   "speech": "呼ばれるのはいつも薄暗いはんにゅうようのうらぐち",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 540,
+     "y": 980,
+     "w": 520,
+     "keep": true,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1130,
+     "size": 286
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ほら 箱の角\nちゃんと押さえて",
+   "speech": "ほら 箱の角ちゃんと押さえて",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_nimotsu.png",
+     "x": 700,
+     "y": 920,
+     "w": 520,
+     "keep": true,
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    },
+    {
+     "src": "td_box.png",
+     "x": 280,
+     "y": 1000,
+     "w": 420,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "speaker": 21,
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "あっ…はい",
+   "speech": "あっ…はい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 965,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 848.8,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "扱いは丁寧だけど\nまるで邪魔者扱い",
+   "speech": "扱いは丁寧だけどまるで邪魔者扱い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 848.1600000000001,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そしてオープン日の\n3日前の朝",
+   "speech": "そしてオープン日の3日前の朝",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_box.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "大事な注文品を抱え\n9時前に列に並んだ",
+   "speech": "大事な注文品を抱えくじ前に列に並んだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_smile.png",
+     "x": 300,
+     "y": 980,
+     "w": 440,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "td_box.png",
+     "x": 780,
+     "y": 1000,
+     "w": 420,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "今日は時間がない\n正面でサッと出したい",
+   "speech": "今日は時間がない正面でサッと出したい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたは今日も\n裏口に回ってくれ",
+   "speech": "あんたは今日もうらぐちに回ってくれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_nimotsu.png",
+     "x": 290,
+     "y": 620,
+     "w": 440,
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "speaker": 21,
+   "intonation": 0.75,
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "俺も普通に\n並んでますよ！？",
+   "speech": "おれも普通に並んでますよ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 1.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいから早く！\n時間がねえんだ！",
+   "speech": "いいから早く！時間がねえんだ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_nimotsu.png",
+     "x": 290,
+     "y": 620,
+     "w": 440,
+     "anim": "shake",
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "speaker": 21,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その瞬間\n我慢の限界を超えた",
+   "speech": "その瞬間我慢の限界を超えた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "俺の箱が汚いから\n人目につけたくないのか！",
+   "speech": "おれの箱が汚いから人目につけたくないのか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "camera": "shake",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.06,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "小さな客だから\n見下してるんだろ！",
+   "speech": "小さな客だから見下してるんだろ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "pitch": 0.06,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 529
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "おい 違うんだ\n話を…",
+   "speech": "おい 違うんだ話を…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_nimotsu.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "speaker": 21,
+   "intonation": 0.9,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もういい！\n他の会社に頼む！",
+   "speech": "もういい！他の会社に頼む！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "荷物を抱え直し\n営業所を出た",
+   "speech": "荷物を抱え直しえいぎょうしょを出た",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 840,
+     "char": true
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日 仕入れ先の資材が\n営業所止めで届いた",
+   "speech": "翌日 しいれさきの資材がえいぎょうしょどめで届いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "資材だけ受け取って\nすぐ帰ろう…",
+   "speech": "資材だけ受け取ってすぐ帰ろう…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 965,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ガラス扉の張り紙が\nふと目に入った",
+   "speech": "ガラス扉の張り紙がふと目に入った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "正面受付は\n自動仕分け",
+   "speech": "正面受付はじどうしわけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 780,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "手積みは8時50分まで\n裏口のみで対応",
+   "speech": "てづみははちじごじっぷんまでうらぐちのみで対応",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "俺の器を…\n手積みしてたの！？",
+   "speech": "おれのうつわを…てづみしてたの！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 965,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "intonation": 1.2,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 530
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その瞬間\nすべてが腑に落ちた",
+   "speech": "その瞬間すべてがふにおちた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 965,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "正面から出せば\nベルトコンベアに乗る",
+   "speech": "正面から出せばベルトコンベアに乗る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_box.png",
+     "x": 540,
+     "y": 860,
+     "w": 520,
+     "outline": false,
+     "keep": true,
+     "anim": "shake",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "noChar": true,
+   "camera": "shake",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "繊細な俺の器は\n衝撃で割れる",
+   "speech": "繊細なおれのうつわは衝撃で割れる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_box.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "burstRed",
+   "flash": true,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "佐藤さんは毎朝早く来て\n準備時間を削っていた",
+   "speech": "さとうさんは毎朝早く来て準備時間を削っていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 600,
+     "y": 540,
+     "w": 860,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "td_nimotsu.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "past": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "俺の器を機械にかけず\n手で積むために",
+   "speech": "おれのうつわを機械にかけず手で積むために",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_smile.png",
+     "x": 600,
+     "y": 540,
+     "w": 860,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "td_nimotsu.png",
+     "x": 700,
+     "y": 920,
+     "w": 520,
+     "keep": true,
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    },
+    {
+     "src": "td_box.png",
+     "x": 280,
+     "y": 1000,
+     "w": 420,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "past": true,
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "俺…\nなんてことを…",
+   "speech": "おれ…なんてことを…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 965,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "慌てて\n裏口へ駆け寄った",
+   "speech": "慌ててうらぐちへ駆け寄った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 300,
+     "y": 980,
+     "w": 440,
+     "keep": true,
+     "enter": "none",
+     "srcW": 840,
+     "char": true
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "昨日は本当に\nすみませんでした！",
+   "speech": "昨日は本当にすみませんでした！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 560,
+     "keep": true,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1050,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いや 黙ってた\n俺が悪いんだよ",
+   "speech": "いや 黙ってたおれが悪いんだよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "td_nimotsu.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "speaker": 21,
+   "intonation": 1.15,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "特別扱いだろ\n他には言えねえよ",
+   "speech": "特別扱いだろ他には言えねえよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_nimotsu.png",
+     "x": 290,
+     "y": 620,
+     "w": 440,
+     "anim": "nod",
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "speaker": 21,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その日も佐藤さんは\n丁寧に手積みしてくれた",
+   "speech": "その日もさとうさんは丁寧にてづみしてくれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_smile.png",
+     "x": 600,
+     "y": 540,
+     "w": 860,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "td_nimotsu.png",
+     "x": 700,
+     "y": 920,
+     "w": 520,
+     "keep": true,
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    },
+    {
+     "src": "td_box.png",
+     "x": 280,
+     "y": 1000,
+     "w": 420,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "fx": "sparkle",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして迎えた\n初出荷のオープン日",
+   "speech": "そして迎えたはつしゅっかのオープン日",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_tougei.png",
+     "x": 540,
+     "y": 900,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 867,
+     "char": false
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "すべての器が\n破損ゼロで大成功",
+   "speech": "すべてのうつわが破損ゼロで大成功",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 847.52,
+     "y": 630,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日 お礼のため\n営業所へ行った",
+   "speech": "翌日 お礼のためえいぎょうしょへ行った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_laugh.png",
+     "x": 300,
+     "y": 980,
+     "w": 440,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "td_box.png",
+     "x": 780,
+     "y": 1000,
+     "w": 420,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "佐藤さん！\n一個も割れませんでした！",
+   "speech": "さとうさん！いっこも割れませんでした！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.4,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんただけ\n裏口に回ってくれ",
+   "speech": "あんただけうらぐちに回ってくれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_nimotsu.png",
+     "x": 290,
+     "y": 620,
+     "w": 440,
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "speaker": 21,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また！？",
+   "speech": "えっ…また！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 965,
+     "srcW": 840,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "td_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 848.8,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたの器専用で\n一番安全な場所空けとく",
+   "speech": "あんたのうつわ専用で一番安全な場所空けとく",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "td_nimotsu.png",
+     "x": 290,
+     "y": 620,
+     "w": 440,
+     "anim": "nod",
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "speaker": 21,
+   "intonation": 1.2,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 820,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "はいっ…！\nよろしくお願いします！",
+   "speech": "はいっ…！よろしくお願いします！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "bgBlur": true,
+   "intonation": 1.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "裏口は\n俺の夢の出発口だった",
+   "speech": "うらぐちはおれの夢のしゅっぱつぐちだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/hn_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "td_nimotsu.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "pop",
+     "srcW": 497,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "td_ura.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "bust"
+  }
+ ]
+}

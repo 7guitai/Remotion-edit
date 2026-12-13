@@ -29,6 +29,8 @@ import wagashiChokottoShort from "./wagashi-chokotto-short.json";
 import akikanChokottoShort from "./akikan-chokotto-short.json";
 import ochakumiChokottoShort from "./ochakumi-chokotto-short.json";
 import seibiChokottoShort from "./seibi-chokotto-short.json";
+import haishaChokottoShort from "./haisha-chokotto-short.json";
+import takuhaiChokottoShort from "./takuhai-chokotto-short.json";
 import yuhanKikuChokottoShort from "./yuhan-kiku-chokotto-short.json";
 import kinyoKaereChokottoShort from "./kinyo-kaere-chokotto-short.json";
 import yoruEnpitsuStoryShort from "./yoru-enpitsu-story-short.json";
@@ -172,6 +174,8 @@ export const EPISODES: Episode[] = [
   akikanChokottoShort,
   ochakumiChokottoShort,
   seibiChokottoShort,
+  haishaChokottoShort,
+  takuhaiChokottoShort,
 ] as unknown as Episode[];
 
 export const getEpisode = (id: string): Episode => {
