@@ -1,0 +1,1435 @@
+{
+ "id": "hanaya-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "見習いの僕の花束だけ「客に売るな」と奥へ下げる店長→辞めて飛び出した帰り道、駅前のカフェで見たもの...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "僕の花束だけ売るな"
+ ],
+ "voice": {
+  "speaker": 12,
+  "speed": 1.3,
+  "name": "白上虎太郎"
+ },
+ "voiceNames": [
+  "青山龍星"
+ ],
+ "bgm": {
+  "file": "sharou_223am.mp3",
+  "title": "2:23 AM",
+  "credit": "しゃろう",
+  "page": "https://opentracks.com/bgm/detail/13494",
+  "opentracks": 13494
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "hn",
+  "type": "man-20s",
+  "others": [
+   "ow"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "hn_angry.png",
+  "text": "なんで\n僕だけ！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "独立を目指して花屋で修行中の僕。早朝から組んだ自信作なのに、店長は僕の花束だけ「客に売るな」と奥へ下げてしまう。同期の作品はすぐ売れるのに――。辞めて飛び出した帰り道、駅前のカフェの入口で見たものとは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "花屋",
+  "師匠",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "その花束は\n客に売るな",
+   "speech": "その花束は客に売るな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ow_angry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 525,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.7,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また\n僕だけ…？",
+   "speech": "またぼくだけ…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 749.28,
+     "y": 1165,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "僕は花屋の\n見習いスタッフ",
+   "speech": "ぼくは花屋のみならいスタッフ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "独立を目指して\n修行中だ",
+   "speech": "独立を目指して修行中だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_bouquet.png",
+     "x": 540,
+     "y": 820,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 700,
+     "char": false
+    },
+    {
+     "src": "hn_smile.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "来月の式典装花を\n任されたい",
+   "speech": "らいげつのしきてんそうかを任されたい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_smile.png",
+     "x": 620,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "値札は貼るな\n奥へ下げろ",
+   "speech": "値札は貼るな奥へ下げろ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ow_angry.png",
+     "x": 540,
+     "y": 1279,
+     "w": 603,
+     "srcW": 525,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "早朝から組んだ\n自信作なのに",
+   "speech": "早朝から組んだ自信作なのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hn_bouquet.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "srcW": 700,
+     "char": false
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ダメなものは\nダメなんだ",
+   "speech": "ダメなものはダメなんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ow_angry.png",
+     "x": 540,
+     "y": 1279,
+     "w": 603,
+     "srcW": 525,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "anger",
+     "x": 732.96,
+     "y": 1369,
+     "size": 120
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎日 僕の花束は\n店頭に出ない",
+   "speech": "毎日 ぼくの花束は店頭に出ない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "同期の作品は\nすぐ売れるのに",
+   "speech": "同期の作品はすぐ売れるのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 280,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ow_smile.png",
+     "x": 760,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 508,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "僕のセンスが\n嫌いなんですか",
+   "speech": "ぼくのセンスが嫌いなんですか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 749.28,
+     "y": 1165,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今は売れない\n下げろ",
+   "speech": "今は売れない下げろ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ow_angry.png",
+     "x": 540,
+     "y": 1279,
+     "w": 603,
+     "srcW": 525,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.8,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう\n辞めます！",
+   "speech": "もう辞めます！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.05,
+   "speed": 1.2,
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "エプロンを脱ぎ\n店を飛び出した",
+   "speech": "エプロンを脱ぎ店を飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 569,
+     "char": true
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "駅前のカフェの\n前を通りかかる",
+   "speech": "駅前のカフェの前を通りかかる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 700,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "入口の花束に\n目を奪われた",
+   "speech": "入口の花束に目を奪われた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_bouquet.png",
+     "x": 540,
+     "y": 820,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "enter": "fade",
+     "srcW": 700,
+     "char": false
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "これ…今朝僕が\n組んだ花束？",
+   "speech": "これ…今朝ぼくが組んだ花束？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 1.3,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1225,
+     "size": 359
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "茎の切り口が\n整え直され",
+   "speech": "茎の切り口が整え直され",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_bouquet.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "srcW": 700,
+     "char": false
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 760,
+     "size": 120,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "「新人作」の\n札が添えてある",
+   "speech": "「しんじんさく」の札が添えてある",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_bouquet.png",
+     "x": 540,
+     "y": 760,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "srcW": 700,
+     "char": false
+    },
+    {
+     "src": "hn_fuda.png",
+     "x": 540,
+     "y": 1300,
+     "w": 520,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 620,
+     "char": false
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "慌てて花屋へ\n引き返した",
+   "speech": "慌てて花屋へ引き返した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 720,
+     "y": 940,
+     "w": 520,
+     "keep": true,
+     "enter": "none",
+     "srcW": 569,
+     "char": true
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "カフェの花束\nなぜあそこに",
+   "speech": "カフェの花束なぜあそこに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ow_cry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "intonation": 1.1,
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お前の花束は\n水揚げが甘い",
+   "speech": "お前の花束はみずあげが甘い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ow_cry.png",
+     "x": 540,
+     "y": 1279,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.05,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "半日でしおれる\n売れば苦情だ",
+   "speech": "半日でしおれる売れば苦情だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ow_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 320,
+     "keep": true,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hn_bouquet_w.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "srcW": 700,
+     "char": false
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.05,
+   "bgBlur": true,
+   "noChar": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "だから奥へ\n下げてたんですか",
+   "speech": "だから奥へ下げてたんですか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "intonation": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "昔 式典で\n花を枯らしてな",
+   "speech": "昔 しきてんで花を枯らしてな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ow_cry.png",
+     "x": 540,
+     "y": 1279,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_city_rain.jpg",
+   "speaker": 13,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "past": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "店を潰しかけた\nことがあるんだ",
+   "speech": "店を潰しかけたことがあるんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ow_cry.png",
+     "x": 540,
+     "y": 1279,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 13,
+   "intonation": 0.95,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 727.52,
+     "y": 1369,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.1,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "オーナーは毎日\n自腹を切り",
+   "speech": "オーナーは毎日じばらを切り",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ow_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 620,
+     "keep": true,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "水揚げを直して\n近所に配ってた",
+   "speech": "みずあげを直して近所に配ってた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_bouquet.png",
+     "x": 540,
+     "y": 820,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 700,
+     "char": false
+    },
+    {
+     "src": "ow_smile.png",
+     "x": 860,
+     "y": 1400,
+     "w": 320,
+     "keep": true,
+     "srcW": 508,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_cafe_v.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お前のデザインを\n広めたくてな",
+   "speech": "お前のデザインを広めたくてな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ow_smile.png",
+     "x": 540,
+     "y": 1280,
+     "w": 584,
+     "srcW": 508,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "浅はかでした\nすみません",
+   "speech": "浅はかでしたすみません",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1030,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "基本からもう一度\n教えてください",
+   "speech": "基本からもう一度教えてください",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_smile.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "よし ハサミを\n持ち直せ",
+   "speech": "よし ハサミを持ち直せ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ow_laugh.png",
+     "x": 540,
+     "y": 1279,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "数日後 カフェの\n客が来店した",
+   "speech": "数日後 カフェの客が来店した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_smile.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "あの新人の花を\nと大口の注文",
+   "speech": "あの新人の花をとおおぐちの注文",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_bouquet.png",
+     "x": 540,
+     "y": 820,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 700,
+     "char": false
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "納品は夕方\n時間がない",
+   "speech": "納品は夕方時間がない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1225,
+     "size": 359
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "今度こそ完璧に\n水揚げする！",
+   "speech": "今度こそ完璧にみずあげする！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "教わった手順で\n一輪ずつ仕上げた",
+   "speech": "教わった手順で一輪ずつ仕上げた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_bouquet.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "srcW": 700,
+     "char": false
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 760,
+     "size": 120,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "客は涙ぐむほど\n喜んでくれた",
+   "speech": "客は涙ぐむほど喜んでくれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_laugh.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "式典の装花も\n任された",
+   "speech": "しきてんのそうかも任された",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_laugh.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 732.0,
+     "y": 1010,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "その花束は\n客に売るな…",
+   "speech": "その花束は客に売るな…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ow_smile.png",
+     "x": 540,
+     "y": 1280,
+     "w": 584,
+     "srcW": 508,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ\nまた…？",
+   "speech": "えっまた…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.2,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1225,
+     "size": 359
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "もう予約で\n売約済みだ",
+   "speech": "もう予約でばいやくずみだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_bouquet.png",
+     "x": 540,
+     "y": 760,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "srcW": 700,
+     "char": false
+    },
+    {
+     "src": "hn_baiyaku.png",
+     "x": 540,
+     "y": 1300,
+     "w": 520,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 620,
+     "char": false
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.3,
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 820,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "いちばん温かい\n花束だった",
+   "speech": "いちばん温かい花束だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hn_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ow_laugh.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 510,
+     "char": true
+    }
+   ],
+   "bg": "hn_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "panR"
+  }
+ ]
+}

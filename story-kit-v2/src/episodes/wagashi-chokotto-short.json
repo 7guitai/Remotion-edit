@@ -1,0 +1,1354 @@
+{
+ "id": "wagashi-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "店長候補の私だけ「もう店頭に立つな」と裏へ下げる女将→辞めて飛び出した商店街で振り返ると...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "店頭に立つな"
+ ],
+ "voice": {
+  "speaker": 23,
+  "speed": 1.3,
+  "name": "WhiteCUL"
+ },
+ "voiceNames": [
+  "No.7"
+ ],
+ "bgm": {
+  "file": "hoshi_hasen.mp3",
+  "title": "星の破線",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/119",
+  "opentracks": 119
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "iw",
+  "type": "woman-30s",
+  "others": [
+   "ok"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "char": "iw_angry.png",
+  "text": "なんで\n私だけ！？",
+  "cap": "pink",
+  "bg": "red",
+  "mark": "anger"
+ },
+ "description": "老舗の和菓子屋で働く私。新店の店長候補の査定が迫っているのに、女将は私にだけ「もう店頭に立つな」。常連さんが来ても呼ばれず、箱折りばかり――。辞めて飛び出した商店街で、ふと振り返ると。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "和菓子屋",
+  "女将",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたはもう\n店頭に立つな",
+   "speech": "あんたはもうてんとうに立つな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ok_angry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 524,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "speaker": 29,
+   "intonation": 0.7,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "また\n私だけ…？",
+   "speech": "またわたしだけ…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 749.28,
+     "y": 1165,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私は老舗の\n和菓子屋の店員",
+   "speech": "わたしはしにせのわがしやの店員",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "新店の店長候補\n査定の時期だ",
+   "speech": "しんてんのてんちょうこうほさていの時期だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_smile.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "wg_kashi.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 753,
+     "char": false
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "接客の評価が\nどうしても要る",
+   "speech": "接客の評価がどうしても要る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_smile.png",
+     "x": 620,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "箱折りだけ\nやってなさい",
+   "speech": "はこおりだけやってなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_angry.png",
+     "x": 540,
+     "y": 1284,
+     "w": 602,
+     "srcW": 524,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "speaker": 29,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "接客させて\nください！",
+   "speech": "接客させてください！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいから\n裏へ下がりなさい",
+   "speech": "いいから裏へ下がりなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_angry.png",
+     "x": 540,
+     "y": 1284,
+     "w": 602,
+     "srcW": 524,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "speaker": 29,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "anger",
+     "x": 732.64,
+     "y": 1374,
+     "size": 120
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "連日 私だけ\n裏方ばかり",
+   "speech": "連日 わたしだけ裏方ばかり",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "wg_box.png",
+     "x": 540,
+     "y": 820,
+     "w": 660,
+     "outline": false,
+     "keep": true,
+     "srcW": 760,
+     "char": false
+    },
+    {
+     "src": "iw_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 300,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_back.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "常連さんが来ても\n呼ばれない",
+   "speech": "常連さんが来ても呼ばれない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 600,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_back.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私に辞めろって\nことですか！",
+   "speech": "わたしに辞めろってことですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 749.28,
+     "y": 1165,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "speed": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今は黙って\n裏にいなさい",
+   "speech": "今は黙って裏にいなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_angry.png",
+     "x": 540,
+     "y": 1284,
+     "w": 602,
+     "srcW": 524,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "speaker": 29,
+   "intonation": 0.8,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう我慢\nできません！",
+   "speech": "もう我慢できません！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.05,
+   "speed": 1.2,
+   "camera": "shake",
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "エプロンを置き\n店を飛び出した",
+   "speech": "エプロンを置き店を飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 569,
+     "char": true
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "商店街を歩き\nふと振り返る",
+   "speech": "商店街を歩きふと振り返る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 700,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ガラス越しに\n怒鳴る男がいた",
+   "speech": "ガラス越しに怒鳴る男がいた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 749.28,
+     "y": 1165,
+     "size": 140,
+     "at": 0.2
+    },
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1225,
+     "size": 359
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "女将が深々と\n頭を下げている",
+   "speech": "おかみが深々と頭を下げている",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 620,
+     "keep": true,
+     "srcW": 511,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "床には割れた\n菓子折",
+   "speech": "床には割れたかしおり",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "wg_box_broken.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 760,
+     "char": false
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "男が去ったあと\n店へ戻った",
+   "speech": "男が去ったあと店へ戻った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 720,
+     "y": 940,
+     "w": 520,
+     "keep": true,
+     "enter": "none",
+     "srcW": 569,
+     "char": true
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "女将さん\nあれは一体…？",
+   "speech": "おかみさんあれは一体…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ok_cry.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 511,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "intonation": 1.1,
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたを名指しする\n悪質な客よ",
+   "speech": "あんたを名指しする悪質な客よ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_cry.png",
+     "x": 540,
+     "y": 1283,
+     "w": 587,
+     "srcW": 511,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "speaker": 29,
+   "intonation": 1.05,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "警察が動くまで\n隠したのよ",
+   "speech": "警察が動くまで隠したのよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_cry.png",
+     "x": 540,
+     "y": 1283,
+     "w": 587,
+     "srcW": 511,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "speaker": 29,
+   "intonation": 1.05,
+   "bgBlur": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私を守るため\nだったんですか",
+   "speech": "わたしを守るためだったんですか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1225,
+     "size": 359
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "昔 私も同じような\n客に壊されてね",
+   "speech": "昔 わたしも同じような客に壊されてね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_cry.png",
+     "x": 540,
+     "y": 1283,
+     "w": 587,
+     "srcW": 511,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_city_rain.jpg",
+   "speaker": 29,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "past": true,
+   "speed": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "店を辞めかけた\nことがあるの",
+   "speech": "店を辞めかけたことがあるの",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_cry.png",
+     "x": 540,
+     "y": 1283,
+     "w": 587,
+     "srcW": 511,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 29,
+   "intonation": 0.95,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 727.84,
+     "y": 1373,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "speed": 1.1,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "女将は一人で\n罵声を浴び続け",
+   "speech": "おかみは一人でばせいを浴び続け",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 620,
+     "keep": true,
+     "srcW": 511,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.35
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "手首の湿布を\n巻き直していた",
+   "speech": "手首のしっぷを巻き直していた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "wg_shippu.png",
+     "x": 540,
+     "y": 820,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 700,
+     "char": false
+    },
+    {
+     "src": "ok_cry.png",
+     "x": 860,
+     "y": 1400,
+     "w": 320,
+     "keep": true,
+     "srcW": 511,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 962.4,
+     "y": 1490,
+     "size": 120,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたには\n傷ついてほしくない",
+   "speech": "あんたには傷ついてほしくない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_smile.png",
+     "x": 540,
+     "y": 1283,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "speaker": 29,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私 何も\n見えてなかった",
+   "speech": "わたし 何も見えてなかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "intonation": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ひどい言葉を\nぶつけました",
+   "speech": "ひどい言葉をぶつけました",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1030,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいのよ\n戻ってくれて",
+   "speech": "いいのよ戻ってくれて",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_smile.png",
+     "x": 540,
+     "y": 1283,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "speaker": 29,
+   "intonation": 1.15,
+   "bgBlur": true,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日 また\nあの男が来た",
+   "speech": "翌日 またあの男が来た",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1225,
+     "size": 359
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "女将が一人で\n追い詰められる",
+   "speech": "おかみが一人で追い詰められる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_cry.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 511,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "bgBlur": true,
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "これ以上は\n警察を呼びます",
+   "speech": "これ以上は警察を呼びます",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "女将直伝の礼で\n毅然と言い切った",
+   "speech": "おかみじきでんの礼できぜんと言い切った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_smile.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "男は舌打ちして\n逃げていった",
+   "speech": "男は舌打ちして逃げていった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "wg_kashi.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "srcW": 753,
+     "char": false
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 760,
+     "size": 120,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その対応が\n店主たちに届き",
+   "speech": "その対応が店主たちに届き",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_laugh.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "新店の店長に\n決まった",
+   "speech": "しんてんの店長に決まった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_laugh.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 732.0,
+     "y": 1010,
+     "size": 120,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたはもう\n店頭に立つな…",
+   "speech": "あんたはもうてんとうに立つな…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_smile.png",
+     "x": 540,
+     "y": 1283,
+     "w": 586,
+     "srcW": 510,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "speaker": 29,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "hold": 0.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ\nまた…？",
+   "speech": "えっまた…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.2,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1225,
+     "size": 359
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "新店の店頭に\n立つのよ",
+   "speech": "しんてんのてんとうに立つのよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "ok_laugh.png",
+     "x": 540,
+     "y": 1284,
+     "w": 585,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "speaker": 29,
+   "intonation": 1.3,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 727.2,
+     "y": 1374,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "speed": 1.0,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "いちばん強い\n盾だった",
+   "speech": "いちばん強い盾だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iw_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ok_laugh.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 509,
+     "char": true
+    }
+   ],
+   "bg": "wg_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "panL"
+  }
+ ]
+}
