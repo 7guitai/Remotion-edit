@@ -370,6 +370,7 @@ export interface ArrayStripData {
   mode?: "array" | "tape";
   ops?: ArrayOp[];
   caption?: string;
+  captionAt?: number;
   hideIndex?: boolean;
 }
 
@@ -480,7 +481,7 @@ export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationCh
           <div style={{ fontSize: 44, color: a?.op.type === "scan" ? TONES.peach.stroke : TONES.mint.stroke, lineHeight: 1 }}>▼</div>
         </div>
       )}
-      {data.caption && <div style={{ position: "absolute", top: y0 + cellW + 70, left: 0, right: 0, display: "flex", justifyContent: "center" }}><div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 32, color: COLORS.ink, backgroundColor: COLORS.white, border: `1.5px solid ${COLORS.frameStroke}`, borderRadius: 8, padding: "10px 28px", opacity: enter }}>{data.caption}</div></div>}
+      {data.caption && <div style={{ position: "absolute", top: y0 + cellW + 70, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: data.captionAt === undefined ? 1 : spring({ frame: Math.max(0, frame - atFrame(narration, data.captionAt, 0)), fps, config: { damping: 15, stiffness: 140 } }) }}><div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 32, color: COLORS.ink, backgroundColor: COLORS.white, border: `1.5px solid ${COLORS.frameStroke}`, borderRadius: 8, padding: "10px 28px", opacity: enter }}>{data.caption}</div></div>}
     </div>
   );
 };
