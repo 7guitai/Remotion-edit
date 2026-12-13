@@ -45,11 +45,13 @@
   "generated": []
  },
  "thumb": {
-  "char": "mai_angry.png",
-  "text": "なんで\n私だけ！？",
-  "cap": "pink",
-  "bg": "red",
-  "mark": "anger"
+  "style": "vs",
+  "quote": "お前の車は\n一番最後だ",
+  "other": "sm_angry.png",
+  "hero": "mai_angry.png",
+  "prop": "sb_memo.png",
+  "propW": 260,
+  "hook": "その夜、助手席の紙に…"
  },
  "description": "母の介護で地元に戻った38歳。毎朝母を送る古い軽自動車のブレーキから嫌な音が――。なのに町の整備工場は、予約しても毎回私の車だけ「一番最後だ」。怒って鍵をひったくった夜、助手席に置かれていた一枚の紙とは。\n\n※このお話はオリジナルのフィクションです。",
  "hashtags": [

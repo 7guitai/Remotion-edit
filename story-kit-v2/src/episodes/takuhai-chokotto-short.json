@@ -44,11 +44,13 @@
   "generated": []
  },
  "thumb": {
-  "char": "hn_angry.png",
-  "text": "なんで\n俺だけ！？",
-  "cap": "navy",
-  "bg": "red",
-  "mark": "anger"
+  "style": "vs",
+  "quote": "あんただけ\n裏口に回ってくれ",
+  "other": "td_nimotsu.png",
+  "hero": "hn_angry.png",
+  "prop": "td_box.png",
+  "propW": 300,
+  "hook": "翌日、ガラス扉の張り紙に…"
  },
  "description": "脱サラして開いた小さな陶器工房。初出荷のオープン日を前に、近所の宅配営業所に通うけれど、列に並んでも毎回俺だけ「裏口」に回される。怒って営業所を飛び出した翌日、ガラス扉に貼られていた一枚の張り紙とは。\n\n※このお話はオリジナルのフィクションです。",
  "hashtags": [

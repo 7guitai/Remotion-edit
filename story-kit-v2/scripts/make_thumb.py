@@ -91,6 +91,8 @@ def main(eid):
             or next((s for s in ep["slides"] if s.get("fx") == "burstRed"), ep["slides"][0])
         ch = next((l["src"] for l in s["layers"] if l.get("char")), None)
         t = {"char": ch, "text": s["text"], "cap": s.get("cap", "red"), "bg": "red"}
+    if t.get("style") == "vs":
+        return vs(ep, t, eid)
     im = burst(t.get("bg", "red"))
     if t.get("image"):  # シーン画像をバンド下いっぱいに（focus で寄せる）
         sc = Image.open(STORY / t["image"]).convert("RGBA")
@@ -126,6 +128,73 @@ def main(eid):
         anger(im, 900, y0 + 120, 300)
         anger(im, 150, y0 + 300, 200)
     finish(im, ep, t, eid)
+
+
+def load(src, w=None, h=None):
+    p = STORY / "hi" / src
+    c = Image.open(p if p.exists() else STORY / src).convert("RGBA")
+    c = c.crop(c.getbbox())
+    k = (w / c.width) if w else (h / c.height)
+    return c.resize((int(c.width * k), int(c.height * k)), Image.LANCZOS)
+
+
+def sticker(im, c, x, y, rim=18):
+    e = c.split()[3].filter(ImageFilter.MaxFilter(rim * 2 + 1))
+    wh = Image.new("RGBA", c.size, (255, 255, 255, 255)); wh.putalpha(e)
+    pad = Image.new("RGBA", (c.width + 40, c.height + 40), (0, 0, 0, 0))
+    sh = Image.new("RGBA", c.size, (0, 0, 0, 150)); sh.putalpha(e.point(lambda v: v * 0.55))
+    im.paste(sh, (x + 14, y + 18), sh); im.paste(wh, (x, y), wh); im.paste(c, (x, y), c)
+
+
+def vs(ep, t, eid):
+    """VS型：相手の理不尽な一言（吹き出し）＋相手と怒る主人公の2人＋鍵の物＋続きが気になる一言。"""
+    im = burst(t.get("bg", "red"))
+    d = ImageDraw.Draw(im)
+    # 相手（左下）と主人公（右・大）
+    oth = load(t["other"], h=1000)
+    sticker(im, oth, -60, H - oth.height - 120)
+    hero = load(t["hero"], w=780)
+    hero = hero.crop((0, 0, hero.width, min(hero.height, 1100)))
+    sticker(im, hero, W - hero.width + 140, H - hero.height - 40)
+    anger(im, 930, H - hero.height + 60, 220)
+    # 稲妻（2人の間）
+    d.polygon([(560, 980), (470, 1220), (560, 1210), (480, 1460), (680, 1150), (580, 1160), (660, 980)], fill="#ffe600", outline="#111", width=8)
+    # 鍵の物（左上寄り・赤丸と「？」）
+    if t.get("prop"):
+        pr = load(t["prop"], w=t.get("propW", 360)).rotate(8, expand=True, resample=Image.BICUBIC)
+        px, py = 60, H - 230 - pr.height
+        sticker(im, pr, px, py, 12)
+        d.ellipse([px - 30, py - 30, px + pr.width + 30, py + pr.height + 30], outline="#e8121e", width=14)
+        f = ImageFont.truetype(F9, 170)
+        d.text((px + pr.width + 10, py - 40), "？", font=f, fill="#ffe600", stroke_width=14, stroke_fill="#111")
+    # 吹き出し（相手の一言）
+    q = t["quote"].split("\n")
+    size = min(150, int(940 / max(len(l) for l in q)))
+    f = ImageFont.truetype(F9, size)
+    top = BAND + 60
+    bh = int(len(q) * size * 1.2 + 80)
+    d.rounded_rectangle([40, top, W - 40, top + bh], 60, fill="white", outline="#111", width=12)
+    d.polygon([(220, top + bh - 6), (150, top + bh + 120), (330, top + bh - 6)], fill="white", outline="#111")
+    d.line([(222, top + bh - 4), (328, top + bh - 4)], fill="white", width=14)
+    for i, l in enumerate(q):
+        y = top + 40 + i * size * 1.2 + size / 2
+        d.text((W / 2, y), l, font=f, fill=t.get("quoteColor", "#e8121e") if i == len(q) - 1 else "#111", anchor="mm")
+    # 下の一言
+    if t.get("hook"):
+        fs = min(96, int(1000 / len(t["hook"])))
+        f = ImageFont.truetype(F9, fs)
+        d.rectangle([0, H - 190, W, H - 40], fill=(0, 0, 0, 255))
+        d.text((W / 2, H - 115), t["hook"], font=f, fill="#ffe600", anchor="mm")
+    d.rectangle([0, 0, W, BAND], fill="black")
+    if ep.get("seriesLabel"):
+        f = ImageFont.truetype(F9, 44)
+        tw = d.textlength(ep["seriesLabel"], font=f)
+        d.rounded_rectangle([W / 2 - tw / 2 - 20, 52, W / 2 + tw / 2 + 20, 112], 10, fill="#c8102e")
+        d.text((W / 2, 82), ep["seriesLabel"], font=f, fill="white", anchor="mm")
+    gold_text(im, ep["storyTitle"][-1], 220)
+    out = ROOT / "out" / f"{eid}-thumb.jpg"
+    im.convert("RGB").save(out, quality=90)
+    print(out)
 
 
 def finish(im, ep, t, eid):
