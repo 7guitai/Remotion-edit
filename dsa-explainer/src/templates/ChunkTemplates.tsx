@@ -355,7 +355,9 @@ export const NumeralCompare: React.FC<{ data: NumeralCompareData; narration: Nar
 
 // ---------------- ArrayStrip ----------------
 export interface ArrayOp {
-  type: "access" | "insert" | "scan" | "bisect";
+  type: "access" | "insert" | "scan" | "bisect" | "states";
+  states?: { cells: string[]; hi?: number[]; dim?: number[]; done?: number[]; label?: string }[];
+  per?: number;
   target?: string;
   stepsAt?: number[];
   index?: number;
@@ -395,6 +397,26 @@ export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationCh
       insertInfo = { index: op.index, start: st };
     }
   });
+  // states op: show a sequence of array states
+  let st: { cells: string[]; hi?: number[]; dim?: number[]; done?: number[]; label?: string } | null = null;
+  let stStart = 0;
+  ops.forEach((op, i) => {
+    if (op.type !== "states" || !op.states) return;
+    const s0 = atFrame(narration, op.at, i + 1);
+    if (frame < s0) return;
+    const per = op.per ?? 45;
+    const starts = op.states.map((_, k) => {
+      if (!op.stepsAt) return s0 + k * per;
+      const c = op.stepsAt[Math.min(k, op.stepsAt.length - 1)];
+      const dup = op.stepsAt.slice(0, k).filter((x) => x === c).length;
+      return atFrame(narration, c, 0) + dup * per;
+    });
+    const k = Math.max(0, starts.filter((f) => frame >= f).length - 1);
+    st = op.states[k];
+    stStart = starts[k];
+  });
+  const stS = st as { cells: string[]; hi?: number[]; dim?: number[]; done?: number[]; label?: string } | null;
+  if (stS) cells = [...stS.cells];
   const n = Math.max(cells.length, data.cells.length + ops.filter((o) => o.type === "insert").length);
   const cellW = Math.min(150, Math.floor(1500 / n) - 12);
   const gap = 12;
@@ -455,6 +477,11 @@ export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationCh
           if (i === ins.index) { dy = -160 * (1 - drop); op = drop; tone = TONES.mint; } // phase 2: drop in
           if (i > ins.index && shift < 1) tone = TONES.peach;
         }
+        if (stS) {
+          if (stS.done?.includes(i)) tone = TONES.mint;
+          if (stS.hi?.includes(i)) { tone = TONES.peach; dy = -18 * spring({ frame: Math.max(0, frame - stStart), fps, config: { damping: 12, stiffness: 160 } }); }
+          if (stS.dim?.includes(i)) op = 0.35;
+        }
         const b2 = bis as { lo: number; hi: number; mid: number; found: boolean; step: number } | null;
         const isPtr = i === ptrIndex;
         if (b2) {
@@ -465,11 +492,12 @@ export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationCh
         if (isPtr) tone = a && a.op.type === "scan" ? TONES.peach : TONES.mint;
         return (
           <React.Fragment key={i + c}>
-            <div style={{ position: "absolute", left: x, top: y0 + dy - (isPtr && a?.op.type === "access" ? 26 * ptrP : 0), width: cellW, height: cellW * 0.9, borderRadius: 10, border: `${isPtr ? 3.5 : 2.5}px solid ${tone.stroke}`, backgroundColor: isPtr || (b2 && (i === b2.mid || i < b2.lo || i > b2.hi)) || (ins && i >= ins.index) ? tone.bg : scanned ? COLORS.neutralBg : COLORS.white, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: Math.min(54, cellW * 0.42), color: COLORS.ink, opacity: op * enter, boxShadow: "0 4px 0 rgba(42,39,36,0.08)" }}>{c}</div>
+            <div style={{ position: "absolute", left: x, top: y0 + dy - (isPtr && a?.op.type === "access" ? 26 * ptrP : 0), width: cellW, height: cellW * 0.9, borderRadius: 10, border: `${isPtr ? 3.5 : 2.5}px solid ${tone.stroke}`, backgroundColor: isPtr || (stS && (stS.hi?.includes(i) || stS.done?.includes(i))) || (b2 && (i === b2.mid || i < b2.lo || i > b2.hi)) || (ins && i >= ins.index) ? tone.bg : scanned ? COLORS.neutralBg : COLORS.white, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: Math.min(54, cellW * 0.42), color: COLORS.ink, opacity: op * enter, boxShadow: "0 4px 0 rgba(42,39,36,0.08)" }}>{c}</div>
             {data.mode !== "tape" && !data.hideIndex && <div style={{ position: "absolute", left: x0 + i * (cellW + gap), width: cellW, top: y0 + cellW * 0.9 + 14, textAlign: "center", fontFamily: FONTS.mono, fontSize: 26, color: COLORS.muted, opacity: enter }}>{base + i}</div>}
           </React.Fragment>
         );
       })}
+      {stS && stS.label && <div style={{ position: "absolute", top: y0 - 110, left: 0, right: 0, textAlign: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: 32, color: TONES.peach.text }}>{stS.label}</div>}
       {bis && (() => { const b3 = bis as { mid: number; found: boolean; step: number }; return (
         <div style={{ position: "absolute", left: x0 + b3.mid * (cellW + gap) + cellW / 2 - 90, width: 180, top: y0 - 120, textAlign: "center" }}>
           <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 28, color: b3.found ? TONES.mint.text : TONES.peach.text, whiteSpace: "nowrap" }}>{b3.found ? `${b3.step}回目で発見！` : `${b3.step}回目：真ん中`}</div>
