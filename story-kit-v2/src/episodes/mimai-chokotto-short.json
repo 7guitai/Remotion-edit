@@ -717,8 +717,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "棚の上に\n古い手帳",
-   "speech": "棚の上に古いてちょう",
+   "text": "スマホの下に\n開いた手帳",
+   "speech": "スマホの下に開いたてちょう",
    "seconds": 1.4,
    "layers": [
     {
@@ -753,8 +753,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "開くと 僕の\n説明会の日に赤丸",
-   "speech": "開くと ぼくのせつめいかいの日に赤丸",
+   "text": "見ると 僕の\n説明会の日に赤丸",
+   "speech": "見ると ぼくのせつめいかいの日に赤丸",
    "seconds": 1.4,
    "layers": [
     {
@@ -986,8 +986,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "母さんに\n全部聞いた",
-   "speech": "かあさんに全部聞いた",
+   "text": "かばんの予定表\n見えたんだ",
+   "speech": "かばんの予定表見えたんだ",
    "seconds": 1.4,
    "layers": [
     {
@@ -1379,8 +1379,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "ベッドの上に\n一枚のメモ",
-   "speech": "ベッドの上に一枚のメモ",
+   "text": "「先に帰る」と\n一枚のメモ",
+   "speech": "「先に帰る」と一枚のメモ",
    "seconds": 1.4,
    "layers": [
     {

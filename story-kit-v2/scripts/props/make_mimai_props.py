@@ -5,7 +5,7 @@
   bg_byoshitsu_v.jpg … いらすとや「病室のイラスト（背景素材）」bg_byoshitsu.jpg を縦に組み直した物
   mimai_techo.png    … じいちゃんの手帳（12月のカレンダー・説明会の日に赤い丸・最終面接）
   mimai_last.png     … 手帳の最後のページ（震える字「わしの見舞いで 夢を捨てさせるな」）
-  mimai_memo.png     … ベッドに残されたメモ「退院した 家で待つ」
+  mimai_memo.png     … ベッドに残されたメモ「先に帰る 家で待つ」
   mimai_mikan.png    … みかん（PIL）
 """
 import math
@@ -89,7 +89,7 @@ def memo():
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     d.polygon([(20, 30), (W - 30, 14), (W - 14, H - 30), (30, H - 14)], fill="#fffef6", outline="#b9ad98")
-    shaky(d, (90, 150), "退院した", 120, "#2b3440", seed=11)
+    shaky(d, (90, 150), "先に帰る", 120, "#2b3440", seed=11)
     shaky(d, (90, 330), "家で待つ", 120, "#2b3440", seed=13)
     im.save(S / "mimai_memo.png")
 

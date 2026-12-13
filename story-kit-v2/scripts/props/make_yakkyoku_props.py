@@ -4,7 +4,8 @@
 
   yk_bg.jpg      … 調剤薬局の店内（受付カウンター・薬の棚・待合のいす・時計）を PIL で描く
   yk_envelope.png… 処方せんの入った薬局の封筒
-  yk_fusen.png   … 封筒から落ちた付箋「病院に確認中／量が大人と同じ？」
+  yk_shohosen.png… 処方箋
+  yk_fusen.png   … 処方箋の裏から落ちた付箋「病院に確認中／別の薬と重複？」
   yk_fusen_ura.png… 付箋の裏（先月・先々月の日付がびっしり）
 いらすとや：yk_boy_kyunyu.png（吸入器のスペーサーを使う子供・男の子）、yk_techo.png（お薬手帳）
 """
@@ -65,6 +66,22 @@ def envelope():
     im.save(S / "yk_envelope.png")
 
 
+def shohosen():  # 処方箋（薬が出なかったので封筒ではなくこれを持ち帰る）
+    w, h = 720, 1000
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rectangle([20, 20, w - 20, h - 20], fill="#fbfbf6", outline=LINE, width=6)
+    d.text((w // 2, 110), "処 方 箋", font=ImageFont.truetype(GOTH, 84), fill="#2b3440", anchor="mm")
+    d.line([(60, 190), (w - 60, 190)], fill="#7a8a96", width=4)
+    d.text((80, 260), "高田 ゆうと 様  6歳", font=ImageFont.truetype(GOTH, 46), fill=PENCIL, anchor="lm")
+    for i, t in enumerate(["吸入薬", "せき止め", "たん切り"]):
+        y = 400 + i * 130
+        d.rectangle([70, y - 45, w - 70, y + 45], outline="#9aa8b2", width=3)
+        d.text((100, y), "Rp." + str(i + 1) + "  " + t, font=ImageFont.truetype(GOTH, 50), fill=PENCIL, anchor="lm")
+    d.text((w // 2, 860), "よぞら夜間クリニック", font=ImageFont.truetype(GOTH, 48), fill="#2b3440", anchor="mm")
+    im.save(S / "yk_shohosen.png")
+
+
 def fusen(name, lines, color="#ffe36e"):
     w, h = 820, 760
     im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -80,7 +97,8 @@ def fusen(name, lines, color="#ffe36e"):
 if __name__ == "__main__":
     bg()
     envelope()
-    fusen("yk_fusen.png", [("病院に確認中", 96, PENCIL), ("量が大人と", 110, RED), ("同じ？", 110, RED), ("体重 18kg", 80, PENCIL)])
+    shohosen()
+    fusen("yk_fusen.png", [("病院に確認中", 96, PENCIL), ("別の薬と", 110, RED), ("重複？", 110, RED), ("小児科の薬と同じ成分", 62, PENCIL)])
     fusen("yk_fusen_ura.png", [("11/14 確認", 84, PENCIL), ("10/16 確認", 84, PENCIL), ("9/12 確認", 84, PENCIL),
                                ("8/15 確認", 84, PENCIL), ("毎回 直した", 92, RED)])
     print("ok")
