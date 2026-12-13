@@ -15,3 +15,6 @@
 ## 第3弾：がんばりすぎた一週間の終わりに（58:46）
 - YouTube 71VB8DpkLys（2026-12-12 20:00 JST 予約公開）
 - 結合: cat sleep-isshukan-60min.mp4.part* > sleep-isshukan-60min.mp4
+
+## 第4弾：夜中に目が覚めても大丈夫（57:52）
+- YouTube jTG5e4X6wKc（2026-12-14 20:00 JST 予約公開）
