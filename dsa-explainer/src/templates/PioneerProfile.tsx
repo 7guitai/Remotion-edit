@@ -50,8 +50,8 @@ const IconArt: React.FC<{ kind: "gears" | "grid" | "plug"; frame: number; fps: n
             {["1  1", "2  4", "3  9", "4 16", "5 52"].map((t, i) => (
               <text key={i} x={278} y={50 + i * 23} fontFamily={FONTS.mono} fontSize={23} fill={i === 4 ? COLORS.peachText : COLORS.ink} fontWeight={i === 4 ? 700 : 500}>{t}</text>
             ))}
-            <circle cx={350} cy={134} r={20} fill="none" stroke="#c0392b" strokeWidth={4} opacity={cp} />
-            <text x={378} y={150} fontFamily={FONTS.sans} fontWeight={900} fontSize={30} fill="#c0392b" opacity={cp}>×</text>
+            <circle cx={334} cy={135} r={22} fill="none" stroke="#c0392b" strokeWidth={4} opacity={cp} />
+            <text x={360} y={145} fontFamily={FONTS.sans} fontWeight={900} fontSize={22} fill="#c0392b" opacity={cp}>→25</text>
           </g>
         </>
       )}

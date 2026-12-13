@@ -328,7 +328,7 @@ export const NumeralCompare: React.FC<{ data: NumeralCompareData; narration: Nar
               if (frame >= cs) {
                 const seq = side.lines.map((x, k) => (x.trim() === "…" ? -1 : k)).filter((k) => k >= 0);
                 const step = Math.floor((frame - cs) / 12);
-                hi = step < seq.length * 3 ? seq[step % seq.length] === i : i === seq[seq.length - 1];
+                hi = seq[Math.min(step, seq.length - 1)] === i;
               }
             }
             return <div key={i} style={{ fontFamily: FONTS.mono, fontSize: 56, lineHeight: 1.12, color: hi ? t.text : COLORS.ink, backgroundColor: hi ? t.bg : "transparent", borderRadius: 8, padding: "0 14px", whiteSpace: "pre", opacity: lp }}>{l}</div>;
@@ -355,7 +355,9 @@ export const NumeralCompare: React.FC<{ data: NumeralCompareData; narration: Nar
 
 // ---------------- ArrayStrip ----------------
 export interface ArrayOp {
-  type: "access" | "insert" | "scan";
+  type: "access" | "insert" | "scan" | "bisect";
+  target?: string;
+  stepsAt?: number[];
   index?: number;
   to?: number;
   value?: string;
@@ -415,6 +417,28 @@ export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationCh
     }
   }
   const ins = insertInfo as { index: number; start: number } | null;
+  // bisect state
+  let bis: { lo: number; hi: number; mid: number; found: boolean; step: number } | null = null;
+  if (a && a.op.type === "bisect") {
+    const tgt = Number(a.op.target);
+    const vals = cells.map(Number);
+    let lo = 0, hi = cells.length - 1, k = 0;
+    const local = frame - a.start;
+    const per = 42;
+    let nStep = Math.floor(local / per);
+    if (a.op.stepsAt) { nStep = a.op.stepsAt.filter((c) => frame >= atFrame(narration, c, 0)).length - 1; }
+    let found = false, mid = Math.floor((lo + hi) / 2);
+    for (;;) {
+      mid = Math.floor((lo + hi) / 2);
+      if (k >= nStep) break;
+      if (vals[mid] === tgt) { found = true; break; }
+      if (vals[mid] < tgt) lo = mid + 1; else hi = mid - 1;
+      k++;
+      if (lo > hi) break;
+    }
+    if (!found && vals[mid] === tgt && (a.op.stepsAt ? k >= a.op.stepsAt.length - 1 : local - k * per > 20)) found = true;
+    bis = { lo, hi, mid, found, step: k + 1 };
+  }
   return (
     <div style={{ position: "absolute", inset: 0 }}>
       {data.title && <div style={{ position: "absolute", top: 230, left: 0, right: 0, textAlign: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: 34, color: COLORS.muted, opacity: enter }}>{data.title}</div>}
@@ -430,16 +454,26 @@ export const ArrayStrip: React.FC<{ data: ArrayStripData; narration: NarrationCh
           if (i === ins.index) { dy = -160 * (1 - drop); op = drop; tone = TONES.mint; } // phase 2: drop in
           if (i > ins.index && shift < 1) tone = TONES.peach;
         }
+        const b2 = bis as { lo: number; hi: number; mid: number; found: boolean; step: number } | null;
         const isPtr = i === ptrIndex;
+        if (b2) {
+          if (i < b2.lo || i > b2.hi) { tone = TONES.neutral; op = 0.35; }
+          if (i === b2.mid) tone = b2.found ? TONES.mint : TONES.peach;
+        }
         const scanned = a && a.op.type === "scan" && i < ptrIndex;
         if (isPtr) tone = a && a.op.type === "scan" ? TONES.peach : TONES.mint;
         return (
           <React.Fragment key={i + c}>
-            <div style={{ position: "absolute", left: x, top: y0 + dy - (isPtr && a?.op.type === "access" ? 26 * ptrP : 0), width: cellW, height: cellW * 0.9, borderRadius: 10, border: `${isPtr ? 3.5 : 2.5}px solid ${tone.stroke}`, backgroundColor: isPtr || (ins && i >= ins.index) ? tone.bg : scanned ? COLORS.neutralBg : COLORS.white, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: Math.min(54, cellW * 0.42), color: COLORS.ink, opacity: op * enter, boxShadow: "0 4px 0 rgba(42,39,36,0.08)" }}>{c}</div>
+            <div style={{ position: "absolute", left: x, top: y0 + dy - (isPtr && a?.op.type === "access" ? 26 * ptrP : 0), width: cellW, height: cellW * 0.9, borderRadius: 10, border: `${isPtr ? 3.5 : 2.5}px solid ${tone.stroke}`, backgroundColor: isPtr || (b2 && (i === b2.mid || i < b2.lo || i > b2.hi)) || (ins && i >= ins.index) ? tone.bg : scanned ? COLORS.neutralBg : COLORS.white, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: Math.min(54, cellW * 0.42), color: COLORS.ink, opacity: op * enter, boxShadow: "0 4px 0 rgba(42,39,36,0.08)" }}>{c}</div>
             {data.mode !== "tape" && !data.hideIndex && <div style={{ position: "absolute", left: x0 + i * (cellW + gap), width: cellW, top: y0 + cellW * 0.9 + 14, textAlign: "center", fontFamily: FONTS.mono, fontSize: 26, color: COLORS.muted, opacity: enter }}>{base + i}</div>}
           </React.Fragment>
         );
       })}
+      {bis && (() => { const b3 = bis as { mid: number; found: boolean; step: number }; return (
+        <div style={{ position: "absolute", left: x0 + b3.mid * (cellW + gap) + cellW / 2 - 90, width: 180, top: y0 - 120, textAlign: "center" }}>
+          <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 28, color: b3.found ? TONES.mint.text : TONES.peach.text, whiteSpace: "nowrap" }}>{b3.found ? `${b3.step}回目で発見！` : `${b3.step}回目：真ん中`}</div>
+          <div style={{ fontSize: 44, color: b3.found ? TONES.mint.stroke : TONES.peach.stroke, lineHeight: 1 }}>▼</div>
+        </div>); })()}
       {ptrIndex >= 0 && (
         <div style={{ position: "absolute", left: x0 + ptrIndex * (cellW + gap) + cellW / 2 - 60, width: 120, top: y0 - 150, textAlign: "center", opacity: ptrP }}>
           <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 28, color: a?.op.type === "scan" ? TONES.peach.text : TONES.mint.text, whiteSpace: "nowrap" }}>{a?.op.type === "scan" ? `${ptrIndex + 1}つ目` : `${base + ptrIndex}番地`}</div>
