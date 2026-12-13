@@ -102,7 +102,7 @@ export const Timeline: React.FC<{ data: TimelineData; narration: NarrationChunk[
               <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 24, color: tone.text, backgroundColor: tone.bg, border: `1.5px solid ${tone.stroke}`, borderRadius: 6, padding: "4px 14px", marginBottom: 10, whiteSpace: "nowrap" }}>{ev.year}</div>
               <div style={{ backgroundColor: COLORS.white, border: `${hi ? 3 : 2}px solid ${tone.stroke}`, borderRadius: 10, padding: "14px 18px", width: "100%", boxSizing: "border-box", boxShadow: "0 4px 0 rgba(42,39,36,0.08)", textAlign: "center" }}>
                 <div style={{ fontFamily: FONTS.sans, fontWeight: 700, fontSize: 29, color: COLORS.ink, lineHeight: 1.3, ...jp }}>{ev.label}</div>
-                {ev.sub && <div style={{ fontFamily: FONTS.sans, fontSize: 22, color: COLORS.muted, marginTop: 6, lineHeight: 1.35, ...jp }}>{ev.sub}</div>}
+                {ev.sub && <div style={{ fontFamily: FONTS.sans, fontSize: 22, color: COLORS.muted, marginTop: 6, lineHeight: 1.35, ...jp, whiteSpace: "pre-line" }}>{ev.sub}</div>}
               </div>
             </div>
           </React.Fragment>
