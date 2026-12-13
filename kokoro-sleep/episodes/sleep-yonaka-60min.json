@@ -1,0 +1,3887 @@
+{
+ "id": "sleep-yonaka-60min",
+ "channel": "kokoro_story",
+ "title": "【睡眠導入・聞き流し60分】夜中に目が覚めても大丈夫。眠れない夜の不安がゆるんでいく心理学の話｜ちょこっと日和",
+ "eyebrow": "ちょこっと日和  |  夜の心理学・脳科学",
+ "mainTitle": "夜中に目が覚めても大丈夫。",
+ "subTitle": "眠れない夜の不安がゆるんでいく心理学の話",
+ "thumbnailPill": "睡眠導入・聞き流し 60分",
+ "thumbnailHeadline": "夜中に目が\n覚めても大丈夫。",
+ "thumbnailPhoto": "candle_desk",
+ "speaker": 13,
+ "bgm": {
+  "opentracks": 21565,
+  "track": 1,
+  "title": "Chill night,fall a sleep",
+  "credit": "蒲鉾さちこ",
+  "file": "chill_night_21565.mp3"
+ },
+ "hashtags": [
+  "睡眠導入",
+  "心理学",
+  "中途覚醒",
+  "聞き流し",
+  "寝落ち",
+  "ちょこっと日和"
+ ],
+ "descriptionIntro": "夜中にふと目が覚めて、そこからなかなか眠れない。そんな夜のための、静かな心理学の話です。\n夜中に目が覚める眠りの仕組みから、時計を見ないほうがいい理由、「眠らなきゃ」をゆるめる考え方、そしてもう一度眠りへ戻っていく時間まで、20章でゆっくりお話しします。\n夜中に目が覚めたときに、途中から流しても大丈夫です。そのままラジオのように聞き流してください。\n最後の10分間は、音楽だけの静かな時間です。",
+ "photos": [
+  {
+   "id": "rain_window",
+   "slug": "photo-1643287146701-93c795880dda",
+   "fallback": "photo-1588283683604-7f1af9bedf0a"
+  },
+  {
+   "id": "rain_bokeh_warm",
+   "slug": "photo-1760895608576-0eba77561d3f",
+   "fallback": "photo-1643287146701-93c795880dda"
+  },
+  {
+   "id": "rain_glass_dark",
+   "slug": "photo-1588283683604-7f1af9bedf0a",
+   "fallback": "photo-1643287146701-93c795880dda"
+  },
+  {
+   "id": "starry_lake",
+   "slug": "photo-1760373832094-bd374f524817",
+   "fallback": "photo-1755012237895-d86ce5751cf2"
+  },
+  {
+   "id": "calm_night_sky",
+   "slug": "photo-1755012237895-d86ce5751cf2",
+   "fallback": "photo-1606764765380-105d13e2918b"
+  },
+  {
+   "id": "dusk_moon_sky",
+   "slug": "photo-1606764765380-105d13e2918b",
+   "fallback": "photo-1755012237895-d86ce5751cf2"
+  },
+  {
+   "id": "night_sky_glow",
+   "slug": "photo-1657260463935-503a412bedf7",
+   "fallback": "photo-1760373832094-bd374f524817"
+  },
+  {
+   "id": "warm_candle",
+   "slug": "photo-1508093989287-061d64de7324",
+   "fallback": "photo-1769794370990-614f765fa360"
+  },
+  {
+   "id": "candle_desk",
+   "slug": "photo-1769794370990-614f765fa360",
+   "fallback": "photo-1508093989287-061d64de7324"
+  },
+  {
+   "id": "blue_candle_night",
+   "slug": "photo-1774608425880-c0964c0b5116",
+   "fallback": "photo-1508093989287-061d64de7324"
+  }
+ ],
+ "segments": [
+  {
+   "type": "title_card",
+   "photo": "rain_bokeh_warm",
+   "chapter": "",
+   "duration": 6.5,
+   "title": "夜中に目が覚めても大丈夫。",
+   "subtitle": "眠れない夜の不安がゆるんでいく心理学の話"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "こんばんは。ちょこっと日和です。",
+   "speech": "こんばんは。ちょこっと日和です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "夜中に、ふと目が覚めてしまった。\nそんな夜に、この声を流してくれたのかもしれませんね。",
+   "speech": "夜中に、ふと目が覚めてしまった。そんな夜に、この声を流してくれたのかもしれませんね。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "今夜は、夜中に目が覚めても大丈夫になる、\n眠りと心理学の話をします。",
+   "speech": "今夜は、夜中に目が覚めても大丈夫になる、眠りと心理学の話をします。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "覚えようとしなくて大丈夫です。\n途中で眠ってしまっても、そのままで構いません。",
+   "speech": "覚えようとしなくて大丈夫です。途中で眠ってしまっても、そのままで構いません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "音量は、少し小さいと感じるくらいで。\nラジオのように、そっと聞き流してみてください。",
+   "speech": "音量は、少し小さいと感じるくらいで。ラジオのように、そっと聞き流してみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "目を閉じて、楽な姿勢になったら、\nゆっくりと始めていきましょう。",
+   "speech": "目を閉じて、楽な姿勢になったら、ゆっくりと始めていきましょう。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "duration": 4.5,
+   "chapterNum": "第 1 章",
+   "title": "夜中に目が覚めるのは、\n眠りのふつうのリズム"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "夜中に目が覚めると、\nまた眠れなくなったらどうしよう、と",
+   "speech": "夜中に目が覚めると、また眠れなくなったらどうしよう、と"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "不安になることがあります。",
+   "speech": "不安になることがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "でも、まず知っておいてほしいことがあります。",
+   "speech": "でも、まず知っておいてほしいことがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "夜中に目が覚めるのは、\nとても、ふつうのことなんです。",
+   "speech": "夜中に目が覚めるのは、とても、ふつうのことなんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "私たちの眠りは、ひと晩のあいだ、\nずっと同じ深さではありません。",
+   "speech": "私たちの眠りは、ひと晩のあいだ、ずっと同じ深さではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "深い眠りと、浅い眠りが、\n波のように、何度もくり返されています。",
+   "speech": "深い眠りと、浅い眠りが、波のように、何度もくり返されています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "その波は、だいたい九十分くらいで、\nひとまわりすると言われています。",
+   "speech": "その波は、だいたい九十分くらいで、ひとまわりすると言われています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "そして、波と波のつなぎ目では、\n眠りがとても浅くなります。",
+   "speech": "そして、波と波のつなぎ目では、眠りがとても浅くなります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "このとき、人は、\nほんの短いあいだ、目を覚ますことがあるんです。",
+   "speech": "このとき、人は、ほんの短いあいだ、目を覚ますことがあるんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "多くの場合は、すぐにまた眠ってしまうので、\n朝には、覚えていません。",
+   "speech": "多くの場合は、すぐにまた眠ってしまうので、朝には、覚えていません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "じつは、ひと晩のうちに何度も、\n小さく目を覚ましているのが、ふつうなんです。",
+   "speech": "じつは、ひと晩のうちに何度も、小さく目を覚ましているのが、ふつうなんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "だから、夜中に目が覚めたことに、\n気がついたとしても、",
+   "speech": "だから、夜中に目が覚めたことに、気がついたとしても、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "それは、眠りが壊れたしるしではありません。",
+   "speech": "それは、眠りが壊れたしるしではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "眠りの波の、つなぎ目に、\nちょっと顔を出しただけです。",
+   "speech": "眠りの波の、つなぎ目に、ちょっと顔を出しただけです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "波は、またすぐに、\nあなたを深いほうへ連れていってくれます。",
+   "speech": "波は、またすぐに、あなたを深いほうへ連れていってくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "今は、その波に、\nゆっくり身をまかせてみましょう。",
+   "speech": "今は、その波に、ゆっくり身をまかせてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "目が覚めたことを、\n責めなくて大丈夫です。",
+   "speech": "目が覚めたことを、責めなくて大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "体は、ちゃんと眠り方を知っています。",
+   "speech": "体は、ちゃんと眠り方を知っています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "もう一度、眠りの波がやってくるまで、\nここで、静かに待っていましょう。",
+   "speech": "もう一度、眠りの波がやってくるまで、ここで、静かに待っていましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "夜中に目が覚めた今も、\n体は、眠りの途中にいます。",
+   "speech": "夜中に目が覚めた今も、体は、眠りの途中にいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "布団のぬくもりも、\n部屋の暗さも、さっきと同じです。",
+   "speech": "布団のぬくもりも、部屋の暗さも、さっきと同じです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "何も変わっていません。\nただ、少しだけ、目を開けただけ。",
+   "speech": "何も変わっていません。ただ、少しだけ、目を開けただけ。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "だから、安心して、\nもう一度、目を閉じてみてください。",
+   "speech": "だから、安心して、もう一度、目を閉じてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  目が覚めるのは、ふつうのこと",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "眠りは、まだ、\nすぐそばにいてくれます。",
+   "speech": "眠りは、まだ、すぐそばにいてくれます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "duration": 4.5,
+   "chapterNum": "第 2 章",
+   "title": "昔の人は、夜中に一度\n起きるのがあたりまえだった"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "少し、昔の話をしましょう。",
+   "speech": "少し、昔の話をしましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "電気がなかった時代、人々は、\n日が沈むと、早めに眠りについていました。",
+   "speech": "電気がなかった時代、人々は、日が沈むと、早めに眠りについていました。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "そして、夜中に一度、目を覚まして、\nしばらく静かに過ごしてから、",
+   "speech": "そして、夜中に一度、目を覚まして、しばらく静かに過ごしてから、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "また眠りにつくことがあった、という説があります。",
+   "speech": "また眠りにつくことがあった、という説があります。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "ある歴史学者が、古い日記や手紙を調べたところ、\n一度目の眠り、二度目の眠り、という言葉が、",
+   "speech": "ある歴史学者が、古い日記や手紙を調べたところ、一度目の眠り、二度目の眠り、という言葉が、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "よく出てきたそうです。",
+   "speech": "よく出てきたそうです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "夜中に起きているあいだ、人々は、\n火の番をしたり、祈ったり、",
+   "speech": "夜中に起きているあいだ、人々は、火の番をしたり、祈ったり、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "家族と静かに話したりしていたといいます。",
+   "speech": "家族と静かに話したりしていたといいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "それは、困ったことではなく、\n夜の、ごくふつうの過ごし方でした。",
+   "speech": "それは、困ったことではなく、夜の、ごくふつうの過ごし方でした。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "もちろん、今とは暮らし方が違います。",
+   "speech": "もちろん、今とは暮らし方が違います。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "でも、この話が教えてくれるのは、\nひと晩じゅう、一度も目を覚まさずに眠ることだけが、",
+   "speech": "でも、この話が教えてくれるのは、ひと晩じゅう、一度も目を覚まさずに眠ることだけが、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "正しい眠りではない、ということです。",
+   "speech": "正しい眠りではない、ということです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "夜中に目が覚めても、\nあなたの眠りが、間違っているわけではありません。",
+   "speech": "夜中に目が覚めても、あなたの眠りが、間違っているわけではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "昔の人のように、\n夜の静かな時間を、少しだけ味わってみる。",
+   "speech": "昔の人のように、夜の静かな時間を、少しだけ味わってみる。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "そう思うと、目が覚めた夜も、\n少し、やわらかく感じられるかもしれません。",
+   "speech": "そう思うと、目が覚めた夜も、少し、やわらかく感じられるかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "外は、まだ暗く、静かです。",
+   "speech": "外は、まだ暗く、静かです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "誰もが眠っている、この時間は、\nあなただけの、静かな時間です。",
+   "speech": "誰もが眠っている、この時間は、あなただけの、静かな時間です。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "急いで眠ろうとしなくていい。",
+   "speech": "急いで眠ろうとしなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "昔の人が、火を見つめていたように、\n心の中の、小さなあかりを見つめながら、",
+   "speech": "昔の人が、火を見つめていたように、心の中の、小さなあかりを見つめながら、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "ゆっくり過ごしていきましょう。",
+   "speech": "ゆっくり過ごしていきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "もしかしたら、夜中に目が覚めるのは、\n人にとって、昔からなじみのある、",
+   "speech": "もしかしたら、夜中に目が覚めるのは、人にとって、昔からなじみのある、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "自然なことなのかもしれません。",
+   "speech": "自然なことなのかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "そう思うと、\n少し、ほっとしませんか。",
+   "speech": "そう思うと、少し、ほっとしませんか。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  昔の人の眠り方",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "目が覚めた自分を、\nおかしいと思わなくていいんです。",
+   "speech": "目が覚めた自分を、おかしいと思わなくていいんです。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "duration": 4.5,
+   "chapterNum": "第 3 章",
+   "title": "夜中の時計は、\n見なくていい"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "夜中に目が覚めると、\nつい、時計を確かめたくなります。",
+   "speech": "夜中に目が覚めると、つい、時計を確かめたくなります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "今、何時だろう。\nあと、何時間眠れるだろう。",
+   "speech": "今、何時だろう。あと、何時間眠れるだろう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "でも、じつは、夜中に時計を見ることは、\n眠りを遠ざけてしまうことがあります。",
+   "speech": "でも、じつは、夜中に時計を見ることは、眠りを遠ざけてしまうことがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "時計を見ると、私たちの頭は、\nすぐに計算を始めます。",
+   "speech": "時計を見ると、私たちの頭は、すぐに計算を始めます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "起きるまで、あと三時間しかない。\n早く眠らないと、明日がつらくなる。",
+   "speech": "起きるまで、あと三時間しかない。早く眠らないと、明日がつらくなる。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "そうやって、頭が働きはじめると、\n体は、少しずつ、目を覚ましていきます。",
+   "speech": "そうやって、頭が働きはじめると、体は、少しずつ、目を覚ましていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "研究でも、夜中に時計を気にする人ほど、\n眠れないあせりが強くなりやすいことが、",
+   "speech": "研究でも、夜中に時計を気にする人ほど、眠れないあせりが強くなりやすいことが、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "指摘されています。",
+   "speech": "指摘されています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "時間を知っても、\n眠りが早くやってくるわけではありません。",
+   "speech": "時間を知っても、眠りが早くやってくるわけではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "むしろ、知らないほうが、\n心は、ずっと静かでいられます。",
+   "speech": "むしろ、知らないほうが、心は、ずっと静かでいられます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "だから、今夜は、\n時計のことは、忘れてしまいましょう。",
+   "speech": "だから、今夜は、時計のことは、忘れてしまいましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "もし、時計が目に入る場所にあるなら、\n明日から、少し向きを変えておくのも、いいかもしれません。",
+   "speech": "もし、時計が目に入る場所にあるなら、明日から、少し向きを変えておくのも、いいかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "今が何時でも、大丈夫です。",
+   "speech": "今が何時でも、大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "朝は、ちゃんと、やってきます。",
+   "speech": "朝は、ちゃんと、やってきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "それまでの時間は、\nただ、体を休める時間です。",
+   "speech": "それまでの時間は、ただ、体を休める時間です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "時間を数えるかわりに、\n自分の呼吸を、ひとつ、感じてみてください。",
+   "speech": "時間を数えるかわりに、自分の呼吸を、ひとつ、感じてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "吸って、吐いて。",
+   "speech": "吸って、吐いて。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "それだけで、十分です。",
+   "speech": "それだけで、十分です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "時計の針が、\nどこを指していてもいい。",
+   "speech": "時計の針が、どこを指していてもいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "時間は、あなたが眠っていても、\n起きていても、同じように流れていきます。",
+   "speech": "時間は、あなたが眠っていても、起きていても、同じように流れていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "03  時計を見なくていい",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "だから、時間のことは、\n時間にまかせておきましょう。",
+   "speech": "だから、時間のことは、時間にまかせておきましょう。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "duration": 4.5,
+   "chapterNum": "第 4 章",
+   "title": "「眠らなきゃ」と思うほど、\n眠りは遠くなる"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "早く眠らなきゃ。\nこのままじゃ、明日がつらい。",
+   "speech": "早く眠らなきゃ。このままじゃ、明日がつらい。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "そう思えば思うほど、\n目が、さえてしまうことがあります。",
+   "speech": "そう思えば思うほど、目が、さえてしまうことがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "眠りは、不思議なものです。",
+   "speech": "眠りは、不思議なものです。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "がんばればがんばるほど、\n手のひらから、するりと逃げていきます。",
+   "speech": "がんばればがんばるほど、手のひらから、するりと逃げていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "眠りは、努力してつかまえるものではなく、\n力を抜いたときに、",
+   "speech": "眠りは、努力してつかまえるものではなく、力を抜いたときに、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "向こうからやってくるものなんです。",
+   "speech": "向こうからやってくるものなんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "心理学には、あえて、\n起きていようとしてみる、という方法があります。",
+   "speech": "心理学には、あえて、起きていようとしてみる、という方法があります。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "眠ろうとするのをやめて、\n目を開けたまま、横になっていてみる。",
+   "speech": "眠ろうとするのをやめて、目を開けたまま、横になっていてみる。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "すると、眠らなきゃ、というあせりが消えて、\nかえって眠りやすくなる人がいる、と報告されています。",
+   "speech": "すると、眠らなきゃ、というあせりが消えて、かえって眠りやすくなる人がいる、と報告されています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "今夜は、眠ろうとしなくていい。",
+   "speech": "今夜は、眠ろうとしなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "眠れても、眠れなくても、\nどちらでも、いいことにしてみましょう。",
+   "speech": "眠れても、眠れなくても、どちらでも、いいことにしてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "ただ、ここで横になって、\nこの声を、なんとなく聞いている。",
+   "speech": "ただ、ここで横になって、この声を、なんとなく聞いている。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "それだけでいいんです。",
+   "speech": "それだけでいいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "眠りのことは、\n眠りのほうに、まかせておきましょう。",
+   "speech": "眠りのことは、眠りのほうに、まかせておきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "あなたは、何もしなくて大丈夫です。",
+   "speech": "あなたは、何もしなくて大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "肩の力を抜いて。",
+   "speech": "肩の力を抜いて。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "おなかの力を抜いて。",
+   "speech": "おなかの力を抜いて。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "眠ろうとする力も、\nいっしょに、そっと手放してみてください。",
+   "speech": "眠ろうとする力も、いっしょに、そっと手放してみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "眠れなくてもいい、と思えたとき、\n心は、ふっと軽くなります。",
+   "speech": "眠れなくてもいい、と思えたとき、心は、ふっと軽くなります。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "その軽さの中に、\n眠りは、いつのまにか、入りこんでくるんです。",
+   "speech": "その軽さの中に、眠りは、いつのまにか、入りこんでくるんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "04  眠らなきゃ、をゆるめる",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "今は、ただ、\nこの時間を、ゆっくり過ごしましょう。",
+   "speech": "今は、ただ、この時間を、ゆっくり過ごしましょう。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "duration": 4.5,
+   "chapterNum": "第 5 章",
+   "title": "夜中に浮かぶ考えは、\n少し大げさに見えている"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜中に目が覚めると、\nいろいろな考えが、頭に浮かんでくることがあります。",
+   "speech": "夜中に目が覚めると、いろいろな考えが、頭に浮かんでくることがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "仕事のこと、お金のこと、\n家族のこと、体のこと。",
+   "speech": "仕事のこと、お金のこと、家族のこと、体のこと。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "昼間なら、なんでもないことなのに、\n夜中には、とても大きな問題に見えてしまう。",
+   "speech": "昼間なら、なんでもないことなのに、夜中には、とても大きな問題に見えてしまう。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "これには、理由があります。",
+   "speech": "これには、理由があります。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜中の脳は、まだ半分、眠っている状態です。",
+   "speech": "夜中の脳は、まだ半分、眠っている状態です。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "物事を冷静に考えたり、\nちょうどいい大きさで判断したりする力が、",
+   "speech": "物事を冷静に考えたり、ちょうどいい大きさで判断したりする力が、"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "いちばん弱くなっている時間なんです。",
+   "speech": "いちばん弱くなっている時間なんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "だから、夜中に浮かぶ考えは、\n少し、大げさに見えています。",
+   "speech": "だから、夜中に浮かぶ考えは、少し、大げさに見えています。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜中の三時に考えたことは、\n朝になると、思っていたより小さく見える。",
+   "speech": "夜中の三時に考えたことは、朝になると、思っていたより小さく見える。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そんな経験が、\nあなたにも、あるかもしれません。",
+   "speech": "そんな経験が、あなたにも、あるかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜中の考えは、\nまだ信じなくていい考えです。",
+   "speech": "夜中の考えは、まだ信じなくていい考えです。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "もし、心配ごとが浮かんできたら、\nそれは、夜中の考えだね、と",
+   "speech": "もし、心配ごとが浮かんできたら、それは、夜中の考えだね、と"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "心の中で、そっと名前をつけてみてください。",
+   "speech": "心の中で、そっと名前をつけてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "答えを出すのは、朝になってからで大丈夫です。",
+   "speech": "答えを出すのは、朝になってからで大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "朝の明るい光の中で、\nもう一度、見直してみればいい。",
+   "speech": "朝の明るい光の中で、もう一度、見直してみればいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今は、その考えを、\n引き出しに、そっとしまっておきましょう。",
+   "speech": "今は、その考えを、引き出しに、そっとしまっておきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "引き出しを閉めたら、\nまた、呼吸に戻ります。",
+   "speech": "引き出しを閉めたら、また、呼吸に戻ります。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ゆっくり吸って。\nゆっくり吐いて。",
+   "speech": "ゆっくり吸って。ゆっくり吐いて。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜中の考えごとは、\n夜の霧のようなものです。",
+   "speech": "夜中の考えごとは、夜の霧のようなものです。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "霧の中では、\n木も家も、大きく、ぼんやり見えます。",
+   "speech": "霧の中では、木も家も、大きく、ぼんやり見えます。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "でも、朝日がのぼると、\n霧は晴れて、景色はいつもの大きさに戻ります。",
+   "speech": "でも、朝日がのぼると、霧は晴れて、景色はいつもの大きさに戻ります。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "05  夜中三時の考えごと",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたの心配ごとも、\n朝には、きっと、いつもの大きさに戻っています。",
+   "speech": "あなたの心配ごとも、朝には、きっと、いつもの大きさに戻っています。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "duration": 4.5,
+   "chapterNum": "第 6 章",
+   "title": "少し眠れなかった夜でも、\n明日はちゃんと過ごせる"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠れなかったら、明日、大変なことになる。",
+   "speech": "眠れなかったら、明日、大変なことになる。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そんなふうに、心配になる夜もあるでしょう。",
+   "speech": "そんなふうに、心配になる夜もあるでしょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "でも、私たちの体は、\n思っているよりも、ずっとたくましくできています。",
+   "speech": "でも、私たちの体は、思っているよりも、ずっとたくましくできています。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "ひと晩、少し眠りが足りなくても、\n多くの人は、次の日を、",
+   "speech": "ひと晩、少し眠りが足りなくても、多くの人は、次の日を、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "なんとか過ごすことができます。",
+   "speech": "なんとか過ごすことができます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そして、体は、足りなかった分を、\n次の夜の眠りで、ちゃんと取り戻そうとします。",
+   "speech": "そして、体は、足りなかった分を、次の夜の眠りで、ちゃんと取り戻そうとします。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠りが足りなかった次の夜は、\n深い眠りが、少し増えるとも言われています。",
+   "speech": "眠りが足りなかった次の夜は、深い眠りが、少し増えるとも言われています。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "体には、眠りを調整する仕組みが、\nもともと備わっているんです。",
+   "speech": "体には、眠りを調整する仕組みが、もともと備わっているんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "だから、今夜、少し眠れなかったとしても、\nそれで全部が、だめになるわけではありません。",
+   "speech": "だから、今夜、少し眠れなかったとしても、それで全部が、だめになるわけではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "明日は、少しゆっくりめに過ごせばいい。",
+   "speech": "明日は、少しゆっくりめに過ごせばいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "大事な予定がなければ、\n昼間に、ほんの少し休んでもいい。",
+   "speech": "大事な予定がなければ、昼間に、ほんの少し休んでもいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そして、明日の夜は、\nきっと、いつもより眠りやすくなります。",
+   "speech": "そして、明日の夜は、きっと、いつもより眠りやすくなります。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "眠りは、ひと晩だけで決まるものではなく、\n何日もかけて、",
+   "speech": "眠りは、ひと晩だけで決まるものではなく、何日もかけて、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ゆるやかにバランスをとっているものなんです。",
+   "speech": "ゆるやかにバランスをとっているものなんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今夜のことを、\nそんなに重く考えなくて大丈夫です。",
+   "speech": "今夜のことを、そんなに重く考えなくて大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたの体を、\n少しだけ、信じてあげてください。",
+   "speech": "あなたの体を、少しだけ、信じてあげてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "もし明日、少し眠かったら、\n自分に、やさしくしてあげてください。",
+   "speech": "もし明日、少し眠かったら、自分に、やさしくしてあげてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "温かいお茶を飲んだり、\n少し早めに休んだり。",
+   "speech": "温かいお茶を飲んだり、少し早めに休んだり。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  少し眠れなくても",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それで、十分に、取り戻せます。",
+   "speech": "それで、十分に、取り戻せます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "duration": 4.5,
+   "chapterNum": "第 7 章",
+   "title": "眠りの形が変わるのは、\n体が自然に変わってきたから"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "若いころは、朝までぐっすり眠れたのに。",
+   "speech": "若いころは、朝までぐっすり眠れたのに。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "最近は、夜中に目が覚めることが増えた。",
+   "speech": "最近は、夜中に目が覚めることが増えた。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そう感じている人も、\nいるかもしれません。",
+   "speech": "そう感じている人も、いるかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "でも、それは、あなたの眠りが悪くなったのではなく、\n眠りの形が、自然に変わってきただけかもしれません。",
+   "speech": "でも、それは、あなたの眠りが悪くなったのではなく、眠りの形が、自然に変わってきただけかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "人の眠りは、年齢とともに、\n少しずつ変わっていくと言われています。",
+   "speech": "人の眠りは、年齢とともに、少しずつ変わっていくと言われています。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "深い眠りの時間が、少し短くなって、\n浅い眠りが、少し増えていく。",
+   "speech": "深い眠りの時間が、少し短くなって、浅い眠りが、少し増えていく。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "だから、夜中に目が覚めやすくなるのは、\n体が、自然に変わってきたしるしでもあるんです。",
+   "speech": "だから、夜中に目が覚めやすくなるのは、体が、自然に変わってきたしるしでもあるんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それは、季節がうつり変わるのと、\n同じようなことです。",
+   "speech": "それは、季節がうつり変わるのと、同じようなことです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "春には春の、秋には秋の、\nよさがあるように。",
+   "speech": "春には春の、秋には秋の、よさがあるように。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠りにも、そのときどきの形があります。",
+   "speech": "眠りにも、そのときどきの形があります。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "若いころと比べて、\n足りないと思わなくていいんです。",
+   "speech": "若いころと比べて、足りないと思わなくていいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今の自分に合った眠り方を、\nゆっくり見つけていけばいい。",
+   "speech": "今の自分に合った眠り方を、ゆっくり見つけていけばいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜中に目が覚めても、\nまた、うとうとできれば、十分です。",
+   "speech": "夜中に目が覚めても、また、うとうとできれば、十分です。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "うとうとする時間も、\n体と心を、ちゃんと休めてくれています。",
+   "speech": "うとうとする時間も、体と心を、ちゃんと休めてくれています。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今の眠りを、\nそのまま、受け入れてあげてください。",
+   "speech": "今の眠りを、そのまま、受け入れてあげてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今の眠りの形にも、\nちゃんと意味があります。",
+   "speech": "今の眠りの形にも、ちゃんと意味があります。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "夜中の静かな時間を、\n自分のための時間として、",
+   "speech": "夜中の静かな時間を、自分のための時間として、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "07  眠りは年とともに変わる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ゆっくり味わえるのも、そのひとつです。",
+   "speech": "ゆっくり味わえるのも、そのひとつです。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "duration": 4.5,
+   "chapterNum": "第 8 章",
+   "title": "夜中の明かりは、\n小さく、やわらかく"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜中に、トイレに起きたり、\n水を飲みに行ったりすることもあるでしょう。",
+   "speech": "夜中に、トイレに起きたり、水を飲みに行ったりすることもあるでしょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そんなとき、ひとつだけ、\n覚えておいてほしいことがあります。",
+   "speech": "そんなとき、ひとつだけ、覚えておいてほしいことがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それは、明かりを、\nできるだけ小さく、やわらかくしておくことです。",
+   "speech": "それは、明かりを、できるだけ小さく、やわらかくしておくことです。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "私たちの体には、\n夜になると、眠りを助ける仕組みがあります。",
+   "speech": "私たちの体には、夜になると、眠りを助ける仕組みがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "暗くなると、眠気を運んでくる物質が、\n体の中で、少しずつ増えていきます。",
+   "speech": "暗くなると、眠気を運んでくる物質が、体の中で、少しずつ増えていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "でも、明るい光を浴びると、\nその仕組みが、朝が来たのかな、と",
+   "speech": "でも、明るい光を浴びると、その仕組みが、朝が来たのかな、と"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "勘違いしてしまうことがあるんです。",
+   "speech": "勘違いしてしまうことがあるんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "だから、夜中に起きたときは、\n部屋の電気を、全部つけなくても大丈夫です。",
+   "speech": "だから、夜中に起きたときは、部屋の電気を、全部つけなくても大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "小さな足元の明かりくらいで、十分です。",
+   "speech": "小さな足元の明かりくらいで、十分です。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "スマートフォンの明るい画面も、\n夜中は、なるべく見ないでおきましょう。",
+   "speech": "スマートフォンの明るい画面も、夜中は、なるべく見ないでおきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "もし、どうしても見るときは、\n画面を、いちばん暗くしておいてください。",
+   "speech": "もし、どうしても見るときは、画面を、いちばん暗くしておいてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "暗さは、眠りの味方です。",
+   "speech": "暗さは、眠りの味方です。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜の暗さに、包まれていると、\n体は、まだ夜だね、と安心できます。",
+   "speech": "夜の暗さに、包まれていると、体は、まだ夜だね、と安心できます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今、あなたのまわりも、\nやさしい暗さに、包まれています。",
+   "speech": "今、あなたのまわりも、やさしい暗さに、包まれています。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "その暗さを、\n毛布のように、感じてみてください。",
+   "speech": "その暗さを、毛布のように、感じてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "暗い部屋の中で、\nゆっくり目を閉じていると、",
+   "speech": "暗い部屋の中で、ゆっくり目を閉じていると、"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "体は、また眠る準備を始めます。",
+   "speech": "体は、また眠る準備を始めます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "08  夜中の明かりは小さく",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠気が、静かに、\nもう一度、満ちてきます。",
+   "speech": "眠気が、静かに、もう一度、満ちてきます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "duration": 4.5,
+   "chapterNum": "第 9 章",
+   "title": "目が覚めたら、\n体の力を、そっと確かめる"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜中に目が覚めたとき、\n体のどこかに、力が入っていることがあります。",
+   "speech": "夜中に目が覚めたとき、体のどこかに、力が入っていることがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "少しだけ、確かめてみましょう。",
+   "speech": "少しだけ、確かめてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "まず、眉と眉のあいだ。",
+   "speech": "まず、眉と眉のあいだ。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "しわを寄せていたら、\nふわっと、ゆるめてみてください。",
+   "speech": "しわを寄せていたら、ふわっと、ゆるめてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "次は、口のまわり。",
+   "speech": "次は、口のまわり。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "歯をくいしばっていたら、\n上の歯と下の歯のあいだに、",
+   "speech": "歯をくいしばっていたら、上の歯と下の歯のあいだに、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "少しだけ、すきまをあけてみます。",
+   "speech": "少しだけ、すきまをあけてみます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "舌の力も、抜いて。",
+   "speech": "舌の力も、抜いて。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "次は、肩。",
+   "speech": "次は、肩。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "肩が、耳のほうに上がっていたら、\nすとんと、下ろしてみましょう。",
+   "speech": "肩が、耳のほうに上がっていたら、すとんと、下ろしてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "手は、どうでしょうか。",
+   "speech": "手は、どうでしょうか。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "こぶしを握っていたら、\n指を、ゆっくり開いてみてください。",
+   "speech": "こぶしを握っていたら、指を、ゆっくり開いてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "おなか。\nおなかの力も、抜いて。",
+   "speech": "おなか。おなかの力も、抜いて。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "足の先。\n足の指も、ゆるめて。",
+   "speech": "足の先。足の指も、ゆるめて。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜中に目が覚めたときの体は、\n知らないうちに、身構えていることがあります。",
+   "speech": "夜中に目が覚めたときの体は、知らないうちに、身構えていることがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "でも、もう、身構えなくて大丈夫です。",
+   "speech": "でも、もう、身構えなくて大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ここは、安全な場所です。",
+   "speech": "ここは、安全な場所です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "体の力が抜けると、\n心の力も、いっしょに抜けていきます。",
+   "speech": "体の力が抜けると、心の力も、いっしょに抜けていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "もう一度、\n体の全部を、ゆっくり感じてみましょう。",
+   "speech": "もう一度、体の全部を、ゆっくり感じてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "頭のてっぺんから、足の先まで。",
+   "speech": "頭のてっぺんから、足の先まで。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  体の力を、確かめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "どこも、がんばらなくていい。\nどこも、ゆるんでいていい。",
+   "speech": "どこも、がんばらなくていい。どこも、ゆるんでいていい。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "duration": 4.5,
+   "chapterNum": "第 10 章",
+   "title": "どうしても眠れないときは、\n少し起きてもいい"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "目が覚めてから、ずいぶん時間がたった。\nどうしても、眠れそうにない。",
+   "speech": "目が覚めてから、ずいぶん時間がたった。どうしても、眠れそうにない。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そんなときは、無理に布団の中にいなくても、\n大丈夫です。",
+   "speech": "そんなときは、無理に布団の中にいなくても、大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "睡眠の専門家のあいだでは、\n眠れないまま、長く布団の中にいると、",
+   "speech": "睡眠の専門家のあいだでは、眠れないまま、長く布団の中にいると、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "布団が、眠れない場所として、\n覚えられてしまうことがある、と考えられています。",
+   "speech": "布団が、眠れない場所として、覚えられてしまうことがある、と考えられています。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "だから、どうしても眠れないときは、\n一度、布団から出てみるのも、ひとつの方法です。",
+   "speech": "だから、どうしても眠れないときは、一度、布団から出てみるのも、ひとつの方法です。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "薄暗い部屋で、\n静かな音楽を聞いたり、",
+   "speech": "薄暗い部屋で、静かな音楽を聞いたり、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "温かい飲み物を、ゆっくり飲んだり。",
+   "speech": "温かい飲み物を、ゆっくり飲んだり。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "退屈なくらいの、\n静かなことをして過ごします。",
+   "speech": "退屈なくらいの、静かなことをして過ごします。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そして、また眠くなってきたら、\n布団に戻ればいいんです。",
+   "speech": "そして、また眠くなってきたら、布団に戻ればいいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "もちろん、今、この声を聞きながら、\nうとうとできているなら、",
+   "speech": "もちろん、今、この声を聞きながら、うとうとできているなら、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そのままで、まったく構いません。",
+   "speech": "そのままで、まったく構いません。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "大切なのは、\n眠れない自分を、責めないことです。",
+   "speech": "大切なのは、眠れない自分を、責めないことです。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "起きていても、横になっていても、\nどちらでも、いいんです。",
+   "speech": "起きていても、横になっていても、どちらでも、いいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたにとって、\nいちばん楽な過ごし方を、選んでください。",
+   "speech": "あなたにとって、いちばん楽な過ごし方を、選んでください。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜は、まだ長く、\nあわてる必要は、何もありません。",
+   "speech": "夜は、まだ長く、あわてる必要は、何もありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠れない時間も、\nあなたの夜の一部です。",
+   "speech": "眠れない時間も、あなたの夜の一部です。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "その時間を、\nゆったりと過ごせたなら、",
+   "speech": "その時間を、ゆったりと過ごせたなら、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それも、ひとつの休み方です。",
+   "speech": "それも、ひとつの休み方です。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "10  眠れないときは、少し起きてもいい",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "焦らずに。\nゆっくりと。",
+   "speech": "焦らずに。ゆっくりと。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "duration": 4.5,
+   "chapterNum": "第 11 章",
+   "title": "羊を数えるよりも、\nおだやかな景色を思い浮かべる"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠れない夜には、羊を数えるといい、\nという話を、聞いたことがあるかもしれません。",
+   "speech": "眠れない夜には、羊を数えるといい、という話を、聞いたことがあるかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "でも、ある研究では、\n羊を数えるよりも、",
+   "speech": "でも、ある研究では、羊を数えるよりも、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "おだやかな景色を思い浮かべたほうが、\n早く眠りにつけた、と報告されています。",
+   "speech": "おだやかな景色を思い浮かべたほうが、早く眠りにつけた、と報告されています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "景色を思い浮かべていると、\n心配ごとが入りこむすきまが、",
+   "speech": "景色を思い浮かべていると、心配ごとが入りこむすきまが、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "少なくなるからかもしれません。",
+   "speech": "少なくなるからかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "では、一緒に、\nひとつの景色を、思い浮かべてみましょう。",
+   "speech": "では、一緒に、ひとつの景色を、思い浮かべてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたは今、\n静かな湖のほとりにいます。",
+   "speech": "あなたは今、静かな湖のほとりにいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜の空には、\nたくさんの星が、またたいています。",
+   "speech": "夜の空には、たくさんの星が、またたいています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "湖の水面は、鏡のように静かで、\n星の光が、そのまま映っています。",
+   "speech": "湖の水面は、鏡のように静かで、星の光が、そのまま映っています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "空気は、すこしひんやりとして、\nとても澄んでいます。",
+   "speech": "空気は、すこしひんやりとして、とても澄んでいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "遠くで、虫の声が、\n小さく聞こえます。",
+   "speech": "遠くで、虫の声が、小さく聞こえます。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたは、やわらかい草の上に、\nゆっくり腰をおろします。",
+   "speech": "あなたは、やわらかい草の上に、ゆっくり腰をおろします。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "星を見上げていると、\n時間が、ゆっくり流れていくのを感じます。",
+   "speech": "星を見上げていると、時間が、ゆっくり流れていくのを感じます。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ここでは、何も急がなくていい。",
+   "speech": "ここでは、何も急がなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "星は、ずっと前から、\nそして、これからも、",
+   "speech": "星は、ずっと前から、そして、これからも、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "静かに、そこで光っています。",
+   "speech": "静かに、そこで光っています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "その光を見つめながら、\nゆっくり、呼吸をしましょう。",
+   "speech": "その光を見つめながら、ゆっくり、呼吸をしましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "星の光は、\nとても遠くから、届いています。",
+   "speech": "星の光は、とても遠くから、届いています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "何年も、何百年もかけて、\nここまで旅をしてきた光です。",
+   "speech": "何年も、何百年もかけて、ここまで旅をしてきた光です。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "その光を見ていると、\n今夜の心配ごとが、",
+   "speech": "その光を見ていると、今夜の心配ごとが、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "11  景色を思い浮かべる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "とても小さなものに思えてきます。",
+   "speech": "とても小さなものに思えてきます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "duration": 4.5,
+   "chapterNum": "第 12 章",
+   "title": "頭の中のやることリストは、\n外に出しておけばいい"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜中に目が覚めると、\n明日やることが、次々に浮かんでくることがあります。",
+   "speech": "夜中に目が覚めると、明日やることが、次々に浮かんでくることがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あれをしなきゃ。\nこれも忘れないようにしなきゃ。",
+   "speech": "あれをしなきゃ。これも忘れないようにしなきゃ。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "頭は、忘れないように、\n何度も何度も、思い出させてくれます。",
+   "speech": "頭は、忘れないように、何度も何度も、思い出させてくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "ある研究では、寝る前に、\n明日やることを紙に書き出した人のほうが、",
+   "speech": "ある研究では、寝る前に、明日やることを紙に書き出した人のほうが、"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "早く眠りにつけた、と報告されています。",
+   "speech": "早く眠りにつけた、と報告されています。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "書き出すことで、頭は、\nもう覚えておかなくても大丈夫だ、と",
+   "speech": "書き出すことで、頭は、もう覚えておかなくても大丈夫だ、と"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "安心できるのかもしれません。",
+   "speech": "安心できるのかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "もし、枕元にメモ帳があるなら、\n浮かんできたことを、",
+   "speech": "もし、枕元にメモ帳があるなら、浮かんできたことを、"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ひとことだけ、書いておいてもいい。",
+   "speech": "ひとことだけ、書いておいてもいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "メモ帳がなければ、\n心の中のメモ帳に、書いておきましょう。",
+   "speech": "メモ帳がなければ、心の中のメモ帳に、書いておきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "明日の朝、ちゃんと思い出せるから、大丈夫。",
+   "speech": "明日の朝、ちゃんと思い出せるから、大丈夫。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そう言って、\nメモ帳を閉じます。",
+   "speech": "そう言って、メモ帳を閉じます。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "頭の中の、やることリストは、\nもう、手放していいんです。",
+   "speech": "頭の中の、やることリストは、もう、手放していいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "忘れてしまっても、\n本当に大事なことは、",
+   "speech": "忘れてしまっても、本当に大事なことは、"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "朝になれば、ちゃんと思い出せます。",
+   "speech": "朝になれば、ちゃんと思い出せます。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今は、明日のための時間ではなく、\n今夜のための時間です。",
+   "speech": "今は、明日のための時間ではなく、今夜のための時間です。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "頭の中を、からっぽにして、\nゆっくり、休ませてあげましょう。",
+   "speech": "頭の中を、からっぽにして、ゆっくり、休ませてあげましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "メモ帳を閉じたら、\n枕に、頭の重さを、全部あずけましょう。",
+   "speech": "メモ帳を閉じたら、枕に、頭の重さを、全部あずけましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "12  頭の中のメモを外へ",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "頭の中が、少しずつ、\n空っぽになっていきます。",
+   "speech": "頭の中が、少しずつ、空っぽになっていきます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "duration": 4.5,
+   "chapterNum": "第 13 章",
+   "title": "夜の静けさは、\nあなたの味方"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜中に目が覚めると、\nまわりの静けさが、少し心細く感じることがあります。",
+   "speech": "夜中に目が覚めると、まわりの静けさが、少し心細く感じることがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "みんな眠っているのに、\n自分だけが、起きている。",
+   "speech": "みんな眠っているのに、自分だけが、起きている。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そんな気持ちになるかもしれません。",
+   "speech": "そんな気持ちになるかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "でも、この静けさは、\nあなたを休ませるための静けさです。",
+   "speech": "でも、この静けさは、あなたを休ませるための静けさです。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "昼間の世界は、音や光や、\nたくさんの情報で、あふれています。",
+   "speech": "昼間の世界は、音や光や、たくさんの情報で、あふれています。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "でも、夜中の今は、\n誰からも連絡が来ない。",
+   "speech": "でも、夜中の今は、誰からも連絡が来ない。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "誰にも、返事をしなくていい。",
+   "speech": "誰にも、返事をしなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "何かを決める必要も、\nがんばる必要も、ありません。",
+   "speech": "何かを決める必要も、がんばる必要も、ありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そう考えると、夜中の時間は、\n一日のうちで、いちばん自由な時間なのかもしれません。",
+   "speech": "そう考えると、夜中の時間は、一日のうちで、いちばん自由な時間なのかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それに、この時間に起きているのは、\nあなただけではありません。",
+   "speech": "それに、この時間に起きているのは、あなただけではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "同じように、目が覚めて、\nこの声を聞いている人も、きっといます。",
+   "speech": "同じように、目が覚めて、この声を聞いている人も、きっといます。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "離れていても、同じ静かな夜を、\n一緒に過ごしているんです。",
+   "speech": "離れていても、同じ静かな夜を、一緒に過ごしているんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ひとりじゃない、と思うと、\n静けさが、少しあたたかく感じられます。",
+   "speech": "ひとりじゃない、と思うと、静けさが、少しあたたかく感じられます。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜の静けさを、\nそっと、味方にしてみましょう。",
+   "speech": "夜の静けさを、そっと、味方にしてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "静けさに耳をすませていると、\n心も、少しずつ、静かになっていきます。",
+   "speech": "静けさに耳をすませていると、心も、少しずつ、静かになっていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜は、みんなに、\n平等にやってきます。",
+   "speech": "夜は、みんなに、平等にやってきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今夜も、たくさんの人が、\n同じ夜の中で、休んでいます。",
+   "speech": "今夜も、たくさんの人が、同じ夜の中で、休んでいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "13  夜の静けさは味方",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "その一人として、\nあなたも、ゆっくり休んでいいんです。",
+   "speech": "その一人として、あなたも、ゆっくり休んでいいんです。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "duration": 4.5,
+   "chapterNum": "第 14 章",
+   "title": "眠れなかったと思っても、\n本当は思うより眠れている"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "昨日は、ほとんど眠れなかった。",
+   "speech": "昨日は、ほとんど眠れなかった。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "朝、そう感じることがあるかもしれません。",
+   "speech": "朝、そう感じることがあるかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "でも、じつは、眠れなかったと思っている夜も、\n実際には、思っているより眠れていることが、",
+   "speech": "でも、じつは、眠れなかったと思っている夜も、実際には、思っているより眠れていることが、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "少なくありません。",
+   "speech": "少なくありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "眠りの研究では、眠れなかったと感じている人に、\n実際の眠りを測ってもらうと、",
+   "speech": "眠りの研究では、眠れなかったと感じている人に、実際の眠りを測ってもらうと、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ちゃんと眠れていることがよくある、と報告されています。",
+   "speech": "ちゃんと眠れていることがよくある、と報告されています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "浅い眠りのあいだは、\n起きていたように、感じやすいんです。",
+   "speech": "浅い眠りのあいだは、起きていたように、感じやすいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "うとうとしながら、考えごとをしていた時間も、\n体は、ちゃんと休んでいたのかもしれません。",
+   "speech": "うとうとしながら、考えごとをしていた時間も、体は、ちゃんと休んでいたのかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "だから、今夜、\n眠れていない、と感じていても、",
+   "speech": "だから、今夜、眠れていない、と感じていても、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたの体は、少しずつ、休めています。",
+   "speech": "あなたの体は、少しずつ、休めています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠れていない、と決めつけなくて大丈夫です。",
+   "speech": "眠れていない、と決めつけなくて大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今、この声が、\nところどころ、途切れて聞こえていたら。",
+   "speech": "今、この声が、ところどころ、途切れて聞こえていたら。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それは、もう、\n眠りのふちに、いるのかもしれません。",
+   "speech": "それは、もう、眠りのふちに、いるのかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "聞こえても、聞こえなくても、\nどちらでも、いいんです。",
+   "speech": "聞こえても、聞こえなくても、どちらでも、いいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたの体は、\nあなたが思うより、上手に休んでいます。",
+   "speech": "あなたの体は、あなたが思うより、上手に休んでいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "朝、目が覚めたとき、\n眠れなかった、と思っても、",
+   "speech": "朝、目が覚めたとき、眠れなかった、と思っても、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "自分を責めなくて大丈夫です。",
+   "speech": "自分を責めなくて大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "14  眠れた時間は思うより長い",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたの体は、\nその夜も、ちゃんと休んでいました。",
+   "speech": "あなたの体は、その夜も、ちゃんと休んでいました。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "duration": 4.5,
+   "chapterNum": "第 15 章",
+   "title": "眠りは、つかまえるものではなく、\nやってくるもの"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠りは、海辺の波に、少し似ています。",
+   "speech": "眠りは、海辺の波に、少し似ています。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "追いかけると、\nすっと、引いていってしまう。",
+   "speech": "追いかけると、すっと、引いていってしまう。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "でも、砂浜に座って、\nじっと待っていると、",
+   "speech": "でも、砂浜に座って、じっと待っていると、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "波は、自分から足元まで、やってきます。",
+   "speech": "波は、自分から足元まで、やってきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠りも、同じです。",
+   "speech": "眠りも、同じです。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "こちらから追いかけるのをやめて、\n静かに待っていれば、",
+   "speech": "こちらから追いかけるのをやめて、静かに待っていれば、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠りは、そっと近づいてきます。",
+   "speech": "眠りは、そっと近づいてきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今、あなたは、\n砂浜に座っているところです。",
+   "speech": "今、あなたは、砂浜に座っているところです。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "波の音が、\n寄せては返し、寄せては返し。",
+   "speech": "波の音が、寄せては返し、寄せては返し。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "何もしなくていい。",
+   "speech": "何もしなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ただ、波の音を、聞いているだけでいい。",
+   "speech": "ただ、波の音を、聞いているだけでいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "波は、少しずつ、近づいてきます。",
+   "speech": "波は、少しずつ、近づいてきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "最初は、つま先に、そっと触れるだけ。",
+   "speech": "最初は、つま先に、そっと触れるだけ。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それから、くるぶしのあたりまで。",
+   "speech": "それから、くるぶしのあたりまで。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あたたかい波が、\n足を、やさしく包んでいきます。",
+   "speech": "あたたかい波が、足を、やさしく包んでいきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠りの波も、こうして、\n少しずつ、あなたを包んでいきます。",
+   "speech": "眠りの波も、こうして、少しずつ、あなたを包んでいきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あわてなくていい。",
+   "speech": "あわてなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "波は、ちゃんと、\nあなたのところまで、来てくれます。",
+   "speech": "波は、ちゃんと、あなたのところまで、来てくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "波の音が、遠くで、\nゆっくり、くり返しています。",
+   "speech": "波の音が、遠くで、ゆっくり、くり返しています。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "寄せては、返し。\n寄せては、返し。",
+   "speech": "寄せては、返し。寄せては、返し。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "15  眠りはやってくるもの",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "その音に合わせて、\n呼吸も、ゆっくりになっていきます。",
+   "speech": "その音に合わせて、呼吸も、ゆっくりになっていきます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "duration": 4.5,
+   "chapterNum": "第 16 章",
+   "title": "まぶたが重くなると、\n眠りが近づいてくる"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ここからは、\n顔のまわりの力を、ゆっくり抜いていきましょう。",
+   "speech": "ここからは、顔のまわりの力を、ゆっくり抜いていきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "まず、おでこです。",
+   "speech": "まず、おでこです。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "おでこが、なめらかに、\n広がっていくのを感じてみてください。",
+   "speech": "おでこが、なめらかに、広がっていくのを感じてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "次は、まぶた。",
+   "speech": "次は、まぶた。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "まぶたが、少しずつ、\n重たくなっていきます。",
+   "speech": "まぶたが、少しずつ、重たくなっていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "目を開けているのが、\nちょっとだけ、面倒に感じるくらい。",
+   "speech": "目を開けているのが、ちょっとだけ、面倒に感じるくらい。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "目のまわりの、小さな筋肉も、\nふわっと、ゆるんでいきます。",
+   "speech": "目のまわりの、小さな筋肉も、ふわっと、ゆるんでいきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "次は、ほっぺた。",
+   "speech": "次は、ほっぺた。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ほっぺたが、やわらかく、\n下のほうへ、ゆるんでいきます。",
+   "speech": "ほっぺたが、やわらかく、下のほうへ、ゆるんでいきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あご。",
+   "speech": "あご。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あごの力が抜けて、\n口が、ほんの少し、開いてもいい。",
+   "speech": "あごの力が抜けて、口が、ほんの少し、開いてもいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "耳のまわりも、\n首のつけ根も、ゆるんでいきます。",
+   "speech": "耳のまわりも、首のつけ根も、ゆるんでいきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "顔全体が、あたたかく、\n重たくなっていくのを感じます。",
+   "speech": "顔全体が、あたたかく、重たくなっていくのを感じます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "顔の力が抜けると、\n頭の中も、少しずつ、静かになっていきます。",
+   "speech": "顔の力が抜けると、頭の中も、少しずつ、静かになっていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "考えごとが、\n遠くのほうへ、流れていきます。",
+   "speech": "考えごとが、遠くのほうへ、流れていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "まぶたは、もう、\n閉じたままで、大丈夫です。",
+   "speech": "まぶたは、もう、閉じたままで、大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "首の後ろも、\nふんわりと、ゆるんでいきます。",
+   "speech": "首の後ろも、ふんわりと、ゆるんでいきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "16  顔の力を抜いていく",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "頭の重さを、\n枕に、全部あずけてしまいましょう。",
+   "speech": "頭の重さを、枕に、全部あずけてしまいましょう。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "duration": 4.5,
+   "chapterNum": "第 17 章",
+   "title": "浅い眠りも、\nちゃんと体を休めている"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "もう一度眠りにつくとき、\nすぐに深く眠らなくても、大丈夫です。",
+   "speech": "もう一度眠りにつくとき、すぐに深く眠らなくても、大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "浅い眠りも、うとうとしている時間も、\n体と心を、ちゃんと休めてくれています。",
+   "speech": "浅い眠りも、うとうとしている時間も、体と心を、ちゃんと休めてくれています。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "浅い眠りの時間に、脳は、\nその日に覚えたことを、",
+   "speech": "浅い眠りの時間に、脳は、その日に覚えたことを、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "整理しているとも言われています。",
+   "speech": "整理しているとも言われています。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "深い眠りだけが、\nよい眠りというわけではありません。",
+   "speech": "深い眠りだけが、よい眠りというわけではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "浅い眠りも、深い眠りも、\nそれぞれに、大切な役目があるんです。",
+   "speech": "浅い眠りも、深い眠りも、それぞれに、大切な役目があるんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "だから、今、ぐっすり眠れなくても、\nうとうとできれば、それで十分です。",
+   "speech": "だから、今、ぐっすり眠れなくても、うとうとできれば、それで十分です。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "うとうと、うとうと。",
+   "speech": "うとうと、うとうと。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "目を閉じて、\nこの声が、遠くに聞こえるくらいで。",
+   "speech": "目を閉じて、この声が、遠くに聞こえるくらいで。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "意識が、ふわふわと、\n浮かんだり、沈んだりしています。",
+   "speech": "意識が、ふわふわと、浮かんだり、沈んだりしています。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "それで、いいんです。",
+   "speech": "それで、いいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "その、ふわふわとした時間も、\nあなたを、ちゃんと休ませています。",
+   "speech": "その、ふわふわとした時間も、あなたを、ちゃんと休ませています。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りの浅いところを、\nゆっくり、ただよっていきましょう。",
+   "speech": "眠りの浅いところを、ゆっくり、ただよっていきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "そのうちに、\n深いところへ、自然と、沈んでいきます。",
+   "speech": "そのうちに、深いところへ、自然と、沈んでいきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ふわふわと、ただよいながら、\nゆっくり、ゆっくり。",
+   "speech": "ふわふわと、ただよいながら、ゆっくり、ゆっくり。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "17  浅い眠りでも休めている",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りの海の中を、\nやさしく、沈んでいきます。",
+   "speech": "眠りの海の中を、やさしく、沈んでいきます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "duration": 4.5,
+   "chapterNum": "第 18 章",
+   "title": "朝までの時間は、\nあなたを休ませる時間"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "朝まで、あと、どれくらいでしょうか。",
+   "speech": "朝まで、あと、どれくらいでしょうか。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "でも、もう、\n時間のことは、考えなくていいんです。",
+   "speech": "でも、もう、時間のことは、考えなくていいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "朝までの時間は、\n眠るための時間ではなく、",
+   "speech": "朝までの時間は、眠るための時間ではなく、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あなたを休ませるための時間です。",
+   "speech": "あなたを休ませるための時間です。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "眠っていても、\nうとうとしていても、",
+   "speech": "眠っていても、うとうとしていても、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "横になって、目を閉じていても。",
+   "speech": "横になって、目を閉じていても。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "その時間は、ぜんぶ、\nあなたの体と心を、休ませてくれています。",
+   "speech": "その時間は、ぜんぶ、あなたの体と心を、休ませてくれています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "体は、布団に、やさしく支えられています。",
+   "speech": "体は、布団に、やさしく支えられています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "足も、手も、背中も、\nもう、何も支えなくていい。",
+   "speech": "足も、手も、背中も、もう、何も支えなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "呼吸は、ゆっくりと、\n自然に続いています。",
+   "speech": "呼吸は、ゆっくりと、自然に続いています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "心臓も、静かに、\nとくん、とくん、と動いています。",
+   "speech": "心臓も、静かに、とくん、とくん、と動いています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あなたは、何もしなくていい。",
+   "speech": "あなたは、何もしなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "体が、全部、\nちゃんとやってくれています。",
+   "speech": "体が、全部、ちゃんとやってくれています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "この時間を、\nただ、味わうだけでいいんです。",
+   "speech": "この時間を、ただ、味わうだけでいいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "やわらかい布団。",
+   "speech": "やわらかい布団。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あたたかい毛布。",
+   "speech": "あたたかい毛布。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "静かな夜。",
+   "speech": "静かな夜。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "それだけで、十分です。",
+   "speech": "それだけで、十分です。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "朝が来るまで、\nこの静かな時間が、あなたを守ってくれます。",
+   "speech": "朝が来るまで、この静かな時間が、あなたを守ってくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "安心して、\nここにいてください。",
+   "speech": "安心して、ここにいてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  朝までの時間は休む時間",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "夜は、やさしく、\nあなたを包んでいます。",
+   "speech": "夜は、やさしく、あなたを包んでいます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "duration": 4.5,
+   "chapterNum": "第 19 章",
+   "title": "もう一度、\n眠りの中へ戻っていく"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "そろそろ、眠りが、\nすぐそばまで来ているかもしれません。",
+   "speech": "そろそろ、眠りが、すぐそばまで来ているかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "呼吸が、さっきより、\nゆっくりになっているのを感じます。",
+   "speech": "呼吸が、さっきより、ゆっくりになっているのを感じます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "体は、重たく、あたたかい。",
+   "speech": "体は、重たく、あたたかい。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "まぶたは、しっかりと閉じています。",
+   "speech": "まぶたは、しっかりと閉じています。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "考えごとは、\n遠くのほうで、小さくなっています。",
+   "speech": "考えごとは、遠くのほうで、小さくなっています。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りの中へ、戻っていきましょう。",
+   "speech": "眠りの中へ、戻っていきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "さっきまで眠っていた、\nあのあたたかい場所へ。",
+   "speech": "さっきまで眠っていた、あのあたたかい場所へ。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りは、あなたを、\nちゃんと覚えていてくれます。",
+   "speech": "眠りは、あなたを、ちゃんと覚えていてくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "いつでも、戻ってきていいよ、と\n待っていてくれます。",
+   "speech": "いつでも、戻ってきていいよ、と待っていてくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ゆっくり、ゆっくり、\n沈んでいきます。",
+   "speech": "ゆっくり、ゆっくり、沈んでいきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "やわらかい雲の中に、\n体が、ふんわりと、沈みこんでいくように。",
+   "speech": "やわらかい雲の中に、体が、ふんわりと、沈みこんでいくように。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "音が、遠くなっていきます。",
+   "speech": "音が、遠くなっていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "光も、遠くなっていきます。",
+   "speech": "光も、遠くなっていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "残っているのは、\n静かで、あたたかい感じだけです。",
+   "speech": "残っているのは、静かで、あたたかい感じだけです。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "そのあたたかさに、\nすべてをあずけて。",
+   "speech": "そのあたたかさに、すべてをあずけて。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "深く、静かな、\n眠りの中へ。",
+   "speech": "深く、静かな、眠りの中へ。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "もう、何も考えなくていい。",
+   "speech": "もう、何も考えなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "19  もう一度、眠りの中へ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ただ、眠りに、\n身をまかせるだけです。",
+   "speech": "ただ、眠りに、身をまかせるだけです。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "duration": 4.5,
+   "chapterNum": "第 20 章",
+   "title": "目が覚めても、\n大丈夫"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "今夜の話も、\nそろそろ終わりに近づいてきました。",
+   "speech": "今夜の話も、そろそろ終わりに近づいてきました。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "夜中に目が覚めることは、\n誰にでもある、ふつうのことです。",
+   "speech": "夜中に目が覚めることは、誰にでもある、ふつうのことです。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りの波の、\nつなぎ目に、顔を出しただけ。",
+   "speech": "眠りの波の、つなぎ目に、顔を出しただけ。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "だから、目が覚めても、大丈夫です。",
+   "speech": "だから、目が覚めても、大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "時計は、見なくていい。",
+   "speech": "時計は、見なくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠らなきゃ、と思わなくていい。",
+   "speech": "眠らなきゃ、と思わなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "夜中の考えごとは、\n朝まで、引き出しにしまっておけばいい。",
+   "speech": "夜中の考えごとは、朝まで、引き出しにしまっておけばいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りは、追いかけなくても、\n向こうから、やってきてくれます。",
+   "speech": "眠りは、追いかけなくても、向こうから、やってきてくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "もし、また夜中に目が覚めたら、\nこの声を、思い出してください。",
+   "speech": "もし、また夜中に目が覚めたら、この声を、思い出してください。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "大丈夫。\nもう一度、眠れます。",
+   "speech": "大丈夫。もう一度、眠れます。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "今夜も、あなたの体は、\nちゃんと休んでいます。",
+   "speech": "今夜も、あなたの体は、ちゃんと休んでいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ゆっくり、ゆっくり、\n眠りのほうへ、沈んでいきましょう。",
+   "speech": "ゆっくり、ゆっくり、眠りのほうへ、沈んでいきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "おやすみなさい。",
+   "speech": "おやすみなさい。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "今夜も、ここに来てくれて、\nありがとうございました。",
+   "speech": "今夜も、ここに来てくれて、ありがとうございました。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "20  目が覚めても、大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あなたの夜が、\nおだやかでありますように。",
+   "speech": "あなたの夜が、おだやかでありますように。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "おわりに",
+   "speed": 0.83,
+   "hold": 3.0,
+   "text": "今夜は、夜中に目が覚めた夜のための、\n眠りと心理学の話をしてきました。",
+   "speech": "今夜は、夜中に目が覚めた夜のための、眠りと心理学の話をしてきました。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "おわりに",
+   "speed": 0.83,
+   "hold": 3.0,
+   "text": "目が覚めても、大丈夫。\n眠りは、また、やってきます。",
+   "speech": "目が覚めても、大丈夫。眠りは、また、やってきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "おわりに",
+   "speed": 0.83,
+   "hold": 3.0,
+   "text": "朝のことは、朝の自分に任せて。",
+   "speech": "朝のことは、朝の自分に任せて。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "おわりに",
+   "speed": 0.83,
+   "hold": 3.0,
+   "text": "また目が覚めた夜には、いつでも、\nここに来てくださいね。",
+   "speech": "また目が覚めた夜には、いつでも、ここに来てくださいね。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "おわりに",
+   "speed": 0.83,
+   "hold": 3.0,
+   "text": "どうか、ゆっくりとお休みください。\nおやすみなさい。",
+   "speech": "どうか、ゆっくりとお休みください。おやすみなさい。"
+  },
+  {
+   "type": "outro_music",
+   "photo": "calm_night_sky",
+   "chapter": "",
+   "duration": 600.0,
+   "title": "おやすみなさい",
+   "subtitle": "ちょこっと日和  |  夜の心理学・脳科学"
+  }
+ ],
+ "thumbCatch": "夜中に目が覚めても大丈夫",
+ "outroSeconds": "600"
+}
