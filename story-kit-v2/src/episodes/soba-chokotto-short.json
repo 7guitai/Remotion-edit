@@ -1,0 +1,1276 @@
+{
+ "id": "soba-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "毎回私にだけ「昼は来ないでね」と言うそば屋の店主→怒って帰った翌週、届いたハガキには...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "昼は来ないでね"
+ ],
+ "voice": {
+  "speaker": 20,
+  "speed": 1.3,
+  "name": "もち子さん"
+ },
+ "voiceNames": [
+  "麒ヶ島宗麟",
+  "波音リツ"
+ ],
+ "bgm": {
+  "file": "tegami_sayonara.mp3",
+  "title": "手紙のさよなら",
+  "credit": "もっぴーさうんど",
+  "opentracks": 1773,
+  "page": "https://opentracks.com/bgm/detail/1773"
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "po",
+  "type": "auto",
+  "others": [
+   "sb2_shokunin"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "おばあちゃん\n昼は来ないでね",
+  "other": "sb2_shokunin.png",
+  "hero": "po_angry.png",
+  "hook": "翌週届いたハガキに…",
+  "label": "私にだけ「昼は来ないで」",
+  "bg": "yellow"
+ },
+ "description": "孫の結婚式で親族代表のあいさつを頼まれたおばあちゃん。練習帰りに通う町のそば屋で、店主はいつも私にだけ「昼は来ないでね」。怒って帰った翌週、店から届いた一枚のハガキとは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "そば屋",
+  "おばあちゃん",
+  "結婚式",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "おばあちゃん\n昼は来ないでね",
+   "speech": "おばあちゃん昼は来ないでね",
+   "seconds": 1.4,
+   "speaker": 53,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sb2_shokunin.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "anim": "none",
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 290,
+     "y": 1050,
+     "size": 308
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.75,
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n私にだけ！？",
+   "speech": "えっ…またわたしにだけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "来月、孫の\n結婚式がある",
+   "speech": "来月、まごの結婚式がある",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "親族代表の\nあいさつを頼まれた",
+   "speech": "親族代表のあいさつを頼まれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "練習の帰りに\nいつもこの店に寄る",
+   "speech": "練習の帰りにいつもこの店に寄る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb2_mise.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 724,
+     "char": false
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "この店のそばが\n一番好きなのよ",
+   "speech": "この店のそばが一番好きなのよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "昼は混むからさ\n別の時間にして",
+   "speech": "昼は混むからさ別の時間にして",
+   "seconds": 1.4,
+   "speaker": 53,
+   "layers": [
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 756,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "他の常連さんは\n昼に普通に来ている",
+   "speech": "他の常連さんは昼に普通に来ている",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "どうして\n私だけなの？",
+   "speech": "どうしてわたしだけなの？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいから\n昼はやめときな",
+   "speech": "いいから昼はやめときな",
+   "seconds": 1.4,
+   "speaker": 53,
+   "layers": [
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 756,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "昔は笑って\n迎えてくれた店主",
+   "speech": "昔は笑って迎えてくれたてんしゅ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "最近は私を見ると\n眉をしかめる",
+   "speech": "最近はわたしを見ると眉をしかめる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb2_mise.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 724,
+     "char": false
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "年寄りは\n邪魔だってこと？",
+   "speech": "年寄りは邪魔だってこと？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "入れ歯にしてから\n食べるのが遅い",
+   "speech": "入れ歯にしてから食べるのが遅い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "行列の中で\n一人だけ長居する",
+   "speech": "行列の中で一人だけ長居する",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "そう…わかったわ",
+   "speech": "そう…わかったわ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その日、店の前で\nあいさつ文を落とした",
+   "speech": "その日、店の前であいさつ文を落とした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "あら、お客さん\n落としましたよ",
+   "speech": "あら、お客さん落としましたよ",
+   "seconds": 1.4,
+   "speaker": 9,
+   "layers": [
+    {
+     "src": "sb2_mise.png",
+     "x": 540,
+     "y": 860,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 724,
+     "char": false
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "拾ってくれたのは\n店主の奥さんだった",
+   "speech": "拾ってくれたのはてんしゅの奥さんだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう二度と\n来ませんから！",
+   "speech": "もう二度と来ませんから！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "camera": "shake",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.55,
+   "pitch": 0.05,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "あいさつ文を握って\n店を後にした",
+   "speech": "あいさつ文を握って店を後にした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sb2_mise.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 724,
+     "char": false
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌週、郵便受けに\n一枚のハガキ",
+   "speech": "翌週、郵便受けに一枚のハガキ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "差出人は\nあのそば屋だった",
+   "speech": "差出人はあのそば屋だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "今さら\n何の用よ…",
+   "speech": "今さら何の用よ…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ハガキにはこう\n書かれていた",
+   "speech": "ハガキにはこう書かれていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_soba_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 560,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_soba_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『14時から休憩中\n特別に店を開けます』",
+   "speech": "じゅうよじから休憩中特別に店を開けます",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_soba_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_soba_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『柔らかめの手打ち\n1日10食だけ』",
+   "speech": "柔らかめの手打ちいちにちじっしょくだけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_soba_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 670,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_soba_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『あいさつの練習\n聞かせてください』",
+   "speech": "あいさつの練習聞かせてください",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_soba_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 740,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_soba_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "柔らかめ…？\n休憩中に…？",
+   "speech": "柔らかめ…？休憩中に…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そういえば昼のそばは\nいつも少し硬かった",
+   "speech": "そういえば昼のそばはいつも少し硬かった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "急いで食べて\nむせたこともあった",
+   "speech": "急いで食べてむせたこともあった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 1225,
+     "size": 359
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店主はそれを\nずっと見ていたのだ",
+   "speech": "てんしゅはそれをずっと見ていたのだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "14時、のれんの\n下りた店をのぞくと",
+   "speech": "じゅうよじ、のれんの下りた店をのぞくと",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "おう、来たか\n打ちたてだよ",
+   "speech": "おう、来たか打ちたてだよ",
+   "seconds": 1.4,
+   "speaker": 53,
+   "layers": [
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 756,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "湯気の立つ\n柔らかいそば",
+   "speech": "湯気の立つ柔らかいそば",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "これ…私のために？",
+   "speech": "これ…わたしのために？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "昼は忙しくて\n話も聞けねえだろ",
+   "speech": "昼は忙しくて話も聞けねえだろ",
+   "seconds": 1.4,
+   "speaker": 53,
+   "layers": [
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "毎日10食だけ\n練習してたんだ",
+   "speech": "毎日10食だけ練習してたんだ",
+   "seconds": 1.4,
+   "speaker": 53,
+   "layers": [
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 756,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "休憩時間を削り\n新しい打ち方を覚えた",
+   "speech": "休憩時間を削り新しい打ち方を覚えた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ごめんなさい\nひどいこと言って",
+   "speech": "ごめんなさいひどいこと言って",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 540,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいってことよ\nそれより練習だ",
+   "speech": "いいってことよそれより練習だ",
+   "seconds": 1.4,
+   "speaker": 53,
+   "layers": [
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 756,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私は一人の客の前で\nあいさつを読んだ",
+   "speech": "わたしは一人の客の前であいさつを読んだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいあいさつだ\nお孫さん泣くぞ",
+   "speech": "いいあいさつだおまごさん泣くぞ",
+   "seconds": 1.4,
+   "speaker": 53,
+   "layers": [
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 756,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "結婚式は\n大成功だった",
+   "speech": "結婚式は大成功だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_laugh.png",
+     "x": 540,
+     "y": 940,
+     "w": 580,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "今日も14時\nのれんをくぐる",
+   "speech": "今日もじゅうよじのれんをくぐる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_laugh.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "fx": "sparkle",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "おばあちゃん\n昼は来ないでね",
+   "speech": "おばあちゃん昼は来ないでね",
+   "seconds": 1.4,
+   "speaker": 53,
+   "layers": [
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 756,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "14時からのほうが\n式の話ゆっくり聞ける",
+   "speech": "じゅうよじからのほうが式の話ゆっくり聞ける",
+   "seconds": 1.4,
+   "speaker": 53,
+   "layers": [
+    {
+     "src": "sb2_shokunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ふふっ\nまた来たわよ",
+   "speech": "ふふっまた来たわよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_laugh.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『昼は来ないで』は\n急かさない優しさだった",
+   "speech": "昼は来ないでは急かさない優しさだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "po_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sb2_shokunin.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "pop",
+     "srcW": 658,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_soba_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.15,
+   "shot": "bust"
+  }
+ ]
+}

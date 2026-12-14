@@ -1,0 +1,1325 @@
+{
+ "id": "laundry-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "空いていても毎回私だけ「その機械は使うな」と止めるランドリー管理人→怒って出ていった翌日、張り紙には...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "使えない1番機"
+ ],
+ "voice": {
+  "speaker": 8,
+  "speed": 1.3,
+  "name": "春日部つむぎ"
+ },
+ "voiceNames": [
+  "雀松朱司",
+  "波音リツ"
+ ],
+ "bgm": {
+  "file": "itsukanoyume.mp3",
+  "title": "いつかの夢",
+  "credit": "稿屋 隆",
+  "opentracks": 78,
+  "page": "https://opentracks.com/bgm/detail/78"
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "aw",
+  "type": "auto",
+  "others": [
+   "cl_kanri"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "その機械は\n使うな",
+  "other": "cl_kanri.png",
+  "hero": "aw_angry.png",
+  "hook": "翌日、店の張り紙に…",
+  "label": "空いていても毎回私だけ",
+  "bg": "blue"
+ },
+ "description": "来月は娘の全国大会。毎週白いユニフォームを洗いに通うコインランドリーで、空いている1番機を使おうとするたび、管理人は私だけ「その機械は使うな」。怒って飛び出した翌日、機械の上に貼られていた一枚の張り紙とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "コインランドリー",
+  "子育て",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "その機械は\n使うな",
+   "speech": "その機械は使うな",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "cl_kanri.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "anim": "none",
+     "srcW": 640,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 290,
+     "y": 1050,
+     "size": 308
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.75,
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n私だけ！？",
+   "speech": "えっ…またわたしだけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "来月、娘が出場する\n全国大会がある",
+   "speech": "来月、娘が出場する全国大会がある",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 890,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎週、娘の真っ白な\nユニフォームを洗いに来る",
+   "speech": "毎週、娘の真っ白なユニフォームを洗いに来る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのにあの管理人は\nいつも私だけ止める",
+   "speech": "なのにあの管理人はいつもわたしだけ止める",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cl_laundry.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 1072,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "1番機、早くて\nいいわね",
+   "speech": "いちばんき、早くていいわね",
+   "seconds": 1.4,
+   "speaker": 9,
+   "layers": [
+    {
+     "src": "cl_laundry.png",
+     "x": 540,
+     "y": 860,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 1072,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "他の客は新しい1番機を\n普通に使っているのに",
+   "speech": "他の客は新しいいちばんきを普通に使っているのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_smile.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 890,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "空いてるし今日は\n1番機で洗おうっと",
+   "speech": "空いてるし今日はいちばんきで洗おうっと",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "こら、待て！\nその機械は使うな",
+   "speech": "こら、待て！その機械は使うな",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "cl_kanri.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 640,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.75,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "空いてますよ\nなんでダメなんですか",
+   "speech": "空いてますよなんでダメなんですか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 890,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいから、そっちの\n3番機を使いなさい",
+   "speech": "いいから、そっちのさんばんきを使いなさい",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "cl_kanri.png",
+     "x": 540,
+     "y": 600,
+     "w": 736,
+     "srcW": 640,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "指されたのは奥の\n古くて小さい3番機",
+   "speech": "指されたのは奥の古くて小さいさんばんき",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "見た目はボロいのに\nなぜか真っ白に仕上がる",
+   "speech": "見た目はボロいのになぜか真っ白に仕上がる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cl_laundry.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 1072,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "嫌な臭いも残らず\nいつもフワフワだった",
+   "speech": "嫌な臭いも残らずいつもフワフワだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "古い機械を使わせたい\nだけなんでしょ…",
+   "speech": "古い機械を使わせたいだけなんでしょ…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 890,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私はずっと理不尽な\nいじめだと思っていた",
+   "speech": "わたしはずっと理不尽ないじめだと思っていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "cl_kanri.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 640,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして全国大会の\n3日前",
+   "speech": "そして全国大会の3日前",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "雨で濡れたユニフォームを\n急いで洗いに来た",
+   "speech": "雨で濡れたユニフォームを急いで洗いに来た",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "3番機は使用中\n1番機だけが空いていた",
+   "speech": "さんばんきは使用中いちばんきだけが空いていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cl_laundry.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 1072,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "急いでるの\n今日こそ1番機で！",
+   "speech": "急いでるの今日こそいちばんきで！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ダメだと言ったろ！\nその機械は使うな",
+   "speech": "ダメだと言ったろ！その機械は使うな",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "cl_kanri.png",
+     "x": 540,
+     "y": 600,
+     "w": 736,
+     "srcW": 640,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.75,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その横で泥だらけの\n作業着の客が2番機へ",
+   "speech": "その横で泥だらけの作業着の客がにばんきへ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "cl_kanri.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 640,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "今日も借りるよー",
+   "speech": "今日も借りるよー",
+   "seconds": 1.4,
+   "speaker": 9,
+   "layers": [
+    {
+     "src": "cl_laundry.png",
+     "x": 540,
+     "y": 860,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 1072,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私の中で怒りが\nついに爆発した",
+   "speech": "わたしの中で怒りがついに爆発した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "他の人は使ってるのに！\n私だけいじめですか！",
+   "speech": "他の人は使ってるのに！わたしだけいじめですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 890,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "fxColor": "#b3121b",
+   "camera": "shake",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.55,
+   "pitch": 0.05,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう二度と\n来ません！",
+   "speech": "もう二度と来ません！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 890,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "camera": "shake",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.55,
+   "pitch": 0.05,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "洗濯カゴを抱えて\n店を飛び出した",
+   "speech": "洗濯カゴを抱えて店を飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日 プリペイドカードを\n払い戻しに戻ると",
+   "speech": "翌日 プリペイドカードを払い戻しに戻ると",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cl_laundry.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 1072,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "機械の上の張り紙が\n目に入った",
+   "speech": "機械の上の張り紙が目に入った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_laundry_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 560,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『1・2番機は作業着や\nペット用品の利用が多く』",
+   "speech": "1・にばんきは作業着やペット用品の利用が多く",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_laundry_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『白い衣類への色移りや\n臭い移りにご注意下さい』",
+   "speech": "白い衣類への色移りや臭い移りにご注意下さい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_laundry_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 670,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『3番機は毎朝5時に\n槽洗浄と除菌を実施し』",
+   "speech": "さんばんきはまいあさごじにそう洗浄と除菌を実施し",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_laundry_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 740,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『白物・デリケート用に\n管理しております』",
+   "speech": "白物・デリケート用に管理しております",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_laundry_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 810,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "そんな……",
+   "speech": "そんな……",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "だから毎回1番機を\n必死に止めたんだ",
+   "speech": "だから毎回いちばんきを必死に止めたんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "娘のユニフォームに\n臭いや汚れがつかないよう",
+   "speech": "娘のユニフォームに臭いや汚れがつかないよう",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎朝5時に早起きして\n3番機だけ綺麗に…",
+   "speech": "まいあさごじに早起きしてさんばんきだけ綺麗に…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私は管理人に\n頭を下げた",
+   "speech": "わたしは管理人に頭を下げた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "昨日は怒鳴って\nすみませんでした",
+   "speech": "昨日は怒鳴ってすみませんでした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 540,
+     "keep": true,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "黙ってた\nワシが悪いんだ",
+   "speech": "黙ってたわしが悪いんだ",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "cl_kanri.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 640,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "他の客の洗濯物を\n悪く言いたくなくてな",
+   "speech": "他の客の洗濯物を悪く言いたくなくてな",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "cl_kanri.png",
+     "x": 540,
+     "y": 600,
+     "w": 736,
+     "srcW": 640,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "3日後 娘のチームは\n全国大会で入賞した",
+   "speech": "3日後 娘のチームは全国大会で入賞した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "真っ白なユニフォームが\n誰よりも輝いていた",
+   "speech": "真っ白なユニフォームが誰よりも輝いていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌週 お礼を言いに\nランドリーへ行った",
+   "speech": "翌週 お礼を言いにランドリーへ行った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cl_laundry.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 1072,
+     "char": false
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "入賞しました！\nありがとうございました！",
+   "speech": "入賞しました！ありがとうございました！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 890,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "その機械は\n使うな",
+   "speech": "その機械は使うな",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "cl_kanri.png",
+     "x": 540,
+     "y": 600,
+     "w": 736,
+     "srcW": 640,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…！？",
+   "speech": "えっ…！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 888,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 853.6,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "3番機を使いな\n今日もピカピカだ",
+   "speech": "さんばんきを使いな今日もピカピカだ",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "cl_kanri.png",
+     "x": 540,
+     "y": 600,
+     "w": 736,
+     "anim": "nod",
+     "srcW": 640,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 820,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "intonation": 1.25,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "使うなの一言は\n娘の晴れ舞台を守る愛だった",
+   "speech": "使うなの一言は娘の晴れ舞台を守る愛だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/aw_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 890,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "cl_kanri.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "pop",
+     "srcW": 640,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_laundry_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.15,
+   "shot": "bust"
+  }
+ ]
+}

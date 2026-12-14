@@ -1,0 +1,1195 @@
+{
+ "id": "kaigo-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "介護施設で私にだけ「あなただけ夜勤なしね」と言う主任→陰口に耐えきれず辞表を出した日、シフト表を見ると...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "私だけ夜勤なし"
+ ],
+ "voice": {
+  "speaker": 46,
+  "speed": 1.3,
+  "name": "小夜"
+ },
+ "voiceNames": [
+  "四国めたん",
+  "波音リツ"
+ ],
+ "bgm": {
+  "file": "mata_ashita.mp3",
+  "title": "また、あした",
+  "credit": "稿屋 隆",
+  "opentracks": 62,
+  "page": "https://opentracks.com/bgm/detail/62"
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "kw",
+  "type": "auto",
+  "others": [
+   "kg_shunin"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "あなただけ\n夜勤なしね",
+  "other": "kg_shunin.png",
+  "hero": "kw_angry.png",
+  "hook": "辞表を出した日、シフト表に…",
+  "label": "私にだけ「夜勤なしね」",
+  "bg": "red"
+ },
+ "description": "介護施設で働く私に、主任はなぜか「あなただけ夜勤なしね」。同僚からは「ひいき」と陰口。耐えきれず辞表を出したその日、事務所に貼られたシフト表に書かれていたのは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "介護",
+  "職場",
+  "ケアマネ",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなただけ\n夜勤なしね",
+   "speech": "あなただけやきんなしね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kg_shunin.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "anim": "none",
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 290,
+     "y": 1050,
+     "size": 308
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.75,
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n私だけ！？",
+   "speech": "えっ…またわたしだけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "介護の仕事を\n始めて八年",
+   "speech": "介護の仕事を始めて八年",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "今年こそ\nケアマネ試験に受かりたい",
+   "speech": "今年こそけあまね試験に受かりたい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "子どもを寝かせてから\n毎晩勉強している",
+   "speech": "子どもを寝かせてから毎晩勉強している",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kg_bed.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 876,
+     "char": false
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "夜勤手当があれば\n参考書も買えるのに",
+   "speech": "やきん手当があれば参考書も買えるのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいの\nあなたは日勤だけ",
+   "speech": "いいのあなたは日勤だけ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 894,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "主任のお気に入り\nいいわね〜",
+   "speech": "しゅにんのお気に入りいいわね〜",
+   "seconds": 1.4,
+   "speaker": 9,
+   "layers": [
+    {
+     "src": "kg_bed.png",
+     "x": 540,
+     "y": 860,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 876,
+     "char": false
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "休憩室で\n聞こえる陰口",
+   "speech": "休憩室で聞こえる陰口",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私、何も\n頼んでないのに",
+   "speech": "わたし、何も頼んでないのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "夜勤に入りたいと\n何度もお願いした",
+   "speech": "やきんに入りたいと何度もお願いした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "だめよ\n決まったことだから",
+   "speech": "だめよ決まったことだから",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "理由も言わず\n主任は背を向けた",
+   "speech": "理由も言わずしゅにんは背を向けた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kg_bed.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 876,
+     "char": false
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私じゃ夜勤は\n任せられないってこと？",
+   "speech": "わたしじゃやきんは任せられないってこと？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "昔、夜勤明けに\nミスをしたことがある",
+   "speech": "昔、やきん明けにミスをしたことがある",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "それを今も\n疑われているのか",
+   "speech": "それを今も疑われているのか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう…\nここにいられない",
+   "speech": "もう…ここにいられない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私は\n辞表を書いた",
+   "speech": "わたしはじひょうを書いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "主任、お世話に\nなりました",
+   "speech": "しゅにん、お世話になりました",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ちょっと待ちなさい",
+   "speech": "ちょっと待ちなさい",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 894,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう決めたんです！",
+   "speech": "もう決めたんです！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "事務所を飛び出そうとして\n足が止まった",
+   "speech": "事務所を飛び出そうとして足が止まった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kg_bed.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 876,
+     "char": false
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "壁に貼られた\n来月のシフト表",
+   "speech": "壁に貼られた来月のシフト表",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "主任の欄が\n夜勤で埋まっている",
+   "speech": "しゅにんの欄がやきんで埋まっている",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "週に五回も\n主任が夜勤に入っていた",
+   "speech": "週に五回もしゅにんがやきんに入っていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私の欄には\n小さな文字",
+   "speech": "わたしの欄には小さな文字",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『試験前の三日間\n休み』",
+   "speech": "試験前の三日間休み",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_kaigo_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_kaigo_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私、希望休なんて\n出してない…",
+   "speech": "わたし、きぼうきゅうなんて出してない…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "私もね、昔\nケアマネを受けたの",
+   "speech": "わたしもね、昔けあまねを受けたの",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 894,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "夜勤明けで受けて\n落ちたのよ",
+   "speech": "やきん明けで受けて落ちたのよ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "頭が回らなくて\n一問も覚えてなかった",
+   "speech": "頭が回らなくて一問も覚えてなかった",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 894,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "主任は私の夜勤を\n全部代わっていた",
+   "speech": "しゅにんはわたしのやきんを全部代わっていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "五十を過ぎた体で\n週五回の夜勤",
+   "speech": "五十を過ぎた体で週五回のやきん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "どうして\n言ってくれなかったんですか",
+   "speech": "どうして言ってくれなかったんですか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "言ったらあなた\n遠慮するでしょ",
+   "speech": "言ったらあなた遠慮するでしょ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "主任…\nごめんなさい",
+   "speech": "しゅにん…ごめんなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 540,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "辞表は\nその場で破った",
+   "speech": "じひょうはその場で破った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ほら、陰口なんか\n気にしない",
+   "speech": "ほら、陰口なんか気にしない",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 894,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたが受かれば\nみんなが助かるの",
+   "speech": "あなたが受かればみんなが助かるの",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "三か月後\n合格の通知が届いた",
+   "speech": "三か月後合格の通知が届いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_laugh.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "主任！\n受かりました！",
+   "speech": "しゅにん！受かりました！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_laugh.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "よく頑張ったわね",
+   "speech": "よく頑張ったわね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "春から私は\nケアマネになる",
+   "speech": "春からわたしはけあまねになる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_laugh.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "fx": "sparkle",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなただけ\n夜勤なしね",
+   "speech": "あなただけやきんなしね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 894,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "まあケアマネは\nもともと夜勤ないか",
+   "speech": "まあけあまねはもともとやきんないか",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ふふっ\nそうですね",
+   "speech": "ふふっそうですね",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_laugh.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『夜勤なし』は私を\n合格へ導く優しさだった",
+   "speech": "やきんなしはわたしを合格へ導く優しさだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kw_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kg_shunin.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "pop",
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.15,
+   "shot": "bust"
+  }
+ ]
+}

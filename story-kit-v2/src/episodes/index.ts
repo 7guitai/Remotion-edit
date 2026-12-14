@@ -45,6 +45,12 @@ import ichibanSaigoChokottoShort from "./ichiban-saigo-chokotto-short.json";
 import mizuyoSakuraChokottoShort from "./mizuyo-sakura-chokotto-short.json";
 import kinyoV3ChokottoShort from "./kinyo-v3-chokotto-short.json";
 import hakenKaigiChokottoShort from "./haken-kaigi-chokotto-short.json";
+import laundryChokottoShort from "./laundry-chokotto-short.json";
+import sobaChokottoShort from "./soba-chokotto-short.json";
+import kaigoChokottoShort from "./kaigo-chokotto-short.json";
+import churinChokottoShort from "./churin-chokotto-short.json";
+import denkiChokottoShort from "./denki-chokotto-short.json";
+import kagiChokottoShort from "./kagi-chokotto-short.json";
 
 // enter＝出方（最初の0.4秒）、anim＝そのあとずっと続く動き。どちらも足もと（下の真ん中）を軸に動く
 export type Layer = {
@@ -186,6 +192,12 @@ export const EPISODES: Episode[] = [
   sentoChokottoShort,
   panyaChokottoShort,
   tokoyaChokottoShort,
+  kagiChokottoShort,
+  denkiChokottoShort,
+  churinChokottoShort,
+  kaigoChokottoShort,
+  sobaChokottoShort,
+  laundryChokottoShort,
 ] as unknown as Episode[];
 
 export const getEpisode = (id: string): Episode => {

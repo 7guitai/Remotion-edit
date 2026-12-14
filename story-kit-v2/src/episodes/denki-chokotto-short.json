@@ -1,0 +1,1124 @@
+{
+ "id": "denki-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "電器屋で私にだけ「あなたに最新型は売れません」と言う店員→年寄り扱いに怒った配達の日、箱の中には...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "私には売れない"
+ ],
+ "voice": {
+  "speaker": 21,
+  "speed": 1.3,
+  "name": "剣崎雌雄"
+ },
+ "voiceNames": [
+  "青山龍星",
+  "波音リツ"
+ ],
+ "bgm": {
+  "file": "hirusagari.mp3",
+  "title": "昼下がり気分",
+  "credit": "KK",
+  "opentracks": 4695,
+  "page": "https://opentracks.com/bgm/detail/4695"
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "pm",
+  "type": "auto",
+  "others": [
+   "dk_tenin"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "あなたに最新型は\n売れません",
+  "other": "dk_tenin.png",
+  "hero": "pm_angry.png",
+  "hook": "配達の日、箱の中に…",
+  "label": "私にだけ「売れません」",
+  "bg": "navy"
+ },
+ "description": "目が悪くなった妻のために、新しいテレビを買おうと通う町の電器屋。若い店員は私にだけ「あなたに最新型は売れません」。年寄り扱いに怒った配達の日、箱の中に入っていたのは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "電器屋",
+  "夫婦",
+  "テレビ",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたに最新型は\n売れません",
+   "speech": "あなたにさいしんがたは売れません",
+   "seconds": 1.4,
+   "speaker": 13,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "dk_tenin.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "anim": "none",
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 290,
+     "y": 1050,
+     "size": 308
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.75,
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "なに…また\nわしだけか！？",
+   "speech": "なに…またわしだけか！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "妻の目が\n悪くなって半年",
+   "speech": "妻の目が悪くなって半年",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎晩の楽しみは\n二人で見るドラマ",
+   "speech": "毎晩の楽しみは二人で見るドラマ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "古いテレビでは\nもう字幕が見えない",
+   "speech": "古いテレビではもう字幕が見えない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dk_mise.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 776,
+     "char": false
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "一番大きくて\n新しいのをくれ",
+   "speech": "一番大きくて新しいのをくれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "それは\nおすすめしません",
+   "speech": "それはおすすめしません",
+   "seconds": 1.4,
+   "speaker": 13,
+   "layers": [
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 600,
+     "w": 677,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "隣の若い客には\n最新型を売っている",
+   "speech": "隣の若い客にはさいしんがたを売っている",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "わしが年寄りだから\n売れんのか？",
+   "speech": "わしが年寄りだから売れんのか？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そういう\nわけでは…",
+   "speech": "そういうわけでは…",
+   "seconds": 1.4,
+   "speaker": 13,
+   "layers": [
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 600,
+     "w": 677,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "三度通っても\n答えは同じ",
+   "speech": "三度通っても答えは同じ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店員がすすめるのは\n型落ちの安いテレビ",
+   "speech": "てんいんがすすめるのはかたおちの安いテレビ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dk_mise.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 776,
+     "char": false
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "金なら\nちゃんとある！",
+   "speech": "金ならちゃんとある！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "馬鹿にするのも\nいい加減にしろ！",
+   "speech": "馬鹿にするのもいい加減にしろ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "camera": "shake",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.55,
+   "pitch": 0.05,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "わしは型落ちの方を\n買って店を出た",
+   "speech": "わしはかたおちの方を買って店を出た",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "妻に申し訳なくて\n何も言えなかった",
+   "speech": "妻に申し訳なくて何も言えなかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "配達の日、店員が\n自分で運んできた",
+   "speech": "はいたつの日、てんいんが自分で運んできた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "設置させて\nいただきます",
+   "speech": "設置させていただきます",
+   "seconds": 1.4,
+   "speaker": 13,
+   "layers": [
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 600,
+     "w": 677,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "箱を開けると\nテレビの他に何かある",
+   "speech": "箱を開けるとテレビの他に何かある",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "dk_mise.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 776,
+     "char": false
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "大きなボタンの\n手作りリモコンカバー",
+   "speech": "大きなボタンの手作りリモコンカバー",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ボタンの上に\n太いペンの文字",
+   "speech": "ボタンの上に太いペンの文字",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『ドラマ』『音量』\n『字幕』",
+   "speech": "ドラマおんりょう字幕",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_denki_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_denki_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして\n一枚のカードが入っていた",
+   "speech": "そして一枚のカードが入っていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『最新型は声で操作\nボタンが小さく暗い』",
+   "speech": "さいしんがたは声で操作ボタンが小さく暗い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_denki_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 670,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_denki_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『奥様の目には\n見えにくい画面です』",
+   "speech": "奥様の目には見えにくい画面です",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_denki_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 740,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_denki_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『この型なら字幕が\n大きく出せます』",
+   "speech": "この型なら字幕が大きく出せます",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_denki_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 810,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_denki_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "妻のことを…\n知っていたのか",
+   "speech": "妻のことを…知っていたのか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "一度、奥様が\n一人でいらしたんです",
+   "speech": "一度、奥様が一人でいらしたんです",
+   "seconds": 1.4,
+   "speaker": 13,
+   "layers": [
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 600,
+     "w": 677,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "夫に高い物を\n買わせないでって",
+   "speech": "夫に高い物を買わせないでって",
+   "seconds": 1.4,
+   "speaker": 13,
+   "layers": [
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "妻は二人の貯金を\n心配していたのだ",
+   "speech": "妻は二人の貯金を心配していたのだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "僕の祖母も\n目が悪くて",
+   "speech": "僕の祖母も目が悪くて",
+   "seconds": 1.4,
+   "speaker": 13,
+   "layers": [
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 600,
+     "w": 677,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "最新型を買って\n一度も使えなかった",
+   "speech": "さいしんがたを買って一度も使えなかった",
+   "seconds": 1.4,
+   "speaker": 13,
+   "layers": [
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店員は休みの日に\nカバーを作ってくれた",
+   "speech": "てんいんは休みの日にカバーを作ってくれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "すまなかった\n怒鳴ったりして",
+   "speech": "すまなかった怒鳴ったりして",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いえ、奥様に\n喜んでほしくて",
+   "speech": "いえ、奥様に喜んでほしくて",
+   "seconds": 1.4,
+   "speaker": 13,
+   "layers": [
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 600,
+     "w": 677,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その夜、妻は自分で\nボタンを押した",
+   "speech": "その夜、妻は自分でボタンを押した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_laugh.png",
+     "x": 540,
+     "y": 940,
+     "w": 580,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "fx": "sparkle",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "大きな字幕が\n画面に出た",
+   "speech": "大きな字幕が画面に出た",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_laugh.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "fx": "sparkle",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "妻が\n久しぶりに笑った",
+   "speech": "妻が久しぶりに笑った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_laugh.png",
+     "x": 540,
+     "y": 940,
+     "w": 580,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "fx": "sparkle",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌月、電池を買いに\n店へ寄った",
+   "speech": "翌月、電池を買いに店へ寄った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_laugh.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "fx": "sparkle",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたに最新型は\n売れません",
+   "speech": "あなたにさいしんがたは売れません",
+   "seconds": 1.4,
+   "speaker": 13,
+   "layers": [
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 600,
+     "w": 677,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "奥様の笑顔が\n一番の最新型ですから",
+   "speech": "奥様の笑顔が一番のさいしんがたですから",
+   "seconds": 1.4,
+   "speaker": 13,
+   "layers": [
+    {
+     "src": "dk_tenin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "うまいこと\n言いおって",
+   "speech": "うまいこと言いおって",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_laugh.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『売れません』は\n妻を守る言葉だった",
+   "speech": "売れませんは妻を守る言葉だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pm_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "dk_tenin.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "pop",
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_denki_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.15,
+   "shot": "bust"
+  }
+ ]
+}

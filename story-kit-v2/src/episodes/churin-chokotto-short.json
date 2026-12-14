@@ -1,0 +1,1159 @@
+{
+ "id": "churin-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "駅の駐輪場で私にだけ「あんたは一番奥に停めな」と言う管理人→毎朝遅刻しかけて怒鳴った翌朝、奥の区画には...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "私だけ一番奥"
+ ],
+ "voice": {
+  "speaker": 11,
+  "speed": 1.3,
+  "name": "玄野武宏"
+ },
+ "voiceNames": [
+  "ちび式じい",
+  "波音リツ"
+ ],
+ "bgm": {
+  "file": "morning_sharou.mp3",
+  "title": "Morning",
+  "credit": "しゃろう",
+  "opentracks": 2445,
+  "page": "https://opentracks.com/bgm/detail/2445"
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "bd",
+  "type": "auto",
+  "others": [
+   "cj"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "あんたは\n一番奥に停めな",
+  "other": "cj_angry.png",
+  "hero": "bd_angry.png",
+  "hook": "翌朝、奥の区画に…",
+  "label": "毎朝僕だけ「一番奥」",
+  "bg": "green"
+ },
+ "description": "妻の入院で、毎朝二人の子を保育園に送ってから電車に乗る僕。駅の駐輪場で管理人は僕にだけ「あんたは一番奥に停めな」。遅刻しかけて怒鳴った翌朝、奥の区画で見たものとは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "駐輪場",
+  "子育て",
+  "父親",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたは\n一番奥に停めな",
+   "speech": "あんたは一番奥に停めな",
+   "seconds": 1.4,
+   "speaker": 42,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "cj_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.75,
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n僕だけ！？",
+   "speech": "えっ…また僕だけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "妻が入院して\n一か月",
+   "speech": "妻が入院して一か月",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎朝、子ども二人を\n保育園に送る",
+   "speech": "毎朝、子ども二人を保育園に送る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "それから駅まで\n自転車で走る",
+   "speech": "それから駅まで自転車で走る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cr_jitensha.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 1009,
+     "char": false
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "あと三分で\n電車が出る！",
+   "speech": "あと三分で電車が出る！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "入口の近くは\nがら空きなのに",
+   "speech": "いりぐちの近くはがら空きなのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_smile.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そこはだめだ\n奥に行きな",
+   "speech": "そこはだめだ奥に行きな",
+   "seconds": 1.4,
+   "speaker": 42,
+   "layers": [
+    {
+     "src": "cj_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "どうして\n僕だけなんですか！",
+   "speech": "どうして僕だけなんですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいから\n奥だ",
+   "speech": "いいから奥だ",
+   "seconds": 1.4,
+   "speaker": 42,
+   "layers": [
+    {
+     "src": "cj_smile.png",
+     "x": 540,
+     "y": 1280,
+     "w": 585,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "奥まで行くと\nホームが遠い",
+   "speech": "奥まで行くとホームが遠い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "今週もう二回\n電車を逃した",
+   "speech": "今週もう二回電車を逃した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cr_jitensha.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 1009,
+     "char": false
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "会社で\nまた怒られる…",
+   "speech": "会社でまた怒られる…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "重たい\n子ども乗せ自転車",
+   "speech": "重たい子ども乗せ自転車",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "邪魔だから\n奥に追いやられるのか",
+   "speech": "邪魔だから奥に追いやられるのか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cj_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "bd_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その朝も、管理人は\n入口に立ちふさがった",
+   "speech": "その朝も、かんりにんはいりぐちに立ちふさがった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "奥だって\n言ってるだろ",
+   "speech": "奥だって言ってるだろ",
+   "seconds": 1.4,
+   "speaker": 42,
+   "layers": [
+    {
+     "src": "cj_smile.png",
+     "x": 540,
+     "y": 1280,
+     "w": 585,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "いい加減に\nしてください！",
+   "speech": "いい加減にしてください！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "fxColor": "#b3121b",
+   "camera": "shake",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.55,
+   "pitch": 0.05,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "こっちは\n必死なんですよ！",
+   "speech": "こっちは必死なんですよ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "camera": "shake",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.55,
+   "pitch": 0.05,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "僕は自転車を\n入口に投げるように停めた",
+   "speech": "僕は自転車をいりぐちに投げるように停めた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cr_jitensha.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 1009,
+     "char": false
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌朝、雨が降った",
+   "speech": "翌朝、雨が降った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "入口の自転車は\nみんなびしょ濡れ",
+   "speech": "いりぐちの自転車はみんなびしょ濡れ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cj_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "bd_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "仕方なく\n奥へ向かった",
+   "speech": "仕方なく奥へ向かった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一番奥の区画だけ\n屋根が付いている",
+   "speech": "一番奥のくかくだけやねが付いている",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして柱に\n小さな張り紙",
+   "speech": "そして柱に小さな張り紙",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_churin_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 560,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_churin_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『子ども乗せ自転車\n専用』",
+   "speech": "子ども乗せ自転車専用",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_churin_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_churin_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『段差なし\n駅まで近道あり』",
+   "speech": "段差なし駅まで近道あり",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_churin_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 670,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_churin_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "近道…？",
+   "speech": "近道…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "奥のフェンスに\n小さな扉があった",
+   "speech": "奥のフェンスに小さな扉があった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "扉の先は\nホームへの階段だった",
+   "speech": "扉の先はホームへの階段だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 389
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "入口からより\n二分も早い",
+   "speech": "いりぐちからより二分も早い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "やっと\n分かったか",
+   "speech": "やっと分かったか",
+   "seconds": 1.4,
+   "speaker": 42,
+   "layers": [
+    {
+     "src": "cj_smile.png",
+     "x": 540,
+     "y": 1280,
+     "w": 585,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あそこは段差で\n前の子がよく転ぶ",
+   "speech": "あそこは段差で前の子がよく転ぶ",
+   "seconds": 1.4,
+   "speaker": 42,
+   "layers": [
+    {
+     "src": "cj_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "雨の日は\nシートも濡れる",
+   "speech": "雨の日はシートも濡れる",
+   "seconds": 1.4,
+   "speaker": 42,
+   "layers": [
+    {
+     "src": "cj_smile.png",
+     "x": 540,
+     "y": 1280,
+     "w": 585,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "管理人は自分で\n屋根と扉を付けてくれた",
+   "speech": "かんりにんは自分でやねと扉を付けてくれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "市に何度も頼み\n自分の休みを使って",
+   "speech": "市に何度も頼み自分の休みを使って",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "すみません\n怒鳴ったりして",
+   "speech": "すみません怒鳴ったりして",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 540,
+     "keep": true,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいんだ\n父ちゃんは大変だ",
+   "speech": "いいんだ父ちゃんは大変だ",
+   "seconds": 1.4,
+   "speaker": 42,
+   "layers": [
+    {
+     "src": "cj_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一か月後\n妻が退院した",
+   "speech": "一か月後妻が退院した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "今朝は家族三人で\n駐輪場に来た",
+   "speech": "今朝は家族三人で駐輪場に来た",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "cr_jitensha.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 1009,
+     "char": false
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたは\n一番奥に停めな",
+   "speech": "あんたは一番奥に停めな",
+   "seconds": 1.4,
+   "speaker": 42,
+   "layers": [
+    {
+     "src": "cj_smile.png",
+     "x": 540,
+     "y": 1280,
+     "w": 585,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今日は奥さんの分も\n空けといたよ",
+   "speech": "今日は奥さんの分も空けといたよ",
+   "seconds": 1.4,
+   "speaker": 42,
+   "layers": [
+    {
+     "src": "cj_smile.png",
+     "x": 540,
+     "y": 1280,
+     "w": 585,
+     "srcW": 509,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ありがとう\nございます！",
+   "speech": "ありがとうございます！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 708,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『一番奥』は僕たち家族の\n特等席だった",
+   "speech": "一番奥は僕たち家族の特等席だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "bd_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 616,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "cj_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 509,
+     "char": true
+    }
+   ],
+   "bg": "au_churin_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.15,
+   "shot": "panR"
+  }
+ ]
+}

@@ -1,0 +1,1191 @@
+{
+ "id": "kagi-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "鍵屋で私にだけ「あんたの合鍵は作れない」と断る店主→娘の分も作れず怒った夜、ドアの前で見たものは...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "私の合鍵だけ"
+ ],
+ "voice": {
+  "speaker": 10,
+  "speed": 1.3,
+  "name": "雨晴はう"
+ },
+ "voiceNames": [
+  "雀松朱司",
+  "波音リツ"
+ ],
+ "bgm": {
+  "file": "shumatsu_kyoto.mp3",
+  "title": "週末京都現実逃避",
+  "credit": "しゃろう",
+  "opentracks": 10943,
+  "page": "https://opentracks.com/bgm/detail/10943"
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "iz",
+  "type": "auto",
+  "others": [
+   "kg2_kagiya"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "あんたの合鍵は\n作れない",
+  "other": "kg2_kagiya.png",
+  "hero": "iz_angry.png",
+  "hook": "その夜、ドアの前で…",
+  "label": "私の合鍵だけ作れない",
+  "bg": "teal"
+ },
+ "description": "夜は居酒屋で働くシングルマザーの私。娘に持たせる合鍵を作りに行くと、商店街の鍵屋は私にだけ「あんたの合鍵は作れない」。怒って帰ったその夜、アパートのドアの前で見たものとは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "鍵屋",
+  "シングルマザー",
+  "防犯",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたの合鍵は\n作れない",
+   "speech": "あんたのあいかぎは作れない",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kg2_kagiya.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "anim": "none",
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 290,
+     "y": 1050,
+     "size": 308
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.75,
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n私だけ！？",
+   "speech": "えっ…またわたしだけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "夜は居酒屋で\n働いている",
+   "speech": "夜は居酒屋で働いている",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "小学生の娘は\n一人で留守番",
+   "speech": "小学生の娘は一人で留守番",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "娘に合鍵を\n持たせたいんです",
+   "speech": "娘にあいかぎを持たせたいんです",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "悪いが\nそれはできない",
+   "speech": "悪いがそれはできない",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "前の客の合鍵は\n五分で作っていた",
+   "speech": "前の客のあいかぎは五分で作っていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_smile.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "どうして私の鍵は\nだめなんですか",
+   "speech": "どうしてわたしの鍵はだめなんですか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "とにかく\n作れないんだ",
+   "speech": "とにかく作れないんだ",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "三日続けて\n断られた",
+   "speech": "三日続けて断られた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "娘は毎日、管理人室で\n私を待っている",
+   "speech": "娘は毎日、管理人室でわたしを待っている",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "あの子に\n寂しい思いさせて…",
+   "speech": "あの子に寂しい思いさせて…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "水商売の女は\n信用できないのか",
+   "speech": "水商売の女は信用できないのか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kg2_key.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 721,
+     "char": false
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もういいです！\n他の店に行きます！",
+   "speech": "もういいです！他の店に行きます！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_angry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "camera": "shake",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.55,
+   "pitch": 0.05,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そう言い捨てて\n店を出た",
+   "speech": "そう言い捨てて店を出た",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その夜、仕事から帰ると\nアパートの前に人影",
+   "speech": "その夜、仕事から帰るとアパートの前に人影",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ドアの前に\nしゃがみ込む背中",
+   "speech": "ドアの前にしゃがみ込む背中",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ちょっと！\n何してるんですか！",
+   "speech": "ちょっと！何してるんですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "振り向いたのは\nあの鍵屋の店主だった",
+   "speech": "振り向いたのはあの鍵屋のてんしゅだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "すまん\n驚かせたな",
+   "speech": "すまん驚かせたな",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "手には\nピカピカの新しい鍵",
+   "speech": "手にはピカピカの新しい鍵",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "鍵穴ごと\n取り替えておいた",
+   "speech": "かぎあなごと取り替えておいた",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "え…？\n頼んでません",
+   "speech": "え…？頼んでません",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "先週、あんたの名前で\n合鍵を頼んだ男がいた",
+   "speech": "先週、あんたの名前であいかぎを頼んだ男がいた",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "男…？",
+   "speech": "男…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "別れた夫の顔が\n頭に浮かんだ",
+   "speech": "別れた夫の顔が頭に浮かんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたの古い鍵は\n型を取ればすぐ作れる",
+   "speech": "あんたの古い鍵は型を取ればすぐ作れる",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "作ったら誰が\n使うか分からん",
+   "speech": "作ったら誰が使うか分からん",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "だから店主は\n作れないと言ったのだ",
+   "speech": "だからてんしゅは作れないと言ったのだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ドアの横に\n小さな札が貼られていた",
+   "speech": "ドアの横に小さな札が貼られていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_kagi_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 560,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_kagi_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『防犯鍵に交換済み\n合鍵は本人のみ』",
+   "speech": "ぼうはん鍵に交換済みあいかぎは本人のみ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_kagi_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_kagi_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『お代は\nいりません』",
+   "speech": "お代はいりません",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_kagi_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 670,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_kagi_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "どうして\nそこまで…",
+   "speech": "どうしてそこまで…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "うちの娘も昔\n一人で留守番してた",
+   "speech": "うちの娘も昔一人で留守番してた",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "怖かったって\n大人になってから聞いた",
+   "speech": "怖かったって大人になってから聞いた",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店主は休みを使って\n鍵を替えてくれた",
+   "speech": "てんしゅは休みを使って鍵を替えてくれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ひどいこと言って\nごめんなさい",
+   "speech": "ひどいこと言ってごめんなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 540,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいんだ\nほら、これ",
+   "speech": "いいんだほら、これ",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "渡されたのは\n二本の新しい鍵",
+   "speech": "渡されたのは二本の新しい鍵",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "一本は\n娘さんの分だ",
+   "speech": "一本は娘さんの分だ",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌朝、娘は誇らしげに\n鍵を首にかけた",
+   "speech": "翌朝、娘は誇らしげに鍵を首にかけた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "週末、お礼に\n店へ寄った",
+   "speech": "週末、お礼に店へ寄った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_cry.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたの合鍵は\n作れない",
+   "speech": "あんたのあいかぎは作れない",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "本人以外にはな\n安心しな",
+   "speech": "本人以外にはな安心しな",
+   "seconds": 1.4,
+   "speaker": 52,
+   "layers": [
+    {
+     "src": "kg2_kagiya.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "はい！\nありがとうございます",
+   "speech": "はい！ありがとうございます",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_laugh.png",
+     "x": 540,
+     "y": 1075,
+     "w": 654,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『作れない』は私たちを\n守る言葉だった",
+   "speech": "作れないはわたしたちを守る言葉だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "iz_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 569,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kg2_kagiya.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "pop",
+     "srcW": 870,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kagi_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.15,
+   "shot": "bust"
+  }
+ ]
+}
