@@ -36,7 +36,7 @@ const Header: React.FC<{ t: number }> = ({ t }) => {
           {s.n}<span style={{ fontSize: 80 }}>個</span>
         </div>
       </div>
-      {i > 0 && t < s.t + 0.7 && (
+      {i > 0 && t < s.t + 0.7 && t < T_ANS - 0.05 && (
         <div style={{ fontSize: 46, fontWeight: 900, color: "#fff", opacity: interpolate(t, [s.t, s.t + 0.1, s.t + 0.5, s.t + 0.7], [0, 1, 1, 0], clamp) }}>
           +{s.add}個
         </div>
