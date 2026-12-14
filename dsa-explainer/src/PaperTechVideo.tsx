@@ -59,6 +59,7 @@ const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
           <TitleCover
             data={scene.data as TitleCoverData}
             beat2Frame={scene.beat2Frame}
+            narration={scene.narration}
           />
         );
       case "TopologyFlow":

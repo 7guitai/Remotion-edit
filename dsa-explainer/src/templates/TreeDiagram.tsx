@@ -8,7 +8,7 @@ import { atFrame } from "./ChunkTemplates";
 export type TreeNode = { id: string; x: number; y: number; label?: string };
 export interface TreeState {
   nodes: TreeNode[];
-  edges: [string, string][];
+  edges: ([string, string] | [string, string, string | number])[];
   hi?: string[]; dim?: string[]; done?: string[]; path?: string[];
   label?: string;
 }
@@ -53,6 +53,9 @@ export const TreeDiagram: React.FC<{ data: TreeDiagramData; narration: Narration
       P[n.id] = { ...p1, s: k === 0 ? enter : t };
     }
   });
+  const lab = (n: TreeNode) => String(n.label ?? n.id);
+  const FS = (n: TreeNode) => (lab(n).length > 3 ? 30 : R * 0.8);
+  const W = (n: TreeNode) => Math.max(R * 2, [...lab(n)].reduce((a, ch) => a + (ch.charCodeAt(0) > 255 ? 1 : 0.62), 0) * FS(n) + 34);
   const has = (arr: string[] | undefined, id: string) => !!arr && arr.includes(id);
   const onPath = (a: string, b: string) => {
     const p = cur.path ?? [];
@@ -65,13 +68,31 @@ export const TreeDiagram: React.FC<{ data: TreeDiagramData; narration: Narration
       {data.title && <div style={{ position: "absolute", top: 210, left: 0, right: 0, textAlign: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: 34, color: COLORS.muted, opacity: enter }}>{data.title}</div>}
       {cur.label && <div style={{ position: "absolute", top: 262, left: 0, right: 0, textAlign: "center", fontFamily: FONTS.sans, fontWeight: 700, fontSize: 32, color: COLORS.peachText, opacity: labelOp }}>{cur.label}</div>}
       <svg width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
-        {cur.edges.map(([a, b], i) => {
+        {cur.edges.map((e, i) => {
+          const [a, b] = e; const w = e[2];
           const A = P[a], B = P[b];
           if (!A || !B) return null;
           const s = Math.min(A.s, B.s);
           const hot = onPath(a, b);
           const dim = has(cur.dim, a) || has(cur.dim, b);
-          return <line key={i} x1={A.x} y1={A.y} x2={A.x + (B.x - A.x) * s} y2={A.y + (B.y - A.y) * s} stroke={hot ? COLORS.peachStroke : COLORS.frameStroke} strokeWidth={hot ? 6 : 3} opacity={dim ? 0.3 : 1} strokeLinecap="round" />;
+          const same = cur.edges.filter((f) => (f[0] === a && f[1] === b) || (f[0] === b && f[1] === a));
+          const nth = same.indexOf(e);
+          const off = same.length > 1 ? (nth - (same.length - 1) / 2) * 70 : 0;
+          const bx = A.x + (B.x - A.x) * s, by = A.y + (B.y - A.y) * s;
+          const dx = bx - A.x, dy = by - A.y, L = Math.hypot(dx, dy) || 1;
+          const cx = (A.x + bx) / 2 - (dy / L) * off, cy = (A.y + by) / 2 + (dx / L) * off;
+          const mx = (A.x + 2 * cx + bx) / 4, my = (A.y + 2 * cy + by) / 4;
+          return (
+            <g key={i} opacity={dim ? 0.3 : 1}>
+              <path d={`M ${A.x} ${A.y} Q ${cx} ${cy} ${bx} ${by}`} fill="none" stroke={hot ? COLORS.peachStroke : COLORS.frameStroke} strokeWidth={hot ? 6 : 3} strokeLinecap="round" />
+              {w !== undefined && s > 0.9 && (
+                <g>
+                  <rect x={mx - 24} y={my - 20} width={48} height={40} rx={8} fill={COLORS.paperBg} stroke={COLORS.skyStroke} strokeWidth={2} />
+                  <text x={mx} y={my + 10} textAnchor="middle" fontFamily={FONTS.mono} fontWeight={700} fontSize={28} fill={COLORS.skyText}>{w}</text>
+                </g>
+              )}
+            </g>
+          );
         })}
       </svg>
       {cur.nodes.map((n) => {
@@ -81,7 +102,7 @@ export const TreeDiagram: React.FC<{ data: TreeDiagramData; narration: Narration
         const bd = hi ? COLORS.peachStroke : done ? COLORS.mintStroke : COLORS.frameStroke;
         const lift = hi ? -8 : 0;
         return (
-          <div key={n.id} style={{ position: "absolute", left: p.x - R, top: p.y - R + lift, width: R * 2, height: R * 2, borderRadius: R, background: bg, border: `4px solid ${bd}`, boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONTS.mono, fontWeight: 700, fontSize: R * 0.8, color: COLORS.ink, opacity: (dim ? 0.35 : 1) * Math.min(1, p.s * 1.2), transform: `scale(${0.6 + 0.4 * Math.min(1, p.s)})` }}>
+          <div key={n.id} style={{ position: "absolute", left: p.x - W(n) / 2, top: p.y - R + lift, width: W(n), height: R * 2, borderRadius: R, whiteSpace: "nowrap", background: bg, border: `4px solid ${bd}`, boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONTS.mono, fontWeight: 700, fontSize: FS(n), color: COLORS.ink, opacity: (dim ? 0.35 : 1) * Math.min(1, p.s * 1.2), transform: `scale(${0.6 + 0.4 * Math.min(1, p.s)})` }}>
             {n.label ?? n.id}
           </div>
         );

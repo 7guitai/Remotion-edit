@@ -1,14 +1,16 @@
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { CompareStackData } from "../types";
+import { CompareStackData, NarrationChunk } from "../types";
+import { atFrame } from "./ChunkTemplates";
 import { COLORS, FONTS, TONES } from "../theme";
 
 interface Props {
   data: CompareStackData;
   beat2Frame: number;
+  narration?: NarrationChunk[];
 }
 
-export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
+export const CompareStack: React.FC<Props> = ({ data, beat2Frame, narration }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -30,7 +32,8 @@ export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
       }}
     >
       {data.cards.map((card, idx) => {
-        const start = card.beat === 2 ? beat2Frame + (idx % 2) * 6 : idx * 10;
+        const cat = (card as any).at;
+        const start = cat !== undefined && narration ? atFrame(narration, cat, idx) : card.beat === 2 ? beat2Frame + (idx % 2) * 6 : idx * 10;
         const p = spring({
           frame: Math.max(0, frame - start),
           fps,
@@ -179,7 +182,7 @@ export const CompareStack: React.FC<Props> = ({ data, beat2Frame }) => {
       {/* Beat-2 Bottom Takeaway Pill */}
       {data.takeaway && (() => {
         const p = spring({
-          frame: Math.max(0, frame - (beat2Frame + 6)),
+          frame: Math.max(0, frame - ((data.takeaway as any).at !== undefined && narration ? atFrame(narration, (data.takeaway as any).at, 0) : beat2Frame + 6)),
           fps,
           config: { damping: 16, stiffness: 130 },
         });
