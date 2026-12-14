@@ -1,0 +1,1481 @@
+{
+ "id": "tokoya-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "毎週通っても俺だけ「今日も切らない」と追い返す床屋→怒って出ていった翌日、ドアの張り紙には...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "切らない床屋"
+ ],
+ "voice": {
+  "speaker": 11,
+  "speed": 1.3,
+  "name": "玄野武宏"
+ },
+ "voiceNames": [
+  "青山龍星"
+ ],
+ "bgm": {
+  "file": "hoshi_hasen.mp3",
+  "title": "星の破線",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/119",
+  "opentracks": 119
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "kaku_m",
+  "type": "man-50s",
+  "others": [
+   "tk"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "あんたの髪は\n今日も切らない",
+  "other": "tk_man.png",
+  "hero": "kaku_m_angry.png",
+  "prop": "tk_card.png",
+  "propW": 300,
+  "hook": "翌日、ドアの張り紙に…",
+  "label": "毎週通っても俺だけ",
+  "bg": "teal"
+ },
+ "description": "妻を亡くし一人娘を育ててきた52歳。2週間後の娘の結婚式に向けて町の床屋に通うのに、店主は俺の髪だけ「今日も切らない」。怒ってケープを外した翌日、ドアに貼られていた一枚の張り紙とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "床屋",
+  "結婚式",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたの髪は\n今日も切らない",
+   "speech": "あんたのかみは今日も切らない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "tk_man.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "anim": "none",
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.75,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 290,
+     "y": 1050,
+     "size": 308
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n俺だけ！？",
+   "speech": "えっ…またおれだけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 853.6,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "52歳\n経理一筋の俺",
+   "speech": "ごじゅうにさい、経理一筋のおれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_smile.png",
+     "x": 540,
+     "y": 920,
+     "w": 580,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "妻を亡くしてから\n一人娘を育ててきた",
+   "speech": "妻を亡くしてからひとりむすめを育ててきた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その娘が\n2週間後に結婚する",
+   "speech": "その娘がにしゅうかん後に結婚する",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_card.png",
+     "x": 540,
+     "y": 820,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 720,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "バージンロードは\nきちんとした姿で歩きたい",
+   "speech": "バージンロードはきちんとした姿で歩きたい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "intonation": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "伸び放題の髪を\n切りに町の床屋へ",
+   "speech": "伸び放題のかみを切りに町のとこやへ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_smile.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ところが\n店主は首を振った",
+   "speech": "ところがてんしゅは首を振った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_smile.png",
+     "x": 600,
+     "y": 630,
+     "w": 860,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "tk_man.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたの髪は\n今日は切らない",
+   "speech": "あんたのかみは今日は切らない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.8,
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "顔をそって\n毛先を1センチだけ",
+   "speech": "顔をそって毛先をいっセンチだけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_kaozori.png",
+     "x": 540,
+     "y": 880,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 779,
+     "char": false
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "隣の客は\nさっぱり短く切ってもらう",
+   "speech": "隣の客はさっぱり短く切ってもらう",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_angry.png",
+     "x": 260,
+     "y": 1000,
+     "w": 420,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "tk_kaozori.png",
+     "x": 700,
+     "y": 880,
+     "w": 560,
+     "outline": false,
+     "keep": true,
+     "srcW": 779,
+     "char": false
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 260,
+     "y": 1150,
+     "size": 231
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "俺も短くして\nくださいよ",
+   "speech": "おれも短くしてくださいよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 853.6,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "まだ早い\n今日はここまでだ",
+   "speech": "まだ早い今日はここまでだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌週も\nその翌週も同じだった",
+   "speech": "翌週もその翌週も同じだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "料金は同じなのに\n毎回ほとんど切らない",
+   "speech": "料金は同じなのに毎回ほとんど切らない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "冴えない親父だと\n馬鹿にしてるのか…",
+   "speech": "冴えない親父だと馬鹿にしてるのか…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "式まであと5日\n会社でも笑われた",
+   "speech": "式まであと5日会社でも笑われた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_office.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "この日こそと\n床屋の椅子に座った",
+   "speech": "この日こそととこやの椅子に座った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_smile.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたの髪は\n今日も切らない",
+   "speech": "あんたのかみは今日も切らない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.75,
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "我慢していた何かが\nぷつりと切れた",
+   "speech": "我慢していた何かがぷつりと切れた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "いい加減に\nしてくれ！",
+   "speech": "いい加減にしてくれ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "camera": "shake",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.05,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "金を払ってるのに\nなんで俺だけ切らない！",
+   "speech": "金を払ってるのになんでおれだけ切らない！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "intonation": 1.5,
+   "pitch": 0.05,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "娘の一生に一度の\n日なんだぞ！",
+   "speech": "娘の一生に一度の日なんだぞ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "pitch": 0.06,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店の中が\nしんと静まる",
+   "speech": "店の中がしんと静まる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 600,
+     "y": 630,
+     "w": 860,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "tk_man.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "bgBlur": true,
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……いや\n待ってくれ",
+   "speech": "……いや待ってくれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.9,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう\n他の店で切る！",
+   "speech": "もう他の店で切る！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ケープを外して\n店を飛び出した",
+   "speech": "ケープを外して店を飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日 預けていた\n傘を取りに行くと",
+   "speech": "翌日 預けていた傘を取りに行くと",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ドアに\n1枚の張り紙",
+   "speech": "ドアにいちまいの張り紙",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "式の前のお客様へ",
+   "speech": "式の前のお客様へ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "早く切りすぎると\n当日に形が崩れます",
+   "speech": "早く切りすぎると当日に形が崩れます",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 840,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "式の前夜は\n夜10時まで開けて",
+   "speech": "式のぜんやはよるじゅうじまで開けて",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "お待ちしています",
+   "speech": "お待ちしています",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 900,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "……っ！",
+   "speech": "……っ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "1センチずつ\n形を整えていたのは",
+   "speech": "いっセンチずつ形を整えていたのは",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_kaozori.png",
+     "x": 540,
+     "y": 880,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 779,
+     "char": false
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "past": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "式の日に一番\nきれいに見せるためだった",
+   "speech": "式の日に一番きれいに見せるためだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "震える手で\nドアを開けた",
+   "speech": "震える手でドアを開けた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 300,
+     "y": 980,
+     "w": 440,
+     "keep": true,
+     "enter": "none",
+     "srcW": 1395,
+     "char": true
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "昨日は\n本当にすまなかった！",
+   "speech": "昨日は本当にすまなかった！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 706.4,
+     "y": 1050,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……いや\n黙ってた俺が悪い",
+   "speech": "……いや黙ってたおれが悪い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "tk_man.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.15,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "俺は娘の式の前に\n慌てて自分で切ってな",
+   "speech": "おれは娘の式の前に慌てて自分で切ってな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "speaker": 13,
+   "intonation": 1.05,
+   "bgBlur": true,
+   "past": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "写真の中の俺は\n今も変な頭のままだ",
+   "speech": "写真の中のおれは今も変な頭のままだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "speaker": 13,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "past": true,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "店主…",
+   "speech": "てんしゅ…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "hold": 0.2,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして\n式の前夜9時",
+   "speech": "そして式のぜんや9時",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたの髪は\n今日も切らない",
+   "speech": "あんたのかみは今日も切らない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…\n今夜もか？",
+   "speech": "えっ…今夜もか？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 853.6,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今夜は切るんじゃない\n仕上げるんだ",
+   "speech": "今夜は切るんじゃない仕上げるんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "anim": "nod",
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "speaker": 13,
+   "intonation": 1.25,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 820,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日 鏡の中の俺は\n別人のようだった",
+   "speech": "翌日 鏡の中のおれは別人のようだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "娘の隣を\n胸を張って歩いた",
+   "speech": "娘の隣を胸を張って歩いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "tk_card.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "srcW": 720,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "切らない髪は\n父親を仕上げる時間だった",
+   "speech": "切らないかみは父親を仕上げる時間だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kaku_m_smile.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 1395,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "tk_man.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "pop",
+     "srcW": 813,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "tk_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.15,
+   "shot": "bust"
+  }
+ ]
+}
