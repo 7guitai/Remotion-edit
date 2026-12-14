@@ -1,0 +1,1388 @@
+{
+ "id": "panya-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "何度通っても私だけ「焼きたては売れない」と断るパン屋→怒って出ていった翌日、入口の張り紙には...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "売れない焼きたて"
+ ],
+ "voice": {
+  "speaker": 20,
+  "speed": 1.3,
+  "name": "もち子さん"
+ },
+ "voiceNames": [
+  "白上虎太郎"
+ ],
+ "bgm": {
+  "file": "haru_kitchen.mp3",
+  "title": "春のキッチン",
+  "credit": "もっぴーさうんど",
+  "page": "https://opentracks.com/bgm/detail/2881",
+  "opentracks": 2881
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "bmom",
+  "type": "woman-30s",
+  "others": [
+   "pn"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "あなたには\n焼きたては売れない",
+  "other": "pn_man.png",
+  "hero": "bmom_angry.png",
+  "prop": "pn_tag.png",
+  "propW": 300,
+  "hook": "翌日、入口の張り紙に…",
+  "label": "何度通っても私だけ",
+  "bg": "green"
+ },
+ "description": "5歳の息子は卵と乳のアレルギー。誕生日に一度でいいから焼きたてのパンを食べさせたいのに、評判のパン屋の店主は私にだけ「焼きたては売れない」。怒って店を飛び出した翌日、入口に貼られていた一枚の張り紙とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "パン屋",
+  "子育て",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたには\n焼きたては売れない",
+   "speech": "あなたにはやきたては売れない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "pn_man.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "anim": "none",
+     "srcW": 873,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "speaker": 12,
+   "intonation": 0.75,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 290,
+     "y": 1050,
+     "size": 308
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n私だけ！？",
+   "speech": "えっ…またわたしだけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 853.6,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "34歳\n5歳の息子の母",
+   "speech": "さんじゅうよんさい、ごさいの息子の母",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_smile.png",
+     "x": 540,
+     "y": 920,
+     "w": 600,
+     "keep": true,
+     "srcW": 946,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "息子は卵と乳の\nアレルギー",
+   "speech": "息子はたまごとにゅうのアレルギー",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "友だちと同じパンを\n食べたことがない",
+   "speech": "友だちと同じパンを食べたことがない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_set.png",
+     "x": 540,
+     "y": 820,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 780,
+     "char": false
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "来週の土曜は\n息子の誕生日",
+   "speech": "来週の土曜は息子の誕生日",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 942,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 853.6,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "一度でいいから\n焼きたてを食べさせたい",
+   "speech": "一度でいいからやきたてを食べさせたい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 946,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "intonation": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "町で評判の\n小さなパン屋へ通った",
+   "speech": "町で評判の小さなパン屋へ通った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_smile.png",
+     "x": 540,
+     "y": 960,
+     "w": 560,
+     "keep": true,
+     "srcW": 946,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに店主は\n毎回こう言う",
+   "speech": "なのにてんしゅは毎回こう言う",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_smile.png",
+     "x": 600,
+     "y": 540,
+     "w": 860,
+     "srcW": 946,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "pn_man.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 873,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "焼きたての棚は\nあなたは駄目だ",
+   "speech": "やきたての棚はあなたは駄目だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 873,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "speaker": 12,
+   "intonation": 0.8,
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "渡されるのは\n翌朝渡しの冷めたパン",
+   "speech": "渡されるのはよくあさ渡しの冷めたパン",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_tag.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 700,
+     "char": false
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "他のお客さんは\n焼きたてを買っていく",
+   "speech": "他のお客さんはやきたてを買っていく",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_set.png",
+     "x": 540,
+     "y": 820,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 780,
+     "char": false
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "どうして\n私だけ…",
+   "speech": "どうしてわたしだけ…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 853.6,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "しかも受け取りは\n毎回 朝7時",
+   "speech": "しかも受け取りは毎回 朝7時",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ベビーカーで朝早く\n来るのは大変なのに",
+   "speech": "ベビーカーで朝早く来るのは大変なのに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "誕生日まで\nあと3日",
+   "speech": "誕生日まであと3日",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "誕生日だけは\n焼きたてを…",
+   "speech": "誕生日だけはやきたてを…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 946,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたには\n焼きたては売れない",
+   "speech": "あなたにはやきたては売れない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 873,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "speaker": 12,
+   "intonation": 0.75,
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "張り詰めた糸が\n切れた",
+   "speech": "張り詰めた糸が切れた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "いい加減に\nしてください！",
+   "speech": "いい加減にしてください！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "camera": "shake",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.06,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "子連れだからって\n冷めたパンですか！",
+   "speech": "子連れだからって冷めたパンですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "intonation": 1.5,
+   "pitch": 0.05,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "息子の誕生日\nなんですよ！",
+   "speech": "息子の誕生日なんですよ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "pitch": 0.06,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店の中が\nしんと静まる",
+   "speech": "店の中がしんと静まる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 600,
+     "y": 540,
+     "w": 860,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "pn_man.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 873,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "bgBlur": true,
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……いや\nそれは",
+   "speech": "……いやそれは",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 873,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "speaker": 12,
+   "intonation": 0.9,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう\n来ません！",
+   "speech": "もう来ません！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ベビーカーを押して\n店を飛び出した",
+   "speech": "ベビーカーを押して店を飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 944,
+     "char": true
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日 予約を\n取り消しに行くと",
+   "speech": "翌日 予約を取り消しに行くと",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "入口のガラスに\n1枚の張り紙",
+   "speech": "入口のガラスにいちまいの張り紙",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "焼きたての棚は\n卵と乳の生地と同じ窯",
+   "speech": "やきたての棚はたまごとにゅうの生地と同じかま",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 800,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "アレルギーの子の分は\n毎朝5時に窯を洗い",
+   "speech": "アレルギーの子の分はまいあさごじにかまを洗い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "別に焼いています",
+   "speech": "別に焼いています",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "……っ！",
+   "speech": "……っ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "初めて来た日\n息子のアレルギーを話した",
+   "speech": "初めて来た日息子のアレルギーを話した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "bgBlur": true,
+   "past": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "朝7時の受け取りは\n焼き上がりの時間だった",
+   "speech": "朝7時の受け取りは焼き上がりの時間だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_tag.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "outline": false,
+     "keep": true,
+     "srcW": 700,
+     "char": false
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "past": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店のドアを開け\n頭を下げた",
+   "speech": "店のドアを開け頭を下げた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "昨日は本当に\nごめんなさい！",
+   "speech": "昨日は本当にごめんなさい！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 706.4,
+     "y": 1050,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……いや\n黙ってた俺が悪い",
+   "speech": "……いや黙ってた俺が悪い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "pn_man.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 873,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "speaker": 12,
+   "intonation": 1.15,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "うちの娘も\nアレルギーだった",
+   "speech": "うちの娘もアレルギーだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 873,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "speaker": 12,
+   "intonation": 1.05,
+   "bgBlur": true,
+   "past": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "店のパンを一度も\n食べさせてやれなくてな",
+   "speech": "店のパンを一度も食べさせてやれなくてな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 873,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "speaker": 12,
+   "intonation": 1.05,
+   "bgBlur": true,
+   "past": true,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "店主さん…",
+   "speech": "てんしゅさん…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "hold": 0.2,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして\n誕生日の朝7時",
+   "speech": "そして誕生日の朝7時",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 946,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなたには\n焼きたては売れない",
+   "speech": "あなたにはやきたては売れない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_man.png",
+     "x": 540,
+     "y": 600,
+     "w": 900,
+     "srcW": 873,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "speaker": 12,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…\n今日も？",
+   "speech": "えっ…今日も？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 944,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 853.6,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "これは売り物じゃない\n息子さんへの贈り物だ",
+   "speech": "これは売り物じゃない息子さんへの贈り物だ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "pn_kame.png",
+     "x": 540,
+     "y": 820,
+     "w": 620,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 721,
+     "char": false
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "speaker": 12,
+   "intonation": 1.25,
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 820,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "息子は湯気の立つパンを\n両手で食べた",
+   "speech": "息子は湯気の立つパンを両手で食べた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 942,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "売れない焼きたては\n一番あたたかいパンだった",
+   "speech": "売れないやきたては一番あたたかいパンだった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/bmom_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 942,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "pn_man.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "pop",
+     "srcW": 873,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "pn_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.15,
+   "shot": "bust"
+  }
+ ]
+}
