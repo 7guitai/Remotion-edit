@@ -22,7 +22,7 @@ export const COLORS = {
   neutralText: "#3B352E",
 };
 
-export const TONES: Record<
+const TONES_RAW: Record<
   AccentTone,
   { bg: string; stroke: string; text: string }
 > = {
@@ -53,3 +53,6 @@ export const FONTS = {
   mono: '"JetBrains Mono", monospace',
   black: '"Zen Kaku Gothic New", "BIZ UDPGothic", sans-serif',
 };
+export const TONES = new Proxy(TONES_RAW, {
+  get: (t, k) => (t as any)[k as any] ?? (t as any).sky,
+}) as typeof TONES_RAW;
