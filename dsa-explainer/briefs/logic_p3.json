@@ -194,21 +194,24 @@
       "sublabel": "部品が減り製造コスト低下",
       "metric": "小型化",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "消費電力・遅延削減",
       "sublabel": "配線と負荷が減り高速動作",
       "metric": "高速化",
       "tone": "mint",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "リテラル数の最小化",
       "sublabel": "例：A'B+AB'=4、C+AB=3",
       "metric": "評価基準",
       "tone": "peach",
-      "at": 3
+      "at": 3,
+      "beat": 1
      }
     ],
     "caption": "リテラル＝変数とその否定（AやA'）の1回ごとの出現。少ないほど回路が簡潔"
@@ -398,21 +401,24 @@
       "sublabel": "3個や6個・L字型はNG",
       "metric": "2のべき乗",
       "tone": "peach",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "できるだけ大きく",
       "sublabel": "大きいほどリテラルが減る",
       "metric": "最大化",
       "tone": "mint",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "重複OK・総数最小",
       "sublabel": "全1を覆う最小の組を選ぶ",
       "metric": "重複許可",
       "tone": "sky",
-      "at": 3
+      "at": 3,
+      "beat": 1
      }
     ],
     "caption": "2マス→1変数消去、4マス→2変数消去、8マス→3変数消去"
@@ -904,21 +910,24 @@
       "sublabel": "BCD(0〜9)の未使用コード10〜15",
       "metric": "7セグ等",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "使うとき＝1扱い",
       "sublabel": "1の囲みを2倍・4倍に広げる",
       "metric": "さらに簡略",
       "tone": "mint",
-      "at": 3
+      "at": 3,
+      "beat": 1
      },
      {
       "label": "不要なら＝0扱い",
       "sublabel": "d だけの囲みは作らない！",
       "metric": "重要注意",
       "tone": "peach",
-      "at": 3
+      "at": 3,
+      "beat": 1
      }
     ],
     "caption": "ルール：1は必ず覆う、dは便利なものだけ巻き込む、dだけ囲むのは厳禁"
@@ -1245,21 +1254,24 @@
       "sublabel": "2進の1が0個・1個・2個…で分類",
       "metric": "比較を効率化",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "Step 2：1ビット差結合",
       "sublabel": "違う桁を「-」へ置換・反復",
       "metric": "全主項を発見",
       "tone": "mint",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "Step 3：主項表で選択",
       "sublabel": "必須主項を確定→残りを被覆",
       "metric": "最簡解を確定",
       "tone": "peach",
-      "at": 3
+      "at": 3,
+      "beat": 1
      }
     ],
     "caption": "結合できるのは「1の個数がちょうど1つ違う」隣接グループ間だけ！"

@@ -249,21 +249,24 @@
       "sublabel": "A・B または AB",
       "metric": "両方1で1",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "論理和 OR",
       "sublabel": "A + B",
       "metric": "片方1で1",
       "tone": "mint",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "論理否定 NOT",
       "sublabel": "A' または上線バー",
       "metric": "0⇔1反転",
       "tone": "peach",
-      "at": 3
+      "at": 3,
+      "beat": 1
      }
     ],
     "caption": "優先順位は NOT ＞ AND ＞ OR（掛け算が足し算より先と同じ感覚）"
@@ -592,21 +595,24 @@
       "sublabel": "{AND, OR, NOT} / {AND, NOT}",
       "metric": "完全",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "単独の完全系",
       "sublabel": "{NAND} のみ ／ {NOR} のみ",
       "metric": "万能ゲート",
       "tone": "mint",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "不完全系の例",
       "sublabel": "{AND, OR} のみ（NOT不可）",
       "metric": "院試頻出",
       "tone": "peach",
-      "at": 3
+      "at": 3,
+      "beat": 1
      }
     ],
     "caption": "院試で「{AND, OR} が完全系でない理由」を問われたら単調性（0→0保存）を挙げる"
@@ -1524,21 +1530,24 @@
       "sublabel": "入力 A・B → AB",
       "metric": "1段目",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "ANDゲート 2",
       "sublabel": "入力 B・C → BC",
       "metric": "1段目",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "ANDゲート 3",
       "sublabel": "入力 C・A → CA",
       "metric": "1段目",
       "tone": "sky",
-      "at": 2
+      "at": 2,
+      "beat": 1
      }
     ],
     "caption": "積和形 (SOP) ＝ AND-OR 2段回路（ド・モルガンで NAND-NAND 2段にも即変換可）"

@@ -53,7 +53,12 @@
     "title": "状態機械",
     "subtitle": "ムーア型・ミーリー型と設計手順",
     "series": "論理回路 完全解説（院試対策）",
-    "at": 0
+    "at": 0,
+    "eyebrow": "パート8",
+    "badges": [
+     "論理回路",
+     "院試対策"
+    ]
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -85,21 +90,46 @@
       "title": "自動販売機",
       "tag": "投入額を記憶",
       "body": "0円→50円→100円→150円と状態遷移",
-      "beat": 0
+      "beat": 1,
+      "points": [
+       "0円→50円→100円→150円と状態遷移"
+      ],
+      "badge": "投入額を記憶",
+      "subtitle": "",
+      "metric": "投入額を記憶",
+      "tone": "peach"
      },
      {
       "title": "交通信号機",
       "tag": "点灯色を記憶",
       "body": "青→黄→赤をタイマー入力で循環",
-      "beat": 1
+      "beat": 1,
+      "points": [
+       "青→黄→赤をタイマー入力で循環"
+      ],
+      "badge": "点灯色を記憶",
+      "subtitle": "",
+      "metric": "点灯色を記憶",
+      "tone": "sky"
      },
      {
       "title": "通信パターン検出",
       "tag": "一致桁を記憶",
       "body": "受信列から特定の同期語を検出",
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "受信列から特定の同期語を検出"
+      ],
+      "badge": "一致桁を記憶",
+      "subtitle": "",
+      "metric": "一致桁を記憶",
+      "tone": "mint"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "身近な状態機械の3例",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -132,24 +162,39 @@
      {
       "label": "S : 状態集合",
       "detail": "FFが記憶する有限個の状態",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "I, O : 入出力集合",
       "detail": "外部入力Iと外部出力Oの集合",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "δ : 次状態遷移関数",
       "detail": "現状態と入力から次状態を決定",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      },
      {
       "label": "λ : 出力関数",
       "detail": "出力値を決める関数（型で異なる）",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "FSM = (S, I, O, δ, λ)",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -238,15 +283,35 @@
       "title": "ムーア型 (Moore)",
       "tag": "Z = λ(S)",
       "body": "出力は状態のみに依存。クロック同期でノイズに強い。",
-      "beat": 0
+      "beat": 1,
+      "points": [
+       "出力は状態のみに依存。",
+       "クロック同期でノイズに強い。"
+      ],
+      "badge": "Z = λ(S)",
+      "subtitle": "",
+      "metric": "Z = λ(S)",
+      "tone": "peach"
      },
      {
       "title": "ミーリー型 (Mealy)",
       "tag": "Z = λ(S, X)",
       "body": "出力は状態と入力に依存。1クロック早く応答できる。",
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "出力は状態と入力に依存。",
+       "1クロック早く応答できる。"
+      ],
+      "badge": "Z = λ(S, X)",
+      "subtitle": "",
+      "metric": "Z = λ(S, X)",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "ムーア型とミーリー型の核",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -289,7 +354,35 @@
      "変化点: 入力直後",
      "状態数: 少なめ"
     ],
-    "at": 0
+    "at": 0,
+    "left": {
+     "title": "ムーア型",
+     "lines": [
+      "次状態: δ(Q,X)",
+      "出力: λ(Q)",
+      "X→Z直通: なし",
+      "変化点: CLK後",
+      "状態数: 多め"
+     ],
+     "note": "",
+     "at": 0
+    },
+    "right": {
+     "title": "ミーリー型",
+     "lines": [
+      "次状態: δ(Q,X)",
+      "出力: λ(Q,X)",
+      "X→Z直通: あり",
+      "変化点: 入力直後",
+      "状態数: 少なめ"
+     ],
+     "note": "",
+     "at": 1
+    },
+    "takeaway": {
+     "text": "回路構造と依存の比較",
+     "at": 2
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -324,15 +417,35 @@
      "t3:1",
      "t4:0"
     ],
-    "states": [
-     "idle",
-     "idle",
-     "idle",
-     "active",
-     "idle"
-    ],
     "caption": "t2で最後の1を入力 → 次のクロックt3でZ=1",
-    "at": 0
+    "at": 0,
+    "ops": [
+     {
+      "type": "states",
+      "at": 0,
+      "stepsAt": [
+       0
+      ],
+      "states": [
+       {
+        "cells": [
+         "t0:0",
+         "t1:0",
+         "t2:0",
+         "t3:1",
+         "t4:0"
+        ],
+        "hi": [
+         3
+        ],
+        "done": [],
+        "dim": [],
+        "label": ""
+       }
+      ]
+     }
+    ],
+    "mode": "array"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -367,15 +480,35 @@
      "t3:0",
      "t4:0"
     ],
-    "states": [
-     "idle",
-     "idle",
-     "warn",
-     "idle",
-     "idle"
-    ],
     "caption": "t2で最後の1を入力 → 即座にt2内でZ=1（グリッチ注意）",
-    "at": 0
+    "at": 0,
+    "ops": [
+     {
+      "type": "states",
+      "at": 0,
+      "stepsAt": [
+       0
+      ],
+      "states": [
+       {
+        "cells": [
+         "t0:0",
+         "t1:0",
+         "t2:1",
+         "t3:0",
+         "t4:0"
+        ],
+        "hi": [
+         2
+        ],
+        "done": [],
+        "dim": [],
+        "label": ""
+       }
+      ]
+     }
+    ],
+    "mode": "array"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -400,7 +533,10 @@
    "data": {
     "lead": "速さのミーリー型、安定のムーア型",
     "sub": "グリッチや遅延の厳密な解析はパート9で詳しく",
-    "at": 0
+    "at": 0,
+    "text": "応答速度と安定性のトレードオフ",
+    "kicker": "速さのミーリー型、安定のムーア型",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -431,7 +567,13 @@
     "years": "1955 / 1956 (Bell Labs)",
     "role": "有限状態機械モデルの提唱者",
     "achievement": "順序回路を抽象化し、現代のハードウェア設計理論を確立",
-    "at": 0
+    "at": 0,
+    "yearBadge": "1955 / 1956 (Bell Labs)",
+    "bullets": [
+     "順序回路を抽象化し、現代のハードウェア設計理論を確立"
+    ],
+    "diagramType": "none",
+    "tone": "peach"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -464,19 +606,31 @@
      {
       "label": "ノード（丸）",
       "detail": "各状態を表す。初期状態は矢印で明示",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "ムーア型の表記",
       "detail": "丸に「状態 / 出力」、辺に「入力」",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "ミーリー型の表記",
       "detail": "丸に「状態」、辺に「入力 / 出力」",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "状態遷移図の記法",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -508,21 +662,46 @@
       "title": "行と列の構成",
       "tag": "表の基本",
       "body": "左端に現状態、上端に入力X=0, X=1を配置",
-      "beat": 0
+      "beat": 1,
+      "points": [
+       "左端に現状態、上端に入力X=0, X=1を配置"
+      ],
+      "badge": "表の基本",
+      "subtitle": "",
+      "metric": "表の基本",
+      "tone": "peach"
      },
      {
       "title": "ムーア型の出力列",
       "tag": "1列で独立",
       "body": "入力によらないため右端にZ列を1本だけ置く",
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "入力によらないため右端にZ列を1本だけ置く"
+      ],
+      "badge": "1列で独立",
+      "subtitle": "",
+      "metric": "1列で独立",
+      "tone": "sky"
      },
      {
       "title": "ミーリー型の出力列",
       "tag": "入力ごと",
       "body": "次状態と組で「次状態 / Z」を各入力列に書く",
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "次状態と組で「次状態 / Z」を各入力列に書く"
+      ],
+      "badge": "入力ごと",
+      "subtitle": "",
+      "metric": "入力ごと",
+      "tone": "mint"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "状態遷移表の読み方",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -570,6 +749,36 @@
       "note": "論理式を最小化",
       "at": 2
      }
+    ],
+    "events": [
+     {
+      "year": "1. 仕様→状態遷移図",
+      "label": "1. 仕様→状態遷移図",
+      "sub": "状態と遷移を定義",
+      "tone": "sky",
+      "at": 0
+     },
+     {
+      "year": "2. 状態最小化・割当て",
+      "label": "2. 状態最小化・割当て",
+      "sub": "2進/グレイ/ワンホット",
+      "tone": "sky",
+      "at": 1
+     },
+     {
+      "year": "3. 遷移表→FF励起表",
+      "label": "3. 遷移表→FF励起表",
+      "sub": "DFFならD = Q+",
+      "tone": "sky",
+      "at": 2
+     },
+     {
+      "year": "4. カルノー図→回路図",
+      "label": "4. カルノー図→回路図",
+      "sub": "論理式を最小化",
+      "tone": "sky",
+      "at": 2
+     }
     ]
    },
    "startFrame": 0,
@@ -595,7 +804,10 @@
    "data": {
     "lead": "例題：系列「101」を重複ありで検出せよ",
     "sub": "ミーリー型(3状態)とムーア型(4状態)を完全導出",
-    "at": 0
+    "at": 0,
+    "text": "実践例題：系列検出器「101」",
+    "kicker": "例題：系列「101」を重複ありで検出せよ",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -630,15 +842,36 @@
      "0",
      "1*"
     ],
-    "states": [
-     "idle",
-     "idle",
-     "active",
-     "idle",
-     "active"
-    ],
     "caption": "3桁目の1を共有し、3桁目と5桁目の両方で検出",
-    "at": 0
+    "at": 0,
+    "ops": [
+     {
+      "type": "states",
+      "at": 0,
+      "stepsAt": [
+       0
+      ],
+      "states": [
+       {
+        "cells": [
+         "1",
+         "0",
+         "1*",
+         "0",
+         "1*"
+        ],
+        "hi": [
+         2,
+         4
+        ],
+        "done": [],
+        "dim": [],
+        "label": ""
+       }
+      ]
+     }
+    ],
+    "mode": "array"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -671,19 +904,31 @@
      {
       "label": "S0 (00) : 初期/未一致",
       "detail": "x=0→S0/0, x=1→S1/0",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "S1 (01) : 「1」一致",
       "detail": "x=0→S2/0, x=1→S1/0",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "S2 (10) : 「10」一致",
       "detail": "x=0→S0/0, x=1→S1/1 (検出!)",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "ミーリー型「101」（3状態）",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -854,24 +1099,39 @@
      {
       "label": "S0(00) / Z=0",
       "detail": "未一致: x=0→S0, x=1→S1",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "S1(01) / Z=0",
       "detail": "「1」: x=0→S2, x=1→S1",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "S2(10) / Z=0",
       "detail": "「10」: x=0→S0, x=1→S3",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      },
      {
       "label": "S3(11) / Z=1",
       "detail": "「101」検出: x=0→S2, x=1→S1",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "ムーア型「101」（4状態）",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1036,7 +1296,37 @@
      "Z: Q1·Q0",
      "応答: +1CLK"
     ],
-    "at": 0
+    "at": 0,
+    "left": {
+     "title": "ミーリー型(101)",
+     "lines": [
+      "状態数: 3",
+      "DFF数: 2個",
+      "D1: Q0·x'",
+      "D0: x",
+      "Z: Q1·x",
+      "応答: 即時"
+     ],
+     "note": "",
+     "at": 0
+    },
+    "right": {
+     "title": "ムーア型(101)",
+     "lines": [
+      "状態数: 4",
+      "DFF数: 2個",
+      "D1: 2積和項",
+      "D0: x",
+      "Z: Q1·Q0",
+      "応答: +1CLK"
+     ],
+     "note": "",
+     "at": 1
+    },
+    "takeaway": {
+     "text": "「101」両方式の比較結果",
+     "at": 2
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1065,7 +1355,10 @@
    "data": {
     "lead": "等価な状態を統合し、最小の状態数へ",
     "sub": "FF数の削減（例：5状態→4状態ならFF3個→2個）につながる",
-    "at": 0
+    "at": 0,
+    "text": "状態最小化の目的",
+    "kicker": "等価な状態を統合し、最小の状態数へ",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1097,15 +1390,33 @@
       "title": "条件1：出力の一致",
       "tag": "必要条件",
       "body": "すべての入力xに対し λ(p,x) = λ(q,x) であること",
-      "beat": 0
+      "beat": 1,
+      "points": [
+       "すべての入力xに対し λ(p,x) = λ(q,x) であること"
+      ],
+      "badge": "必要条件",
+      "subtitle": "",
+      "metric": "必要条件",
+      "tone": "peach"
      },
      {
       "title": "条件2：次状態の等価性",
       "tag": "再帰条件",
       "body": "すべての入力xに対し δ(p,x) と δ(q,x) が等価であること",
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "すべての入力xに対し δ(p,x) と δ(q,x) が等価であること"
+      ],
+      "badge": "再帰条件",
+      "subtitle": "",
+      "metric": "再帰条件",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "等価状態の厳密な定義",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1267,21 +1578,49 @@
       "title": "二進符号 (Binary)",
       "tag": "FF数 最小",
       "body": "N状態に ⌈log2 N⌉ 個のFF。デコード論理は複雑になりやすい。",
-      "beat": 0
+      "beat": 1,
+      "points": [
+       "N状態に ⌈log2 N⌉ 個のFF。",
+       "デコード論理は複雑になりやすい。"
+      ],
+      "badge": "FF数 最小",
+      "subtitle": "",
+      "metric": "FF数 最小",
+      "tone": "peach"
      },
      {
       "title": "グレイ符号 (Gray)",
       "tag": "1ビット変化",
       "body": "隣り合う状態遷移で反転ビットが1個だけ。低消費電力・低グリッチ。",
-      "beat": 1
+      "beat": 1,
+      "points": [
+       "隣り合う状態遷移で反転ビットが1個だけ。",
+       "低消費電力・低グリッチ。"
+      ],
+      "badge": "1ビット変化",
+      "subtitle": "",
+      "metric": "1ビット変化",
+      "tone": "sky"
      },
      {
       "title": "ワンホット (One-Hot)",
       "tag": "N状態にN個FF",
       "body": "1ビットだけ1（0001, 0010...）。状態判定が配線1本で済む。",
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "1ビットだけ1（0001, 0010...）。",
+       "状態判定が配線1本で済む。"
+      ],
+      "badge": "N状態にN個FF",
+      "subtitle": "",
+      "metric": "N状態にN個FF",
+      "tone": "mint"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "状態割当てとゲート数",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1324,7 +1663,35 @@
      "遅延: 浅く高速",
      "向き: FPGA標準"
     ],
-    "at": 0
+    "at": 0,
+    "left": {
+     "title": "二進符号 (8状態)",
+     "lines": [
+      "FF数: 3個",
+      "判定: 3入力AND",
+      "次状態: 複雑",
+      "遅延: 深くなり易い",
+      "向き: ASIC省面積"
+     ],
+     "note": "",
+     "at": 0
+    },
+    "right": {
+     "title": "ワンホット (8状態)",
+     "lines": [
+      "FF数: 8個",
+      "判定: 配線1本",
+      "次状態: 単純OR",
+      "遅延: 浅く高速",
+      "向き: FPGA標準"
+     ],
+     "note": "",
+     "at": 1
+    },
+    "takeaway": {
+     "text": "FPGAでワンホットが強い理由",
+     "at": 2
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1349,7 +1716,10 @@
    "data": {
     "lead": "50円・100円硬貨で150円商品を売るFSM",
     "sub": "状態 = 現在の投入合計額（0円 / 50円 / 100円）",
-    "at": 0
+    "at": 0,
+    "text": "応用例：150円自動販売機",
+    "kicker": "50円・100円硬貨で150円商品を売るFSM",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1455,33 +1825,57 @@
      "ミーリー"
     ],
     "rows": [
-     [
-      "出力の依存先",
-      "現状態のみ λ(S)",
-      "現状態と入力 λ(S,X)"
-     ],
-     [
-      "出力タイミング",
-      "CLK同期(1拍遅れ)",
-      "入力直後(1拍早い)"
-     ],
-     [
-      "状態数の傾向",
-      "多くなりやすい",
-      "少なくなりやすい"
-     ],
-     [
-      "入力グリッチ",
-      "遮断され安定",
-      "出力へ直通しやすい"
-     ],
-     [
-      "遷移図の表記",
-      "丸の中に 状態/出力",
-      "矢印に 入力/出力"
-     ]
+     {
+      "problem": "出力の依存先",
+      "mechanism": "現状態のみ λ(S)",
+      "effect": "現状態と入力 λ(S,X)",
+      "tone": "sky",
+      "at": 0
+     },
+     {
+      "problem": "出力タイミング",
+      "mechanism": "CLK同期(1拍遅れ)",
+      "effect": "入力直後(1拍早い)",
+      "tone": "sky",
+      "at": 0
+     },
+     {
+      "problem": "状態数の傾向",
+      "mechanism": "多くなりやすい",
+      "effect": "少なくなりやすい",
+      "tone": "sky",
+      "at": 0
+     },
+     {
+      "problem": "入力グリッチ",
+      "mechanism": "遮断され安定",
+      "effect": "出力へ直通しやすい",
+      "tone": "sky",
+      "at": 0
+     },
+     {
+      "problem": "遷移図の表記",
+      "mechanism": "丸の中に 状態/出力",
+      "effect": "矢印に 入力/出力",
+      "tone": "sky",
+      "at": 0
+     }
     ],
-    "at": 0
+    "at": 0,
+    "columns": [
+     "項目",
+     "ムーア",
+     "ミーリー"
+    ],
+    "rowsAt": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "synthesisPill": "ムーア型・ミーリー型まとめ",
+    "pillAt": 2
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1506,7 +1900,10 @@
    "data": {
     "lead": "院試ふう確認問題 2問に挑戦",
     "sub": "Q1: 重複あり「110」ムーア型 ／ Q2: 5状態FSMの最小化",
-    "at": 0
+    "at": 0,
+    "text": "院試ふう確認問題（2問）",
+    "kicker": "院試ふう確認問題 2問に挑戦",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1535,7 +1932,10 @@
    "data": {
     "lead": "Q1: 重複あり「110」ムーア型FSMの遷移表を作れ",
     "sub": "4状態 S0(初期), S1, S2, S3 の次状態と出力Zを求めよ",
-    "at": 0
+    "at": 0,
+    "text": "確認問題1：系列「110」検出",
+    "kicker": "Q1: 重複あり「110」ムーア型FSMの遷移表を作れ",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1633,17 +2033,39 @@
      "S2",
      "S3*"
     ],
-    "states": [
-     "idle",
-     "idle",
-     "warn",
-     "active",
-     "idle",
-     "idle",
-     "active"
-    ],
     "caption": "4桁目と7桁目で S3(Z=1) に到達し正しく2回検出",
-    "at": 0
+    "at": 0,
+    "ops": [
+     {
+      "type": "states",
+      "at": 0,
+      "stepsAt": [
+       0
+      ],
+      "states": [
+       {
+        "cells": [
+         "S1",
+         "S2",
+         "S2",
+         "S3*",
+         "S1",
+         "S2",
+         "S3*"
+        ],
+        "hi": [
+         2,
+         3,
+         6
+        ],
+        "done": [],
+        "dim": [],
+        "label": ""
+       }
+      ]
+     }
+    ],
+    "mode": "array"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1668,7 +2090,10 @@
    "data": {
     "lead": "Q2: 5状態(A〜E)のミーリー型FSMを最小化せよ",
     "sub": "A:(B/0,C/0) B:(D/0,E/1) C:(A/0,E/1) D:(B/0,C/0) E:(D/0,A/0)",
-    "at": 0
+    "at": 0,
+    "text": "確認問題2：5状態FSM最小化",
+    "kicker": "Q2: 5状態(A〜E)のミーリー型FSMを最小化せよ",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1830,21 +2255,46 @@
       "title": "1. 2つの型の選択",
       "tag": "Moore vs Mealy",
       "body": "安定のムーア型か、高速・少状態のミーリー型かを見極める",
-      "beat": 0
+      "beat": 1,
+      "points": [
+       "安定のムーア型か、高速・少状態のミーリー型かを見極める"
+      ],
+      "badge": "Moore vs Mealy",
+      "subtitle": "",
+      "metric": "Moore vs Mealy",
+      "tone": "peach"
      },
      {
       "title": "2. 標準設計フロー",
       "tag": "仕様→回路",
       "body": "遷移図→割当て→遷移表→励起表→カルノー図の順に解く",
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "遷移図→割当て→遷移表→励起表→カルノー図の順に解く"
+      ],
+      "badge": "仕様→回路",
+      "subtitle": "",
+      "metric": "仕様→回路",
+      "tone": "sky"
      },
      {
       "title": "3. 最小化と符号化",
       "tag": "最適化",
       "body": "等価状態を統合し、二進・グレイ・ワンホットを目的に応じて選ぶ",
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "等価状態を統合し、二進・グレイ・ワンホットを目的に応じて選ぶ"
+      ],
+      "badge": "最適化",
+      "subtitle": "",
+      "metric": "最適化",
+      "tone": "mint"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "パート8の重要ポイント",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1873,7 +2323,10 @@
    "data": {
     "lead": "設計は完成。でも本物の回路には『時間』がある。タイミングへ。パート9",
     "sub": "次回：パート9 タイミングとまとめ（遅延・セットアップ/ホールド・総復習）",
-    "at": 0
+    "at": 0,
+    "text": "次はパート9 タイミングへ",
+    "kicker": "設計は完成。でも本物の回路には『時間』がある。タイミングへ。パート9",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,

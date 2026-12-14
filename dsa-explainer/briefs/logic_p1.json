@@ -123,21 +123,24 @@
       "sublabel": "数・ブール代数・カルノー図",
       "metric": "今ここ：P1",
       "tone": "mint",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "4〜5 組合せ・算術",
       "sublabel": "MUX・デコーダ・加算器・ALU",
       "metric": "入力→即出力",
       "tone": "sky",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "6〜9 記憶と時間",
       "sublabel": "FF・カウンタ・FSM・遅延",
       "metric": "状態を覚える",
       "tone": "peach",
-      "at": 3
+      "at": 3,
+      "beat": 1
      }
     ],
     "caption": "各パートの最後に院試ふう確認問題を2問収録"
@@ -298,21 +301,24 @@
       "sublabel": "4ビットのまとまり",
       "metric": "16進 1桁",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "バイト (Byte)",
       "sublabel": "8ビットのまとまり",
       "metric": "256通り",
       "tone": "mint",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "ワード (Word)",
       "sublabel": "CPUの標準処理幅",
       "metric": "32 / 64 bit",
       "tone": "peach",
-      "at": 3
+      "at": 3,
+      "beat": 1
      }
     ],
     "caption": "小文字の b はビット、大文字の B はバイトを表す慣習がある"
@@ -1461,21 +1467,24 @@
       "sublabel": "00000000 のみ",
       "metric": "判定が単純",
       "tone": "mint",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "引き算＝足し算",
       "sublabel": "A - B = A + (-B)",
       "metric": "P5で回路化",
       "tone": "sky",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "範囲が1つ広い",
       "sublabel": "-0 の枠を -128 に活用",
       "metric": "無駄なし",
       "tone": "peach",
-      "at": 3
+      "at": 3,
+      "beat": 1
      }
     ],
     "caption": "減算を「ビット反転＋キャリー入力1の加算」で実現できる（パート5で詳説）"
@@ -2036,21 +2045,24 @@
       "sublabel": "0=正 ／ 1=負",
       "metric": "bit 31",
       "tone": "peach",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "指数部 E（8bit）",
       "sublabel": "指数 + 127（バイアス）",
       "metric": "bit 30〜23",
       "tone": "sky",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "仮数部 M（23bit）",
       "sublabel": "1.xxxx の小数部のみ",
       "metric": "bit 22〜0",
       "tone": "mint",
-      "at": 3
+      "at": 3,
+      "beat": 1
      }
     ],
     "caption": "先頭の「1.」を省く工夫をケチ表現（hidden bit）と呼び、精度を1ビット稼ぐ"

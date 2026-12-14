@@ -53,7 +53,12 @@
     "title": "タイミングとまとめ",
     "subtitle": "伝搬遅延・セットアップ・ハザード",
     "tagline": "論理の正しさを物理の時間で支える",
-    "at": 0
+    "at": 0,
+    "eyebrow": "パート9（最終回）",
+    "badges": [
+     "論理回路",
+     "院試対策"
+    ]
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -83,7 +88,9 @@
     "kicker": "PHYSICAL REALITY",
     "statement": "現実のゲート出力は、入力変化からわずかに遅れて切り替わる",
     "sub": "論理の正しさだけでは、高速なディジタル回路は動かない",
-    "at": 0
+    "at": 0,
+    "text": "現実のゲート出力は、入力変化からわずかに遅れて切り替わる",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -116,19 +123,31 @@
      {
       "label": "tPLH (Low -> High)",
       "detail": "入力変化から出力が0->1へ遷移する遅延",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "tPHL (High -> Low)",
       "detail": "入力変化から出力が1->0へ遷移する遅延",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "代表値 tpd",
       "detail": "平均 (tPLH+tPHL)/2 または最悪値 max で評価",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "伝搬遅延 tpd (Propagation Delay)",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -157,21 +176,48 @@
       "title": "tPLH（立ち上がり）",
       "body": "PMOSで負荷容量を充電する時間。一般に駆動力が弱め。",
       "tone": "sky",
-      "at": 0
+      "at": 0,
+      "points": [
+       "PMOSで負荷容量を充電する時間。",
+       "一般に駆動力が弱め。"
+      ],
+      "badge": "A",
+      "subtitle": "",
+      "metric": "",
+      "beat": 1
      },
      {
       "title": "tPHL（立ち下がり）",
       "body": "NMOSで負荷容量を放電する時間。高速に落ちやすい。",
       "tone": "sky",
-      "at": 0
+      "at": 0,
+      "points": [
+       "NMOSで負荷容量を放電する時間。",
+       "高速に落ちやすい。"
+      ],
+      "badge": "B",
+      "subtitle": "",
+      "metric": "",
+      "beat": 2
      },
      {
       "title": "設計上の扱い",
       "body": "最大遅延は max(tPLH, tPHL)、最小遅延は min で安全側を見積もる。",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "points": [
+       "最大遅延は max(tPLH, tPHL)、最小遅延は min で安全側を見積もる。"
+      ],
+      "badge": "C",
+      "subtitle": "",
+      "metric": "",
+      "beat": 2
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "立ち上がりと立ち下がりの違い",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -258,7 +304,84 @@
       ],
       "at": 2
      }
-    ]
+    ],
+    "cells": [
+     "NEW",
+     "OLD",
+     "OLD",
+     "OLD"
+    ],
+    "ops": [
+     {
+      "type": "states",
+      "at": 0,
+      "stepsAt": [
+       0,
+       1,
+       2,
+       2
+      ],
+      "states": [
+       {
+        "cells": [
+         "NEW",
+         "OLD",
+         "OLD",
+         "OLD"
+        ],
+        "hi": [
+         0
+        ],
+        "done": [],
+        "dim": [],
+        "label": "t = 0ns"
+       },
+       {
+        "cells": [
+         "NEW",
+         "NEW",
+         "OLD",
+         "OLD"
+        ],
+        "hi": [
+         1
+        ],
+        "done": [],
+        "dim": [],
+        "label": "t = 2ns"
+       },
+       {
+        "cells": [
+         "NEW",
+         "NEW",
+         "NEW",
+         "OLD"
+        ],
+        "hi": [
+         2
+        ],
+        "done": [],
+        "dim": [],
+        "label": "t = 4ns"
+       },
+       {
+        "cells": [
+         "NEW",
+         "NEW",
+         "NEW",
+         "NEW"
+        ],
+        "hi": [
+         3
+        ],
+        "done": [],
+        "dim": [],
+        "label": "t = 6ns"
+       }
+      ]
+     }
+    ],
+    "mode": "array"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -291,19 +414,31 @@
      {
       "label": "クリティカルパス（最長経路）",
       "detail": "遅延合計が最大。最大動作周波数のボトルネック",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "ショートパス（最短経路）",
       "detail": "遅延合計が最小。ホールド時間違反の原因になり得る",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "回路の確定時刻",
       "detail": "全経路のうち最遅の信号が到達した瞬間",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "組合せ回路の経路遅延",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -383,15 +518,33 @@
       "title": "論理段数の削減",
       "body": "直列依存を木構造や先見回路へ組み替え、ゲート深さを浅くする。",
       "tone": "sky",
-      "at": 0
+      "at": 0,
+      "points": [
+       "直列依存を木構造や先見回路へ組み替え、ゲート深さを浅くする。"
+      ],
+      "badge": "A",
+      "subtitle": "",
+      "metric": "",
+      "beat": 1
      },
      {
       "title": "パイプライン化",
       "body": "長い組合せ回路の中間にFFを挿入し、1サイクルあたりの遅延を分割する。",
       "tone": "mint",
-      "at": 1
+      "at": 1,
+      "points": [
+       "長い組合せ回路の中間にFFを挿入し、1サイクルあたりの遅延を分割する。"
+      ],
+      "badge": "B",
+      "subtitle": "",
+      "metric": "",
+      "beat": 2
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "クリティカルパス短縮のアプローチ",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -417,7 +570,9 @@
     "kicker": "SYNCHRONOUS TIMING",
     "statement": "FF間のデータ受け渡しは、クロックエッジ前後の時間窓で決まる",
     "sub": "速すぎても遅すぎても、正しいビットは取り込めない",
-    "at": 0
+    "at": 0,
+    "text": "FF間のデータ受け渡しは、クロックエッジ前後の時間窓で決まる",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -499,19 +654,31 @@
      {
       "label": "tcq (Clock-to-Q)",
       "detail": "クロックエッジから出力Qが確定するまでの遅延",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "tsu (Setup Time)",
       "detail": "クロックエッジより前に入力Dを安定させる最小時間",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "th (Hold Time)",
       "detail": "クロックエッジの後に入力Dを保持する最小時間",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "FFタイミング3指標",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -544,15 +711,35 @@
       "title": "セットアップ時間 (tsu)",
       "body": "エッジ前の禁止帯。データが間に合わないと旧値や不定値を取り込む。",
       "tone": "sky",
-      "at": 0
+      "at": 0,
+      "points": [
+       "エッジ前の禁止帯。",
+       "データが間に合わないと旧値や不定値を取り込む。"
+      ],
+      "badge": "A",
+      "subtitle": "",
+      "metric": "",
+      "beat": 1
      },
      {
       "title": "ホールド時間 (th)",
       "body": "エッジ後の禁止帯。次のデータが早すぎると現データを上書き破壊する。",
       "tone": "peach",
-      "at": 1
+      "at": 1,
+      "points": [
+       "エッジ後の禁止帯。",
+       "次のデータが早すぎると現データを上書き破壊する。"
+      ],
+      "badge": "B",
+      "subtitle": "",
+      "metric": "",
+      "beat": 2
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "セットアップ時間とホールド時間",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -692,7 +879,9 @@
     "kicker": "HOLD TIME CONSTRAINT",
     "statement": "新データが速すぎると、次段FFの入力をホールド時間内に上書きしてしまう",
     "sub": "最小遅延経路（ショートパス）で起きる致命的なレーシング",
-    "at": 0
+    "at": 0,
+    "text": "新データが速すぎると、次段FFの入力をホールド時間内に上書きしてしまう",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -792,6 +981,10 @@
       "低速化で直らぬ"
      ],
      "at": 1
+    },
+    "takeaway": {
+     "text": "2大タイミング制約の対比",
+     "at": 2
     }
    },
    "startFrame": 0,
@@ -825,19 +1018,31 @@
      {
       "label": "正のスキュー (tskew > 0)",
       "detail": "受信FFのクロックが送信FFより遅れて到達",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "負のスキュー (tskew < 0)",
       "detail": "受信FFのクロックが送信FFより先に到達",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "発生原因",
       "detail": "クロック配線長差、負荷差、温度や電圧のばらつき",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "クロックスキュー tskew = tclk2 - tclk1",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -937,21 +1142,46 @@
       "title": "同方向（正スキュー）",
       "body": "セットアップに有利（fmax向上）、ホールドに不利（競合リスク増）。",
       "tone": "sky",
-      "at": 0
+      "at": 0,
+      "points": [
+       "セットアップに有利（fmax向上）、ホールドに不利（競合リスク増）。"
+      ],
+      "badge": "A",
+      "subtitle": "",
+      "metric": "",
+      "beat": 1
      },
      {
       "title": "逆方向（負スキュー）",
       "body": "ホールドに有利（安全）、セットアップに不利（Tclk増加・fmax低下）。",
       "tone": "peach",
-      "at": 2
+      "at": 2,
+      "points": [
+       "ホールドに有利（安全）、セットアップに不利（Tclk増加・fmax低下）。"
+      ],
+      "badge": "B",
+      "subtitle": "",
+      "metric": "",
+      "beat": 2
      },
      {
       "title": "実務の対策",
       "body": "Hツリー配線などでスキュー自体を最小化しつつ、最悪側で検証する。",
       "tone": "sky",
-      "at": 0
+      "at": 0,
+      "points": [
+       "Hツリー配線などでスキュー自体を最小化しつつ、最悪側で検証する。"
+      ],
+      "badge": "C",
+      "subtitle": "",
+      "metric": "",
+      "beat": 2
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "データ方向に対するクロックスキューの影響",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -977,7 +1207,9 @@
     "kicker": "METASTABILITY",
     "statement": "非同期入力が禁止帯に当たると、FF出力は0と1の中間電位に滞留する",
     "sub": "山の頂上に止まった玉のように、いつどちらへ転ぶか予測できない",
-    "at": 0
+    "at": 0,
+    "text": "非同期入力が禁止帯に当たると、FF出力は0と1の中間電位に滞留する",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1101,7 +1333,70 @@
       ],
       "at": 2
      }
-    ]
+    ],
+    "cells": [
+     "CHG",
+     "META",
+     "OLD",
+     "OLD"
+    ],
+    "ops": [
+     {
+      "type": "states",
+      "at": 0,
+      "stepsAt": [
+       0,
+       1,
+       2
+      ],
+      "states": [
+       {
+        "cells": [
+         "CHG",
+         "META",
+         "OLD",
+         "OLD"
+        ],
+        "hi": [
+         1
+        ],
+        "done": [],
+        "dim": [],
+        "label": "エッジ1直後"
+       },
+       {
+        "cells": [
+         "1",
+         "1",
+         "OLD",
+         "OLD"
+        ],
+        "hi": [
+         1
+        ],
+        "done": [],
+        "dim": [],
+        "label": "1周期待機中"
+       },
+       {
+        "cells": [
+         "1",
+         "1",
+         "1",
+         "OK"
+        ],
+        "hi": [
+         2,
+         3
+        ],
+        "done": [],
+        "dim": [],
+        "label": "エッジ2後"
+       }
+      ]
+     }
+    ],
+    "mode": "array"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1127,7 +1422,9 @@
     "kicker": "HAZARDS AND GLITCHES",
     "statement": "ハザードとは、経路の遅延差によって生じる一瞬の誤出力（グリッチ）",
     "sub": "論理的には1のままのはずが、一瞬だけ0へ落ち込む現象など",
-    "at": 0
+    "at": 0,
+    "text": "ハザードとは、経路の遅延差によって生じる一瞬の誤出力（グリッチ）",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1160,19 +1457,31 @@
      {
       "label": "静的1ハザード (Static-1)",
       "detail": "1 のままのはずが 1 -> 0 -> 1 と一瞬落ちる",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "静的0ハザード (Static-0)",
       "detail": "0 のままのはずが 0 -> 1 -> 0 と一瞬跳ねる",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "動的ハザード (Dynamic)",
       "detail": "0 -> 1 などの遷移中に 0->1->0->1 と複数回振動",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "ハザードの分類",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1313,7 +1622,75 @@
       ],
       "at": 2
      }
-    ]
+    ],
+    "cells": [
+     "1",
+     "0",
+     "1",
+     "0",
+     "1"
+    ],
+    "ops": [
+     {
+      "type": "states",
+      "at": 0,
+      "stepsAt": [
+       0,
+       1,
+       2
+      ],
+      "states": [
+       {
+        "cells": [
+         "1",
+         "0",
+         "1",
+         "0",
+         "1"
+        ],
+        "hi": [
+         2,
+         4
+        ],
+        "done": [],
+        "dim": [],
+        "label": "変化前"
+       },
+       {
+        "cells": [
+         "0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ],
+        "hi": [
+         4
+        ],
+        "done": [],
+        "dim": [],
+        "label": "遅延隙間"
+       },
+       {
+        "cells": [
+         "0",
+         "1",
+         "0",
+         "1",
+         "1"
+        ],
+        "hi": [
+         3,
+         4
+        ],
+        "done": [],
+        "dim": [],
+        "label": "安定後"
+       }
+      ]
+     }
+    ],
+    "mode": "array"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1397,15 +1774,34 @@
       "title": "動的ハザード",
       "body": "0->1->0->1 のように出力が複数回振動。多段回路の3経路以上の遅延差で発生。",
       "tone": "peach",
-      "at": 0
+      "at": 0,
+      "points": [
+       "0->1->0->1 のように出力が複数回振動。",
+       "多段回路の3経路以上の遅延差で発生。"
+      ],
+      "badge": "A",
+      "subtitle": "",
+      "metric": "",
+      "beat": 1
      },
      {
       "title": "冗長項の意義",
       "body": "最小積和形はゲート数が最小だが、ハザード回避には合意項をあえて残す。",
       "tone": "sky",
-      "at": 2
+      "at": 2,
+      "points": [
+       "最小積和形はゲート数が最小だが、ハザード回避には合意項をあえて残す。"
+      ],
+      "badge": "B",
+      "subtitle": "",
+      "metric": "",
+      "beat": 2
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "動的ハザードと設計のトレードオフ",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1438,19 +1834,31 @@
      {
       "label": "単一共通クロック",
       "detail": "全FFを同一クロックで駆動し、エッジ時刻のみで評価",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "組合せ帰還ループ禁止",
       "detail": "FFを通らないフィードバックは発振や競合の温床",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "クロック線への論理ゲート回避",
       "detail": "ハザードが誤エッジとなりFFを誤トリガするのを防ぐ",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "同期設計の3大原則",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1476,7 +1884,9 @@
     "kicker": "FULL SERIES REVIEW",
     "statement": "数 -> 論理 -> 簡単化 -> 部品 -> 計算 -> 記憶 -> 数える -> 状態 -> 時間",
     "sub": "全9パートが1つのコンピュータ設計図として結びつく",
-    "at": 0
+    "at": 0,
+    "text": "数 -> 論理 -> 簡単化 -> 部品 -> 計算 -> 記憶 -> 数える -> 状態 -> 時間",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1511,77 +1921,73 @@
     ],
     "rows": [
      {
-      "cells": [
-       "1. 数の表現",
-       "2進数・2の補数",
-       "数と符号をビットで表現"
-      ],
+      "problem": "1. 数の表現",
+      "mechanism": "2進数・2の補数",
+      "effect": "数と符号をビットで表現",
+      "tone": "sky",
       "at": 0
      },
      {
-      "cells": [
-       "2. ブール代数",
-       "基本ゲート・ドモルガン",
-       "論理演算の公理と実装"
-      ],
+      "problem": "2. ブール代数",
+      "mechanism": "基本ゲート・ドモルガン",
+      "effect": "論理演算の公理と実装",
+      "tone": "sky",
       "at": 0
      },
      {
-      "cells": [
-       "3. 簡単化",
-       "カルノー図・最小積和",
-       "無駄のない回路へ圧縮"
-      ],
+      "problem": "3. 簡単化",
+      "mechanism": "カルノー図・最小積和",
+      "effect": "無駄のない回路へ圧縮",
+      "tone": "sky",
       "at": 0
      },
      {
-      "cells": [
-       "4. 組合せ回路",
-       "MUX・デコーダ・エンコーダ",
-       "汎用データ経路部品"
-      ],
+      "problem": "4. 組合せ回路",
+      "mechanism": "MUX・デコーダ・エンコーダ",
+      "effect": "汎用データ経路部品",
+      "tone": "sky",
       "at": 1
      },
      {
-      "cells": [
-       "5. 算術回路",
-       "全加算器・CLA・ALU",
-       "高速な加減算と演算"
-      ],
+      "problem": "5. 算術回路",
+      "mechanism": "全加算器・CLA・ALU",
+      "effect": "高速な加減算と演算",
+      "tone": "sky",
       "at": 1
      },
      {
-      "cells": [
-       "6. ラッチとFF",
-       "SR・D-FF・エッジ動作",
-       "1ビットの記憶素子"
-      ],
+      "problem": "6. ラッチとFF",
+      "mechanism": "SR・D-FF・エッジ動作",
+      "effect": "1ビットの記憶素子",
+      "tone": "sky",
       "at": 2
      },
      {
-      "cells": [
-       "7. 順序回路",
-       "レジスタ・カウンタ",
-       "時刻と回数の保持・計数"
-      ],
+      "problem": "7. 順序回路",
+      "mechanism": "レジスタ・カウンタ",
+      "effect": "時刻と回数の保持・計数",
+      "tone": "sky",
       "at": 2
      },
      {
-      "cells": [
-       "8. 状態機械",
-       "ムーア型・ミーリー型",
-       "制御ロジックの設計"
-      ],
+      "problem": "8. 状態機械",
+      "mechanism": "ムーア型・ミーリー型",
+      "effect": "制御ロジックの設計",
+      "tone": "sky",
       "at": 2
      },
      {
-      "cells": [
-       "9. タイミング",
-       "tpd・tsu/th・ハザード",
-       "物理時間での動作保証"
-      ],
+      "problem": "9. タイミング",
+      "mechanism": "tpd・tsu/th・ハザード",
+      "effect": "物理時間での動作保証",
+      "tone": "sky",
       "at": 2
      }
+    ],
+    "columns": [
+     "パート",
+     "キーワード",
+     "核となる役割"
     ],
     "rowsAt": [
      0,
@@ -1594,6 +2000,7 @@
      2,
      2
     ],
+    "synthesisPill": "論理回路 完全解説 全9パート体系表",
     "pillAt": 2
    },
    "startFrame": 0,
@@ -1668,21 +2075,46 @@
       "title": "組合せ最適化とハザード",
       "body": "カルノー図・ドントケア処理に加え、静的1ハザードの合意項追加を問う。",
       "tone": "sky",
-      "at": 0
+      "at": 0,
+      "points": [
+       "カルノー図・ドントケア処理に加え、静的1ハザードの合意項追加を問う。"
+      ],
+      "badge": "A",
+      "subtitle": "",
+      "metric": "",
+      "beat": 1
      },
      {
       "title": "順序回路・FSM設計",
       "body": "状態遷移図から励起表を使い、D-FFやJK-FFの入力論理式を導出する。",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "points": [
+       "状態遷移図から励起表を使い、D-FFやJK-FFの入力論理式を導出する。"
+      ],
+      "badge": "B",
+      "subtitle": "",
+      "metric": "",
+      "beat": 2
      },
      {
       "title": "タイミング不等式解析",
       "body": "tcq・tlogic・tsu・th・tskew から fmax とホールド成否を判定する。",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "points": [
+       "tcq・tlogic・tsu・th・tskew から fmax とホールド成否を判定する。"
+      ],
+      "badge": "C",
+      "subtitle": "",
+      "metric": "",
+      "beat": 2
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "院試で点を取るための3本柱",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1712,7 +2144,9 @@
     "kicker": "PRACTICE PROBLEM 1",
     "statement": "tcq=1.5ns, tlogic(max)=7ns, tsu=1.5ns, 不利側 tskew=0.5ns のとき、Tclk(min) と fmax を求めよ",
     "sub": "一時停止して計算してから次の解答へ進みましょう",
-    "at": 0
+    "at": 0,
+    "text": "tcq=1.5ns, tlogic(max)=7ns, tsu=1.5ns, 不利側 tskew=0.5ns のとき、Tclk(min) と fmax を求めよ",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1795,7 +2229,9 @@
     "kicker": "PRACTICE PROBLEM 2",
     "statement": "F = A'B' + BC の静的1ハザード発生条件を特定し、冗長項を追加して除去せよ",
     "sub": "どの変数を固定し、どの変数が変化するときに隙間ができるか確認しよう",
-    "at": 0
+    "at": 0,
+    "text": "F = A'B' + BC の静的1ハザード発生条件を特定し、冗長項を追加して除去せよ",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1891,7 +2327,15 @@
       "text": "現代のGHz級CPUも、論理とタイミングの両輪で動いている",
       "at": 1
      }
-    ]
+    ],
+    "yearBadge": "1916 - 2001",
+    "bullets": [
+     "1938年: 継電器とスイッチング回路の記号的解析を発表",
+     "ブール代数を電気回路設計の標準言語へ昇華させた",
+     "現代のGHz級CPUも、論理とタイミングの両輪で動いている"
+    ],
+    "diagramType": "none",
+    "tone": "peach"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1917,7 +2361,9 @@
     "kicker": "SERIES COMPLETE",
     "statement": "スイッチから、計算して覚えて時を刻む機械へ。ここまで見たあなたは院試の論理回路を一周した",
     "sub": "全9パート完走お疲れさまでした — 論理と時間で計算機の土台は完成です",
-    "at": 0
+    "at": 0,
+    "text": "スイッチから、計算して覚えて時を刻む機械へ。ここまで見たあなたは院試の論理回路を一周した",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,

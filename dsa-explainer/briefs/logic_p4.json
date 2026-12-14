@@ -218,28 +218,32 @@
       "sublabel": "複数入力から1本を選択",
       "metric": "データ選択器",
       "tone": "mint",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "振り分ける：デコーダ",
       "sublabel": "2進符号→1本だけ有効",
       "metric": "最小項生成",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "番号化：エンコーダ",
       "sublabel": "有効入力の番号を2進化",
       "metric": "優先順位付き",
       "tone": "peach",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "比べる・検査",
       "sublabel": "比較器・パリティ・3状態",
       "metric": "判定とバス",
       "tone": "mint",
-      "at": 2
+      "at": 2,
+      "beat": 1
      }
     ],
     "caption": "まずは最重要のマルチプレクサ（MUX）から仕組みと数式を見ていこう"
@@ -788,28 +792,32 @@
       "sublabel": "AB = 00 で 1",
       "metric": "最小項 m0",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "Y1 = A'B",
       "sublabel": "AB = 01 で 1",
       "metric": "最小項 m1",
       "tone": "mint",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "Y2 = AB'",
       "sublabel": "AB = 10 で 1",
       "metric": "最小項 m2",
       "tone": "sky",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "Y3 = AB",
       "sublabel": "AB = 11 で 1",
       "metric": "最小項 m3",
       "tone": "mint",
-      "at": 2
+      "at": 2,
+      "beat": 1
      }
     ],
     "caption": "1本だけが1になる出力形式をワンホット（One-hot）表現と呼ぶ"
@@ -1304,21 +1312,24 @@
       "sublabel": "0000〜1001 の10通り",
       "metric": "数字を表示",
       "tone": "mint",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "7本の点灯信号",
       "sublabel": "上a・右上b・右下c・下d・左下e・左上f・中g",
       "metric": "7出力関数",
       "tone": "sky",
-      "at": 1
+      "at": 1,
+      "beat": 1
      },
      {
       "label": "未使用 10〜15",
       "sublabel": "1010〜1111 の6通り",
       "metric": "ドントケア d",
       "tone": "peach",
-      "at": 2
+      "at": 2,
+      "beat": 1
      }
     ],
     "caption": "パート3で学んだドントケアの威力が最も発揮される定番の設計例"
@@ -1967,21 +1978,24 @@
       "sublabel": "OE = 1 かつ A = 0",
       "metric": "通常出力",
       "tone": "sky",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "状態2：1 (High)",
       "sublabel": "OE = 1 かつ A = 1",
       "metric": "通常出力",
       "tone": "mint",
-      "at": 2
+      "at": 2,
+      "beat": 1
      },
      {
       "label": "状態3：Hi-Z",
       "sublabel": "OE = 0（高インピーダンス）",
       "metric": "電気的切離し",
       "tone": "peach",
-      "at": 3
+      "at": 3,
+      "beat": 1
      }
     ],
     "caption": "Hi-Z は 0 でも 1 でもなく「配線を離した状態」を表す"

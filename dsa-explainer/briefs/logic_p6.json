@@ -87,7 +87,7 @@
       ],
       "metric": "履歴なし",
       "tone": "peach",
-      "beat": 0
+      "beat": 1
      },
      {
       "badge": "記憶あり",
@@ -739,15 +739,33 @@
       "title": "EN = 0（書き込み禁止）",
       "body": "SやRがどう変化しても内部のSRラッチには保持入力が届き、Qは変わらない。",
       "beat": 1,
-      "at": 0
+      "at": 0,
+      "points": [
+       "SやRがどう変化しても内部のSRラッチには保持入力が届き、Qは変わらない。"
+      ],
+      "badge": "A",
+      "subtitle": "",
+      "metric": "",
+      "tone": "peach"
      },
      {
       "title": "EN = 1（書き込み許可）",
       "body": "SとRがそのまま内部へ通過し、通常のSRラッチとしてQを更新する。",
       "beat": 2,
-      "at": 1
+      "at": 1,
+      "points": [
+       "SとRがそのまま内部へ通過し、通常のSRラッチとしてQを更新する。"
+      ],
+      "badge": "B",
+      "subtitle": "",
+      "metric": "",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "イネーブル付きSRラッチ",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -833,7 +851,8 @@
    "data": {
     "text": "透過: EN=1 の間、Dの変化がそのままQへ素通りする",
     "sub": "Transparent / クロックが1の期間ずっと開いた窓のような動作",
-    "at": 0
+    "at": 0,
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -984,15 +1003,34 @@
       "title": "レベルトリガ（ラッチ）",
       "body": "CLK=1（または0）の区間中ずっと入力が反映される。透過による誤動作が起きやすい。",
       "beat": 1,
-      "at": 0
+      "at": 0,
+      "points": [
+       "CLK=1（または0）の区間中ずっと入力が反映される。",
+       "透過による誤動作が起きやすい。"
+      ],
+      "badge": "A",
+      "subtitle": "",
+      "metric": "",
+      "tone": "peach"
      },
      {
       "title": "エッジトリガ（フリップフロップ）",
       "body": "CLKの立ち上がり（0から1）または立ち下がり（1から0）の瞬間だけ状態が更新される。",
       "beat": 2,
-      "at": 1
+      "at": 1,
+      "points": [
+       "CLKの立ち上がり（0から1）または立ち下がり（1から0）の瞬間だけ状態が更新される。"
+      ],
+      "badge": "B",
+      "subtitle": "",
+      "metric": "",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "レベル vs エッジトリガ",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1026,19 +1064,31 @@
      {
       "label": "前段: マスタ Dラッチ",
       "desc": "CLK' で制御。CLK=0の間だけDを取り込み、CLK=1で保持",
-      "at": 1
+      "at": 1,
+      "sublabel": "CLK' で制御。CLK=0の間だけDを取り込み、CLK=1で保持",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "後段: スレーブ Dラッチ",
       "desc": "CLK で制御。CLK=0で保持し、CLK=1でマスタ出力をQへ",
-      "at": 1
+      "at": 1,
+      "sublabel": "CLK で制御。CLK=0で保持し、CLK=1でマスタ出力をQへ",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "エアロック効果",
       "desc": "2枚の扉が同時に開かないため透過が完全に遮断される",
-      "at": 2
+      "at": 2,
+      "sublabel": "2枚の扉が同時に開かないため透過が完全に遮断される",
+      "tone": "mint",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "マスタ・スレーブ D-FF（立ち上がりエッジ型）",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1246,21 +1296,49 @@
       "title": "Dフリップフロップ (Delay / Data)",
       "body": "エッジの瞬間のDをそのままQへ写す。現代のLSI設計における標準素子。",
       "beat": 1,
-      "at": 0
+      "at": 0,
+      "points": [
+       "エッジの瞬間のDをそのままQへ写す。",
+       "現代のLSI設計における標準素子。"
+      ],
+      "badge": "A",
+      "subtitle": "",
+      "metric": "",
+      "tone": "peach"
      },
      {
       "title": "JKフリップフロップ",
       "body": "SRの禁止入力を反転（トグル）に変えた万能型。院試の状態機械設計で最頻出。",
       "beat": 2,
-      "at": 1
+      "at": 1,
+      "points": [
+       "SRの禁止入力を反転（トグル）に変えた万能型。",
+       "院試の状態機械設計で最頻出。"
+      ],
+      "badge": "B",
+      "subtitle": "",
+      "metric": "",
+      "tone": "sky"
      },
      {
       "title": "Tフリップフロップ (Toggle)",
       "body": "T=1で反転、T=0で保持。2進カウンタや分周回路の基本部品。",
       "beat": 1,
-      "at": 1
+      "at": 1,
+      "points": [
+       "T=1で反転、T=0で保持。",
+       "2進カウンタや分周回路の基本部品。"
+      ],
+      "badge": "C",
+      "subtitle": "",
+      "metric": "",
+      "tone": "mint"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "主要フリップフロップ",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1353,7 +1431,8 @@
    "data": {
     "text": "レーシング: CLK=1の間に反転が暴走する現象",
     "sub": "Race-around condition / マスタ・スレーブまたはエッジトリガで解消",
-    "at": 0
+    "at": 0,
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1435,7 +1514,8 @@
    "data": {
     "text": "特性方程式: 次状態 Q+ = f(入力, 現状態 Q)",
     "sub": "Characteristic Equation / 回路の振る舞いを1本のブール式で記述",
-    "at": 0
+    "at": 0,
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1536,6 +1616,10 @@
       "条件: K'・Q"
      ],
      "at": 1
+    },
+    "takeaway": {
+     "text": "JKのQ+=1を抽出",
+     "at": 1
     }
    },
    "startFrame": 0,
@@ -1629,7 +1713,8 @@
    "data": {
     "text": "励起表: Q -> Q+ を実現する入力を逆引きする表",
     "sub": "Excitation Table / パート8の順序回路・状態機械設計で必須",
-    "at": 0
+    "at": 0,
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1665,45 +1750,38 @@
     ],
     "rows": [
      {
-      "cells": [
-       "0 -> 0",
-       "0",
-       "0",
-       "0",
-       "d"
-      ],
+      "problem": "0 -> 0",
+      "mechanism": "0",
+      "effect": "0 / 0 / d",
+      "tone": "sky",
       "at": 0
      },
      {
-      "cells": [
-       "0 -> 1",
-       "1",
-       "1",
-       "1",
-       "d"
-      ],
+      "problem": "0 -> 1",
+      "mechanism": "1",
+      "effect": "1 / 1 / d",
+      "tone": "sky",
       "at": 1
      },
      {
-      "cells": [
-       "1 -> 0",
-       "0",
-       "1",
-       "d",
-       "1"
-      ],
+      "problem": "1 -> 0",
+      "mechanism": "0",
+      "effect": "1 / d / 1",
+      "tone": "sky",
       "at": 1
      },
      {
-      "cells": [
-       "1 -> 1",
-       "1",
-       "0",
-       "d",
-       "0"
-      ],
+      "problem": "1 -> 1",
+      "mechanism": "1",
+      "effect": "0 / d / 0",
+      "tone": "sky",
       "at": 2
      }
+    ],
+    "columns": [
+     "Q -> Q+",
+     "D",
+     "T / J / K"
     ],
     "rowsAt": [
      0,
@@ -1711,6 +1789,7 @@
      1,
      2
     ],
+    "synthesisPill": "D・T・JKの励起表",
     "pillAt": 2
    },
    "startFrame": 0,
@@ -1803,15 +1882,34 @@
       "title": "定石1: 特性方程式の係数比較",
       "body": "目標FFのQ+の式と、手元FFのQ+の式を見比べて入力式を直接求める。速くてミスが少ない。",
       "beat": 1,
-      "at": 0
+      "at": 0,
+      "points": [
+       "目標FFのQ+の式と、手元FFのQ+の式を見比べて入力式を直接求める。",
+       "速くてミスが少ない。"
+      ],
+      "badge": "A",
+      "subtitle": "",
+      "metric": "",
+      "tone": "peach"
      },
      {
       "title": "定石2: 励起表から変換回路を設計",
       "body": "目標の(入力, Q) -> Q+ を求め、手元FFの励起表で必要入力を調べてカルノー図で簡単化する。",
       "beat": 2,
-      "at": 1
+      "at": 1,
+      "points": [
+       "目標の(入力, Q) -> Q+ を求め、手元FFの励起表で必要入力を調べてカルノー図で簡単化する。"
+      ],
+      "badge": "B",
+      "subtitle": "",
+      "metric": "",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "FF相互変換の定石",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1926,6 +2024,10 @@
       "配線のみで完成"
      ],
      "at": 1
+    },
+    "takeaway": {
+     "text": "変換例2: JKからDとT",
+     "at": 1
     }
    },
    "startFrame": 0,
@@ -1960,19 +2062,31 @@
      {
       "label": "PR' = 0（Preset）",
       "desc": "クロックやD/J/Kに関わらず即座に Q = 1 へ強制セット",
-      "at": 1
+      "at": 1,
+      "sublabel": "クロックやD/J/Kに関わらず即座に Q = 1 へ強制セット",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "CLR' = 0（Clear）",
       "desc": "クロックに関わらず即座に Q = 0 へ強制リセット",
-      "at": 1
+      "at": 1,
+      "sublabel": "クロックに関わらず即座に Q = 0 へ強制リセット",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "通常動作と禁止",
       "desc": "PR'=CLR'=1 で同期動作。両方0の同時入力は禁止",
-      "at": 2
+      "at": 2,
+      "sublabel": "PR'=CLR'=1 で同期動作。両方0の同時入力は禁止",
+      "tone": "mint",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "非同期入力（クロックより最優先）",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -2002,37 +2116,38 @@
     ],
     "rows": [
      {
-      "cells": [
-       "SR",
-       "Q+ = S + R'Q (SR=0)",
-       "基本構造だが S=R=1 が禁止"
-      ],
+      "problem": "SR",
+      "mechanism": "Q+ = S + R'Q (SR=0)",
+      "effect": "基本構造だが S=R=1 が禁止",
+      "tone": "sky",
       "at": 0
      },
      {
-      "cells": [
-       "D",
-       "Q+ = D",
-       "入力をそのまま記憶・LSIの標準"
-      ],
+      "problem": "D",
+      "mechanism": "Q+ = D",
+      "effect": "入力をそのまま記憶・LSIの標準",
+      "tone": "sky",
       "at": 0
      },
      {
-      "cells": [
-       "JK",
-       "Q+ = JQ' + K'Q",
-       "J=K=1で反転・励起表にdが多い"
-      ],
+      "problem": "JK",
+      "mechanism": "Q+ = JQ' + K'Q",
+      "effect": "J=K=1で反転・励起表にdが多い",
+      "tone": "sky",
       "at": 1
      },
      {
-      "cells": [
-       "T",
-       "Q+ = T ⊕ Q",
-       "T=1で反転・カウンタと分周に最適"
-      ],
+      "problem": "T",
+      "mechanism": "Q+ = T ⊕ Q",
+      "effect": "T=1で反転・カウンタと分周に最適",
+      "tone": "sky",
       "at": 1
      }
+    ],
+    "columns": [
+     "素子",
+     "特性方程式",
+     "特徴"
     ],
     "rowsAt": [
      0,
@@ -2040,6 +2155,7 @@
      1,
      1
     ],
+    "synthesisPill": "パート6 総まとめ",
     "pillAt": 1
    },
    "startFrame": 0,
@@ -2069,7 +2185,8 @@
    "data": {
     "text": "問題1: JK-FF に J=Q', K=1 を接続 (初期 Q=0)",
     "sub": "立ち上がりクロック1〜4発後の出力Qの列と、この回路の動作を答えよ",
-    "at": 0
+    "at": 0,
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -2162,7 +2279,8 @@
    "data": {
     "text": "問題2: JK入力 (1,0)(0,0)(1,1)(0,1)(1,1)(1,0)",
     "sub": "初期 Q=0 の立ち上がりエッジJK-FFでクロック1〜6発後のQを求めよ",
-    "at": 0
+    "at": 0,
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -2266,7 +2384,8 @@
    "data": {
     "text": "1ビット覚えられた。並べれば数を覚え、数え始める。レジスタとカウンタへ。パート7",
     "sub": "次回: パート7 順序回路（レジスタ・シフトレジスタ・カウンタ）",
-    "at": 0
+    "at": 0,
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,

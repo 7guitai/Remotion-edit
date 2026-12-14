@@ -52,7 +52,12 @@
     "partLabel": "パート7",
     "title": "順序回路 — レジスタとカウンタ",
     "subtitle": "FFを並べて記憶し、数える仕組み",
-    "at": 0
+    "at": 0,
+    "eyebrow": "パート7",
+    "badges": [
+     "論理回路",
+     "院試対策"
+    ]
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -85,16 +90,32 @@
       "desc": "n個のFFを並列配置し、複数ビットのデータを一括保持・転送",
       "badge": "記憶・転送",
       "at": 0,
-      "beat": 1
+      "beat": 1,
+      "points": [
+       "n個のFFを並列配置し、複数ビットのデータを一括保持・転送"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "peach"
      },
      {
       "title": "カウンタ (Counter)",
       "desc": "クロック入力に同期して状態遷移し、パルス計数や分周を実行",
       "badge": "計数・分周",
       "at": 2,
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "クロック入力に同期して状態遷移し、パルス計数や分周を実行"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "FFを並べると何ができる？",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -128,24 +149,39 @@
      {
       "label": "レジスタとシフト",
       "detail": "並列ロード / SISO〜PIPO",
-      "at": 0
+      "at": 0,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "帰還型カウンタ",
       "detail": "リング / ジョンソン",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "非同期・同期カウンタ",
       "detail": "設計手順 / mod-N / 自己復帰",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      },
      {
       "label": "分周とLFSR",
       "detail": "周波数分割 / 疑似乱数",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "順序回路の応用",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -174,7 +210,9 @@
    "data": {
     "statement": "n個のDFFに共通クロックを入れ、nビットを並列保持",
     "sub": "Parallel-Load Register (並列ロードレジスタ)",
-    "at": 0
+    "at": 0,
+    "text": "n個のDFFに共通クロックを入れ、nビットを並列保持",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -260,16 +298,32 @@
       "desc": "MUXが出力QをDへ帰還させ、クロックが来ても現在値を維持",
       "badge": "D = Q",
       "at": 0,
-      "beat": 1
+      "beat": 1,
+      "points": [
+       "MUXが出力QをDへ帰還させ、クロックが来ても現在値を維持"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "peach"
      },
      {
       "title": "Load = 1 (取込 / Load)",
       "desc": "MUXが外部入力Inを選択し、次のクロックエッジで新データを書込",
       "badge": "D = In",
       "at": 2,
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "MUXが外部入力Inを選択し、次のクロックエッジで新データを書込"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "Load信号付きレジスタ",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -356,24 +410,39 @@
      {
       "label": "SISO",
       "detail": "Serial-In Serial-Out (遅延線)",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "SIPO",
       "detail": "Serial-In Parallel-Out (直並列変換)",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "PISO",
       "detail": "Parallel-In Serial-Out (並直列変換)",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      },
      {
       "label": "PIPO",
       "detail": "Parallel-In Parallel-Out (並列保持)",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "シフトレジスタ (Shift Register)",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -406,16 +475,32 @@
       "desc": "CPU内部の並列データを1本のシリアル線へ順番に送り出す",
       "badge": "配線節約",
       "at": 0,
-      "beat": 1
+      "beat": 1,
+      "points": [
+       "CPU内部の並列データを1本のシリアル線へ順番に送り出す"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "peach"
      },
      {
       "title": "SIPO (受信側・直並列変換)",
       "desc": "1本の線から届くビット列をシフトして蓄え、並列データとして出力",
       "badge": "データ復元",
       "at": 2,
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "1本の線から届くビット列をシフトして蓄え、並列データとして出力"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "直列・並列変換の役割",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -603,7 +688,39 @@
      "後: 1110(-2)",
      "符号が変わらない"
     ],
-    "at": 0
+    "at": 0,
+    "left": {
+     "title": "論理シフト",
+     "lines": [
+      "空きビットに0",
+      "左シフト: x2",
+      "0011(3)",
+      "0110(6)",
+      "右シフト: /2",
+      "1011(11)",
+      "0101(5)"
+     ],
+     "note": "",
+     "at": 0
+    },
+    "right": {
+     "title": "算術右シフト",
+     "lines": [
+      "符号MSBを保持",
+      "2の補数で/2",
+      "正: 0100(+4)",
+      "後: 0010(+2)",
+      "負: 1100(-4)",
+      "後: 1110(-2)",
+      "符号が変わらない"
+     ],
+     "note": "",
+     "at": 1
+    },
+    "takeaway": {
+     "text": "シフトと2倍・半分演算",
+     "at": 2
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -681,7 +798,9 @@
    "data": {
     "statement": "最終段出力を先頭へ帰還すると周期カウンタになる",
     "sub": "Q0をそのまま戻す=リング / Q0'を戻す=ジョンソン",
-    "at": 0
+    "at": 0,
+    "text": "最終段出力を先頭へ帰還すると周期カウンタになる",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1034,16 +1153,34 @@
       "desc": "デコード不要で即タイミング信号に利用可能。初期値1000の設定が必要",
       "badge": "状態数 = n",
       "at": 0,
-      "beat": 1
+      "beat": 1,
+      "points": [
+       "デコード不要で即タイミング信号に利用可能。",
+       "初期値1000の設定が必要"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "peach"
      },
      {
       "title": "ジョンソンカウンタ (2n状態)",
       "desc": "FF数半分で同状態数。1bit変化のため2入力ANDでグリッチなくデコード可能",
       "badge": "状態数 = 2n",
       "at": 1,
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "FF数半分で同状態数。",
+       "1bit変化のため2入力ANDでグリッチなくデコード可能"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "リング対ジョンソンの比較",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1068,7 +1205,9 @@
    "data": {
     "statement": "前段FFの出力を次段のクロック入力に直列接続",
     "sub": "Asynchronous (Ripple) Counter / 回路が極めて単純",
-    "at": 0
+    "at": 0,
+    "text": "前段FFの出力を次段のクロック入力に直列接続",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1289,16 +1428,32 @@
       "desc": "ビット数に比例して確定時間が伸び、クロック周期T >= n・t_pdが必須",
       "badge": "高速化不可",
       "at": 0,
-      "beat": 1
+      "beat": 1,
+      "points": [
+       "ビット数に比例して確定時間が伸び、クロック周期T >= n・t_pdが必須"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "peach"
      },
      {
       "title": "過渡グリッチ (ハザード)",
       "desc": "桁上がり途中に偽の出力が一瞬現れ、後段の組合せ回路が誤動作する",
       "badge": "誤動作原因",
       "at": 1,
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "桁上がり途中に偽の出力が一瞬現れ、後段の組合せ回路が誤動作する"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "非同期カウンタの限界",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1323,7 +1478,9 @@
    "data": {
     "statement": "全FFに共通クロックを供給し、組合せ回路で次状態を決定",
     "sub": "Synchronous Counter / 院試設計問題の最頻出テーマ",
-    "at": 0
+    "at": 0,
+    "text": "全FFに共通クロックを供給し、組合せ回路で次状態を決定",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1373,6 +1530,36 @@
       "label": "手順4",
       "title": "回路図化・自己復帰確認",
       "desc": "未使用状態の遷移も忘れず検証",
+      "at": 2
+     }
+    ],
+    "events": [
+     {
+      "year": "手順1",
+      "label": "状態遷移表の作成",
+      "sub": "現状態Qと次状態Q+を一覧化",
+      "tone": "sky",
+      "at": 0
+     },
+     {
+      "year": "手順2",
+      "label": "励起表で入力決定",
+      "sub": "D/T/JK各FFの必要入力を記入",
+      "tone": "sky",
+      "at": 1
+     },
+     {
+      "year": "手順3",
+      "label": "カルノー図で簡単化",
+      "sub": "最小積和形を導出 (パート3応用)",
+      "tone": "sky",
+      "at": 2
+     },
+     {
+      "year": "手順4",
+      "label": "回路図化・自己復帰確認",
+      "sub": "未使用状態の遷移も忘れず検証",
+      "tone": "sky",
       "at": 2
      }
     ]
@@ -1526,16 +1713,34 @@
       "desc": "前段出力をCLK接続。回路は最小だが遅延n・t_pdとグリッチが発生",
       "badge": "低速・省素子",
       "at": 0,
-      "beat": 1
+      "beat": 1,
+      "points": [
+       "前段出力をCLK接続。",
+       "回路は最小だが遅延n・t_pdとグリッチが発生"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "peach"
      },
      {
       "title": "同期カウンタ",
       "desc": "共通CLK接続。入力ゲートが必要だが遅延は1段分でグリッチなし",
       "badge": "高速・高信頼",
       "at": 2,
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "共通CLK接続。",
+       "入力ゲートが必要だが遅延は1段分でグリッチなし"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "非同期対同期の決定的な差",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1560,7 +1765,9 @@
    "data": {
     "statement": "任意のN状態を循環する回路がmod-Nカウンタ",
     "sub": "必要FF数: 2^m >= N を満たす最小の整数 m",
-    "at": 0
+    "at": 0,
+    "text": "任意のN状態を循環する回路がmod-Nカウンタ",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1646,16 +1853,32 @@
       "desc": "どの未使用状態から始まっても、有限クロック後に正規サイクルへ合流",
       "badge": "安全な設計",
       "at": 0,
-      "beat": 1
+      "beat": 1,
+      "points": [
+       "どの未使用状態から始まっても、有限クロック後に正規サイクルへ合流"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "peach"
      },
      {
       "title": "ロックアウト (Lockout)",
       "desc": "未使用状態だけで閉ループを形成し、リセットするまで正常動作不能",
       "badge": "要修正",
       "at": 2,
-      "beat": 2
+      "beat": 2,
+      "points": [
+       "未使用状態だけで閉ループを形成し、リセットするまで正常動作不能"
+      ],
+      "subtitle": "",
+      "metric": "",
+      "tone": "sky"
      }
-    ]
+    ],
+    "takeaway": {
+     "text": "自己復帰性の確認 (院試頻出)",
+     "tone": "mint"
+    }
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1689,19 +1912,31 @@
      {
       "label": "Up/Down切替",
       "detail": "制御信号で +1 / -1 を切替",
-      "at": 1
+      "at": 1,
+      "sublabel": "",
+      "tone": "peach",
+      "beat": 1
      },
      {
       "label": "プリセット (Load)",
       "detail": "任意の初期値を並列ロード",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "sky",
+      "beat": 1
      },
      {
       "label": "クリア (Clear)",
       "detail": "強制的に全ビットを0へ初期化",
-      "at": 2
+      "at": 2,
+      "sublabel": "",
+      "tone": "mint",
+      "beat": 1
      }
-    ]
+    ],
+    "rootLabel": "実用カウンタ機能",
+    "rootSublabel": "",
+    "rootTone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1779,7 +2014,9 @@
    "data": {
     "statement": "FFを1段通すごとに周波数は 1/2、n段で 1/(2^n)",
     "sub": "Frequency Divider (分周器) / mod-Nカウンタなら 1/N 分周",
-    "at": 0
+    "at": 0,
+    "text": "FFを1段通すごとに周波数は 1/2、n段で 1/(2^n)",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1863,7 +2100,9 @@
    "data": {
     "statement": "シフトレジスタにXOR帰還を加えた疑似乱数生成器",
     "sub": "LFSR (Linear Feedback Shift Register) / 通信・CRC・暗号に応用",
-    "at": 0
+    "at": 0,
+    "text": "シフトレジスタにXOR帰還を加えた疑似乱数生成器",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -1945,33 +2184,57 @@
      "主な用途"
     ],
     "rows": [
-     [
-      "基本・シフトレジスタ",
-      "最大 2^n",
-      "一時記憶・直並列変換・x2 / /2"
-     ],
-     [
-      "リングカウンタ",
-      "n",
-      "1ホットタイミング信号生成"
-     ],
-     [
-      "ジョンソンカウンタ",
-      "2n",
-      "グリッチなしデコード・分周"
-     ],
-     [
-      "非同期・同期カウンタ",
-      "2^n (mod-NはN)",
-      "計数・タイマー・分周"
-     ],
-     [
-      "LFSR (M系列)",
-      "最大 2^n - 1",
-      "疑似乱数・CRC・テスト生成"
-     ]
+     {
+      "problem": "基本・シフトレジスタ",
+      "mechanism": "最大 2^n",
+      "effect": "一時記憶・直並列変換・x2 / /2",
+      "tone": "sky",
+      "at": 0
+     },
+     {
+      "problem": "リングカウンタ",
+      "mechanism": "n",
+      "effect": "1ホットタイミング信号生成",
+      "tone": "sky",
+      "at": 0
+     },
+     {
+      "problem": "ジョンソンカウンタ",
+      "mechanism": "2n",
+      "effect": "グリッチなしデコード・分周",
+      "tone": "sky",
+      "at": 0
+     },
+     {
+      "problem": "非同期・同期カウンタ",
+      "mechanism": "2^n (mod-NはN)",
+      "effect": "計数・タイマー・分周",
+      "tone": "sky",
+      "at": 0
+     },
+     {
+      "problem": "LFSR (M系列)",
+      "mechanism": "最大 2^n - 1",
+      "effect": "疑似乱数・CRC・テスト生成",
+      "tone": "sky",
+      "at": 0
+     }
     ],
-    "at": 0
+    "at": 0,
+    "columns": [
+     "回路",
+     "状態数 (n bit)",
+     "主な用途"
+    ],
+    "rowsAt": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "synthesisPill": "レジスタ・カウンタ総まとめ",
+    "pillAt": 1
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -2000,7 +2263,9 @@
    "data": {
     "statement": "Q1: DFFでmod-5同期カウンタ (0->1->2->3->4->0) を設計せよ",
     "sub": "未使用状態 5, 6, 7 は don't-care。D2, D1, D0 と自己復帰性を求めよ",
-    "at": 0
+    "at": 0,
+    "text": "Q1: DFFでmod-5同期カウンタ (0->1->2->3->4->0) を設計せよ",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -2094,7 +2359,9 @@
    "data": {
     "statement": "Q2: 初期値0000の4bitジョンソンカウンタの状態遷移と状態数は？",
     "sub": "右シフト (D3=Q0', D2=Q3, D1=Q2, D0=Q1) で1周期を追跡せよ",
-    "at": 0
+    "at": 0,
+    "text": "Q2: 初期値0000の4bitジョンソンカウンタの状態遷移と状態数は？",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
@@ -2180,7 +2447,9 @@
    "data": {
     "statement": "数えるだけでなく、入力に応じて動きを変えたい。状態機械へ。パート8",
     "sub": "次回: パート8 有限状態機械 (FSM / ムーア型・ミーリー型)",
-    "at": 0
+    "at": 0,
+    "text": "数えるだけでなく、入力に応じて動きを変えたい。状態機械へ。パート8",
+    "tone": "sky"
    },
    "startFrame": 0,
    "durationFrames": 0,
