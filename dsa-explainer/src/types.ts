@@ -189,7 +189,8 @@ export type SceneTemplateType =
   | "BruteCount"
   | "SearchHook"
   | "NumeralCompare"
-  | "ArrayStrip";
+  | "ArrayStrip"
+  | "TreeDiagram";
 
 export interface SceneItem {
   id: string;

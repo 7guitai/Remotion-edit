@@ -32,6 +32,7 @@ import { AnatomyBox } from "./templates/AnatomyBox";
 import { PioneerProfile } from "./templates/PioneerProfile";
 import { SummaryTable } from "./templates/SummaryTable";
 import { ArrayStrip, ArrayStripData, SearchHook, SearchHookData, NumeralCompare, NumeralCompareData, BruteCount, BruteCountData, BigStatement, BigStatementData, StepTrace, StepTraceData, Timeline, TimelineData } from "./templates/ChunkTemplates";
+import { TreeDiagram, TreeDiagramData } from "./templates/TreeDiagram";
 
 const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
   const frame = useCurrentFrame();
@@ -109,6 +110,8 @@ const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
         return <BigStatement data={scene.data as unknown as BigStatementData} narration={scene.narration} />;
       case "Timeline":
         return <Timeline data={scene.data as unknown as TimelineData} narration={scene.narration} />;
+      case "TreeDiagram":
+        return <TreeDiagram data={scene.data as unknown as TreeDiagramData} narration={scene.narration} />;
       case "ArrayStrip":
         return <ArrayStrip data={scene.data as unknown as ArrayStripData} narration={scene.narration} />;
       case "SearchHook":
