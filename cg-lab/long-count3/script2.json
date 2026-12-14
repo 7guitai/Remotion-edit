@@ -1,0 +1,1262 @@
+{
+ "title": "数で勝負！第3弾",
+ "voices": {
+  "z": {
+   "name": "ずんだもん",
+   "speaker": 3,
+   "speed": 1.3,
+   "pitch": 0.0,
+   "intonation": 1.3
+  },
+  "m": {
+   "name": "四国めたん",
+   "speaker": 2,
+   "speed": 1.27,
+   "pitch": 0.0,
+   "intonation": 1.2
+  }
+ },
+ "lines": [
+  {
+   "id": "c01",
+   "who": "m",
+   "emo": "normal",
+   "text": "ずんだもん、クイズよ。逆さにした紙コップに板をのせて、60kgの鉄をのせるの。",
+   "speech": "ずんだもんクイズよ。逆さにした紙コップに板をのせて60キロの鉄をのせるの。",
+   "slide": {
+    "type": "question",
+    "q": "紙コップ何個で\n60kgを\n支えられる？"
+   },
+   "demo": {
+    "src": "cups",
+    "from": 0.0,
+    "to": 0.2,
+    "rate": 0.0457,
+    "quiet": true
+   },
+   "se": [
+    "quiz_q"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c02",
+   "who": "z",
+   "emo": "wink",
+   "text": "紙コップなんて、指でつぶせるのだ。100個はいるのだ！",
+   "speech": "紙コップなんて指でつぶせるのだ。100個はいるのだ！",
+   "slide": null,
+   "demo": {
+    "src": "cups",
+    "from": 0.2,
+    "to": 0.28,
+    "rate": 0.0245,
+    "quiet": true
+   },
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c03",
+   "who": "m",
+   "emo": "happy",
+   "text": "1個だと、一瞬でグシャッ。",
+   "speech": "いっこだと一瞬でグシャッ。",
+   "slide": {
+    "type": "big",
+    "value": "1個 ×",
+    "note": "のせた瞬間に、グシャッ",
+    "at": 0.3
+   },
+   "demo": {
+    "src": "cups",
+    "from": 0.0,
+    "to": 1.85,
+    "rate": 0.6
+   },
+   "se": [],
+   "fx": [
+    "zoom"
+   ],
+   "pop": null,
+   "fxat": 0.3,
+   "pre": 0.5,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c04",
+   "who": "z",
+   "emo": "alert",
+   "text": "やっぱり弱いのだ！ じゃあ何個いるのだ！？",
+   "speech": "やっぱり弱いのだ！ じゃあなんこいるのだ！？",
+   "slide": {
+    "type": "big",
+    "value": "？個",
+    "note": "60kgを支えるには？"
+   },
+   "demo": {
+    "src": "cups",
+    "from": 0.8,
+    "to": 1.85,
+    "rate": 0.3968,
+    "quiet": true
+   },
+   "se": [
+    "shock"
+   ],
+   "fx": [
+    "shake",
+    "lines"
+   ],
+   "pop": "何個！？",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c05",
+   "who": "m",
+   "emo": "think",
+   "text": "もう1問。ビー玉が1秒ごとに2倍に増えたら、何秒でコップからあふれる？",
+   "speech": "もう1問。ビー玉が1秒ごとに2倍に増えたら何秒でコップからあふれる？",
+   "slide": {
+    "type": "question",
+    "q": "ビー玉が1秒ごとに2倍\n何秒で\nあふれる？"
+   },
+   "demo": {
+    "src": "marbles",
+    "from": 0.0,
+    "to": 0.75,
+    "rate": 0.1702,
+    "quiet": true
+   },
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c06",
+   "who": "z",
+   "emo": "happy",
+   "text": "数で勝負の第3弾！ 今度こそ2問とも当てて、ずんだ餅をおごってもらうのだ！",
+   "speech": "数で勝負の第3弾！ 今度こそ2問とも当ててずんだもちをおごってもらうのだ！",
+   "slide": {
+    "type": "title",
+    "title": "数で勝負！ 第3弾",
+    "sub": "紙コップとビー玉で、3DCGの実験"
+   },
+   "demo": null,
+   "se": [
+    "jajan"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c07",
+   "who": "m",
+   "emo": "normal",
+   "text": "では1問目。",
+   "speech": "では1問目。",
+   "slide": {
+    "type": "chapter",
+    "no": 1,
+    "title": "紙コップ何個で60kgを支える？"
+   },
+   "demo": null,
+   "se": [
+    "switch"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c08",
+   "who": "m",
+   "emo": "think",
+   "text": "1個はダメだった。ずんだもん、何個だと思う？",
+   "speech": "いっこはダメだった。ずんだもんなんこだと思う？",
+   "slide": {
+    "type": "question",
+    "q": "60kgを支えるには\n紙コップ何個？"
+   },
+   "demo": {
+    "src": "cups",
+    "from": 1.0,
+    "to": 1.85,
+    "rate": 0.3088,
+    "quiet": true
+   },
+   "se": [
+    "quiz_q"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c09",
+   "who": "z",
+   "emo": "wink",
+   "text": "うーん……10個！ 10個あれば絶対大丈夫なのだ！",
+   "speech": "うーん、、じゅっこ！ じゅっこあれば絶対大丈夫なのだ！",
+   "slide": null,
+   "demo": "keep",
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c10",
+   "who": "m",
+   "emo": "think",
+   "text": "じゃあ、2個から。",
+   "speech": "じゃあにこから。",
+   "slide": {
+    "type": "big",
+    "value": "2個 …",
+    "note": "60kgをのせると…"
+   },
+   "demo": {
+    "src": "cups",
+    "from": 1.917,
+    "to": 1.922,
+    "rate": 0.0062,
+    "quiet": true
+   },
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c11",
+   "who": "z",
+   "emo": "question",
+   "text": "……グシャッてなったのだ！",
+   "speech": "グシャッてなったのだ！",
+   "slide": {
+    "type": "big",
+    "value": "2個 ×",
+    "note": "一瞬で、グシャッ",
+    "at": 0.3
+   },
+   "demo": {
+    "src": "cups",
+    "from": 1.922,
+    "to": 3.95,
+    "rate": 0.8,
+    "quiet": true
+   },
+   "se": [],
+   "fx": [],
+   "pop": "グシャッ！",
+   "fxat": 0.3,
+   "pre": 0.5,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c12",
+   "who": "m",
+   "emo": "think",
+   "text": "3個だと……スローで見てみましょう。",
+   "speech": "さんこだと、、スローで見てみましょう。",
+   "slide": {
+    "type": "big",
+    "value": "3個 …",
+    "note": "スローで見ると…"
+   },
+   "demo": {
+    "src": "cups",
+    "from": 4.0,
+    "to": 4.005,
+    "rate": 0.0025,
+    "quiet": true
+   },
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c13",
+   "who": "z",
+   "emo": "alert",
+   "text": "耐えてる……耐えてるのだ……！",
+   "speech": "耐えてる、、耐えてるのだ、、！",
+   "slide": null,
+   "demo": {
+    "src": "cups",
+    "from": 4.005,
+    "to": 5.28,
+    "rate": 0.5,
+    "quiet": true,
+    "slow": true
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [
+    "lines"
+   ],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c14",
+   "who": "z",
+   "emo": "alert",
+   "text": "ああっ、つぶれたのだー！",
+   "speech": "ああっ！ つぶれたのだあー！",
+   "slide": {
+    "type": "big",
+    "value": "3個 ×",
+    "note": "しばらく耐えて、グシャッ",
+    "at": 0.25
+   },
+   "demo": {
+    "src": "cups",
+    "from": 5.28,
+    "to": 7.45,
+    "rate": 0.7,
+    "slow": true
+   },
+   "se": [],
+   "fx": [
+    "zoom",
+    "shake"
+   ],
+   "pop": "グシャッ！",
+   "fxat": 0.25,
+   "pre": 0.5,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c15",
+   "who": "m",
+   "emo": "think",
+   "text": "そして4個……",
+   "speech": "そしてよんこ、、",
+   "slide": {
+    "type": "big",
+    "value": "4個 …",
+    "note": "これでどうだ"
+   },
+   "demo": {
+    "src": "cups",
+    "from": 7.5,
+    "to": 7.505,
+    "rate": 0.0059,
+    "quiet": true
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c16",
+   "who": "z",
+   "emo": "alert",
+   "text": "のった……！",
+   "speech": "のった、、！",
+   "slide": null,
+   "demo": {
+    "src": "cups",
+    "from": 7.505,
+    "to": 8.5,
+    "rate": 0.5,
+    "quiet": true,
+    "slow": true
+   },
+   "se": [],
+   "fx": [
+    "lines"
+   ],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c17",
+   "who": "z",
+   "emo": "happy",
+   "text": "耐えたのだー！！",
+   "speech": "耐えたのだあー！！",
+   "slide": {
+    "type": "big",
+    "value": "4個 ○",
+    "note": "60kgを支えた！"
+   },
+   "demo": {
+    "src": "cups",
+    "from": 8.5,
+    "to": 11.5,
+    "rate": 1.0
+   },
+   "se": [
+    "@end:correct"
+   ],
+   "fx": [
+    "zoom",
+    "lines"
+   ],
+   "pop": "耐えた！！",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c18",
+   "who": "m",
+   "emo": "happy",
+   "text": "10個もいらなかったわね。ずんだもんの読み、今回もあやしいわ。",
+   "speech": "じゅっこもいらなかったわね。ずんだもんの読み今回もあやしいわ。",
+   "slide": null,
+   "demo": {
+    "src": "cups",
+    "from": 11.5,
+    "to": 15.0,
+    "rate": 0.8
+   },
+   "se": [
+    "tsukkomi"
+   ],
+   "fx": [
+    "shake"
+   ],
+   "pop": "あやしい！",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c19",
+   "who": "m",
+   "emo": "normal",
+   "text": "この紙コップは、真上から押すと、1個で約18kgまで耐えられるの。",
+   "speech": "この紙コップは真上から押すといっこでやく18キロまで耐えられるの。",
+   "slide": {
+    "type": "formula",
+    "f": "紙コップ1個 ≒ 18kgまで",
+    "note": "真上から、まっすぐ押したとき"
+   },
+   "demo": null,
+   "se": [
+    "shakin"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c20",
+   "who": "m",
+   "emo": "normal",
+   "text": "3個だと1個あたり20kg。だからつぶれた。\n4個なら1個あたり15kg。だから耐えたのよ。",
+   "speech": "さんこだといっこあたり20キロ。だからつぶれた。よんこならいっこあたり15キロ。だから耐えたのよ。",
+   "slide": {
+    "type": "twobox",
+    "a": [
+     "3個",
+     "1個あたり 20kg ×"
+    ],
+    "b": [
+     "4個",
+     "1個あたり 15kg ○"
+    ]
+   },
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c21",
+   "who": "z",
+   "emo": "question",
+   "text": "でも紙コップって、指でつまむとすぐへこむのだ？",
+   "speech": "でも紙コップって指でつまむとすぐへこむのだ？",
+   "slide": null,
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c22",
+   "who": "m",
+   "emo": "normal",
+   "text": "横から押すと弱いの。でも真上から押すと、\n力がぐるっと一周の壁に分かれるのよ。",
+   "speech": "横から押すと弱いの。でも真上から押すと力がぐるっと一周の壁に分かれるのよ。",
+   "slide": {
+    "type": "twobox",
+    "a": [
+     "横から",
+     "1か所に力 → へこむ"
+    ],
+    "b": [
+     "真上から",
+     "壁ぜんたいで支える"
+    ]
+   },
+   "demo": {
+    "src": "cups",
+    "from": 8.6,
+    "to": 11.0,
+    "rate": 0.4,
+    "quiet": true
+   },
+   "se": [
+    "hirameki"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c23",
+   "who": "m",
+   "emo": "normal",
+   "text": "ただし、壁がどこか1か所でも曲がると、一気につぶれる。\nこれを「座屈」というの。",
+   "speech": "ただし壁がどこか1か所でも曲がると一気につぶれる。これをざくつというの。",
+   "slide": {
+    "type": "formula",
+    "f": "座屈（ざくつ）",
+    "note": "がまんしていた壁が、一気に折れること"
+   },
+   "demo": {
+    "src": "cups",
+    "from": 5.2,
+    "to": 5.9,
+    "rate": 0.1788,
+    "quiet": true,
+    "slow": true
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c24",
+   "who": "z",
+   "emo": "hirameki",
+   "text": "3個のとき、しばらく耐えてから一気につぶれたのは、それなのだ！",
+   "speech": "さんこのときしばらく耐えてから一気につぶれたのはそれなのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "hirameki"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c25",
+   "who": "m",
+   "emo": "happy",
+   "text": "そう。空き缶も同じ。上に人が立てるくらい強いけど、\n横を指でつつくと、一瞬でぺしゃんこよ。",
+   "speech": "そう。空き缶も同じ。上に人が立てるくらい強いけど横を指でつつくと一瞬でぺしゃんこよ。",
+   "slide": {
+    "type": "formula",
+    "f": "空き缶に乗れる → 横をつつくと一気につぶれる",
+    "note": "どちらも「座屈」"
+   },
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c26",
+   "who": "z",
+   "emo": "question",
+   "text": "こわいのだ……乗ってるときは、絶対つつかないのだ。",
+   "speech": "こわいのだ、、乗ってるときは絶対つつかないのだ。",
+   "slide": null,
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 紙コップ何個で60kgを支える？"
+  },
+  {
+   "id": "c27",
+   "who": "m",
+   "emo": "normal",
+   "text": "2問目。ビー玉が1秒ごとに2倍。",
+   "speech": "2問目。ビー玉が1秒ごとに2倍。",
+   "slide": {
+    "type": "chapter",
+    "no": 2,
+    "title": "ビー玉が1秒ごとに2倍、何秒であふれる？"
+   },
+   "demo": null,
+   "se": [
+    "switch"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c28",
+   "who": "m",
+   "emo": "think",
+   "text": "コップは約400ml。0秒で1個、1秒で2個、2秒で4個。\n何秒であふれると思う？",
+   "speech": "コップはやく400ミリリットル。0秒でいっこ。1秒でにこ。2秒でよんこ。何秒であふれると思う？",
+   "slide": {
+    "type": "question",
+    "q": "0秒 1個 → 1秒 2個 → …\n何秒であふれる？"
+   },
+   "demo": {
+    "src": "marbles",
+    "from": 0.0,
+    "to": 0.75,
+    "rate": 0.1116,
+    "quiet": true
+   },
+   "se": [
+    "quiz_q"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c29",
+   "who": "z",
+   "emo": "wink",
+   "text": "2倍なんて、ちょっとずつなのだ。……30秒！",
+   "speech": "2倍なんてちょっとずつなのだ。、、30秒！",
+   "slide": null,
+   "demo": "keep",
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c30",
+   "who": "m",
+   "emo": "think",
+   "text": "じゃあ、見てみましょう。",
+   "speech": "じゃあ見てみましょう。",
+   "slide": {
+    "type": "big",
+    "value": "スタート …",
+    "note": "1秒ごとに2倍"
+   },
+   "demo": {
+    "src": "marbles",
+    "from": 0.0,
+    "to": 6.9,
+    "rate": 0.62
+   },
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c31",
+   "who": "z",
+   "emo": "wink",
+   "text": "2個、4個、8個……まだ底のほうなのだ。余裕なのだ！",
+   "speech": "にこ、よんこ、はっこ、、まだ底のほうなのだ。余裕なのだ！",
+   "slide": null,
+   "demo": "keep",
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c32",
+   "who": "z",
+   "emo": "alert",
+   "text": "16個、32個、64個……あれ、急にふえてきたのだ！",
+   "speech": "じゅうろっこ、さんじゅうにこ、ろくじゅうよんこ、、あれ？ 急にふえてきたのだ！",
+   "slide": null,
+   "demo": "keep",
+   "se": [],
+   "fx": [
+    "lines"
+   ],
+   "pop": "急に！？",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c33",
+   "who": "m",
+   "emo": "think",
+   "text": "そして7秒……",
+   "speech": "そして7秒、、",
+   "slide": {
+    "type": "big",
+    "value": "7秒 …",
+    "note": "128個"
+   },
+   "demo": {
+    "src": "marbles",
+    "from": 6.92,
+    "to": 7.9,
+    "rate": 0.5,
+    "quiet": true,
+    "slow": true
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c34",
+   "who": "z",
+   "emo": "alert",
+   "text": "あふれたのだー！！",
+   "speech": "あふれたのだあー！！",
+   "slide": {
+    "type": "big",
+    "value": "7秒 ○",
+    "note": "128個で、あふれた！"
+   },
+   "demo": {
+    "src": "marbles",
+    "from": 7.9,
+    "to": 9.8,
+    "rate": 0.6,
+    "slow": true
+   },
+   "se": [
+    "@end:correct"
+   ],
+   "fx": [
+    "zoom",
+    "lines"
+   ],
+   "pop": "あふれた！！",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c35",
+   "who": "m",
+   "emo": "happy",
+   "text": "8秒では256個。お盆がビー玉だらけね。",
+   "speech": "8秒では256個。お盆がビー玉だらけね。",
+   "slide": null,
+   "demo": {
+    "src": "marbles",
+    "from": 9.9,
+    "to": 14.6,
+    "rate": 1.0
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c36",
+   "who": "z",
+   "emo": "question",
+   "text": "30秒どころか、7秒だったのだ……",
+   "speech": "30秒どころか7秒だったのだ、、",
+   "slide": null,
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c37",
+   "who": "m",
+   "emo": "normal",
+   "text": "ポイントは6秒のとき。64個で、コップはまだ6割ちょっとだったでしょ？",
+   "speech": "ポイントは6秒のとき。ろくじゅうよんこでコップはまだ6割ちょっとだったでしょ？",
+   "slide": {
+    "type": "twobox",
+    "a": [
+     "6秒",
+     "64個 まだ6割"
+    ],
+    "b": [
+     "7秒",
+     "128個 あふれた"
+    ]
+   },
+   "demo": {
+    "src": "marbles",
+    "from": 6.7,
+    "to": 6.705,
+    "rate": 0.0012,
+    "quiet": true
+   },
+   "se": [
+    "hirameki"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c38",
+   "who": "z",
+   "emo": "alert",
+   "text": "「まだ余裕なのだ」と思った1秒後に、あふれたのだ！",
+   "speech": "まだ余裕なのだと思った1秒後にあふれたのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "shock"
+   ],
+   "fx": [],
+   "pop": "1秒後！？",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c39",
+   "who": "m",
+   "emo": "normal",
+   "text": "2倍ずつふえるものは、いっぱいになる1つ前でも、\nまだ半分くらいなの。",
+   "speech": "2倍ずつふえるものはいっぱいになる1つ前でもまだ半分くらいなの。",
+   "slide": {
+    "type": "formula",
+    "f": "いっぱいの1つ前 ＝ まだ半分",
+    "note": "2倍ずつふえるものの、こわいところ"
+   },
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c40",
+   "who": "m",
+   "emo": "think",
+   "text": "たとえば厚さ0.1mmの紙を、42回折れたとすると、\n月まで届く計算よ。",
+   "speech": "たとえば厚さ0.1ミリの紙を42回折れたとすると月まで届く計算よ。",
+   "slide": {
+    "type": "formula",
+    "f": "0.1mm を 2倍×42回 ≒ 44万km",
+    "note": "月までの距離は 約38万km"
+   },
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c41",
+   "who": "z",
+   "emo": "alert",
+   "text": "月まで！？ そんなのウソなのだ！",
+   "speech": "月まで！？ そんなのウソなのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "shock"
+   ],
+   "fx": [
+    "shake"
+   ],
+   "pop": "月まで！？",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c42",
+   "who": "m",
+   "emo": "happy",
+   "text": "計算では本当よ。実際の紙は、そんなに折れないけどね。",
+   "speech": "計算では本当よ。実際の紙はそんなに折れないけどね。",
+   "slide": null,
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c43",
+   "who": "z",
+   "emo": "wink",
+   "text": "ひらめいたのだ！ ずんだ餅を1日1個から、毎日2倍もらうのだ！",
+   "speech": "ひらめいたのだ！ ずんだもちを1日いっこから毎日2倍もらうのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "hirameki"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c44",
+   "who": "m",
+   "emo": "think",
+   "text": "30日目には、その日だけで5億個以上よ。",
+   "speech": "30日目にはその日だけで5億個以上よ。",
+   "slide": {
+    "type": "formula",
+    "f": "30日目 ＝ 2を29回かける ≒ 5億3687万個",
+    "note": "1日目 1個 → 2日目 2個 → …"
+   },
+   "demo": null,
+   "se": [
+    "shakin"
+   ],
+   "fx": [],
+   "pop": "5億個！？",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c45",
+   "who": "z",
+   "emo": "question",
+   "text": "……さすがに食べきれないのだ。",
+   "speech": "さすがに食べきれないのだ。",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "manuke"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 ビー玉が1秒ごとに2倍、何秒であふれる？"
+  },
+  {
+   "id": "c46",
+   "who": "m",
+   "emo": "happy",
+   "text": "まとめ！ 紙コップは4個で60kgを支えたわ。",
+   "speech": "まとめ！ 紙コップはよんこで60キロを支えたわ。",
+   "slide": {
+    "type": "summary",
+    "items": [
+     "紙コップは4個で60kgを支えた（1個 約18kgまで）",
+     "真上からは強い。でも座屈すると一気につぶれる",
+     "ビー玉は7秒（128個）であふれた",
+     "2倍ずつふえるものは、1つ前でもまだ半分くらい"
+    ],
+    "n": 1
+   },
+   "demo": null,
+   "se": [
+    "switch"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c47",
+   "who": "m",
+   "emo": "normal",
+   "text": "真上からは強いけど、座屈すると一気につぶれる。",
+   "speech": "真上からは強いけどざくつすると一気につぶれる。",
+   "slide": {
+    "type": "summary",
+    "items": [
+     "紙コップは4個で60kgを支えた（1個 約18kgまで）",
+     "真上からは強い。でも座屈すると一気につぶれる",
+     "ビー玉は7秒（128個）であふれた",
+     "2倍ずつふえるものは、1つ前でもまだ半分くらい"
+    ],
+    "n": 2,
+    "cont": true
+   },
+   "demo": null,
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c48",
+   "who": "z",
+   "emo": "happy",
+   "text": "ビー玉は7秒であふれたのだ！",
+   "speech": "ビー玉は7秒であふれたのだ！",
+   "slide": {
+    "type": "summary",
+    "items": [
+     "紙コップは4個で60kgを支えた（1個 約18kgまで）",
+     "真上からは強い。でも座屈すると一気につぶれる",
+     "ビー玉は7秒（128個）であふれた",
+     "2倍ずつふえるものは、1つ前でもまだ半分くらい"
+    ],
+    "n": 3,
+    "cont": true
+   },
+   "demo": null,
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c49",
+   "who": "m",
+   "emo": "normal",
+   "text": "2倍ずつふえるものは、1つ前でもまだ半分くらい。",
+   "speech": "2倍ずつふえるものは1つ前でもまだ半分くらい。",
+   "slide": {
+    "type": "summary",
+    "items": [
+     "紙コップは4個で60kgを支えた（1個 約18kgまで）",
+     "真上からは強い。でも座屈すると一気につぶれる",
+     "ビー玉は7秒（128個）であふれた",
+     "2倍ずつふえるものは、1つ前でもまだ半分くらい"
+    ],
+    "n": 4,
+    "cont": true
+   },
+   "demo": null,
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c50",
+   "who": "m",
+   "emo": "think",
+   "text": "で、ずんだもんの予想は10個と30秒。",
+   "speech": "でずんだもんの予想はじゅっこと30秒。",
+   "slide": {
+    "type": "big",
+    "value": "2問とも ×",
+    "note": "10個 → 4個 ／ 30秒 → 7秒"
+   },
+   "demo": null,
+   "se": [
+    "tsukkomi"
+   ],
+   "fx": [],
+   "pop": "2問とも外れ！",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c51",
+   "who": "z",
+   "emo": "question",
+   "text": "……ずんだ餅、今日は1個でいいのだ。倍々はこわいのだ。",
+   "speech": "ずんだもち今日はいっこでいいのだ。倍々はこわいのだ。",
+   "slide": {
+    "type": "big",
+    "value": "ずんだ餅 ×1",
+    "note": "……1個だけでいいのだ"
+   },
+   "demo": null,
+   "se": [
+    "manuke"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c52",
+   "who": "m",
+   "emo": "happy",
+   "text": "えらいわね。じゃあ1個だけよ。",
+   "speech": "えらいわね。じゃあいっこだけよ。",
+   "slide": {
+    "type": "big",
+    "value": "ずんだ餅 ×1 ○",
+    "note": "えらいわね"
+   },
+   "demo": null,
+   "se": [
+    "kira"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c53",
+   "who": "z",
+   "emo": "happy",
+   "text": "やったのだー！",
+   "speech": "やったのだあー！",
+   "slide": null,
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": "やった！",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c54",
+   "who": "m",
+   "emo": "happy",
+   "text": "みんなは何個、何秒だと思った？ コメントで教えてね。",
+   "speech": "みんなはなんこ何秒だと思った？ コメントで教えてね。",
+   "slide": {
+    "type": "question",
+    "q": "何個・何秒だと思った？\nコメント欄で教えて！"
+   },
+   "demo": null,
+   "se": [
+    "kira"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c55",
+   "who": "z",
+   "emo": "happy",
+   "text": "チャンネル登録もよろしくなのだ！",
+   "speech": "チャンネル登録もよろしくなのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "@end:chanchan"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  }
+ ]
+}
