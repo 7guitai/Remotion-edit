@@ -1,0 +1,1502 @@
+{
+ "id": "seikotsu-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "予約しても毎回俺だけ「今日も揉まない」で帰す整骨院→怒って出ていった翌日、シャッターの張り紙には...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "揉まない院長"
+ ],
+ "voice": {
+  "speaker": 11,
+  "speed": 1.3,
+  "name": "玄野武宏"
+ },
+ "voiceNames": [
+  "青山龍星"
+ ],
+ "bgm": {
+  "file": "kuchibue.mp3",
+  "title": "口笛は遠くへ",
+  "credit": "稿屋 隆",
+  "page": "https://opentracks.com/bgm/detail/55",
+  "opentracks": 55
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "sm3",
+  "type": "man-40s",
+  "others": [
+   "sk"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "あんたは\n今日も揉まない",
+  "other": "sk_sensei.png",
+  "hero": "sm3_angry.png",
+  "propW": 320,
+  "hook": "翌日、シャッターの張り紙に…",
+  "label": "予約しても毎回",
+  "bg": "yellow"
+ },
+ "description": "48歳、脱サラして来月うどん屋を開く俺。仕込みで腰を痛めて駆け込んだ整骨院の院長は、予約しても毎回俺だけ「今日も揉まない」。開店5日前に怒鳴って飛び出した翌日、シャッターに貼られていた一枚の張り紙とは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "整骨院",
+  "うどん屋",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたは\n今日も揉まない",
+   "speech": "あんたは今日ももまない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sk_sensei.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "anim": "none",
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.75,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 290,
+     "y": 1050,
+     "size": 308
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n俺だけ！？",
+   "speech": "えっ…またおれだけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 795.36,
+     "y": 630,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "48歳\n脱サラした俺",
+   "speech": "よんじゅうはっさい、だつさらしたおれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 692,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "来月1日 ついに\n念願のうどん屋を開く",
+   "speech": "らいげつついたち ついに念願のうどん屋を開く",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_udon.png",
+     "x": 540,
+     "y": 900,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "enter": "pop",
+     "srcW": 666,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "退職金も貯金も\n全部つぎ込んだ大勝負",
+   "speech": "たいしょくきんも貯金も全部つぎ込んだ大勝負",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_smile.png",
+     "x": 540,
+     "y": 540,
+     "w": 795,
+     "srcW": 692,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに仕込みで\n腰を痛めた",
+   "speech": "なのにしこみで腰を痛めた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "camera": "shake",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "立つのもやっとで\n近所の整骨院へ",
+   "speech": "立つのもやっとで近所のせいこついんへ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "開店まであと2週間\n頼みます！",
+   "speech": "開店まであと2週間頼みます！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.2,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ところが初日から\nおかしな対応だった",
+   "speech": "ところが初日からおかしな対応だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 600,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sk_sensei.png",
+     "x": 540,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたは\n揉まないでおく",
+   "speech": "あんたはもまないでおく",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_sensei.png",
+     "x": 540,
+     "y": 600,
+     "w": 623,
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.8,
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "電気を5分当てて\n軽い体操だけで終了",
+   "speech": "電気を5分当てて軽い体操だけで終了",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "なのに隣のベッドでは\n30分しっかり揉む",
+   "speech": "なのに隣のベッドでは30分しっかりもむ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_sejutsu.png",
+     "x": 540,
+     "y": 880,
+     "w": 720,
+     "outline": false,
+     "keep": true,
+     "srcW": 985,
+     "char": false
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "俺には毎回\n指一本触れない",
+   "speech": "おれには毎回指一本触れない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 795,
+     "srcW": 692,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 794.4,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "腰が重いんです\n少し揉んでくださいよ",
+   "speech": "腰が重いんです少しもんでくださいよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 795.36,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今揉んだら終わりだ\n今日はここまで",
+   "speech": "今もんだら終わりだ今日はここまで",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_sensei.png",
+     "x": 540,
+     "y": 600,
+     "w": 623,
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.85,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "同じ料金で\n毎回10分で帰される",
+   "speech": "同じ料金で毎回10分で帰される",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 795,
+     "srcW": 692,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "開店まであと5日\n焦りは限界だった",
+   "speech": "開店まであと5日焦りは限界だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたは\n今日も揉まない",
+   "speech": "あんたは今日ももまない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_sensei.png",
+     "x": 540,
+     "y": 600,
+     "w": 623,
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.75,
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "俺の堪忍袋の緒が\nついに切れた",
+   "speech": "おれのかんにんぶくろの緒がついに切れた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 795,
+     "srcW": 692,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ふざけるな！\n何なんだあんたは！",
+   "speech": "ふざけるな！何なんだあんたは！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 795,
+     "srcW": 692,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "camera": "shake",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.6,
+   "pitch": 0.06,
+   "shot": "anger"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "金だけ取って\n俺の腰は後回しか！",
+   "speech": "金だけ取っておれの腰は後回しか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 795,
+     "srcW": 692,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "intonation": 1.5,
+   "pitch": 0.05,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 437
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "俺の人生が\n懸かってるんだよ！",
+   "speech": "おれの人生が懸かってるんだよ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 795,
+     "srcW": 692,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#b3121b",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "pitch": 0.06,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 437
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "院内が\n一瞬で凍りついた",
+   "speech": "院内が一瞬で凍りついた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 600,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sk_sensei.png",
+     "x": 540,
+     "y": 920,
+     "w": 560,
+     "keep": true,
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "bgBlur": true,
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……いや\n待て",
+   "speech": "……いや待て",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_sensei.png",
+     "x": 540,
+     "y": 600,
+     "w": 623,
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "speaker": 13,
+   "intonation": 0.9,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう二度と\n来ない！",
+   "speech": "もう二度と来ない！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 795,
+     "srcW": 692,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ドアを乱暴に閉め\n外へ飛び出した",
+   "speech": "ドアを乱暴に閉め外へ飛び出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 760,
+     "y": 960,
+     "w": 480,
+     "keep": true,
+     "enter": "none",
+     "srcW": 694,
+     "char": true
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日\n回数券を払い戻しに",
+   "speech": "翌日かいすうけんを払い戻しに",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "シャッターに\n1枚の張り紙",
+   "speech": "シャッターにいちまいの張り紙",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "sk_shutter.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 880,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "当面\n19時で閉めます",
+   "speech": "当面じゅうくじで閉めます",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 780,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "sk_shutter.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "炎症の強い腰痛に効く\n新技術を習うため",
+   "speech": "えんしょうの強い腰痛に効く新技術を習うため",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 840,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "sk_shutter.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "揉むと楽でも\n直後に悪化する恐れ",
+   "speech": "もむと楽でも直後に悪化する恐れ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "sk_shutter.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎晩 師匠の院へ\n無痛施術を習っています",
+   "speech": "毎晩 ししょうの院へ無痛せじゅつを習っています",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_hari.png",
+     "x": 540,
+     "y": 820,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 820,
+     "char": false
+    }
+   ],
+   "bg": "sk_shutter.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "……っ！",
+   "speech": "……っ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "flash": true,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 438
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "悪化させないため\nあえて揉まなかった",
+   "speech": "悪化させないためあえてもまなかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 600,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sk_sensei.png",
+     "x": 540,
+     "y": 900,
+     "w": 600,
+     "keep": true,
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "bgBlur": true,
+   "past": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店を早く閉めて\n毎晩勉強してくれていた",
+   "speech": "店を早く閉めて毎晩勉強してくれていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "hold": 0.3,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 438
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "開いたばかりの扉を\n勢いよく開けた",
+   "speech": "開いたばかりの扉を勢いよく開けた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 300,
+     "y": 980,
+     "w": 440,
+     "keep": true,
+     "enter": "none",
+     "srcW": 694,
+     "char": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.4
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "先生 昨日は\nすみませんでした！",
+   "speech": "先生 昨日はすみませんでした！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 560,
+     "keep": true,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 719.2,
+     "y": 1050,
+     "size": 110
+    }
+   ],
+   "intonation": 0.9,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "……いいんだ\n黙ってた俺が悪い",
+   "speech": "……いいんだ黙ってたおれが悪い",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sk_sensei.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.15,
+   "speed": 1.1,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "昨夜やっと掴んだぞ\nさあ 横になれ",
+   "speech": "昨夜やっと掴んだぞさあ 横になれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_sensei.png",
+     "x": 540,
+     "y": 600,
+     "w": 623,
+     "anim": "nod",
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.2,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "初めて受けた\n不思議なほど軽い施術",
+   "speech": "初めて受けた不思議なほど軽いせじゅつ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_sejutsu.png",
+     "x": 540,
+     "y": 880,
+     "w": 720,
+     "outline": false,
+     "keep": true,
+     "srcW": 985,
+     "char": false
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "sparkle",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "嘘のように腰が伸び\n仕込みに戻れた",
+   "speech": "嘘のように腰が伸びしこみに戻れた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そして迎えた\n開店初日",
+   "speech": "そして迎えた開店初日",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_udon.png",
+     "x": 540,
+     "y": 900,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 666,
+     "char": false
+    }
+   ],
+   "bg": "bg_town_evening.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "朝から行列ができ\n夜まで立ち切れた",
+   "speech": "朝から行列ができ夜まで立ち切れた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 795.36,
+     "y": 630,
+     "size": 130
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日 暖簾を下ろし\n整骨院へ走った",
+   "speech": "翌日 のれんを下ろしせいこついんへ走った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_laugh.png",
+     "x": 300,
+     "y": 980,
+     "w": 440,
+     "keep": true,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "先生！\n無事に開店できました！",
+   "speech": "先生！無事に開店できました！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "intonation": 1.4,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "おう 聞いたぞ\nだがな",
+   "speech": "おう 聞いたぞだがな",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_sensei.png",
+     "x": 540,
+     "y": 600,
+     "w": 623,
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.1,
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あんたは\n今日も揉まない",
+   "speech": "あんたは今日ももまない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_sensei.png",
+     "x": 540,
+     "y": 600,
+     "w": 623,
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "speaker": 13,
+   "intonation": 1.0,
+   "bgBlur": true,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…先生？",
+   "speech": "えっ…先生？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 798,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 795.36,
+     "y": 630,
+     "size": 110
+    }
+   ],
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "その代わり今夜は\nうどん食わせてくれ",
+   "speech": "その代わり今夜はうどん食わせてくれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "sk_sensei.png",
+     "x": 540,
+     "y": 600,
+     "w": 623,
+     "anim": "nod",
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "speaker": 13,
+   "intonation": 1.25,
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 820,
+     "size": 130,
+     "at": 0.15
+    }
+   ],
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "揉まないは\n夢を守る言葉だった",
+   "speech": "もまないは夢を守る言葉だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/sm3_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 694,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "sk_sensei.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "pop",
+     "srcW": 542,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "sk_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.2,
+   "shot": "bust"
+  }
+ ]
+}

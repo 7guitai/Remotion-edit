@@ -152,8 +152,12 @@ def vs(ep, t, eid):
     d = ImageDraw.Draw(im)
     # 相手（左下）と主人公（右・大）
     oth = load(t["other"], h=1000)
+    if oth.width > 600:
+        oth = load(t["other"], w=600)
     sticker(im, oth, -60, H - oth.height - 120)
     hero = load(t["hero"], w=780)
+    if hero.height < hero.width * 1.3:
+        hero = load(t["hero"], w=640)
     hero = hero.crop((0, 0, hero.width, min(hero.height, 1100)))
     sticker(im, hero, W - hero.width + 140, H - hero.height - 40)
     anger(im, 930, H - hero.height + 60, 220)
