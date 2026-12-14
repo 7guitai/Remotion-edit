@@ -12,7 +12,13 @@ def fix_tone(o):
 def sp(x):
   x=re.sub(r'[「」『』]','',x)
   x=re.sub(r'(?<=[ァ-ヶー])・(?=[ァ-ヶー])','',x)
-  return x.replace('並べ','ならべ').replace('並ん','ならん').replace('値','あたい')
+  x=re.sub(r'(?<![一-龥])正(?=[＋+、。とがはもでのた→]|$)','せい',x)
+  x=re.sub(r'(?<![一-龥])負(?=[＋+、。とがはもでのた→]|$)','ふ',x)
+  x=re.sub(r'([0-9０-９一二三四五六七八九十]+)発目',r'\1回目',x)
+  x=re.sub(r'([0-9０-９一二三四五六七八九十]+)行目',r'\1ぎょうめ',x).replace('の行','のぎょう').replace('1行ずつ','いちぎょうずつ').replace('行ずつ','ぎょうずつ')
+  x=re.sub(r'(?<![A-Za-z])([A-Za-z0-9]+)=([0-9A-Za-z])',r'\1イコール\2',x)
+  x=re.sub(r'(?<=[絶対最大小数理期待])あたい','ち',x)
+  return x.replace('並べ','ならべ').replace('並ん','ならん')
 
 def first(d,*ks,default=''):
   for k in ks:

@@ -28,5 +28,95 @@
   "surface": "ティムソート",
   "pronunciation": "ティムソート",
   "accent": 3
+ },
+ {
+  "surface": "真理値表",
+  "pronunciation": "シンリチヒョー",
+  "accent": 4
+ },
+ {
+  "surface": "和積標準形",
+  "pronunciation": "ワセキヒョージュンケー",
+  "accent": 5
+ },
+ {
+  "surface": "積和標準形",
+  "pronunciation": "セキワヒョージュンケー",
+  "accent": 5
+ },
+ {
+  "surface": "和積形",
+  "pronunciation": "ワセキケー",
+  "accent": 3
+ },
+ {
+  "surface": "積和形",
+  "pronunciation": "セキワケー",
+  "accent": 3
+ },
+ {
+  "surface": "最簡形",
+  "pronunciation": "サイカンケー",
+  "accent": 3
+ },
+ {
+  "surface": "負の数",
+  "pronunciation": "フノカズ",
+  "accent": 1
+ },
+ {
+  "surface": "正の数",
+  "pronunciation": "セーノカズ",
+  "accent": 1
+ },
+ {
+  "surface": "立下り",
+  "pronunciation": "タチサガリ",
+  "accent": 0
+ },
+ {
+  "surface": "立ち下がり",
+  "pronunciation": "タチサガリ",
+  "accent": 0
+ },
+ {
+  "surface": "立上り",
+  "pronunciation": "タチアガリ",
+  "accent": 0
+ },
+ {
+  "surface": "べき等",
+  "pronunciation": "ベキトー",
+  "accent": 1
+ },
+ {
+  "surface": "最簡",
+  "pronunciation": "サイカン",
+  "accent": 0
+ },
+ {
+  "surface": "主項",
+  "pronunciation": "シュコー",
+  "accent": 1
+ },
+ {
+  "surface": "必須主項",
+  "pronunciation": "ヒッスシュコー",
+  "accent": 3
+ },
+ {
+  "surface": "励起表",
+  "pronunciation": "レーキヒョー",
+  "accent": 3
+ },
+ {
+  "surface": "真理値",
+  "pronunciation": "シンリチ",
+  "accent": 3
+ },
+ {
+  "surface": "別種",
+  "pronunciation": "ベッシュ",
+  "accent": 0
  }
 ]
