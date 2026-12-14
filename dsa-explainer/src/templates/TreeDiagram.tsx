@@ -77,7 +77,7 @@ export const TreeDiagram: React.FC<{ data: TreeDiagramData; narration: Narration
           const dim = has(cur.dim, a) || has(cur.dim, b);
           const same = cur.edges.filter((f) => (f[0] === a && f[1] === b) || (f[0] === b && f[1] === a));
           const nth = same.indexOf(e);
-          const off = same.length > 1 ? (nth - (same.length - 1) / 2) * 70 : 0;
+          const off = same.length > 1 ? (nth - (same.length - 1) / 2) * 130 : 0;
           const bx = A.x + (B.x - A.x) * s, by = A.y + (B.y - A.y) * s;
           const dx = bx - A.x, dy = by - A.y, L = Math.hypot(dx, dy) || 1;
           const cx = (A.x + bx) / 2 - (dy / L) * off, cy = (A.y + by) / 2 + (dx / L) * off;

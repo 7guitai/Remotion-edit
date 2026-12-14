@@ -74,6 +74,7 @@ const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
           <CompareStack
             data={scene.data as CompareStackData}
             beat2Frame={scene.beat2Frame}
+            narration={scene.narration}
           />
         );
       case "SequenceDiagram":
