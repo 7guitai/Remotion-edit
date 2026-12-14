@@ -147,7 +147,7 @@ const SceneContent: React.FC<{ scene: SceneItem }> = ({ scene }) => {
       {/* Scene entry SFX */}
       {scene.sfx && (
         <Sequence from={0} durationInFrames={35}>
-          <Audio src={staticFile(`sfx/${scene.sfx}.mp3`)} volume={0.32} />
+          <Audio src={staticFile(`sfx/${scene.sfx}.mp3`)} volume={(scene as any).sfxVolume ?? 0.32} />
         </Sequence>
       )}
 
