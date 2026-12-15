@@ -1,0 +1,1460 @@
+{
+ "id": "mugon-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "毎晩9時ちょうど、父から無言電話がかかってくる。うっとうしくて着信拒否した翌週、母から届いた一冊のノート",
+ "storyTitle": [
+  "ちょこっと日和",
+  "毎晩9時の電話"
+ ],
+ "voice": {
+  "speaker": 13,
+  "speed": 1.3,
+  "name": "青山龍星"
+ },
+ "voiceNames": [
+  "ちび式じい",
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "kuchibue.mp3",
+  "title": "口笛は遠くへ",
+  "credit": "稿屋 隆",
+  "opentracks": 55,
+  "page": "https://opentracks.com/bgm/detail/55"
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "ph",
+  "type": "auto",
+  "others": [
+   "pm"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "毎晩9時ちょうど\nスマホが鳴る",
+  "other": "pm_angry.png",
+  "hero": "ph_angry.png",
+  "hook": "着信拒否した翌週…",
+  "label": "毎晩9時の無言電話",
+  "bg": "navy"
+ },
+ "description": "上京して十年。毎晩9時ちょうどに、父から何も言わない電話がかかってくる。うっとうしくて着信拒否した翌週、母から届いた一冊のノートには。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "父",
+  "親子",
+  "電話",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎晩9時ちょうど\nスマホが鳴る",
+   "speech": "毎晩くじちょうどスマホが鳴る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/pm_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "srcW": 896,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 975.6,
+     "y": 970,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 790,
+     "y": 1030,
+     "size": 319
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.75,
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もしもし？\n父さん？",
+   "speech": "もしもし？父さん？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "返事はない\n息の音だけ",
+   "speech": "返事はない息の音だけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 904,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "十秒ほどで\nぷつりと切れる",
+   "speech": "十秒ほどでぷつりと切れる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "上京して十年\n父とはほとんど話していない",
+   "speech": "上京して十年父とはほとんど話していない",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "無口で頑固な\n昔ながらの父",
+   "speech": "無口で頑固な昔ながらの父",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_smile.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 904,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "用がないなら\nかけてくるなよ",
+   "speech": "用がないならかけてくるなよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "仕事が忙しい\n残業の真っ最中でも鳴る",
+   "speech": "仕事が忙しい残業の真っ最中でも鳴る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pm_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 896,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/ph_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "会議中にも\n鳴ったことがある",
+   "speech": "会議中にも鳴ったことがある",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "いたずらかよ\nいい加減にしてくれ",
+   "speech": "いたずらかよいい加減にしてくれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 906,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一か月続いて\n僕は着信拒否にした",
+   "speech": "一か月続いて僕はちゃくしんきょひにした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "静かな夜が\n戻ってきた",
+   "speech": "静かな夜が戻ってきた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌週、実家から\n小包が届いた",
+   "speech": "翌週、実家から小包が届いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "母の字で\n「お父さんには内緒」",
+   "speech": "母の字で「お父さんには内緒」",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pm_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 896,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/ph_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "中には\n古い大学ノートが一冊",
+   "speech": "中には古い大学ノートが一冊",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "表紙に父の字\n「しゃべること」",
+   "speech": "表紙に父の字「しゃべること」",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "しゃべること…？",
+   "speech": "しゃべること…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "開くと、ページいっぱいに\n短い言葉が並んでいた",
+   "speech": "開くと、ページいっぱいに短い言葉が並んでいた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『飯は食ったか』",
+   "speech": "飯は食ったか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_mugon_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『寒くないか』",
+   "speech": "寒くないか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_mugon_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 670,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『仕事はどうだ』",
+   "speech": "仕事はどうだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_mugon_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 740,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "どれも\n一度も聞いたことがない言葉",
+   "speech": "どれも一度も聞いたことがない言葉",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "最後のページに\n母のメモが挟まっていた",
+   "speech": "最後のページに母のメモが挟まっていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "お父さん、春に\n喉の手術をしたの",
+   "speech": "お父さん、春にのどの手術をしたの",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "もう\n声が出ないのよ",
+   "speech": "もう声が出ないのよ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "え…？",
+   "speech": "え…？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "心配かけるなと\n父が口止めしていた",
+   "speech": "心配かけるなと父が口止めしていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎晩9時、父は電話の前で\nノートを開いていた",
+   "speech": "毎晩くじ、父は電話の前でノートを開いていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "声が出ないと分かっていて\nそれでもかけていた",
+   "speech": "声が出ないと分かっていてそれでもかけていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "あなたの「もしもし」を\n聞くためだって",
+   "speech": "あなたの「もしもし」を聞くためだって",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "あの十秒は\n父が一番しゃべった時間だった",
+   "speech": "あの十秒は父が一番しゃべった時間だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "父さん…\nごめん",
+   "speech": "父さん…ごめん",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 540,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その週末\n十年ぶりに新幹線に乗った",
+   "speech": "その週末十年ぶりに新幹線に乗った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pm_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 896,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/ph_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "実家の玄関に\n父が立っていた",
+   "speech": "実家の玄関に父が立っていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "やせて、\n小さくなった父",
+   "speech": "やせて、小さくなった父",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ただいま",
+   "speech": "ただいま",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "父は何も言わず\nうなずいた",
+   "speech": "父は何も言わずうなずいた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "居間には、電話の横に\nもう一冊のノート",
+   "speech": "居間には、電話の横にもう一冊のノート",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "表紙には\n「つぎにしゃべること」",
+   "speech": "表紙には「つぎにしゃべること」",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pm_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 896,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/ph_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "まだ\nあるの？",
+   "speech": "まだあるの？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "父が照れくさそうに\nページを開いた",
+   "speech": "父が照れくさそうにページを開いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『おまえが生まれた日\nうれしかった』",
+   "speech": "おまえが生まれた日うれしかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_mugon_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 810,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『言えなくて\nすまなかった』",
+   "speech": "言えなくてすまなかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_mugon_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "子どもの頃から\n一度も聞けなかった言葉",
+   "speech": "子どもの頃から一度も聞けなかった言葉",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "声に出さなくても\nちゃんと聞こえたよ",
+   "speech": "声に出さなくてもちゃんと聞こえたよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "父は鼻をすすって\nそっぽを向いた",
+   "speech": "父は鼻をすすってそっぽを向いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その夜、母が\nこっそり教えてくれた",
+   "speech": "その夜、母がこっそり教えてくれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "ノートね、あなたが\n生まれた頃から書いてたのよ",
+   "speech": "ノートね、あなたが生まれた頃から書いてたのよ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一冊目は\n三十年前の日付だった",
+   "speech": "一冊目は三十年前の日付だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pm_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 896,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/ph_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "shot": "panR"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "父は三十年\n言えないまま書きためていた",
+   "speech": "父は三十年言えないまま書きためていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "東京に戻って\n着信拒否を外した",
+   "speech": "東京に戻ってちゃくしんきょひを外した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "夜9時、スマホが鳴る",
+   "speech": "夜くじ、スマホが鳴る",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もしもし\n父さん？",
+   "speech": "もしもし父さん？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "受話器を\nトントンと二回たたく音",
+   "speech": "受話器をトントンと二回たたく音",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "うん、元気だよ\n飯も食った",
+   "speech": "うん、元気だよ飯も食った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "トン、トン\n「そうか」の合図",
+   "speech": "トン、トン「そうか」の合図",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/pm_smile.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 896,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/ph_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "bgBlur": true,
+   "shot": "panL"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "今は僕が毎晩\nノートの代わりに話している",
+   "speech": "今は僕が毎晩ノートの代わりに話している",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "父の電話は\n三十年分の「もしもし」だった",
+   "speech": "父の電話は三十年分の「もしもし」だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 904,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "hi/pm_smile.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "none",
+     "srcW": 896,
+     "char": true
+    }
+   ],
+   "bg": "au_mugon_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 975.6,
+     "y": 970,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.15,
+   "shot": "panR"
+  }
+ ]
+}

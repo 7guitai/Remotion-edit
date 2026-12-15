@@ -6,7 +6,7 @@
  "camera": "jiwatto",
  "seriesLabel": "感動の名セリフ集",
  "capStyle": "outline",
- "title": "介護施設で私にだけ「あなただけ夜勤なしね」と言う主任→陰口に耐えきれず辞表を出した日、シフト表を見ると...",
+ "title": "「ひいきされてる」と陰口を言われ続けた介護職の私。主任が隠していたシフト表と、試験当日に筆箱から出てきた一枚のメモ",
  "storyTitle": [
   "ちょこっと日和",
   "私だけ夜勤なし"
@@ -49,8 +49,8 @@
   "quote": "あなただけ\n夜勤なしね",
   "other": "kg_shunin.png",
   "hero": "kw_angry.png",
-  "hook": "辞表を出した日、シフト表に…",
-  "label": "私にだけ「夜勤なしね」",
+  "hook": "試験の朝、筆箱から…",
+  "label": "ひいきと言われた私",
   "bg": "red"
  },
  "description": "介護施設で働く私に、主任はなぜか「あなただけ夜勤なしね」。同僚からは「ひいき」と陰口。耐えきれず辞表を出したその日、事務所に貼られたシフト表に書かれていたのは。\n\n※このお話はオリジナルのフィクションです。",
@@ -857,8 +857,16 @@
     }
    ],
    "fx": "gloom",
-   "flash": false,
-   "shot": "bust"
+   "flash": true,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 528
+    }
+   ]
   },
   {
    "type": "story",
@@ -996,6 +1004,449 @@
   {
    "type": "story",
    "cap": "navy",
+   "text": "それから三か月\n試験の前の日",
+   "speech": "それから三か月試験の前の日",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "大変！\n主任が倒れたって！",
+   "speech": "大変！しゅにんが倒れたって！",
+   "seconds": 1.4,
+   "speaker": 9,
+   "layers": [
+    {
+     "src": "kg_bed.png",
+     "x": 540,
+     "y": 860,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 876,
+     "char": false
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "夜勤明けに\n廊下で倒れたらしい",
+   "speech": "やきん明けに廊下で倒れたらしい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私の夜勤まで\n背負ってたから…",
+   "speech": "わたしのやきんまで背負ってたから…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "病院へ駆けつけると\n主任は笑っていた",
+   "speech": "病院へ駆けつけるとしゅにんは笑っていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "何しに来たの\n明日は試験でしょ",
+   "speech": "何しに来たの明日は試験でしょ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "試験なんて\n受けられません！",
+   "speech": "試験なんて受けられません！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "主任がこんなことに\nなってるのに！",
+   "speech": "しゅにんがこんなことになってるのに！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "帰りなさい\n今すぐ",
+   "speech": "帰りなさい今すぐ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 600,
+     "w": 894,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "追い返されて\n泣きながら帰った",
+   "speech": "追い返されて泣きながら帰った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "試験当日の朝\n筆箱を開けた",
+   "speech": "試験当日の朝筆箱を開けた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kg_shunin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 778,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "鉛筆の下に\n折りたたんだ紙",
+   "speech": "鉛筆の下に折りたたんだ紙",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『落ちた日の私へ\nあなたが行きなさい』",
+   "speech": "落ちた日のわたしへあなたが行きなさい",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_kaigo_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 670,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_kaigo_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『あの日の私は\n眠くて一問も解けなかった』",
+   "speech": "あの日のわたしは眠くて一問も解けなかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_kaigo_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 740,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_kaigo_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『だからあなたは\nちゃんと寝て受けて』",
+   "speech": "だからあなたはちゃんと寝て受けて",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_kaigo_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 810,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_kaigo_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "主任…\nいつの間に…",
+   "speech": "しゅにん…いつの間に…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "紙の端に\n二十年前の日付があった",
+   "speech": "紙の端に二十年前の日付があった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "主任が落ちた日の\n受験票の裏だった",
+   "speech": "しゅにんが落ちた日の受験票の裏だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kg_bed.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 876,
+     "char": false
+    }
+   ],
+   "bg": "au_kaigo_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私はその紙を\nお守りにして受けた",
+   "speech": "わたしはその紙をお守りにして受けた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/kw_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
    "text": "三か月後\n合格の通知が届いた",
    "speech": "三か月後合格の通知が届いた",
    "seconds": 1.4,
@@ -1003,14 +1454,15 @@
     {
      "src": "hi/kw_laugh.png",
      "x": 540,
-     "y": 540,
-     "w": 963,
+     "y": 940,
+     "w": 580,
+     "keep": true,
      "srcW": 838,
      "char": true,
      "enter": "none"
     }
    ],
-   "bg": "bg_living.jpg",
+   "bg": "au_kaigo_bg.jpg",
    "fx": "burstYellow",
    "shot": "bust"
   },
@@ -1037,17 +1489,16 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "よく頑張ったわね",
-   "speech": "よく頑張ったわね",
+   "text": "ほらね\n寝たら解けたでしょ",
+   "speech": "ほらね寝たら解けたでしょ",
    "seconds": 1.4,
    "speaker": 2,
    "layers": [
     {
      "src": "kg_shunin.png",
      "x": 540,
-     "y": 900,
-     "w": 560,
-     "keep": true,
+     "y": 600,
+     "w": 894,
      "srcW": 778,
      "char": false,
      "outline": true
@@ -1068,14 +1519,15 @@
     {
      "src": "hi/kw_laugh.png",
      "x": 540,
-     "y": 540,
-     "w": 963,
+     "y": 940,
+     "w": 580,
+     "keep": true,
      "srcW": 838,
      "char": true,
      "enter": "none"
     }
    ],
-   "bg": "bg_living.jpg",
+   "bg": "au_kaigo_bg.jpg",
    "fx": "sparkle",
    "shot": "bust"
   },
@@ -1114,9 +1566,8 @@
     {
      "src": "kg_shunin.png",
      "x": 540,
-     "y": 900,
-     "w": 560,
-     "keep": true,
+     "y": 600,
+     "w": 894,
      "srcW": 778,
      "char": false,
      "outline": true
