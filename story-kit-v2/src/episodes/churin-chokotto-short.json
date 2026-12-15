@@ -73,22 +73,22 @@
    "speaker": 42,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 290,
      "y": 900,
      "w": 560,
      "keep": true,
-     "srcW": 616,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     },
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 790,
      "y": 880,
      "w": 580,
      "keep": true,
-     "srcW": 509,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     }
@@ -125,11 +125,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -145,12 +145,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_smile.png",
+     "src": "hi/bd_smile.png",
      "x": 540,
      "y": 940,
      "w": 560,
      "keep": true,
-     "srcW": 616,
+     "srcW": 946,
      "char": true,
      "enter": "none"
     }
@@ -166,11 +166,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -209,11 +209,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -229,12 +229,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_smile.png",
+     "src": "hi/bd_smile.png",
      "x": 540,
      "y": 960,
      "w": 520,
      "keep": true,
-     "srcW": 616,
+     "srcW": 946,
      "char": true,
      "enter": "none"
     }
@@ -252,12 +252,12 @@
    "speaker": 42,
    "layers": [
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 540,
      "y": 900,
      "w": 560,
      "keep": true,
-     "srcW": 509,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     }
@@ -275,11 +275,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_angry.png",
+     "src": "hi/bd_angry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -296,11 +296,11 @@
    "speaker": 42,
    "layers": [
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 540,
-     "y": 1280,
-     "w": 585,
-     "srcW": 509,
+     "y": 749,
+     "w": 980,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     }
@@ -318,11 +318,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -361,11 +361,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -381,12 +381,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 960,
      "w": 520,
      "keep": true,
-     "srcW": 616,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -403,22 +403,22 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 540,
      "y": 900,
      "w": 520,
      "keep": true,
-     "srcW": 509,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     },
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 240,
      "y": 1000,
      "w": 400,
      "keep": true,
-     "srcW": 616,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -435,12 +435,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 940,
      "w": 560,
      "keep": true,
-     "srcW": 616,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -457,11 +457,11 @@
    "speaker": 42,
    "layers": [
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 540,
-     "y": 1280,
-     "w": 585,
-     "srcW": 509,
+     "y": 749,
+     "w": 980,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     }
@@ -479,11 +479,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_angry.png",
+     "src": "hi/bd_angry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -508,11 +508,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_angry.png",
+     "src": "hi/bd_angry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -560,12 +560,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 960,
      "w": 520,
      "keep": true,
-     "srcW": 616,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -582,22 +582,22 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 540,
      "y": 900,
      "w": 520,
      "keep": true,
-     "srcW": 509,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     },
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 240,
      "y": 1000,
      "w": 400,
      "keep": true,
-     "srcW": 616,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -614,12 +614,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 940,
      "w": 560,
      "keep": true,
-     "srcW": 616,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -635,11 +635,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -762,11 +762,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -782,11 +782,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -803,11 +803,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -820,7 +820,7 @@
      "type": "accent",
      "x": 540,
      "y": 690,
-     "size": 389
+     "size": 539
     }
    ]
   },
@@ -832,11 +832,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -854,11 +854,11 @@
    "speaker": 42,
    "layers": [
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 540,
-     "y": 1280,
-     "w": 585,
-     "srcW": 509,
+     "y": 749,
+     "w": 980,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     }
@@ -877,12 +877,12 @@
    "speaker": 42,
    "layers": [
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 540,
      "y": 900,
      "w": 560,
      "keep": true,
-     "srcW": 509,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     }
@@ -901,11 +901,11 @@
    "speaker": 42,
    "layers": [
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 540,
-     "y": 1280,
-     "w": 585,
-     "srcW": 509,
+     "y": 749,
+     "w": 980,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     }
@@ -923,11 +923,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -944,11 +944,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -965,12 +965,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 960,
      "w": 540,
      "keep": true,
-     "srcW": 616,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -987,12 +987,12 @@
    "speaker": 42,
    "layers": [
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 540,
      "y": 900,
      "w": 560,
      "keep": true,
-     "srcW": 509,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     }
@@ -1010,11 +1010,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_cry.png",
+     "src": "hi/bd_cry.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 944,
      "char": true,
      "enter": "none"
     }
@@ -1054,11 +1054,11 @@
    "speaker": 42,
    "layers": [
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 540,
-     "y": 1280,
-     "w": 585,
-     "srcW": 509,
+     "y": 749,
+     "w": 980,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     }
@@ -1078,11 +1078,11 @@
    "speaker": 42,
    "layers": [
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 540,
-     "y": 1280,
-     "w": 585,
-     "srcW": 509,
+     "y": 749,
+     "w": 980,
+     "srcW": 878,
      "char": true,
      "enter": "none"
     }
@@ -1100,11 +1100,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_laugh.png",
+     "src": "hi/bd_laugh.png",
      "x": 540,
      "y": 540,
-     "w": 708,
-     "srcW": 616,
+     "w": 980,
+     "srcW": 940,
      "char": true,
      "enter": "none"
     }
@@ -1120,24 +1120,24 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "bd_laugh.png",
+     "src": "hi/bd_laugh.png",
      "x": 290,
      "y": 900,
      "w": 560,
      "keep": true,
-     "srcW": 616,
+     "srcW": 940,
      "char": true,
      "enter": "none"
     },
     {
-     "src": "cj_smile.png",
+     "src": "hi/cj_smile.png",
      "x": 790,
      "y": 880,
      "w": 580,
      "keep": true,
      "at": 0.15,
      "enter": "none",
-     "srcW": 509,
+     "srcW": 878,
      "char": true
     }
    ],

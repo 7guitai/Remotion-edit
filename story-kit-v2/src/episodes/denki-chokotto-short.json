@@ -73,12 +73,12 @@
    "speaker": 13,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 290,
      "y": 900,
      "w": 560,
      "keep": true,
-     "srcW": 569,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     },
@@ -126,11 +126,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -146,12 +146,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_smile.png",
+     "src": "hi/pm_smile.png",
      "x": 540,
      "y": 940,
      "w": 560,
      "keep": true,
-     "srcW": 569,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -167,11 +167,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -210,11 +210,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -253,12 +253,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 240,
      "y": 1000,
      "w": 400,
      "keep": true,
-     "srcW": 569,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     },
@@ -285,11 +285,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -328,11 +328,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -371,11 +371,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -391,11 +391,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_angry.png",
+     "src": "hi/pm_angry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 894,
      "char": true,
      "enter": "none"
     }
@@ -420,12 +420,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
      "y": 960,
      "w": 520,
      "keep": true,
-     "srcW": 569,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -442,12 +442,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 240,
      "y": 1000,
      "w": 400,
      "keep": true,
-     "srcW": 569,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     },
@@ -474,12 +474,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
      "y": 940,
      "w": 560,
      "keep": true,
-     "srcW": 569,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -541,12 +541,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
      "y": 960,
      "w": 520,
      "keep": true,
-     "srcW": 569,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -563,12 +563,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 240,
      "y": 1000,
      "w": 400,
      "keep": true,
-     "srcW": 569,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     },
@@ -633,11 +633,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -731,11 +731,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -798,11 +798,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -866,11 +866,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -887,11 +887,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_cry.png",
+     "src": "hi/pm_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 896,
      "char": true,
      "enter": "none"
     }
@@ -930,12 +930,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_laugh.png",
+     "src": "hi/pm_laugh.png",
      "x": 540,
      "y": 940,
      "w": 580,
      "keep": true,
-     "srcW": 569,
+     "srcW": 894,
      "char": true,
      "enter": "none"
     }
@@ -952,11 +952,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_laugh.png",
+     "src": "hi/pm_laugh.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 894,
      "char": true,
      "enter": "none"
     }
@@ -973,12 +973,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_laugh.png",
+     "src": "hi/pm_laugh.png",
      "x": 540,
      "y": 940,
      "w": 580,
      "keep": true,
-     "srcW": 569,
+     "srcW": 894,
      "char": true,
      "enter": "none"
     }
@@ -995,11 +995,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_laugh.png",
+     "src": "hi/pm_laugh.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 894,
      "char": true,
      "enter": "none"
     }
@@ -1064,11 +1064,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_laugh.png",
+     "src": "hi/pm_laugh.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 980,
+     "srcW": 894,
      "char": true,
      "enter": "none"
     }
@@ -1084,12 +1084,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "pm_laugh.png",
+     "src": "hi/pm_laugh.png",
      "x": 290,
      "y": 900,
      "w": 560,
      "keep": true,
-     "srcW": 569,
+     "srcW": 894,
      "char": true,
      "enter": "none"
     },

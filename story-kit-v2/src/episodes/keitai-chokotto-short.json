@@ -1,0 +1,1112 @@
+{
+ "id": "keitai-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "携帯ショップで僕にだけ「お客様とは契約できません」と言う店員→母のスマホを諦めて帰った翌日、母の手には...",
+ "storyTitle": [
+  "ちょこっと日和",
+  "僕とは契約しない"
+ ],
+ "voice": {
+  "speaker": 13,
+  "speed": 1.3,
+  "name": "青山龍星"
+ },
+ "voiceNames": [
+  "春日部つむぎ",
+  "波音リツ"
+ ],
+ "bgm": {
+  "file": "erica.mp3",
+  "title": "Erica",
+  "credit": "もっぴーさうんど",
+  "opentracks": 1545,
+  "page": "https://opentracks.com/bgm/detail/1545"
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "ph",
+  "type": "auto",
+  "others": [
+   "kt_tenin"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "お客様とは\n契約できません",
+  "other": "kt_tenin.png",
+  "hero": "ph_angry.png",
+  "hook": "翌日、母の手に…",
+  "label": "僕にだけ「契約できません」",
+  "bg": "red"
+ },
+ "description": "一人暮らしの母が心配で、スマホを持たせようと携帯ショップへ。店員は僕にだけ「お客様とは契約できません」。諦めて帰った翌日、母の手に握られていたものとは。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "携帯ショップ",
+  "母",
+  "親子",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お客様とは\n契約できません",
+   "speech": "お客様とはけいやくできません",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kt_tenin.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "anim": "none",
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 290,
+     "y": 1050,
+     "size": 308
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.75,
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…また\n僕だけ！？",
+   "speech": "えっ…また僕だけ！？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "父が亡くなって\n母は一人暮らし",
+   "speech": "父が亡くなって母はひとりぐらし",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 904,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "電話をしても\n出ないことが増えた",
+   "speech": "電話をしても出ないことが増えた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "母にスマホを\n持たせたいんです",
+   "speech": "母にスマホを持たせたいんです",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "申し訳ありません\nそれはできません",
+   "speech": "申し訳ありませんそれはできません",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "kt_tenin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "隣の若い客は\nすぐに契約していた",
+   "speech": "隣の若い客はすぐにけいやくしていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_smile.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 904,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "僕の名義で\n払うんですよ？",
+   "speech": "僕の名義で払うんですよ？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お客様とは\n契約できないんです",
+   "speech": "お客様とはけいやくできないんです",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "kt_tenin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.75,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "三度目も\n同じ答え",
+   "speech": "三度目も同じ答え",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "母に何かあったら\nどうするんですか！",
+   "speech": "母に何かあったらどうするんですか！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう\n他の店に行きます！",
+   "speech": "もう他の店に行きます！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_angry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 906,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstRed",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "僕は書類を握りしめて\n店を出た",
+   "speech": "僕は書類を握りしめて店を出た",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "実家に寄ると\n母が笑っていた",
+   "speech": "実家に寄ると母が笑っていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "母さん、スマホは\nまた今度な",
+   "speech": "母さん、スマホはまた今度な",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その時、母のかばんが\n小さく鳴った",
+   "speech": "その時、母のかばんが小さく鳴った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "母が取り出したのは\n新しいスマホ",
+   "speech": "母が取り出したのは新しいスマホ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kt_tenin.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "え…\nそれどうしたの？",
+   "speech": "え…それどうしたの？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "画面には大きな字で\n三つのボタンだけ",
+   "speech": "画面には大きな字で三つのボタンだけ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『息子』『病院』\n『お店』",
+   "speech": "息子病院お店",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_keitai_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_keitai_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ケースに挟まれた\n一枚のメモ",
+   "speech": "ケースに挟まれた一枚のメモ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『お母様ご本人と\n契約しました』",
+   "speech": "お母様ご本人とけいやくしました",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_keitai_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 670,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_keitai_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『息子さんの名義だと\n毎月の負担が増えます』",
+   "speech": "息子さんの名義だと毎月の負担が増えます",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_keitai_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 740,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_keitai_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『使い方は毎週\nお店で教えます』",
+   "speech": "使い方は毎週お店で教えます",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_keitai_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 810,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_keitai_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "母さん…\n一人で行ったの？",
+   "speech": "母さん…一人で行ったの？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "母は先月から\n一人で店に通っていた",
+   "speech": "母は先月から一人で店に通っていた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "息子に迷惑を\nかけたくなかったのだ",
+   "speech": "息子に迷惑をかけたくなかったのだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 539
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店員は母の話を\n何時間も聞いてくれた",
+   "speech": "てんいんは母の話を何時間も聞いてくれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一番安い\nシニア向けの契約",
+   "speech": "一番安いシニア向けのけいやく",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "母が覚えられるまで\n毎週付き合ってくれた",
+   "speech": "母が覚えられるまで毎週付き合ってくれた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "だから僕とは\n契約しなかったのか",
+   "speech": "だから僕とはけいやくしなかったのか",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日、店にお礼に\n行った",
+   "speech": "翌日、店にお礼に行った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "昨日は\n怒鳴ってすみません",
+   "speech": "昨日は怒鳴ってすみません",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 540,
+     "keep": true,
+     "srcW": 902,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お母様が\n内緒にしてほしいって",
+   "speech": "お母様が内緒にしてほしいって",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "kt_tenin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "自分で使えるようになって\n驚かせたいと",
+   "speech": "自分で使えるようになって驚かせたいと",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "kt_tenin.png",
+     "x": 540,
+     "y": 600,
+     "w": 677,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ありがとう\nございます",
+   "speech": "ありがとうございます",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 904,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その夜、初めて\n母から着信が来た",
+   "speech": "その夜、初めて母から着信が来た",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_laugh.png",
+     "x": 540,
+     "y": 940,
+     "w": 580,
+     "keep": true,
+     "srcW": 904,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "fx": "sparkle",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『息子』のボタンを\n押したのだ",
+   "speech": "息子のボタンを押したのだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_keitai_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 880,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_keitai_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もしもし\n母さん？",
+   "speech": "もしもし母さん？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 904,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "週末、母と一緒に\n店へ行った",
+   "speech": "週末、母と一緒に店へ行った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 904,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "fx": "sparkle",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お客様とは\n契約できません",
+   "speech": "お客様とはけいやくできません",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "kt_tenin.png",
+     "x": 540,
+     "y": 600,
+     "w": 677,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.0,
+   "hold": 0.3,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お母様が立派な\nお客様ですから",
+   "speech": "お母様が立派なお客様ですから",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "kt_tenin.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "はは\n参りました",
+   "speech": "はは参りました",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_laugh.png",
+     "x": 540,
+     "y": 540,
+     "w": 980,
+     "srcW": 904,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "burstYellow",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『契約できない』は\n母の挑戦を守る言葉だった",
+   "speech": "けいやくできないは母の挑戦を守る言葉だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ph_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 904,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "kt_tenin.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "pop",
+     "srcW": 589,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_keitai_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.15,
+   "shot": "bust"
+  }
+ ]
+}

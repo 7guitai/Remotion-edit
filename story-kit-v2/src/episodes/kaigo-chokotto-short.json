@@ -73,12 +73,12 @@
    "speaker": 2,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 290,
      "y": 900,
      "w": 560,
      "keep": true,
-     "srcW": 569,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     },
@@ -126,11 +126,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -146,12 +146,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_smile.png",
+     "src": "hi/kw_smile.png",
      "x": 540,
      "y": 940,
      "w": 560,
      "keep": true,
-     "srcW": 569,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -167,11 +167,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -215,11 +215,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -282,12 +282,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 240,
      "y": 1000,
      "w": 400,
      "keep": true,
-     "srcW": 569,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     },
@@ -314,11 +314,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -334,12 +334,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
      "y": 940,
      "w": 560,
      "keep": true,
-     "srcW": 569,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -402,11 +402,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -422,12 +422,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
      "y": 960,
      "w": 520,
      "keep": true,
-     "srcW": 569,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -444,12 +444,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 240,
      "y": 1000,
      "w": 400,
      "keep": true,
-     "srcW": 569,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     },
@@ -476,11 +476,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -496,12 +496,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
      "y": 940,
      "w": 560,
      "keep": true,
-     "srcW": 569,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -517,11 +517,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -560,11 +560,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -603,12 +603,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
      "y": 960,
      "w": 520,
      "keep": true,
-     "srcW": 569,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -625,12 +625,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 240,
      "y": 1000,
      "w": 400,
      "keep": true,
-     "srcW": 569,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     },
@@ -657,12 +657,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
      "y": 940,
      "w": 560,
      "keep": true,
-     "srcW": 569,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -678,11 +678,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -736,11 +736,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -826,11 +826,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -847,11 +847,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -868,11 +868,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -912,12 +912,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
      "y": 960,
      "w": 540,
      "keep": true,
-     "srcW": 569,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -933,11 +933,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_cry.png",
+     "src": "hi/kw_cry.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 961,
+     "srcW": 836,
      "char": true,
      "enter": "none"
     }
@@ -1001,11 +1001,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_laugh.png",
+     "src": "hi/kw_laugh.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
      "char": true,
      "enter": "none"
     }
@@ -1022,11 +1022,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_laugh.png",
+     "src": "hi/kw_laugh.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
      "char": true,
      "enter": "none"
     }
@@ -1066,11 +1066,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_laugh.png",
+     "src": "hi/kw_laugh.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
      "char": true,
      "enter": "none"
     }
@@ -1135,11 +1135,11 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_laugh.png",
+     "src": "hi/kw_laugh.png",
      "x": 540,
-     "y": 1075,
-     "w": 654,
-     "srcW": 569,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
      "char": true,
      "enter": "none"
     }
@@ -1155,12 +1155,12 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kw_laugh.png",
+     "src": "hi/kw_laugh.png",
      "x": 290,
      "y": 900,
      "w": 560,
      "keep": true,
-     "srcW": 569,
+     "srcW": 838,
      "char": true,
      "enter": "none"
     },
