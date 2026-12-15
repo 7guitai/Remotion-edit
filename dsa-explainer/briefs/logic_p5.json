@@ -2068,7 +2068,7 @@
      }
     ],
     "result": {
-     "text": "答え：C4 = G3 + P3G2 + P3P2G1 + P3P2P",
+     "text": "C4 = G3+P3G2+P3P2G1+P3P2P1G0+P3P2P1P0C0",
      "at": 3
     }
    },
@@ -2130,25 +2130,25 @@
     "title": "確認問題2 16ビット最悪遅延の比較検算",
     "rows": [
      {
-      "expr": "前提 : G/P生成 = 1, 2段AND-OR = 2, 最終和XOR = 1",
+      "expr": "前提：各ゲート遅延 = 1",
       "note": "",
       "tone": "sky",
       "at": 0
      },
      {
-      "expr": "RCA(16bit) : C16 = 1 + 2×16 = 33 (S15 = 1 + 2×15 + 1 = 32)",
+      "expr": "RCA(16bit)：C16 = 33, S15 = 32",
       "note": "",
       "tone": "peach",
       "at": 1
      },
      {
-      "expr": "CLA(4bit×4) : 1(G,P) + 2(G*,P*) + 2(上位C) + 2(内部C) + 1(S)",
+      "expr": "CLA(4bit×4)：1+2+2+2+1 = 8",
       "note": "",
       "tone": "mint",
       "at": 2
      },
      {
-      "expr": "比較 : 33 遅延 vs 8 遅延（33 / 8 ≒ 4.1倍高速）",
+      "expr": "33 vs 8 → 約4倍高速",
       "note": "",
       "tone": "mint",
       "at": 3
