@@ -14,7 +14,7 @@ ep.update(ep_meta)
 def pace(ci):
     if ci<=4: return 0.89 if ci else 0.90, 2.05
     if ci<=15: return 0.87, 2.4
-    if ci<=20: return 0.84, 2.9
+    if ci<=22: return 0.84, 2.9
     return 0.83, 3.0
 def width(s): return len(s)
 def rows_ok(rows): return len(rows)<=2 and all(width(r)<=28 for r in rows)
@@ -33,7 +33,7 @@ for ln in open(src,encoding='utf-8'):
     ln=ln.rstrip('\n')
     if not ln.strip() or ln.startswith('!'): continue
     if ln.startswith('@ '):
-        chap,photo=ln[2:].split('|'); ci = 0 if chap=="はじめに" else 21
+        chap,photo=ln[2:].split('|'); ci = 0 if chap=="はじめに" else 23
         if title_photo is None:
             title_photo=photo
             segs.append(dict(type="title_card",photo=photo,chapter="",duration=6.5,title=ep['mainTitle'],subtitle=ep['subTitle']))
