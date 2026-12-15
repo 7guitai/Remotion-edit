@@ -34,9 +34,14 @@ SURPRISE = "えっ|まさか|間違いない|息をのみ|ぴたりと|青ざめ
 LAUGH = "美味しい|おめでとう|笑|うれしい|ぱあっと|輝き|よかった"
 
 
+KW_EXTRA = {}  # 設定 json の "kw": {"angry": "給料泥棒|…", ...} で足す
+
+
 def expr(prefix, text, have, default="smile"):
     have = have.split()
-    for pat, cands in ((SURPRISE, ["surprise"]), (CRY, ["cry"]), (ANGRY, ["angry"]), (LAUGH, ["laugh", "smile"])):
+    pats = [(SURPRISE, "surprise", ["surprise"]), (CRY, "cry", ["cry"]), (ANGRY, "angry", ["angry"]), (LAUGH, "laugh", ["laugh", "smile"])]
+    for base, k, cands in pats:
+        pat = base + ("|" + KW_EXTRA[k] if KW_EXTRA.get(k) else "")
         if re.search(pat, text):
             for c in cands:
                 if c in have:
@@ -123,6 +128,7 @@ def frame(bg, left, right, speaking, label, sub, who, color):
 
 def main():
     cfg = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    KW_EXTRA.update(cfg.get("kw", {}))
     eid, cast, hero = cfg["id"], cfg["cast"], cfg.get("hero", "私")
     out = ROOT / "out" / "long" / eid
     (out / "voice").mkdir(parents=True, exist_ok=True)
