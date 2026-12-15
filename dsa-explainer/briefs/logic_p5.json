@@ -224,7 +224,7 @@
      }
     ],
     "result": {
-     "text": "出力は「和 S (Sum)」と「桁上げ C (Carry)」の2ビット",
+     "text": "出力は「和 S (Sum)」と「桁上げ C (Carry)」の2ビッ",
      "at": 2
     }
    },
@@ -463,7 +463,7 @@
      },
      {
       "expr": "組1 {m6,m7} → AB  /  組2 {m3,m7} → BCin",
-      "note": "A=1,B=1 と B=1,Cin=1",
+      "note": "",
       "tone": "sky",
       "at": 1
      },
@@ -475,13 +475,13 @@
      },
      {
       "expr": "検算 : AB + Cin(A'B + AB') = AB + BCin + ACin",
-      "note": "吸収律で完全一致",
+      "note": "",
       "tone": "mint",
       "at": 3
      }
     ],
     "result": {
-     "text": "Cout = AB + BCin + ACin（多数決関数）= AB + Cin(A ⊕ B)",
+     "text": "Cout = AB + BCin + ACin",
      "at": 3
     }
    },
@@ -576,7 +576,7 @@
     }
    ],
    "data": {
-    "title": "FA トレース：A=1, B=1, Cin=1",
+    "title": "全加算器を数値で動かしてみる",
     "rows": [
      {
       "expr": "入力 : A = 1, B = 1, Cin = 1",
@@ -586,19 +586,19 @@
      },
      {
       "expr": "HA1  : S1 = 1⊕1 = 0,  C1 = 1・1 = 1",
-      "note": "A+Bで桁上げ発生",
+      "note": "",
       "tone": "sky",
       "at": 1
      },
      {
       "expr": "HA2  : S = 0⊕1 = 1,   C2 = 0・1 = 0",
-      "note": "仮和0にCin=1を足す",
+      "note": "",
       "tone": "sky",
       "at": 2
      },
      {
       "expr": "OR   : Cout = C1 + C2 = 1 + 0 = 1",
-      "note": "C1とC2は排他的",
+      "note": "",
       "tone": "mint",
       "at": 3
      }
@@ -761,29 +761,29 @@
     }
    ],
    "data": {
-    "title": "RCA StepTrace：0110 (6) + 0111 (7), C0=0",
+    "title": "4ビットRCA例：0110+0111",
     "rows": [
      {
       "expr": "bit0 : A0=0, B0=1, C0=0 → S0=1, C1=0",
-      "note": "0+1+0 = 01",
+      "note": "",
       "tone": "sky",
       "at": 0
      },
      {
       "expr": "bit1 : A1=1, B1=1, C1=0 → S1=0, C2=1",
-      "note": "1+1+0 = 10（桁上げ発生）",
+      "note": "",
       "tone": "sky",
       "at": 1
      },
      {
       "expr": "bit2 : A2=1, B2=1, C2=1 → S2=1, C3=1",
-      "note": "1+1+1 = 11（桁上げ継続）",
+      "note": "",
       "tone": "sky",
       "at": 2
      },
      {
       "expr": "bit3 : A3=0, B3=0, C3=1 → S3=1, C4=0",
-      "note": "0+0+1 = 01（完了）",
+      "note": "",
       "tone": "mint",
       "at": 2
      }
@@ -985,19 +985,19 @@
      },
      {
       "expr": "C3 = G2 + P2G1 + P2P1G0 + P2P1P0C0",
-      "note": "4項・AND-OR 2段",
+      "note": "",
       "tone": "sky",
       "at": 2
      },
      {
       "expr": "C4 = G3 + P3G2 + P3P2G1 + P3P2P1G0 + P3P2P1P0C0",
-      "note": "5項・AND-OR 2段",
+      "note": "",
       "tone": "mint",
       "at": 2
      }
     ],
     "result": {
-     "text": "C1〜C4すべてが2ゲート遅延で一斉確定（Si = Pi ⊕ Ci も+1遅延）",
+     "text": "C1〜C4すべてが2ゲート遅延で一斉確定",
      "at": 3
     }
    },
@@ -1030,23 +1030,23 @@
     }
    ],
    "data": {
-    "title": "4ビットCLA トレース：A=0110, B=0111, C0=0",
+    "title": "CLAで 0110+0111 を計算",
     "rows": [
      {
       "expr": "Step1 (t=1) : G3..G0 = 0,1,1,0 / P3..P0 = 0,0,0,1",
-      "note": "全4桁並列計算",
+      "note": "",
       "tone": "sky",
       "at": 0
      },
      {
       "expr": "Step2 (t=3) : C1=0, C2=1, C3=1, C4=0",
-      "note": "展開式で同時確定",
+      "note": "",
       "tone": "sky",
       "at": 2
      },
      {
       "expr": "Step3 (t=4) : S3=0⊕1=1, S2=0⊕1=1, S1=0⊕0=0, S0=1⊕0=1",
-      "note": "Si = Pi ⊕ Ci",
+      "note": "",
       "tone": "mint",
       "at": 3
      }
@@ -1206,11 +1206,11 @@
     }
    ],
    "data": {
-    "title": "2の補数減算：5 - 3 = 0101 - 0011",
+    "title": "2の補数減算：A-B=A+B'+1",
     "rows": [
      {
       "expr": "公式 : A - B = A + (-B) = A + B' + 1",
-      "note": "Bの1の補数 + C0=1",
+      "note": "",
       "tone": "sky",
       "at": 0
      },
@@ -1379,23 +1379,23 @@
     }
    ],
    "data": {
-    "title": "4ビット符号あり (+5) + (+4) のオーバーフロー",
+    "title": "溢れ検算：4ビットで (+5)+(+4)",
     "rows": [
      {
       "expr": "入力 : A = 0101 (+5), B = 0100 (+4)",
-      "note": "4ビット上限は+7",
+      "note": "",
       "tone": "sky",
       "at": 0
      },
      {
       "expr": "bit0..2 : 101 + 100 = 001, C3 = 1",
-      "note": "符号桁へ桁上げ発生",
+      "note": "",
       "tone": "sky",
       "at": 1
      },
      {
       "expr": "bit3 : 0 + 0 + C3(1) → S3=1, C4=0",
-      "note": "1001 = -7 に反転!",
+      "note": "",
       "tone": "peach",
       "at": 2
      },
@@ -1407,7 +1407,7 @@
      }
     ],
     "result": {
-     "text": "C4=0 かつ C3=1 なので V=1（符号なしキャリーCと区別が必須）",
+     "text": "C4=0 かつ C3=1 なので V=1",
      "at": 3
     }
    },
@@ -1466,17 +1466,17 @@
     }
    ],
    "data": {
-    "title": "4bit × 4bit 乗算：0101 (5) × 0011 (3)",
+    "title": "4ビット乗算：0101 × 0011",
     "rows": [
      {
       "expr": "B0=1 : 部分積0 = 0101 << 0 = 00000101 (5)",
-      "note": "A & B0 を0シフト",
+      "note": "",
       "tone": "sky",
       "at": 0
      },
      {
       "expr": "B1=1 : 部分積1 = 0101 << 1 = 00001010 (10)",
-      "note": "A & B1 を1シフト",
+      "note": "",
       "tone": "sky",
       "at": 2
      },
@@ -1488,7 +1488,7 @@
      },
      {
       "expr": "総和 : 00000101 + 00001010 = 00001111",
-      "note": "5 + 10 = 15",
+      "note": "",
       "tone": "mint",
       "at": 3
      }
@@ -1727,7 +1727,7 @@
      },
      {
       "expr": "判定式 : K = C4 + Z3Z2 + Z3Z1",
-      "note": "K=1なら0110加算・Cout=K",
+      "note": "K=1なら0110加算・Co",
       "tone": "mint",
       "at": 3
      }
@@ -2044,31 +2044,31 @@
     "rows": [
      {
       "expr": "展開1 : C4 = G3 + P3(G2 + P2C2)",
-      "note": "C3 = G2 + P2C2 を代入",
+      "note": "C3 = G2 + P2C2",
       "tone": "sky",
       "at": 0
      },
      {
       "expr": "展開2 : = G3 + P3G2 + P3P2(G1 + P1(G0 + P0C0))",
-      "note": "C2, C1 を順次代入",
+      "note": "",
       "tone": "sky",
       "at": 0
      },
      {
       "expr": "展開3 : = G3 + P3G2 + P3P2G1 + P3P2P1G0 + P3P2P1P0C0",
-      "note": "5項の積和形",
+      "note": "",
       "tone": "mint",
       "at": 1
      },
      {
       "expr": "検算 : A=0111, B=1000, C0=1 → G=0000, P=1111 → C4=1",
-      "note": "7+8+1=16 (10000)",
+      "note": "",
       "tone": "mint",
       "at": 2
      }
     ],
     "result": {
-     "text": "答え：C4 = G3 + P3G2 + P3P2G1 + P3P2P1G0 + P3P2P1P0C0",
+     "text": "答え：C4 = G3 + P3G2 + P3P2G1 + P3P2P",
      "at": 3
     }
    },
@@ -2131,31 +2131,31 @@
     "rows": [
      {
       "expr": "前提 : G/P生成 = 1, 2段AND-OR = 2, 最終和XOR = 1",
-      "note": "全ゲート遅延=1で統一",
+      "note": "",
       "tone": "sky",
       "at": 0
      },
      {
       "expr": "RCA(16bit) : C16 = 1 + 2×16 = 33 (S15 = 1 + 2×15 + 1 = 32)",
-      "note": "キャリー段だけで32遅延",
+      "note": "",
       "tone": "peach",
       "at": 1
      },
      {
       "expr": "CLA(4bit×4) : 1(G,P) + 2(G*,P*) + 2(上位C) + 2(内部C) + 1(S)",
-      "note": "2階層フル先読み",
+      "note": "",
       "tone": "mint",
       "at": 2
      },
      {
       "expr": "比較 : 33 遅延 vs 8 遅延（33 / 8 ≒ 4.1倍高速）",
-      "note": "桁数が増えるほど差は拡大",
+      "note": "",
       "tone": "mint",
       "at": 3
      }
     ],
     "result": {
-     "text": "答え：RCA=33遅延（S15は32）vs 2階層CLA=8遅延（約4倍高速）",
+     "text": "RCA 33遅延 vs CLA 8遅延",
      "at": 3
     }
    },

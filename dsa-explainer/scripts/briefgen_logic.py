@@ -101,6 +101,13 @@ for n in range(1,10):
         if 'step' in r and 'note' not in r: r['note']=r.pop('step')
         r.setdefault('tone','sky')
       d['rows']=d.get('rows',[])[:6]
+      if n in (4,5):
+        if len(d.get('title',''))>22 and len(sc.get('heading',''))<len(d['title']): d['title']=sc['heading'][:22]
+        for r in d['rows']:
+          if len(r['expr'])>32: r['note']=''
+          elif len(r.get('note',''))>14: r['note']=r['note'][:14]
+        res=d.get('result')
+        if isinstance(res,dict) and len(res.get('text',''))>34: res['text']=res['text'].split('（')[0].split('(多数決')[0][:34]
     if sc['template']=='SummaryTable' and all('at' in r for r in d.get('rows',[])): d['rowsAt']=[r['at'] for r in d['rows']]; d['pillAt']=len(sc['narration'])-1
     if sc['template']=='CompareStack':
       cs=d.get('cards',[])
