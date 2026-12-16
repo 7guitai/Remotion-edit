@@ -166,14 +166,15 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kt_phone.png",
+     "src": "hi/jii2_cry.png",
      "x": 540,
      "y": 860,
      "w": 700,
      "outline": false,
      "keep": true,
-     "srcW": 614,
-     "char": false
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "au_ayamari_bg.jpg",
@@ -410,8 +411,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "ところが父親は\n俺の顔を見て笑った",
-   "speech": "ところが父親はおれの顔を見て笑った",
+   "text": "病室の父親が\n俺を見て目を丸くした",
+   "speech": "病室の父親がおれを見て目を丸くした",
    "seconds": 1.4,
    "layers": [
     {
@@ -430,19 +431,20 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "「あんた、昨日の…」\n父親が目を丸くした",
-   "speech": "「あんた、昨日の…」父親が目を丸くした",
+   "text": "「あんた、\nさっきの…」",
+   "speech": "「あんた、さっきの…」",
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kt_phone.png",
+     "src": "hi/jii2_cry.png",
      "x": 540,
      "y": 860,
      "w": 700,
      "outline": false,
      "keep": true,
-     "srcW": 614,
-     "char": false
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "au_ayamari_bg.jpg",
@@ -453,8 +455,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "そう、昨日の依頼人は\nこの父親だった",
-   "speech": "そう、昨日の依頼人はこの父親だった",
+   "text": "一時間前、俺に依頼したのは\nこの父親だった",
+   "speech": "一時間前、おれに依頼したのはこの父親だった",
    "seconds": 1.4,
    "layers": [
     {
@@ -513,8 +515,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "『退院まで会えないから\n代わりに謝ってくれ』",
-   "speech": "退院まで会えないから代わりに謝ってくれ",
+   "text": "『顔を合わせづらいから\n代わりに謝ってくれ』",
+   "speech": "顔を合わせづらいから代わりに謝ってくれ",
    "seconds": 1.4,
    "layers": [
     {
@@ -593,28 +595,8 @@
   {
    "type": "story",
    "cap": "pink",
-   "text": "この謝罪は\n俺では届きません",
-   "speech": "この謝罪はおれでは届きません",
-   "seconds": 1.4,
-   "layers": [
-    {
-     "src": "hi/ay_cry.png",
-     "x": 540,
-     "y": 540,
-     "w": 963,
-     "srcW": 838,
-     "char": true,
-     "enter": "none"
-    }
-   ],
-   "fx": "gloom",
-   "shot": "bust"
-  },
-  {
-   "type": "story",
-   "cap": "pink",
-   "text": "本人の口からしか\n受け取れない品なんです",
-   "speech": "本人の口からしか受け取れない品なんです",
+   "text": "プロでも\n代われない謝罪がある",
+   "speech": "プロでも代われない謝罪がある",
    "seconds": 1.4,
    "layers": [
     {
@@ -633,8 +615,8 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "翌日、病室の前で\n二人が鉢合わせた",
-   "speech": "翌日、病室の前で二人が鉢合わせた",
+   "text": "俺は二人に、同じ時刻に\n病室の前へ来るよう伝えた",
+   "speech": "おれは二人に、同じ時刻に病室の前へ来るよう伝えた",
    "seconds": 1.4,
    "layers": [
     {
@@ -654,8 +636,8 @@
   {
    "type": "story",
    "cap": "green",
-   "text": "お父さん\nごめんなさい",
-   "speech": "お父さんごめんなさい",
+   "text": "お父さん、大嫌いなんて\n言ってごめんなさい！",
+   "speech": "お父さん、大嫌いなんて言ってごめんなさい！",
    "seconds": 1.4,
    "speaker": 43,
    "layers": [
@@ -677,51 +659,34 @@
   },
   {
    "type": "story",
-   "cap": "navy",
-   "text": "父親は何も言わず\n娘を抱きしめた",
-   "speech": "父親は何も言わず娘を抱きしめた",
+   "cap": "orange",
+   "text": "怒鳴ってごめんな\nお父さんも怖かったんだ",
+   "speech": "怒鳴ってごめんなお父さんも怖かったんだ",
    "seconds": 1.4,
+   "speaker": 53,
    "layers": [
     {
-     "src": "hi/ay_cry.png",
+     "src": "hi/jii2_cry.png",
      "x": 540,
-     "y": 540,
-     "w": 963,
-     "srcW": 838,
+     "y": 860,
+     "w": 680,
+     "outline": false,
+     "keep": true,
+     "srcW": 1448,
      "char": true,
      "enter": "none"
     }
    ],
-   "fx": "gloom",
-   "flash": false,
+   "bg": "au_ayamari_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
    "shot": "bust"
   },
   {
    "type": "story",
    "cap": "navy",
-   "text": "父も小さく\n「ごめんな」と言った",
-   "speech": "父も小さく「ごめんな」と言った",
-   "seconds": 1.4,
-   "layers": [
-    {
-     "src": "hi/ay_cry.png",
-     "x": 540,
-     "y": 540,
-     "w": 963,
-     "srcW": 838,
-     "char": true,
-     "enter": "none"
-    }
-   ],
-   "fx": "gloom",
-   "flash": false,
-   "shot": "bust"
-  },
-  {
-   "type": "story",
-   "cap": "navy",
-   "text": "二つの「ごめん」は\nちゃんと本人に届いた",
-   "speech": "二つの「ごめん」はちゃんと本人に届いた",
+   "text": "病室の前で二人は\n声を上げて泣いた",
+   "speech": "病室の前で二人は声を上げて泣いた",
    "seconds": 1.4,
    "layers": [
     {
@@ -830,14 +795,15 @@
    "seconds": 1.4,
    "layers": [
     {
-     "src": "kt_phone.png",
+     "src": "hi/jii2_cry.png",
      "x": 540,
      "y": 860,
      "w": 700,
      "outline": false,
      "keep": true,
-     "srcW": 614,
-     "char": false
+     "srcW": 1448,
+     "char": true,
+     "enter": "none"
     }
    ],
    "bg": "au_ayamari_bg.jpg",
@@ -891,8 +857,40 @@
   {
    "type": "story",
    "cap": "navy",
-   "text": "でも本当に届く謝罪は\nいつも本人の声だった",
-   "speech": "でも本当に届く謝罪はいつも本人の声だった",
+   "text": "俺の土下座は三千円",
+   "speech": "おれのどげざは三千円",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ay_girl.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 646,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "でも本人の「ごめん」には\n値段がつかない",
+   "speech": "でも本人の「ごめん」には値段がつかない",
    "seconds": 1.4,
    "layers": [
     {
