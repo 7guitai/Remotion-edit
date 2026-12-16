@@ -1,7 +1,7 @@
 {
  "id": "ayamari-chokotto-short",
  "style": "chokotto",
- "fps": 60,
+ "fps": 30,
  "head": "one",
  "camera": "jiwatto",
  "seriesLabel": "感動の名セリフ集",
