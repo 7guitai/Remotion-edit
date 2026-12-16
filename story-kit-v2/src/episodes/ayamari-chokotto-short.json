@@ -1,0 +1,936 @@
+{
+ "id": "ayamari-chokotto-short",
+ "style": "chokotto",
+ "fps": 60,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "感動の名セリフ集",
+ "capStyle": "outline",
+ "title": "【2ch感動】謝罪を代わりに届ける「謝り屋」の俺。ある日来たのは、貯金箱を抱えた小学生だった",
+ "storyTitle": [
+  "ちょこっと日和",
+  "謝り屋"
+ ],
+ "voice": {
+  "speaker": 11,
+  "speed": 1.3,
+  "name": "玄野武宏"
+ },
+ "voiceNames": [
+  "櫻歌ミコ",
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "yurikago.mp3",
+  "title": "ゆりかご",
+  "credit": "もっぴーさうんど",
+  "opentracks": 1374,
+  "page": "https://opentracks.com/bgm/detail/1374"
+ },
+ "bgmVolume": 0.2,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "ay",
+  "type": "auto",
+  "others": [
+   "ay_girl"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 30.0,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "すみませんでしたぁ！",
+  "other": "ay_girl.png",
+  "hero": "ay_angry.png",
+  "hook": "依頼人は小学生…",
+  "label": "謝罪、代わりに届けます",
+  "bg": "navy"
+ },
+ "description": "謝罪を代わりに届ける「謝り屋」の俺。ある日やって来たのは、貯金箱を抱えた小学生の女の子だった。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "泣ける話",
+  "感動",
+  "2ch",
+  "感動",
+  "親子",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "すみませんでしたぁ！",
+   "speech": "すみませんでしたぁ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ay_girl.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "anim": "none",
+     "srcW": 646,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 110
+    },
+    {
+     "type": "accent",
+     "x": 290,
+     "y": 1050,
+     "size": 308
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.75,
+   "pitch": -0.03,
+   "shot": "hook"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "俺の仕事は\n謝り屋",
+   "speech": "おれの仕事はあやまりや",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_smile.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "他人の「ごめんなさい」を\n代わりに届ける",
+   "speech": "他人の「ごめんなさい」を代わりに届ける",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "土下座は一回\n三千円",
+   "speech": "どげざは一回三千円",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "泣きながらは\n五千円",
+   "speech": "泣きながらは五千円",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_smile.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ある日来たのは\n貯金箱を抱えた女の子",
+   "speech": "ある日来たのはちょきんばこを抱えた女の子",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 240,
+     "y": 1000,
+     "w": 400,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ay_girl.png",
+     "x": 540,
+     "y": 900,
+     "w": 520,
+     "keep": true,
+     "srcW": 646,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お父さんに\n謝ってください",
+   "speech": "お父さんに謝ってください",
+   "seconds": 1.4,
+   "speaker": 43,
+   "layers": [
+    {
+     "src": "ay_girl.png",
+     "x": 540,
+     "y": 600,
+     "w": 742,
+     "srcW": 646,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "中には十円玉と\n一円玉が六百円分",
+   "speech": "中には十円玉と一円玉が六百円分",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "何をしたの？",
+   "speech": "何をしたの？",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "大嫌いって\n言っちゃった",
+   "speech": "大嫌いって言っちゃった",
+   "seconds": 1.4,
+   "speaker": 43,
+   "layers": [
+    {
+     "src": "ay_girl.png",
+     "x": 540,
+     "y": 600,
+     "w": 742,
+     "srcW": 646,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その夜、父親は\n倒れて入院した",
+   "speech": "その夜、父親は倒れて入院した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "私のせいで…\n病気になったの",
+   "speech": "わたしのせいで…病気になったの",
+   "seconds": 1.4,
+   "speaker": 43,
+   "layers": [
+    {
+     "src": "ay_girl.png",
+     "x": 540,
+     "y": 600,
+     "w": 742,
+     "srcW": 646,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "bgBlur": true,
+   "intonation": 0.85,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "それは\n君のせいじゃないよ",
+   "speech": "それは君のせいじゃないよ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "俺は依頼を受けて\n病院へ向かった",
+   "speech": "おれは依頼を受けて病院へ向かった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 940,
+     "w": 560,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ところが父親は\n俺の顔を見て笑った",
+   "speech": "ところが父親はおれの顔を見て笑った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "「あんた、昨日の…」\n父親が目を丸くした",
+   "speech": "「あんた、昨日の…」父親が目を丸くした",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そう、昨日の依頼人は\nこの父親だった",
+   "speech": "そう、昨日の依頼人はこの父親だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『娘に怒鳴って\nすまなかった』",
+   "speech": "娘に怒鳴ってすまなかった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_ayamari_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 600,
+     "outline": false,
+     "keep": true,
+     "enter": "drop",
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_ayamari_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 760,
+     "size": 140,
+     "at": 0.2
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "『退院まで会えないから\n代わりに謝ってくれ』",
+   "speech": "退院まで会えないから代わりに謝ってくれ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "au_ayamari_hari.png",
+     "x": 540,
+     "y": 800,
+     "w": 670,
+     "outline": false,
+     "keep": true,
+     "srcW": 860,
+     "char": false
+    }
+   ],
+   "bg": "au_ayamari_door.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "flash": true,
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "shot": "face"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "同じ日に\n親子から同じ依頼…",
+   "speech": "同じ日に親子から同じ依頼…",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "俺は二つの依頼を\n両方断った",
+   "speech": "おれは二つの依頼を両方断った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": true,
+   "shot": "face",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 690,
+     "size": 529
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "この謝罪は\n俺では届きません",
+   "speech": "この謝罪はおれでは届きません",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "本人の口からしか\n受け取れない品なんです",
+   "speech": "本人の口からしか受け取れない品なんです",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日、病室の前で\n二人が鉢合わせた",
+   "speech": "翌日、病室の前で二人が鉢合わせた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お父さん\nごめんなさい",
+   "speech": "お父さんごめんなさい",
+   "seconds": 1.4,
+   "speaker": 43,
+   "layers": [
+    {
+     "src": "ay_girl.png",
+     "x": 540,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 646,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "父親は何も言わず\n娘を抱きしめた",
+   "speech": "父親は何も言わず娘を抱きしめた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "父も小さく\n「ごめんな」と言った",
+   "speech": "父も小さく「ごめんな」と言った",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "二つの「ごめん」は\nちゃんと本人に届いた",
+   "speech": "二つの「ごめん」はちゃんと本人に届いた",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "帰り際、女の子が\n貯金箱を差し出した",
+   "speech": "帰り際、女の子がちょきんばこを差し出した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "flash": false,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お仕事の\nお金です",
+   "speech": "お仕事のお金です",
+   "seconds": 1.4,
+   "speaker": 43,
+   "layers": [
+    {
+     "src": "ay_girl.png",
+     "x": 540,
+     "y": 600,
+     "w": 742,
+     "srcW": 646,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "bgBlur": true,
+   "intonation": 1.15,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "今日は\n営業してないんだ",
+   "speech": "今日は営業してないんだ",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "俺は六百円の代わりに\n飴を一つもらった",
+   "speech": "おれは六百円の代わりに飴を一つもらった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 540,
+     "w": 963,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "fx": "gloom",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一週間後、父親は\n無事に退院した",
+   "speech": "一週間後、父親は無事に退院した",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "kt_phone.png",
+     "x": 540,
+     "y": 860,
+     "w": 700,
+     "outline": false,
+     "keep": true,
+     "srcW": 614,
+     "char": false
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "bgBlur": true,
+   "noChar": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "今日も俺は\n他人の代わりに頭を下げる",
+   "speech": "今日もおれは他人の代わりに頭を下げる",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "すみませんでしたぁ！",
+   "speech": "すみませんでしたぁ！",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_cry.png",
+     "x": 540,
+     "y": 960,
+     "w": 540,
+     "keep": true,
+     "srcW": 838,
+     "char": true,
+     "enter": "none"
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "shot": "bust"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "でも本当に届く謝罪は\nいつも本人の声だった",
+   "speech": "でも本当に届く謝罪はいつも本人の声だった",
+   "seconds": 1.4,
+   "layers": [
+    {
+     "src": "hi/ay_laugh.png",
+     "x": 290,
+     "y": 900,
+     "w": 560,
+     "keep": true,
+     "srcW": 836,
+     "char": true,
+     "enter": "none"
+    },
+    {
+     "src": "ay_girl.png",
+     "x": 790,
+     "y": 880,
+     "w": 580,
+     "keep": true,
+     "at": 0.15,
+     "enter": "pop",
+     "srcW": 646,
+     "char": false,
+     "outline": true
+    }
+   ],
+   "bg": "au_ayamari_bg.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 469.20000000000005,
+     "y": 990,
+     "size": 130,
+     "at": 0.3
+    }
+   ],
+   "speed": 1.15,
+   "shot": "bust"
+  }
+ ]
+}
