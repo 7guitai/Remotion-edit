@@ -36,6 +36,8 @@ import honeycomb from "./20261107-pm-honeycomb.json";
 import { Honeycomb } from "./Honeycomb";
 import coinRace from "./20261211-v2-coin-race.json";
 import { CoinRace } from "./CoinRace";
+import geminiHelium from "./20261219-gemini-helium.json";
+import { GeminiHelium } from "./GeminiHelium";
 import { MathShortProps, Narration } from "./timeline";
 
 // 縦型（9:16）の数学ショート。src/math-shorts/<id>.json がナレーション原稿
@@ -178,5 +180,12 @@ export const MATH_SHORTS: {
     component: CoinRace,
     narration: coinRace.slides,
     bgm: coinRace.bgm.file,
+  },
+  {
+    id: geminiHelium.id,
+    title: geminiHelium.title,
+    component: GeminiHelium,
+    narration: geminiHelium.slides,
+    bgm: geminiHelium.bgm.file,
   },
 ];
