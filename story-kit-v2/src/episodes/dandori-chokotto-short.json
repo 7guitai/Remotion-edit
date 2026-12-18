@@ -1,0 +1,1448 @@
+{
+ "id": "dandori-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "two",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "正月準備を全部妹に丸投げした兄「長男のメンツを立てろ」→元日、親戚の前で代引き8万円が届いた理由 #shorts",
+ "storyTitle": [
+  "スカッと迷言集",
+  "段取りのナナさん"
+ ],
+ "voice": {
+  "speaker": 3,
+  "speed": 1.45,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "kaeru-piano.mp3",
+  "title": "かえるのピアノ",
+  "credit": "こおろぎ",
+  "opentracks": 568,
+  "page": "https://opentracks.com/bgm/detail/568"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "nn",
+  "type": "auto",
+  "others": [],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "お財布担当\nだね♪",
+  "other": "nn_laugh.png",
+  "hero": "kj_angry.png",
+  "hook": "元日、親戚の前で…",
+  "label": "正月準備を丸投げした兄",
+  "bg": "red"
+ },
+ "description": "「実家の準備くらい妹が全部やれよ！」口だけ出して一円も払わない兄。妹のナナは笑顔で「お財布担当だね」と返した。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッと",
+  "スカッとする話",
+  "正月",
+  "兄妹",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "実家の準備くらい\n妹が全部やれよ！",
+   "speech": "実家の準備くらい、妹が全部やれよ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_angry.png",
+     "x": 300,
+     "y": 995,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "nn_smile.png",
+     "x": 790,
+     "y": 1005,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 629,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "hook",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.261333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "了解！お兄ちゃん\nお財布担当だね",
+   "speech": "りょうかい！お兄ちゃん、おさいふたんとうだね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nn_laugh.png",
+     "x": 540,
+     "y": 998,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 624,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.909333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "は？何言ってんだ\nさっさと動けよ",
+   "speech": "はぁ？なに言ってんだ。さっさとうごけよ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_surprise.png",
+     "x": 540,
+     "y": 978,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 515,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.325333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "毎年の大掃除も\n買い出しも私だけ",
+   "speech": "毎年の大そうじも、買い出しも、わたしだけ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nn_think.png",
+     "x": 540,
+     "y": 998,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 624,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_living.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "voiceSec": 2.112
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "兄は口だけ出して\n一円も払わない",
+   "speech": "兄は口だけ出して、いちえんも払わない",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_laugh.png",
+     "x": 540,
+     "y": 978,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 515,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 1.909333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "料理代？\nあとで払うって！",
+   "speech": "料理代？あとで払うって！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_laugh.png",
+     "x": 540,
+     "y": 978,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 515,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.536
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "細かいこと言うと\n嫁に行けないぞ！",
+   "speech": "こまかいこと言うと、嫁に行けないぞ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_angry.png",
+     "x": 300,
+     "y": 995,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "nn_shock.png",
+     "x": 790,
+     "y": 1005,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 629,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.898667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ツケ払い了解！\nきっちりメモるね",
+   "speech": "ツケばらい、りょうかい！きっちりメモるね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nn_idea.png",
+     "x": 300,
+     "y": 1005,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 629,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "dd_tsuke.png",
+     "x": 800,
+     "y": 1000,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.824
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "妹って便利だな\nタダ働き最高！",
+   "speech": "妹ってべんりだな。タダばたらき、さいこう！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_laugh.png",
+     "x": 540,
+     "y": 978,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 515,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.421333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "そして年末\n予約しめきり前",
+   "speech": "そして年末、予約しめきり前",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "dd_calendar.png",
+     "x": 540,
+     "y": 860,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 820,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.632
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "正月料理は俺が\n用意したと言えよ",
+   "speech": "正月料理は、おれが用意したと言えよ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_angry.png",
+     "x": 540,
+     "y": 995,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.144
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "長男のメンツを\n立てるのが筋だろ",
+   "speech": "長男のメンツを、立てるのがすじだろ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_smile.png",
+     "x": 540,
+     "y": 969,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.952
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "太っ腹なお兄様！\nみんな喜ぶよ",
+   "speech": "ふとっぱらな、おにいさま！みんなよろこぶよ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nn_laugh.png",
+     "x": 540,
+     "y": 998,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 624,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.941333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "家族ラインで\n兄名義の代引きを",
+   "speech": "家族ラインで、兄めいぎの、ダイビキを",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "dd_line.png",
+     "x": 540,
+     "y": 760,
+     "w": 600,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.973333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "8万円と送ったら\n即「おう任せろ」",
+   "speech": "はちまんえんと送ったら、即、おうまかせろ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_laugh.png",
+     "x": 300,
+     "y": 978,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 515,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "dd_line.png",
+     "x": 800,
+     "y": 900,
+     "w": 420,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.994667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "三段重とお寿司\n代引きで確定よ！",
+   "speech": "三段重とおすし、ダイビキでかくていよ！",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nn_jubako.png",
+     "x": 360,
+     "y": 820,
+     "w": 560,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 683,
+     "enter": "none",
+     "anim": "float"
+    },
+    {
+     "src": "nn_sushi.png",
+     "x": 740,
+     "y": 1180,
+     "w": 560,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 829,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.898667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "元日が楽しみだ\n褒められまくり！",
+   "speech": "元日が楽しみだ。ほめられまくり！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_laugh.png",
+     "x": 540,
+     "y": 978,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 515,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.824
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "そして1月1日\n親戚大集合の日",
+   "speech": "そして、いちがつついたち。親戚だいしゅうごうの日",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nn_shinseki.png",
+     "x": 540,
+     "y": 820,
+     "w": 960,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1217,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_washitsu.png",
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.4
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "もうすぐ届くぞ\n全部俺の手配だ！",
+   "speech": "もうすぐ届くぞ。全部おれの手配だ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_laugh.png",
+     "x": 540,
+     "y": 978,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 515,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "bg_washitsu.png",
+   "bgBlur": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.026667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "長男なんでね！\n気前よく出したよ",
+   "speech": "長男なんでね！きまえよく出したよ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_smile.png",
+     "x": 300,
+     "y": 969,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "hh_smile.png",
+     "x": 790,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_washitsu.png",
+   "bgBlur": true,
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.888
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "あっお兄ちゃん\n配達が届いたよ！",
+   "speech": "あっ、お兄ちゃん、配達が届いたよ！",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nn_daibiki.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 805,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.026667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "注文主ケンジ様\n代引き8万円です",
+   "speech": "注文主、ケンジさま。ダイビキ、はちまんえんです",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "dd_denpyo.png",
+     "x": 540,
+     "y": 820,
+     "w": 960,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "stretch"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.549333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "はっ！？8万円？\n聞いてないぞ！",
+   "speech": "はっ！？はちまんえん？聞いてないぞ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_shock.png",
+     "x": 540,
+     "y": 995,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 900,
+     "size": 240
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.984
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "家族ライン見た？\n「任せろ」だよね",
+   "speech": "家族ライン見た？まかせろ、だよね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nn_smile.png",
+     "x": 300,
+     "y": 1005,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 629,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "dd_line.png",
+     "x": 800,
+     "y": 900,
+     "w": 420,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.792
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "いや、それは…\n現金が足りないよ",
+   "speech": "いや、それは…現金が足りないよ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_cry.png",
+     "x": 540,
+     "y": 962,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 505,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiral",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.058667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今回は立て替える\nすぐ返してもらう",
+   "speech": "今回は立てかえる。すぐ返してもらう",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "hh_angry.png",
+     "x": 540,
+     "y": 758,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 2.389333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "去年の料理代も\nまだ未払いよね？",
+   "speech": "去年の料理代も、まだみばらいよね？",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "hh_think.png",
+     "x": 300,
+     "y": 1136,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 511,
+     "enter": "none",
+     "anim": "stretch"
+    },
+    {
+     "src": "dd_tsuke.png",
+     "x": 800,
+     "y": 1000,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 2.293333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "や、やめて母さん\nみんなの前で…！",
+   "speech": "や、やめて母さん。みんなの前で…！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_shock.png",
+     "x": 300,
+     "y": 995,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "tremble"
+    },
+    {
+     "src": "hh_angry.png",
+     "x": 790,
+     "y": 1158,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_washitsu.png",
+   "bgBlur": true,
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.058667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今年の正月準備も\n全部ナナのおかげ",
+   "speech": "今年の正月準備も、全部ナナのおかげ",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "hh_smile.png",
+     "x": 300,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "nn_laugh.png",
+     "x": 790,
+     "y": 998,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 624,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_washitsu.png",
+   "bgBlur": true,
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.602667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ありがとう！\n大事にするね",
+   "speech": "ありがとう！大事にするね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nn_laugh.png",
+     "x": 300,
+     "y": 998,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 624,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "nn_pochi.png",
+     "x": 800,
+     "y": 960,
+     "w": 380,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 520,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 540,
+     "y": 980,
+     "size": 150
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.269333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "借金が増えた上に\n信用もゼロだ…",
+   "speech": "しゃっきんがふえた上に、しんようもゼロだ…",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kj_cry.png",
+     "x": 540,
+     "y": 962,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 505,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 2.133333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "実家の準備は\nお兄ちゃんだもんね",
+   "speech": "実家の準備は、お兄ちゃんだもんね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nn_laugh.png",
+     "x": 540,
+     "y": 998,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 624,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "hold": 0.5,
+   "voiceSec": 1.664
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "スカッとしたら\nチャンネル登録♪",
+   "speech": "スカッとしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "nn_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 624
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 1.674667
+  }
+ ]
+}

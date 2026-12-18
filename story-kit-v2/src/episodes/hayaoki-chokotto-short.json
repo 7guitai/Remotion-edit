@@ -1,0 +1,1359 @@
+{
+ "id": "hayaoki-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "two",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "ゴミ当番を新入りに押し付け、違反までなすりつけた隣人→町内総会で土下座することになった理由 #shorts",
+ "storyTitle": [
+  "スカッと迷言集",
+  "早起きのマヤさん"
+ ],
+ "voice": {
+  "speaker": 3,
+  "speed": 1.45,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "harikiri.mp3",
+  "title": "はりきっちゃう時のテーマ",
+  "credit": "こおろぎ",
+  "opentracks": 465,
+  "page": "https://opentracks.com/bgm/detail/465"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "my",
+  "type": "auto",
+  "others": [],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "健康に\nなれますね♪",
+  "other": "my_laugh.png",
+  "hero": "gr_angry.png",
+  "hook": "町内総会で…",
+  "label": "ゴミ当番を押し付ける隣人",
+  "bg": "red"
+ },
+ "description": "「朝のゴミ当番は新入りの役目だろ！」引っ越したばかりの私に当番を押し付け、違反ゴミまでなすりつける隣のゴロウさん。私は笑顔でメモを取り続けた。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッと",
+  "スカッとする話",
+  "ご近所",
+  "町内会",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "朝のゴミ当番は\n新入りの役目だろ！",
+   "speech": "朝のゴミ当番は、新入りの役目だろ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_angry.png",
+     "x": 300,
+     "y": 1153,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "my_smile.png",
+     "x": 790,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "hook",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_jutaku.jpg",
+   "bgBlur": true,
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.154667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "朝の運動になって\n健康になれますね",
+   "speech": "朝の運動になって、健康になれますね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.941333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "けっ、変な奴め\nサボるなよ絶対！",
+   "speech": "けっ、へんなやつめ。サボるなよ、ぜったい！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_angry.png",
+     "x": 540,
+     "y": 750,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.517333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "引っ越したばかり\n集積所は目の前",
+   "speech": "引っこしたばかり。集積所は目の前",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hy_gomi.png",
+     "x": 540,
+     "y": 900,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 989,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_jutaku.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "voiceSec": 1.813333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "隣のゴロウさんが\n当番を押し付ける",
+   "speech": "となりのゴロウさんが、当番をおしつける",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_laugh.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 1.738667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "おい！違反ゴミの\n段ボールがあるぞ",
+   "speech": "おい！違反ゴミの、だんボールがあるぞ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_angry.png",
+     "x": 300,
+     "y": 1153,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "hy_box.png",
+     "x": 800,
+     "y": 1000,
+     "w": 480,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.176
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "お前の管理不足だ\n全部片付けろよ！",
+   "speech": "おまえの管理不足だ。全部かたづけろよ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_angry.png",
+     "x": 300,
+     "y": 1153,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "my_sad.png",
+     "x": 790,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_jutaku.jpg",
+   "bgBlur": true,
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.24
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ご指摘感謝です\nメモしときますね",
+   "speech": "ごしてき、かんしゃです。メモしときますね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_smile.png",
+     "x": 300,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "hy_box.png",
+     "x": 800,
+     "y": 1000,
+     "w": 480,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.888
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "夜中に俺が\n捨てたとも知らず",
+   "speech": "夜中におれが、すてたとも知らず",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_laugh.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.674667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "翌週の朝\n回覧板が届いた",
+   "speech": "よくしゅうの朝、回覧板がとどいた",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hy_kairan2.png",
+     "x": 540,
+     "y": 760,
+     "w": 760,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.696
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "違反の犯人は\nお前と書いといた",
+   "speech": "違反の犯人は、おまえと書いといた",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_laugh.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.962667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "次の町内総会で\n追い出してやる！",
+   "speech": "次の町内総会で、追い出してやる！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_angry.png",
+     "x": 540,
+     "y": 750,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.962667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "総会楽しみですね\n私も資料作ります",
+   "speech": "総会たのしみですね。わたしも資料つくります",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.133333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "実は違反の箱に\n宛名の伝票が",
+   "speech": "じつは違反の箱に、あてなの伝票が",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hy_box.png",
+     "x": 540,
+     "y": 760,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "stretch"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.834667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "玄関の防犯カメラ\n集積所も映る",
+   "speech": "玄関の防犯カメラ。集積所もうつる",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hy_rec.png",
+     "x": 540,
+     "y": 820,
+     "w": 980,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.984
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "映像も写真も\n会長に提出済み",
+   "speech": "映像も写真も、会長に提出ずみ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_smile.png",
+     "x": 300,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    },
+    {
+     "src": "kc_think.png",
+     "x": 790,
+     "y": 1128,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_jutaku.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "voiceSec": 1.930667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "よーし今度こそ\n新入りを追い出す",
+   "speech": "よーし、今度こそ、新入りを追い出す",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_laugh.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.101333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "そして4月\n町内総会の日",
+   "speech": "そして、しがつ。町内総会の日",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hy_kominkan.png",
+     "x": 540,
+     "y": 800,
+     "w": 800,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 883,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_jutaku.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.749333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ゴミ違反の犯人は\nこの新入りだ！",
+   "speech": "ゴミ違反の犯人は、この新入りだ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_angry.png",
+     "x": 300,
+     "y": 1153,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "my_smile.png",
+     "x": 790,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.952
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "みんな賛成だろ？\nペナルティ決定！",
+   "speech": "みんな賛成だろ？ペナルティ決定！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_laugh.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.973333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "すみません、では\n記録をどうぞ！",
+   "speech": "すみません、では、記録をどうぞ！",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.653333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "違反箱の伝票に\nお名前ここですね",
+   "speech": "違反箱の伝票に、お名前ここですね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hy_box.png",
+     "x": 540,
+     "y": 760,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.845333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "深夜に置く姿も\nカメラに映ってます",
+   "speech": "深夜に置くすがたも、カメラにうつってます",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hy_rec.png",
+     "x": 540,
+     "y": 820,
+     "w": 980,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.866667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "なっ…それは！\n誰かの嫌がらせだ",
+   "speech": "なっ…それは！だれかのいやがらせだ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_shock.png",
+     "x": 540,
+     "y": 748,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 900,
+     "size": 240
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.866667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "同じお名前の方が\n置いたのかな？",
+   "speech": "同じお名前のかたが、置いたのかな？",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.706667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そこまでになさい\nもう確認済みだよ",
+   "speech": "そこまでになさい。もう確認ずみだよ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "kc_think.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 2.197333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "私も毎朝ずっと\nマヤさんを見てた",
+   "speech": "わたしも毎朝ずっと、マヤさんを見てた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "kc_idea.png",
+     "x": 300,
+     "y": 1128,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "breathe"
+    },
+    {
+     "src": "my_laugh.png",
+     "x": 790,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_jutaku.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "voiceSec": 2.368
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "罰の当番を\n決を採りましょう",
+   "speech": "ばつの当番を、決をとりましょう",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "kc_surprise.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "stretch"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.952
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "す、すみません！\n俺がやりました",
+   "speech": "す、すみません！おれがやりました",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hy_dogeza.png",
+     "x": 540,
+     "y": 900,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "bust",
+   "fx": "spiral",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.92
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "総会の決議です\n半年間の当番を",
+   "speech": "総会の決議です。はんとしかんの当番を",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "hy_toban.png",
+     "x": 540,
+     "y": 800,
+     "w": 760,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 860,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.581333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "半年間も毎日…\n腰が砕けそうだ…",
+   "speech": "はんとしかんも毎日…腰がくだけそうだ…",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gr_cry.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 2.112
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "新入りの役目\nお返ししますね！",
+   "speech": "新入りの役目、お返ししますね！",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "bg_jutaku.jpg",
+   "bgBlur": true,
+   "fx": "sparkle",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "hold": 0.5,
+   "voiceSec": 1.6
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "スカッとしたら\nチャンネル登録♪",
+   "speech": "スカッとしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "my_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 616
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 1.674667
+  }
+ ]
+}

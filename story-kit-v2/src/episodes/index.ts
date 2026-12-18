@@ -56,6 +56,12 @@ import mugonChokottoShort from "./mugon-chokotto-short.json";
 import ayamariChokottoShort from "./ayamari-chokotto-short.json";
 import nukadokoChokottoShort from "./nukadoko-chokotto-short.json";
 import emachanChokottoShort from "./emachan-chokotto-short.json";
+import dentakuChokottoShort from "./dentaku-chokotto-short.json";
+import saihoChokottoShort from "./saiho-chokotto-short.json";
+import iroenpitsuChokottoShort from "./iroenpitsu-chokotto-short.json";
+import hayaokiChokottoShort from "./hayaoki-chokotto-short.json";
+import keiryoChokottoShort from "./keiryo-chokotto-short.json";
+import dandoriChokottoShort from "./dandori-chokotto-short.json";
 
 // enter＝出方（最初の0.4秒）、anim＝そのあとずっと続く動き。どちらも足もと（下の真ん中）を軸に動く
 export type Layer = {
@@ -200,6 +206,12 @@ export const EPISODES: Episode[] = [
   ayamariChokottoShort,
   nukadokoChokottoShort,
   emachanChokottoShort,
+  dentakuChokottoShort,
+  saihoChokottoShort,
+  iroenpitsuChokottoShort,
+  hayaokiChokottoShort,
+  keiryoChokottoShort,
+  dandoriChokottoShort,
   mugonChokottoShort,
   keitaiChokottoShort,
   kagiChokottoShort,

@@ -1,0 +1,1371 @@
+{
+ "id": "dentaku-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "two",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "学園祭の会計を押し付けて売上をごまかした委員長「1円でもズレたらお前の責任」→精算会で青ざめた理由 #shorts",
+ "storyTitle": [
+  "スカッと迷言集",
+  "電卓のミオさん"
+ ],
+ "voice": {
+  "speaker": 3,
+  "speed": 1.45,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "pappa-parappa.mp3",
+  "title": "Pappa Parappa",
+  "credit": "Phalene",
+  "opentracks": 9671,
+  "page": "https://opentracks.com/bgm/detail/9671"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "mo",
+  "type": "auto",
+  "others": [],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "1円単位で\n記録しますね♪",
+  "other": "mo_laugh.png",
+  "hero": "tg_angry.png",
+  "hook": "後夜祭の前の精算会で…",
+  "label": "会計を押し付けた委員長",
+  "bg": "red"
+ },
+ "description": "「1円でもズレたらお前の責任だぞ！」お金にルーズな委員長に会計を押し付けられたミオ。彼女は笑顔で電卓をはじき、すべてを記録した。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッと",
+  "スカッとする話",
+  "学園祭",
+  "大学生",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "1円でもズレたら\nお前の責任だぞ！",
+   "speech": "いちえんでもズレたら、おまえの責任だぞ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "mo_smile.png",
+     "x": 790,
+     "y": 991,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 617,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "hook",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.122667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "了解です！\n1円単位で記録ね",
+   "speech": "りょうかいです！いちえんたんいで記録ね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "mo_laugh.png",
+     "x": 300,
+     "y": 991,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 617,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "dt_dentaku.png",
+     "x": 800,
+     "y": 1000,
+     "w": 360,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 915,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.664
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ちっ、真面目かよ\n融通きかせろよ",
+   "speech": "ちっ、まじめかよ。ゆうずうきかせろよ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.058667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "学園祭の模擬店\n私は会計係",
+   "speech": "学園祭の模擬店。わたしは会計係",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "dt_kanban.png",
+     "x": 540,
+     "y": 800,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    },
+    {
+     "src": "dt_yakisoba.png",
+     "x": 540,
+     "y": 1250,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 813,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "voiceSec": 2.112
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "委員長のタイガは\nお金にルーズ",
+   "speech": "委員長のタイガは、お金にルーズ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_laugh.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    },
+    {
+     "src": "dt_kinko.png",
+     "x": 800,
+     "y": 1150,
+     "w": 440,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 886,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 440,
+     "y": 1160,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 1.568
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "買い出し1万円\nレシートは捨てた",
+   "speech": "買い出しいちまんえん。レシートは捨てた",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.101333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "細かいこと言うな\n俺を疑うのか！",
+   "speech": "こまかいこと言うな。おれをうたがうのか！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.930667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "信用してるから\n封筒に残しますね",
+   "speech": "信用してるから、封筒に残しますね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "mo_smile.png",
+     "x": 300,
+     "y": 991,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 617,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "dt_futo2.png",
+     "x": 800,
+     "y": 960,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.898667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "俺が委員長だ\n逆らえるわけない",
+   "speech": "おれが委員長だ。さからえるわけない",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.856
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "さらに当日\n昼のピーク時",
+   "speech": "さらに当日、昼のピーク時",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "dt_yakisoba.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 813,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.44
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "両替だ！\n5千円もらうぞ！",
+   "speech": "両替だ！ごせんえんもらうぞ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "dt_kinko.png",
+     "x": 800,
+     "y": 1150,
+     "w": 440,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 886,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.557333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "両替の時刻と\nサインも完璧です",
+   "speech": "両替の、じかんと、サインも完璧です",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "mo_laugh.png",
+     "x": 300,
+     "y": 991,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 617,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "dt_ryogae.png",
+     "x": 800,
+     "y": 1050,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.122667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "実は買い出しから\n教授に相談済み",
+   "speech": "じつは買い出しから、教授に相談ずみ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "mo_smile.png",
+     "x": 300,
+     "y": 991,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 617,
+     "enter": "none",
+     "anim": "stretch"
+    },
+    {
+     "src": "ky_smile.png",
+     "x": 790,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.824
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "1万円を渡した\nサイン入り封筒",
+   "speech": "いちまんえんを渡した、サイン入り封筒",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "dt_futo2.png",
+     "x": 540,
+     "y": 760,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.877333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "へへっ、使い込み\n全部こいつのせい",
+   "speech": "へへっ、使いこみ、全部こいつのせい",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.186667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "そして10月\n後夜祭前の精算会",
+   "speech": "そして、じゅうがつ。後夜祭前の精算会",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "dt_kinko.png",
+     "x": 540,
+     "y": 860,
+     "w": 760,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 886,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.090667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "1万5千円ない！\nミオの横領だ！",
+   "speech": "いちまんごせんえんない！ミオの横領だ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "mo_cry.png",
+     "x": 790,
+     "y": 991,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 617,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.962667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "これで俺の穴も\n帳消し確定だな",
+   "speech": "これでおれの穴も、ちょうけし確定だな",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.930667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "元手の1万円と\n売上5千円ですね",
+   "speech": "元手のいちまんえんと、売上ごせんえんですね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "dt_kokuban.png",
+     "x": 540,
+     "y": 820,
+     "w": 960,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 2.176
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ほら、1万円の\nサイン入り封筒",
+   "speech": "ほら、いちまんえんの、サイン入り封筒",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "mo_smile.png",
+     "x": 300,
+     "y": 991,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 617,
+     "enter": "none",
+     "anim": "stretch"
+    },
+    {
+     "src": "dt_futo2.png",
+     "x": 800,
+     "y": 960,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.952
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "売上5千円分も\nサイン入り両替票",
+   "speech": "売上ごせんえんぶんも、サイン入り両替票",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "dt_ryogae.png",
+     "x": 540,
+     "y": 820,
+     "w": 920,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "stretch"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 2.101333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "なっ…それは\n後で返す予定で！",
+   "speech": "なっ…それは、あとで返す予定で！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_cry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 900,
+     "size": 240
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.952
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "じゃあお釣りと\nレシートを見せて？",
+   "speech": "じゃあ、おつりと、レシートを見せて？",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "mo_laugh.png",
+     "x": 540,
+     "y": 991,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 617,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.898667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "話は全部聞いた\n確認は終わったぞ",
+   "speech": "話は全部きいた。確認は終わったぞ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "ky_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 2.464
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "別の売店で使用\n巡回係が見ていた",
+   "speech": "べつの売店で使用。巡回係が見ていた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "dt_junkai.png",
+     "x": 540,
+     "y": 820,
+     "w": 820,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.656
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "買い出しは3千円\n1万2千円の不足",
+   "speech": "買い出しはさんぜんえん。いちまんにせんえんの不足",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "dt_shogo.png",
+     "x": 540,
+     "y": 800,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 2.912
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ちょっ、教授！\n単位だけは勘弁！",
+   "speech": "ちょっ、教授！単位だけはかんべん！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_cry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "shake"
+    },
+    {
+     "src": "ky_angry.png",
+     "x": 790,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "spiral",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.952
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "学生課に報告だ\n全額弁償しなさい",
+   "speech": "学生課に報告だ。全額弁償しなさい",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "ky_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 2.709333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "後夜祭どころか\n反省文の山だ…",
+   "speech": "後夜祭どころか、反省文の山だ…",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tg_cry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 1.941333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "1円もズレずに\n責任とってもらう",
+   "speech": "いちえんもズレずに、責任とってもらう",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "mo_laugh.png",
+     "x": 300,
+     "y": 991,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 617,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "dt_dentaku.png",
+     "x": 800,
+     "y": 1000,
+     "w": 360,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 915,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "hold": 0.5,
+   "voiceSec": 1.824
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "スカッとしたら\nチャンネル登録♪",
+   "speech": "スカッとしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "mo_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 617
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 1.674667
+  }
+ ]
+}

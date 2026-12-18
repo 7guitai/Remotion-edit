@@ -1,0 +1,1412 @@
+{
+ "id": "keiryo-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "two",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "料理教室で俺の下ごしらえを横取りする古株「そんな腕で出す気？」→カレー対決の審査で絶叫した理由 #shorts",
+ "storyTitle": [
+  "スカッと迷言集",
+  "計量のソラくん"
+ ],
+ "voice": {
+  "speaker": 3,
+  "speed": 1.45,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "crazy-cooking.mp3",
+  "title": "クレイジークッキング",
+  "credit": "稿屋 隆",
+  "opentracks": 95,
+  "page": "https://opentracks.com/bgm/detail/95"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "sr",
+  "type": "auto",
+  "others": [],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "お皿が全部\n空になります♪",
+  "other": "sr_laugh.png",
+  "hero": "rk_angry.png",
+  "hook": "カレー対決の結果…",
+  "label": "下ごしらえを横取りする古株",
+  "bg": "red"
+ },
+ "description": "「そんな腕で本当にカレー出す気？」新人の僕の野菜も出汁も横取りする古株のレイコさん。カレー対決の日、僕は鍋を2つ作った。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッと",
+  "スカッとする話",
+  "料理教室",
+  "カレー",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "そんな腕で本当に\nカレー出す気？",
+   "speech": "そんな腕で、ほんとうに、カレー出す気？",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "sr_smile.png",
+     "x": 790,
+     "y": 1005,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 629,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "hook",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.941333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "はい！お皿が全部\n空になる自信あり",
+   "speech": "はい！お皿が全部、からになる自信あり",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sr_laugh.png",
+     "x": 540,
+     "y": 998,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 624,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.464
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "はぁ？新人なのに\n生意気だわね！",
+   "speech": "はぁ？新人なのに、なまいきだわね！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.973333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "趣味で通い始めた\n街の料理教室",
+   "speech": "しゅみで通いはじめた、街の料理教室",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sr_ryouri.png",
+     "x": 540,
+     "y": 860,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 774,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "voiceSec": 2.272
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "古株のレイコさんは\n新人にキツい",
+   "speech": "フルカブのレイコさんは、新人にキツい",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 2.112
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "切った野菜と出汁\nあたしが使うわ！",
+   "speech": "切った野菜とだし、あたしが使うわ！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_laugh.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "sr_surprise.png",
+     "x": 790,
+     "y": 1005,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 629,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.642667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "あたしの皿の方が\n映えるからね！",
+   "speech": "あたしの皿のほうが、ばえるからね！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.514667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "僕の野菜が\n出世しましたね！",
+   "speech": "ぼくの野菜が、しゅっせしましたね！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sr_laugh.png",
+     "x": 540,
+     "y": 998,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 624,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.770667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "変な奴…まあ\n便利だからいいか",
+   "speech": "へんなやつ…まあ、べんりだからいいか",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_smile.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.866667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そして6月\nカレー対決の日",
+   "speech": "そして、ろくがつ。カレー対決の日",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kr_poster.png",
+     "x": 540,
+     "y": 760,
+     "w": 720,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 860,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.058667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "いい匂い…まずい\n負けるかも…",
+   "speech": "いいにおい…まずい、負けるかも…",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_cry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    },
+    {
+     "src": "sr_curry.png",
+     "x": 800,
+     "y": 1100,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 767,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.610667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "負けたら1か月\nずっと皿洗いね！",
+   "speech": "負けたら、いっかげつ、ずっと皿洗いね！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.962667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いいですよ！\n全力で楽しみます",
+   "speech": "いいですよ！全力で楽しみます",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sr_smile.png",
+     "x": 540,
+     "y": 1005,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 629,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.824
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "実は香り用の\n比較鍋を作ったよ",
+   "speech": "じつは、香り用の、ひかくなべを作ったよ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kr_nabe2.png",
+     "x": 540,
+     "y": 860,
+     "w": 980,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 2.410667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "香りスパイスだけ\n塩も旨みもゼロ！",
+   "speech": "香りスパイスだけ。塩もうまみもゼロ！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kr_kaori.png",
+     "x": 540,
+     "y": 780,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.058667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "本命は保温庫\n先生にも許可済",
+   "speech": "本命は保温庫。先生にも許可ずみ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sr_idea.png",
+     "x": 300,
+     "y": 1005,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 629,
+     "enter": "none",
+     "anim": "breathe"
+    },
+    {
+     "src": "ks_smile.png",
+     "x": 790,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "voiceSec": 2.282667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "終了間際に交換\nこれで勝てるわ！",
+   "speech": "終了まぎわに交換。これで勝てるわ！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_laugh.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "sr_curry.png",
+     "x": 800,
+     "y": 1100,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 767,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.749333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "終了ブザーが鳴り\nいざ試食審査！",
+   "speech": "終了ブザーが鳴り、いざ、ししょく審査！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sr_shinsa.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 799,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.496
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "すり替え完了！\n香りも最高よ！",
+   "speech": "すりかえ完了！香りも最高よ！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.653333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "さあ審査員の方々\n絶品カレーよ！",
+   "speech": "さあ、審査員のかたがた、ぜっぴんカレーよ！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_smile.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "sr_curry.png",
+     "x": 800,
+     "y": 1100,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 767,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.229333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "えっ！？味がゼロ\nうそでしょ！？",
+   "speech": "えっ！？味がゼロ、うそでしょ！？",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_cry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 900,
+     "size": 240
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.696
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "ちょっ、あんたの\n鍋なのに何これ！",
+   "speech": "ちょっ、あんたの鍋なのに、なにこれ！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "sr_surprise.png",
+     "x": 790,
+     "y": 1005,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 629,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.770667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あれ？僕の鍋だと\n知ってたんですか",
+   "speech": "あれ？ぼくの鍋だと、知ってたんですか",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sr_smile.png",
+     "x": 540,
+     "y": 1005,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 629,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.336
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "それ香り検証用で\n塩も旨みもゼロ",
+   "speech": "それ、香り検証用で、塩もうまみもゼロ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kr_kaori.png",
+     "x": 540,
+     "y": 780,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "stretch"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.496
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "ぎゃあああ！\nやらかしたぁ！！",
+   "speech": "ぎゃああああ！やらかしたぁ！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_cry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiral",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.258667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "本命の鍋を披露！\n審査員は満点！",
+   "speech": "本命の鍋をひろう！審査員は満点！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sr_laugh.png",
+     "x": 300,
+     "y": 998,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 624,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "sr_shinsa.png",
+     "x": 800,
+     "y": 900,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 799,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.218667
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "レイコさん\nここを見なさい",
+   "speech": "レイコさん、ここを見なさい",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "ks_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.269333
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "録画カメラに\n全部映ってたわよ",
+   "speech": "録画カメラに、全部うつってたわよ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "kr_rec.png",
+     "x": 540,
+     "y": 820,
+     "w": 980,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.877333
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "不正行為なので\n退会処分です！",
+   "speech": "不正行為なので、退会処分です！",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "ks_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "kr_taikai.png",
+     "x": 800,
+     "y": 960,
+     "w": 420,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.856
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "待って先生！\nそれだけは勘弁！",
+   "speech": "まって先生！それだけはかんべん！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_cry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "shake"
+    },
+    {
+     "src": "ks_angry.png",
+     "x": 790,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "spiral",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.536
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "こんな恥かいて\nもう通えないわ…",
+   "speech": "こんな恥かいて、もう通えないわ…",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rk_cry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 1.6
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そんな腕でも\n優勝できちゃった",
+   "speech": "そんな腕でも、優勝できちゃった",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sr_laugh.png",
+     "x": 540,
+     "y": 998,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 624,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "hold": 0.5,
+   "voiceSec": 1.781333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "スカッとしたら\nチャンネル登録♪",
+   "speech": "スカッとしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "sr_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 624
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 1.994667
+  }
+ ]
+}

@@ -1,0 +1,1329 @@
+{
+ "id": "iroenpitsu-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "two",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "図工の班で材料も作業も全部丸投げした班長「失敗したらあんたのせい」→作品展の金賞発表で言葉を失った理由 #shorts",
+ "storyTitle": [
+  "スカッと迷言集",
+  "色鉛筆のソウタくん"
+ ],
+ "voice": {
+  "speaker": 3,
+  "speed": 1.45,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "kakekko.mp3",
+  "title": "かけっこ競争",
+  "credit": "ハヤシユウ",
+  "opentracks": 1272,
+  "page": "https://opentracks.com/bgm/detail/1272"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "rn2",
+  "type": "auto",
+  "others": [],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "やったー！\n全部まかされた",
+  "other": "rn2_laugh.png",
+  "hero": "rn_angry.png",
+  "hook": "作品展の金賞発表で…",
+  "label": "全部丸投げした班長",
+  "bg": "red"
+ },
+ "description": "「材料も作業も全部あんた担当ね！」班長のレイナに丸投げされた図工のお城づくり。ソウタは「やったー！」と笑って、レシートを全部取っておいた。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッと",
+  "スカッとする話",
+  "学校",
+  "小学生",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "材料も作業も\n全部あんた担当ね",
+   "speech": "材料も作業も、全部あんた担当ね！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_angry.png",
+     "x": 300,
+     "y": 1213,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "rn2_smile.png",
+     "x": 790,
+     "y": 1128,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "hook",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.898667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "やったー！\n全部まかされた",
+   "speech": "やったー！全部まかされた！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn2_laugh.png",
+     "x": 300,
+     "y": 1130,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "ir_iroenpitsu.png",
+     "x": 800,
+     "y": 1000,
+     "w": 440,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 589,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.525333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "は？普通そこで\n泣くとこでしょ！",
+   "speech": "はぁ？ふつうそこで、泣くとこでしょ！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_surprise.png",
+     "x": 540,
+     "y": 807,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.834667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "班でお城を作る\n図工の課題なんだ",
+   "speech": "班でお城を作る、図工の課題なんだ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ir_castle.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "voiceSec": 2.218667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "これ買っといて\nお金はあとでね",
+   "speech": "これ買っといて。お金はあとでね",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_laugh.png",
+     "x": 300,
+     "y": 1191,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "ir_memo.png",
+     "x": 800,
+     "y": 1000,
+     "w": 440,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 700,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.450667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "失敗したら全部\nあんたのせいよ！",
+   "speech": "失敗したら全部、あんたのせいよ！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_angry.png",
+     "x": 540,
+     "y": 840,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.685333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "責任重大だね！\n腕が鳴るなあ",
+   "speech": "責任重大だね！腕がなるなあ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn2_laugh.png",
+     "x": 540,
+     "y": 716,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.930667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "なんで毎回\n嬉しそうなのよ…",
+   "speech": "なんで毎回、うれしそうなのよ…",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_shock.png",
+     "x": 540,
+     "y": 840,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.504
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "仕上げの放課後\n名札を書く日",
+   "speech": "仕上げの放課後、名札を書く日",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ir_castle.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.813333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "主役は私だから\n大きく書くわよ",
+   "speech": "主役はわたしだから、大きく書くわよ",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_laugh.png",
+     "x": 300,
+     "y": 1191,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "ir_nafuda.png",
+     "x": 800,
+     "y": 1050,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.738667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "あんたは裏側に\n極小で書いとくね",
+   "speech": "あんたは裏側に、ごくしょうで書いとくね",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ir_nafuda.png",
+     "x": 540,
+     "y": 800,
+     "w": 960,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "stretch"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "question",
+     "x": 900,
+     "y": 1180,
+     "size": 140
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.770667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "隠れキャラみたい\n探すの楽しそう",
+   "speech": "かくれキャラみたい。さがすのたのしそう",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn2_smile.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.962667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "実は買い出しの\nレシートは全部",
+   "speech": "じつは買い出しの、レシートは全部",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ir_receipt.png",
+     "x": 540,
+     "y": 800,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.888
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "レイナのメモと\n一緒に保管済み",
+   "speech": "レイナのメモと、いっしょに保管ずみ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ir_memo.png",
+     "x": 540,
+     "y": 820,
+     "w": 720,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 700,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.888
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "毎回の作業写真も\n先生が撮ってた",
+   "speech": "毎回の作業写真も、先生がとってた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sensei_smile.png",
+     "x": 300,
+     "y": 840,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 558,
+     "enter": "none",
+     "anim": "breathe"
+    },
+    {
+     "src": "ir_tablet.png",
+     "x": 780,
+     "y": 1050,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "voiceSec": 2.357333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "旗だけ刺せば\n私のお城で完成",
+   "speech": "旗だけさせば、わたしのお城で完成",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ir_castle_flag.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.76
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "翌週の作品展\n班は金賞に決定",
+   "speech": "よくしゅうの作品展。班は金賞に決定",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ir_kinsho.png",
+     "x": 540,
+     "y": 860,
+     "w": 960,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_taiikukan.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.517333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "お城も設計も\nほぼ私一人です！",
+   "speech": "お城も設計も、ほぼわたし一人です！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_laugh.png",
+     "x": 540,
+     "y": 807,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "bg_taiikukan.jpg",
+   "bgBlur": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.770667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "金賞の主役は\nこの私なのよね",
+   "speech": "金賞の主役は、このわたしなのよね",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_laugh.png",
+     "x": 300,
+     "y": 1191,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "rn2_smile.png",
+     "x": 790,
+     "y": 1128,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.76
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ねえ、この屋根\nどう組んだの？",
+   "speech": "ねえ、この屋根、どう組んだの？",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn2_smile.png",
+     "x": 300,
+     "y": 1128,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "ir_castle.png",
+     "x": 800,
+     "y": 1000,
+     "w": 480,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.898667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "えっ、それは…\n気合とセンスよ！",
+   "speech": "えっ、それは…気合とセンスよ！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_shock.png",
+     "x": 540,
+     "y": 840,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.653333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "レシートと君の\n丸投げメモだよ！",
+   "speech": "レシートと君の、丸投げメモだよ！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ir_receipt.png",
+     "x": 330,
+     "y": 760,
+     "w": 640,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    },
+    {
+     "src": "ir_memo.png",
+     "x": 780,
+     "y": 1060,
+     "w": 480,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 700,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.92
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "なっ、それは！\n私の字だけど…！",
+   "speech": "なっ、それは！わたしの字だけど…！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_surprise.png",
+     "x": 540,
+     "y": 807,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 900,
+     "size": 240
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.557333
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "ちょっと待ちなさい\n記録があるわ",
+   "speech": "ちょっと待ちなさい。記録があるわ",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "sensei_angry.png",
+     "x": 540,
+     "y": 840,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 558,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_taiikukan.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.92
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "作業写真に\nあなたは一度もない",
+   "speech": "作業写真に、あなたは一度もない",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "ir_tablet.png",
+     "x": 540,
+     "y": 800,
+     "w": 980,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.176
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "名札の書き換えも\nみんな見てたわよ",
+   "speech": "名札の書きかえも、みんな見てたわよ",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "sensei_angry.png",
+     "x": 300,
+     "y": 840,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 558,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "rn_cry.png",
+     "x": 790,
+     "y": 1191,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 2.186667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "ち、違うの！\nこれはその…！",
+   "speech": "ち、ちがうの！これはその…！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_cry.png",
+     "x": 540,
+     "y": 807,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiral",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.472
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "名札は班の名前に\n材料費も返すわ",
+   "speech": "名札は班の名前に。材料費も返すわ",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.35,
+   "layers": [
+    {
+     "src": "ir_nafuda2.png",
+     "x": 540,
+     "y": 860,
+     "w": 960,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.698667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "ううっ…もう\n何も言えない…",
+   "speech": "ううっ…もう、なにも言えない…",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn_cry.png",
+     "x": 540,
+     "y": 807,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 1.557333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "材料も作業も\nやり切れたよ！",
+   "speech": "材料も作業も、やりきれたよ！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn2_laugh.png",
+     "x": 300,
+     "y": 1130,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "ir_iroenpitsu.png",
+     "x": 800,
+     "y": 1000,
+     "w": 440,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 589,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "hold": 0.5,
+   "voiceSec": 1.813333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "スカッとしたら\nチャンネル登録♪",
+   "speech": "スカッとしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "rn2_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 510
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 1.994667
+  }
+ ]
+}

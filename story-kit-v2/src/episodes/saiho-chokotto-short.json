@@ -1,0 +1,1295 @@
+{
+ "id": "saiho-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "two",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "バザーの手作りバッグを「雑な袋」と奪い転売を狙ったボスママ→バザー当日、園長の前で震えた理由 #shorts",
+ "storyTitle": [
+  "スカッと迷言集",
+  "裁縫のリコさん"
+ ],
+ "voice": {
+  "speaker": 3,
+  "speed": 1.45,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "clap.mp3",
+  "title": "CLAP!",
+  "credit": "稿屋 隆",
+  "opentracks": 182,
+  "page": "https://opentracks.com/bgm/detail/182"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "rc",
+  "type": "auto",
+  "others": [],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "可愛がって\nあげてね♪",
+  "other": "rc_laugh.png",
+  "hero": "ms_angry.png",
+  "hook": "バザー当日…",
+  "label": "手作りバッグを奪うボスママ",
+  "bg": "red"
+ },
+ "description": "「あんたの雑な袋、バザーに出すな！」手作りバッグを全部持ち去ったボスママのミサさん。リコは笑顔で「可愛がってあげて」と送り出した。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッと",
+  "スカッとする話",
+  "ママ友",
+  "幼稚園",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "あんたの雑な袋\nバザーに出すな！",
+   "speech": "あんたの雑な袋、バザーに出すな！",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "ms_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "rc_smile.png",
+     "x": 790,
+     "y": 942,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 558,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "hook",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.973333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "わぁ厳しい審査！\nプロみたいですね",
+   "speech": "わぁ、きびしい審査！プロみたいですね",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "rc_laugh.png",
+     "x": 540,
+     "y": 942,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 558,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.549333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "皮肉言ってるの？\nこれだから新人は",
+   "speech": "ひにく言ってるの？これだから新人は",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "ms_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.048
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "幼稚園のバザー\n私は裁縫が得意",
+   "speech": "幼稚園のバザー。わたしは裁縫が得意",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "rc_smile.png",
+     "x": 300,
+     "y": 942,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 558,
+     "enter": "none",
+     "anim": "breathe"
+    },
+    {
+     "src": "sw_mishin.png",
+     "x": 800,
+     "y": 1050,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 832,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "voiceSec": 2.474667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "でも役員長の\nミサが目をつけた",
+   "speech": "でも役員長の、ミサが目をつけた",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "sw_bags.png",
+     "x": 540,
+     "y": 860,
+     "w": 980,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 2.005333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "出来が悪いから\n私が手直しするわ",
+   "speech": "できが悪いから、わたしが手直しするわ",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "ms_laugh.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "sw_bags.png",
+     "x": 800,
+     "y": 1100,
+     "w": 500,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.112
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "タダで直してやる\n感謝しなさいね！",
+   "speech": "タダで直してやる。感謝しなさいね！",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "ms_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.909333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "感謝しますね！\n可愛がってあげて",
+   "speech": "感謝しますね！かわいがってあげて",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "rc_laugh.png",
+     "x": 540,
+     "y": 942,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 558,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.994667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "チョロいわね…\n高く売れそうだわ",
+   "speech": "チョロいわね…高く売れそうだわ",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "ms_tehe.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "sw_app.png",
+     "x": 800,
+     "y": 1000,
+     "w": 360,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 700,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.6
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "あんたは当日\n裏のゴミ係で十分",
+   "speech": "あんたは当日、裏のゴミ係でじゅうぶん",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "ms_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "rc_smile.png",
+     "x": 790,
+     "y": 942,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 558,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.218667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "華やかな売り場は\n私に任せときな！",
+   "speech": "はなやかな売り場は、わたしにまかせときな！",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "ms_heart.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.133333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "実は持ち去り後\n園長に相談済み",
+   "speech": "じつは持ち去りのあと、園長に相談ずみ",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "rc_smile.png",
+     "x": 300,
+     "y": 942,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 558,
+     "enter": "none",
+     "anim": "stretch"
+    },
+    {
+     "src": "ks_think.png",
+     "x": 790,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 2.442667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "内側に縫い込んだ\n刺しゅうのタグと",
+   "speech": "内側にぬいこんだ、ししゅうのタグと",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "sw_tag.png",
+     "x": 540,
+     "y": 800,
+     "w": 960,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.048
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "工程写真も提出\n当日は黙って待機",
+   "speech": "工程写真も提出。当日はだまって待機",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "sw_photo.png",
+     "x": 540,
+     "y": 820,
+     "w": 980,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 2.762667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "園では1個3千円\n残りはネット出品",
+   "speech": "園では一個さんぜんえん。残りはネット出品",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "sw_nefuda.png",
+     "x": 330,
+     "y": 800,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 600,
+     "enter": "none",
+     "anim": "float"
+    },
+    {
+     "src": "sw_app.png",
+     "x": 800,
+     "y": 1000,
+     "w": 360,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 700,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.410667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "そして11月\n園のバザー当日",
+   "speech": "そして、じゅういちがつ。園のバザー当日",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "sw_kanban.png",
+     "x": 540,
+     "y": 860,
+     "w": 960,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.570667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "私の新作バッグ\n1個3千円よ！",
+   "speech": "わたしの新作バッグ、一個さんぜんえんよ！",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "ms_laugh.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "sw_nefuda.png",
+     "x": 800,
+     "y": 1050,
+     "w": 420,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 600,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.250667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "わぁ素敵な売り場\n中も見せていい？",
+   "speech": "わぁ、すてきな売り場。中も見せていい？",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "rc_laugh.png",
+     "x": 300,
+     "y": 942,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 558,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "ms_surprise.png",
+     "x": 790,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.517333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "邪魔しないでよ！\nお客さんが逃げる",
+   "speech": "じゃましないでよ！お客さんがにげる",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "ms_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.813333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "内ポケットの裏に\n名前がありますよ",
+   "speech": "内ポケットの裏に、名前がありますよ",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "sw_tag.png",
+     "x": 540,
+     "y": 800,
+     "w": 960,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "stretch"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 2.250667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "ち、違うわよ！\n勝手に名前なんて",
+   "speech": "ち、ちがうわよ！勝手に名前なんて",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "ms_shock.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 900,
+     "size": 240
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 2.261333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ミサさん、そこで\n手を止めなさい",
+   "speech": "ミサさん、そこで、手を止めなさい",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ks_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.578667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "制作時の写真と\nこのタグが一致ね",
+   "speech": "制作時の写真と、このタグが一致ね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sw_photo.png",
+     "x": 330,
+     "y": 760,
+     "w": 640,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    },
+    {
+     "src": "sw_tag.png",
+     "x": 780,
+     "y": 1100,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.909333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "昨日の出品画面も\n柄が完全一致よ",
+   "speech": "きのうの出品画面も、がらが完全一致よ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ks_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "stretch"
+    },
+    {
+     "src": "sw_app.png",
+     "x": 800,
+     "y": 1000,
+     "w": 360,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 700,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 2.154667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "園の寄付品を\n転売なんてダメよ",
+   "speech": "園の寄付品を、転売なんてダメよ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ks_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "ms_cry.png",
+     "x": 790,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.749333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "園長先生、待って\n魔が差したのよ！",
+   "speech": "園長先生、まって！魔がさしたのよ！",
+   "seconds": 1.4,
+   "speaker": 4,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "ms_cry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiral",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.229333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "出品は取り下げ\n500円で完売",
+   "speech": "出品は取り下げ。ごひゃくえんで完売",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "sw_nefuda500.png",
+     "x": 330,
+     "y": 760,
+     "w": 600,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 600,
+     "enter": "none",
+     "anim": "float"
+    },
+    {
+     "src": "sw_bags.png",
+     "x": 780,
+     "y": 1080,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1000,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.325333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私の「雑な袋」\n高値で売れました？",
+   "speech": "わたしの雑な袋、高値で売れました？",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "layers": [
+    {
+     "src": "rc_laugh.png",
+     "x": 540,
+     "y": 942,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 558,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "hold": 0.5,
+   "voiceSec": 2.304
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "スカッとしたら\nチャンネル登録♪",
+   "speech": "スカッとしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.55,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "rc_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 558
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 2.101333
+  }
+ ]
+}
