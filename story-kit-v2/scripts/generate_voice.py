@@ -17,11 +17,16 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 URL = "http://127.0.0.1:50021"
+AIVIS = "http://127.0.0.1:10101"  # AivisSpeech Engine（VOICEVOX 互換 API）。speaker が 1 億以上なら AivisSpeech の声
 
 
-def post(path: str, data: bytes | None = None, json_body=None):
+def base(speaker: int) -> str:
+    return AIVIS if speaker >= 100_000_000 else URL
+
+
+def post(path: str, data: bytes | None = None, json_body=None, speaker: int = 0):
     req = urllib.request.Request(
-        URL + path,
+        base(speaker) + path,
         data=json.dumps(json_body).encode() if json_body is not None else data,
         headers={"Content-Type": "application/json"},
         method="POST",
@@ -32,7 +37,7 @@ def post(path: str, data: bytes | None = None, json_body=None):
 
 def query(text: str, speaker: int) -> dict:
     q = urllib.parse.urlencode({"text": text, "speaker": speaker})
-    return json.loads(post(f"/audio_query?{q}"))
+    return json.loads(post(f"/audio_query?{q}", speaker=speaker))
 
 
 def main() -> None:
@@ -76,7 +81,15 @@ def main() -> None:
         else:
             q["prePhonemeLength"] = 0.05
             q["postPhonemeLength"] = 0.1
-        out.write_bytes(post(f"/synthesis?speaker={spk}", json_body=q))
+        out.write_bytes(post(f"/synthesis?speaker={spk}", json_body=q, speaker=spk))
+        if s.get("pitchShift"):
+            # 声の高さだけ変える（半音単位・速さはそのまま）。AivisSpeech は pitchScale が効かないので ffmpeg で
+            import subprocess
+            r = 2 ** (s["pitchShift"] / 12)
+            tmp = out.with_suffix(".tmp.wav")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out), "-af",
+                            f"asetrate=44100*{r},aresample=44100,atempo={1 / r}", str(tmp)], check=True)
+            tmp.replace(out)
         print(f"  {out.relative_to(ROOT)}  {text}")
 
 

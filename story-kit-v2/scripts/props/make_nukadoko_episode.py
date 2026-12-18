@@ -18,12 +18,28 @@ ID = "nukadoko-chokotto-short"
 
 # ---------- 小道具 ----------
 
+def hide_hand(im):
+    """樽の上に残った元の人の手を消す：手の肌色（220,168,116 付近）と、その輪郭線を、ぬかの色で塗る"""
+    import numpy as np
+    from PIL import ImageFilter
+    a = np.array(im).astype(int)
+    h, w = a.shape[:2]
+    d = np.abs(a[..., :3] - np.array([220, 168, 116])).sum(-1)
+    skin = (d < 14) & (a[..., 3] > 0)
+    skin[int(h * 0.4):] = False
+    m = Image.fromarray((skin * 255).astype("uint8")).filter(ImageFilter.MaxFilter(9))  # 輪郭線までふくらませる
+    mm = np.array(m) > 0
+    mm[int(h * 0.42):] = False
+    nuka = np.array([201, 164, 111])
+    a[mm, :3] = nuka
+    a[mm, 3] = np.where(a[mm, 3] > 0, 255, 0)
+    a = a.astype("uint8")
+    return Image.fromarray(a)
+
+
 def props():
-    # 樽だけ（ぬか床を混ぜる人の絵の下の方を切り出す）
-    im = Image.open(S / "nk_mazeru.png").convert("RGBA")
-    w, h = im.size
-    taru = im.crop((int(w * 0.16), int(h * 0.62), int(w * 0.86), h))
-    taru.save(S / "nk_taru.png")
+    # 樽：いらすとや「ぬか漬けのイラスト」（樽まるごと。手などの切れ端が無い絵）
+    Image.open(S / "nk_zuke.png").convert("RGBA").save(S / "nk_taru.png")
     # 手紙
     p = Image.new("RGBA", (900, 1100), (0, 0, 0, 0))
     d = ImageDraw.Draw(p)
@@ -63,7 +79,7 @@ def props():
 
 
 # ---------- 台本 ----------
-HERO, AUNT, BABA = 8, 18, 80  # 春日部つむぎ・九州そら ツンツン・もち子さん のんびり
+HERO, AUNT, BABA = 8, 497929760, 1717361472  # 春日部つむぎ（VOICEVOX）・morioki／みちのくあいり（AivisSpeech）
 
 # (話者, 字幕, 読み, 画づくり)
 def L(src, x=540, y=1000, w=640, **kw):
@@ -117,14 +133,14 @@ CUTS = [
          layers=[L("ob_tel_angry.png", 540, 1000, 700, anim="rage")], se="surprise1.mp3", shot="bust"),
     dict(who=AUNT, cap="red", text="ちょっと！\nぬか床を返して！", speech="ちょっと！ぬかどこをかえして！", fx="burstRed",
          layers=[L("ob_tel_angry.png", 540, 1000, 800, anim="rage")], marks=[{"type": "anger", "x": 780, "y": 640, "size": 170}],
-         se="don-1.mp3", shot="anger", intonation=1.5),
+         se="don-1.mp3", shot="face", intonation=1.5),
     dict(who=HERO, cap="navy", text="老舗の料亭が\nぬか床を探してた", speech="しにせのりょうていが、ぬかどこを探してた", bg=WA,
          layers=[P("nk_ryotei.png", 540, 960, 900, enter="drop")], se="papa1.mp3", shot="bust"),
     dict(who=HERO, cap="orange", text="百年続くぬか床に\n謝礼三百万円", speech="ひゃくねん続くぬかどこに、しゃれいさんびゃくまんえん", fx="burstYellow",
          layers=[P("nk_taru.png", 540, 1120, 760, outline=False, anim="stretch")], marks=[{"type": "exclaim", "x": 860, "y": 760, "size": 160}],
          se="chan-chan1.mp3", shot="face"),
     dict(who=AUNT, cap="red", text="あれはうちの物よ！\n今すぐ持ってきて！", speech="あれはうちのものよ！今すぐもってきて！", fx="burstRed",
-         layers=[L("ob_tel_angry.png", 540, 1000, 800, anim="rage")], se="shock2.mp3", shot="anger", intonation=1.5),
+         layers=[L("ob_tel_angry.png", 540, 1000, 800, anim="rage")], se="shock2.mp3", shot="face", intonation=1.5),
     dict(who=HERO, cap="pink", text="取り分ゼロって\n言ったよね？", speech="とりぶんゼロって、言ったよね？", fx="shuchu",
          layers=[L("jr_peace.png", 540, 1040, 780, anim="wobble")], marks=[{"type": "sparkle", "x": 820, "y": 640, "size": 140}],
          se="tsukkomi-1.mp3", shot="bust", intonation=1.2),
@@ -169,7 +185,7 @@ def main():
              "seconds": 1.4, "speaker": c["who"], "layers": [], "shot": c.get("shot", "bust")}
         for l in c["layers"]:
             l = dict(l)
-            l.setdefault("enter", "none" if not slides else "pop")
+            l["enter"] = "none" if l.get("enter") in (None, "pop", "rise") else l["enter"]
             l["srcW"] = Image.open(S / l["src"]).size[0]
             # 人物を大きく（参考：画面の下半分いっぱいに全身）。y は上端
             if l.get("char"):
@@ -186,6 +202,13 @@ def main():
         for k in ("marks", "intonation", "speed", "pitch"):
             if k in c:
                 s[k] = c[k]
+        if c["who"] == AUNT:  # AivisSpeech は自然な速さが 1.0 前後
+            s["speed"] = 1.12
+            s["intonation"] = min(1.3, c.get("intonation", 1.1))
+        if c["who"] == BABA:
+            s["speed"] = 0.98
+            s["pitchShift"] = -2
+            s.pop("intonation", None)
         if "se" in c:
             s["se"] = {"file": c["se"], "at": 0.0, "volume": 0.6}
         slides.append(s)
@@ -195,7 +218,7 @@ def main():
         "title": "祖母の遺産「あんたの取り分はゼロ」と笑った伯母→1か月後、古いぬか床の樽を返せと電話してきた理由",
         "storyTitle": ["ちょこっと日和", "ぬか床の遺産"],
         "voice": {"speaker": HERO, "speed": 1.33, "name": "春日部つむぎ"},
-        "voiceNames": ["九州そら", "もち子さん"],
+        "voiceNames": [], "voiceCredit": "AivisSpeech（morioki・みちのくあいり）",
         "bgm": {"file": "parade.mp3", "title": "Parade", "credit": "しゃろう", "opentracks": 9638, "page": "https://opentracks.com/bgm/detail/9638"},
         "bgmVolume": 0.18, "seCredit": "効果音ラボ", "illustrations": {"story": {"credit": "いらすとや"}},
         "cast": {"protagonist": "jr", "type": "auto", "others": ["ob_doya"], "firstFrame": "two", "thumbAt": 0.5, "generated": []},

@@ -16,10 +16,8 @@
   "speed": 1.33,
   "name": "春日部つむぎ"
  },
- "voiceNames": [
-  "九州そら",
-  "もち子さん"
- ],
+ "voiceNames": [],
+ "voiceCredit": "AivisSpeech（morioki・みちのくあいり）",
  "bgm": {
   "file": "parade.mp3",
   "title": "Parade",
@@ -71,7 +69,7 @@
    "text": "あんたの取り分？\nゼロよ",
    "speech": "あんたのとりぶん？ゼロよ",
    "seconds": 1.4,
-   "speaker": 18,
+   "speaker": 497929760,
    "layers": [
     {
      "src": "ob_doya.png",
@@ -107,6 +105,7 @@
     }
    ],
    "intonation": 1.3,
+   "speed": 1.12,
    "se": {
     "file": "shock1.mp3",
     "at": 0.0,
@@ -129,7 +128,7 @@
      "keep": true,
      "char": true,
      "anim": "tremble",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     }
    ],
@@ -167,7 +166,7 @@
      "char": false,
      "outline": true,
      "anim": "breathe",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 1217
     }
    ],
@@ -181,7 +180,7 @@
    "text": "家と預金は\n全部うちがもらうわ",
    "speech": "家とよきんは全部うちがもらうわ",
    "seconds": 1.4,
-   "speaker": 18,
+   "speaker": 497929760,
    "layers": [
     {
      "src": "ob_doya.png",
@@ -191,7 +190,7 @@
      "keep": true,
      "char": true,
      "anim": "wobble",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 725
     }
    ],
@@ -206,6 +205,7 @@
     }
    ],
    "intonation": 1.3,
+   "speed": 1.12,
    "se": {
     "file": "don-1.mp3",
     "at": 0.0,
@@ -218,7 +218,7 @@
    "text": "そんな格好の子に\n渡せるわけない",
    "speech": "そんなかっこうの子に、わたせるわけない",
    "seconds": 1.4,
-   "speaker": 18,
+   "speaker": 497929760,
    "layers": [
     {
      "src": "ob_doya.png",
@@ -228,7 +228,7 @@
      "keep": true,
      "char": true,
      "anim": "laugh",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 725
     },
     {
@@ -239,7 +239,7 @@
      "keep": true,
      "char": true,
      "anim": "shake",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     }
    ],
@@ -254,6 +254,8 @@
      "size": 300
     }
    ],
+   "speed": 1.12,
+   "intonation": 1.1,
    "se": {
     "file": "stupid3.mp3",
     "at": 0.0,
@@ -276,7 +278,7 @@
      "keep": true,
      "char": true,
      "anim": "breathe",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     }
    ],
@@ -300,7 +302,7 @@
      "keep": true,
      "char": true,
      "anim": "nod",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 510
     },
     {
@@ -311,7 +313,7 @@
      "keep": true,
      "char": true,
      "anim": "hop",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     }
    ],
@@ -347,7 +349,7 @@
      "keep": true,
      "char": true,
      "anim": "nod",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 510
     },
     {
@@ -358,7 +360,7 @@
      "keep": true,
      "char": true,
      "anim": "bob",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     },
     {
@@ -369,8 +371,8 @@
      "keep": true,
      "char": false,
      "outline": false,
-     "enter": "pop",
-     "srcW": 562
+     "enter": "none",
+     "srcW": 837
     }
    ],
    "shot": "bust",
@@ -383,7 +385,7 @@
    "text": "ぬか床はね 毎日\n混ぜないと死ぬのよ",
    "speech": "ぬかどこはね、毎日まぜないとしぬのよ",
    "seconds": 1.4,
-   "speaker": 80,
+   "speaker": 1717361472,
    "layers": [
     {
      "src": "ba_laugh.png",
@@ -393,14 +395,15 @@
      "keep": true,
      "char": true,
      "anim": "nod",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 509
     }
    ],
    "shot": "face",
    "bg": "bg_kitchen.jpg",
    "bgBlur": true,
-   "speed": 1.05
+   "speed": 0.98,
+   "pitchShift": -2
   },
   {
    "type": "story",
@@ -408,7 +411,7 @@
    "text": "あんたには\nこれで十分よ",
    "speech": "あんたには、これでじゅうぶんよ",
    "seconds": 1.4,
-   "speaker": 18,
+   "speaker": 497929760,
    "layers": [
     {
      "src": "ob_doya.png",
@@ -418,7 +421,7 @@
      "keep": true,
      "char": true,
      "anim": "laugh",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 725
     },
     {
@@ -430,11 +433,13 @@
      "char": false,
      "outline": false,
      "enter": "drop",
-     "srcW": 562
+     "srcW": 837
     }
    ],
    "shot": "bust",
    "fx": "burstRed",
+   "speed": 1.12,
+   "intonation": 1.1,
    "se": {
     "file": "papa1.mp3",
     "at": 0.0,
@@ -457,7 +462,7 @@
      "keep": true,
      "char": true,
      "anim": "breathe",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     },
     {
@@ -468,8 +473,8 @@
      "keep": true,
      "char": false,
      "outline": false,
-     "enter": "pop",
-     "srcW": 562
+     "enter": "none",
+     "srcW": 837
     }
    ],
    "shot": "bust",
@@ -491,7 +496,7 @@
      "keep": true,
      "char": true,
      "anim": "breathe",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     }
    ],
@@ -523,7 +528,7 @@
      "keep": true,
      "char": true,
      "anim": "rage",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 558
     }
    ],
@@ -541,7 +546,7 @@
    "text": "ちょっと！\nぬか床を返して！",
    "speech": "ちょっと！ぬかどこをかえして！",
    "seconds": 1.4,
-   "speaker": 18,
+   "speaker": 497929760,
    "layers": [
     {
      "src": "ob_tel_angry.png",
@@ -551,11 +556,11 @@
      "keep": true,
      "char": true,
      "anim": "rage",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 558
     }
    ],
-   "shot": "anger",
+   "shot": "face",
    "fx": "burstRed",
    "marks": [
     {
@@ -565,7 +570,8 @@
      "size": 170
     }
    ],
-   "intonation": 1.5,
+   "intonation": 1.3,
+   "speed": 1.12,
    "se": {
     "file": "don-1.mp3",
     "at": 0.0,
@@ -618,8 +624,8 @@
      "char": false,
      "outline": false,
      "anim": "stretch",
-     "enter": "pop",
-     "srcW": 562
+     "enter": "none",
+     "srcW": 837
     }
    ],
    "shot": "face",
@@ -644,7 +650,7 @@
    "text": "あれはうちの物よ！\n今すぐ持ってきて！",
    "speech": "あれはうちのものよ！今すぐもってきて！",
    "seconds": 1.4,
-   "speaker": 18,
+   "speaker": 497929760,
    "layers": [
     {
      "src": "ob_tel_angry.png",
@@ -654,13 +660,14 @@
      "keep": true,
      "char": true,
      "anim": "rage",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 558
     }
    ],
-   "shot": "anger",
+   "shot": "face",
    "fx": "burstRed",
-   "intonation": 1.5,
+   "intonation": 1.3,
+   "speed": 1.12,
    "se": {
     "file": "shock2.mp3",
     "at": 0.0,
@@ -683,7 +690,7 @@
      "keep": true,
      "char": true,
      "anim": "wobble",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     }
    ],
@@ -710,7 +717,7 @@
    "text": "うっ…",
    "speech": "うっ…",
    "seconds": 1.4,
-   "speaker": 18,
+   "speaker": 497929760,
    "layers": [
     {
      "src": "ob_tel_cry.png",
@@ -720,7 +727,7 @@
      "keep": true,
      "char": true,
      "anim": "tremble",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 558
     }
    ],
@@ -734,6 +741,8 @@
      "size": 130
     }
    ],
+   "speed": 1.12,
+   "intonation": 1.1,
    "se": {
     "file": "shock1.mp3",
     "at": 0.0,
@@ -756,7 +765,7 @@
      "keep": true,
      "char": true,
      "anim": "bob",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     },
     {
@@ -767,8 +776,8 @@
      "keep": true,
      "char": false,
      "outline": false,
-     "enter": "pop",
-     "srcW": 562
+     "enter": "none",
+     "srcW": 837
     }
    ],
    "shot": "bust",
@@ -791,7 +800,7 @@
      "keep": true,
      "char": true,
      "anim": "hop",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     },
     {
@@ -802,8 +811,8 @@
      "keep": true,
      "char": false,
      "outline": false,
-     "enter": "pop",
-     "srcW": 562
+     "enter": "none",
+     "srcW": 837
     }
    ],
    "shot": "bust",
@@ -826,8 +835,8 @@
      "keep": true,
      "char": false,
      "outline": false,
-     "enter": "pop",
-     "srcW": 562
+     "enter": "none",
+     "srcW": 837
     }
    ],
    "shot": "face",
@@ -862,7 +871,7 @@
      "keep": true,
      "char": false,
      "outline": true,
-     "enter": "rise",
+     "enter": "none",
      "srcW": 800
     }
    ],
@@ -909,7 +918,7 @@
    "text": "毎日混ぜる子しか\n見つけられないよ",
    "speech": "まいにちまぜる子しか、みつけられないよ",
    "seconds": 1.4,
-   "speaker": 80,
+   "speaker": 1717361472,
    "layers": [
     {
      "src": "nk_tegami.png",
@@ -920,13 +929,14 @@
      "char": false,
      "outline": true,
      "anim": "float",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 900
     }
    ],
    "shot": "bust",
    "fx": "sparkle",
-   "speed": 1.0
+   "speed": 0.98,
+   "pitchShift": -2
   },
   {
    "type": "story",
@@ -934,7 +944,7 @@
    "text": "日曜に来るたび\n千円ずつ貯めたよ",
    "speech": "日曜にくるたび、千円ずつためたよ",
    "seconds": 1.4,
-   "speaker": 80,
+   "speaker": 1717361472,
    "layers": [
     {
      "src": "ba_smile.png",
@@ -944,13 +954,14 @@
      "keep": true,
      "char": true,
      "anim": "nod",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 510
     }
    ],
    "shot": "face",
    "fx": "sparkle",
-   "speed": 1.0
+   "speed": 0.98,
+   "pitchShift": -2
   },
   {
    "type": "story",
@@ -969,7 +980,7 @@
      "char": false,
      "outline": true,
      "anim": "stretch",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 1000
     }
    ],
@@ -987,7 +998,7 @@
    "text": "その服\nよく似合ってるよ",
    "speech": "その服、よくにあってるよ",
    "seconds": 1.4,
-   "speaker": 80,
+   "speaker": 1717361472,
    "layers": [
     {
      "src": "ba_cry.png",
@@ -997,7 +1008,7 @@
      "keep": true,
      "char": true,
      "anim": "nod",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 510
     },
     {
@@ -1008,7 +1019,7 @@
      "keep": true,
      "char": true,
      "anim": "breathe",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     }
    ],
@@ -1022,8 +1033,8 @@
      "size": 140
     }
    ],
-   "intonation": 1.2,
-   "speed": 0.95,
+   "speed": 0.98,
+   "pitchShift": -2,
    "se": {
     "file": "heart2.mp3",
     "at": 0.0,
@@ -1046,7 +1057,7 @@
      "keep": true,
      "char": true,
      "anim": "jump",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     }
    ],
@@ -1084,7 +1095,7 @@
      "char": true,
      "anim": "float",
      "outline": true,
-     "enter": "pop",
+     "enter": "none",
      "srcW": 510
     },
     {
@@ -1095,7 +1106,7 @@
      "keep": true,
      "char": true,
      "anim": "hop",
-     "enter": "pop",
+     "enter": "none",
      "srcW": 954
     },
     {
@@ -1106,8 +1117,8 @@
      "keep": true,
      "char": false,
      "outline": false,
-     "enter": "pop",
-     "srcW": 562
+     "enter": "none",
+     "srcW": 837
     }
    ],
    "shot": "bust",
