@@ -1,0 +1,1119 @@
+{
+ "id": "nukadoko-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "one",
+ "camera": "jiwatto",
+ "seriesLabel": "スカッと感動",
+ "capStyle": "outline",
+ "title": "祖母の遺産「あんたの取り分はゼロ」と笑った伯母→1か月後、古いぬか床の樽を返せと電話してきた理由",
+ "storyTitle": [
+  "ちょこっと日和",
+  "ぬか床の遺産"
+ ],
+ "voice": {
+  "speaker": 8,
+  "speed": 1.33,
+  "name": "春日部つむぎ"
+ },
+ "voiceNames": [
+  "九州そら",
+  "もち子さん"
+ ],
+ "bgm": {
+  "file": "parade.mp3",
+  "title": "Parade",
+  "credit": "しゃろう",
+  "opentracks": 9638,
+  "page": "https://opentracks.com/bgm/detail/9638"
+ },
+ "bgmVolume": 0.18,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "jr",
+  "type": "auto",
+  "others": [
+   "ob_doya"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "あんたの取り分？\nゼロよ",
+  "other": "ob_doya.png",
+  "hero": "jr_cry.png",
+  "prop": "nk_taru.png",
+  "hook": "1か月後、伯母から電話が…",
+  "label": "祖母の遺産",
+  "bg": "red"
+ },
+ "description": "祖母の葬式の翌日。「そんな格好の子に渡せるわけない」と、伯母は家も預金も持っていった。私に残されたのは、古いぬか床の樽だけ。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッと",
+  "感動",
+  "2ch",
+  "遺産",
+  "おばあちゃん",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "あんたの取り分？\nゼロよ",
+   "speech": "あんたのとりぶん？ゼロよ",
+   "seconds": 1.4,
+   "speaker": 18,
+   "layers": [
+    {
+     "src": "ob_doya.png",
+     "x": 330,
+     "y": 680,
+     "w": 840,
+     "keep": true,
+     "char": true,
+     "anim": "laugh",
+     "enter": "none",
+     "srcW": 725
+    },
+    {
+     "src": "jr_cry.png",
+     "x": 800,
+     "y": 760,
+     "w": 728,
+     "keep": true,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "srcW": 954
+    }
+   ],
+   "shot": "hook",
+   "fx": "spiral",
+   "marks": [
+    {
+     "type": "wavy",
+     "x": 800,
+     "y": 700,
+     "size": 150
+    }
+   ],
+   "intonation": 1.3,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…\nゼロ！？",
+   "speech": "えっ…ゼロ！？",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "jr_cry.png",
+     "x": 540,
+     "y": 720,
+     "w": 1040,
+     "keep": true,
+     "char": true,
+     "anim": "tremble",
+     "enter": "pop",
+     "srcW": 954
+    }
+   ],
+   "shot": "face",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 620,
+     "size": 220
+    }
+   ],
+   "intonation": 1.4,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "祖母の葬式の翌日\n親戚が家に集まった",
+   "speech": "そぼのそうしきのよくじつ、しんせきが家にあつまった",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "shinseki.png",
+     "x": 540,
+     "y": 1000,
+     "w": 980,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "anim": "breathe",
+     "enter": "pop",
+     "srcW": 1217
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_washitsu.png",
+   "bgBlur": true
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "家と預金は\n全部うちがもらうわ",
+   "speech": "家とよきんは全部うちがもらうわ",
+   "seconds": 1.4,
+   "speaker": 18,
+   "layers": [
+    {
+     "src": "ob_doya.png",
+     "x": 540,
+     "y": 700,
+     "w": 1040,
+     "keep": true,
+     "char": true,
+     "anim": "wobble",
+     "enter": "pop",
+     "srcW": 725
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 760,
+     "y": 640,
+     "size": 150
+    }
+   ],
+   "intonation": 1.3,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "そんな格好の子に\n渡せるわけない",
+   "speech": "そんなかっこうの子に、わたせるわけない",
+   "seconds": 1.4,
+   "speaker": 18,
+   "layers": [
+    {
+     "src": "ob_doya.png",
+     "x": 300,
+     "y": 700,
+     "w": 784,
+     "keep": true,
+     "char": true,
+     "anim": "laugh",
+     "enter": "pop",
+     "srcW": 725
+    },
+    {
+     "src": "jr_cry.png",
+     "x": 800,
+     "y": 770,
+     "w": 672,
+     "keep": true,
+     "char": true,
+     "anim": "shake",
+     "enter": "pop",
+     "srcW": 954
+    }
+   ],
+   "shot": "panR",
+   "bg": "bg_washitsu.png",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 800,
+     "y": 760,
+     "size": 300
+    }
+   ],
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "この服のせいで\nずっと笑われてきた",
+   "speech": "この服のせいで、ずっとわらわれてきた",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "jr_cry.png",
+     "x": 540,
+     "y": 740,
+     "w": 1040,
+     "keep": true,
+     "char": true,
+     "anim": "breathe",
+     "enter": "pop",
+     "srcW": 954
+    }
+   ],
+   "shot": "bust",
+   "fx": "gloom",
+   "intonation": 0.8
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "でも祖母だけは\n「かわいいね」って",
+   "speech": "でもそぼだけは、かわいいねって",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "ba_smile.png",
+     "x": 300,
+     "y": 680,
+     "w": 784,
+     "keep": true,
+     "char": true,
+     "anim": "nod",
+     "enter": "pop",
+     "srcW": 510
+    },
+    {
+     "src": "jr_peace.png",
+     "x": 790,
+     "y": 740,
+     "w": 784,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "pop",
+     "srcW": 954
+    }
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 540,
+     "y": 640,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "毎週日曜は祖母と\nぬか床を混ぜた",
+   "speech": "まいしゅう日曜、そぼとぬかどこをまぜた",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "ba_smile.png",
+     "x": 290,
+     "y": 640,
+     "w": 728,
+     "keep": true,
+     "char": true,
+     "anim": "nod",
+     "enter": "pop",
+     "srcW": 510
+    },
+    {
+     "src": "jr_stand.png",
+     "x": 780,
+     "y": 660,
+     "w": 728,
+     "keep": true,
+     "char": true,
+     "anim": "bob",
+     "enter": "pop",
+     "srcW": 954
+    },
+    {
+     "src": "nk_taru.png",
+     "x": 540,
+     "y": 1210,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "enter": "pop",
+     "srcW": 562
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "ぬか床はね 毎日\n混ぜないと死ぬのよ",
+   "speech": "ぬかどこはね、毎日まぜないとしぬのよ",
+   "seconds": 1.4,
+   "speaker": 80,
+   "layers": [
+    {
+     "src": "ba_laugh.png",
+     "x": 540,
+     "y": 680,
+     "w": 1040,
+     "keep": true,
+     "char": true,
+     "anim": "nod",
+     "enter": "pop",
+     "srcW": 509
+    }
+   ],
+   "shot": "face",
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "speed": 1.05
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "あんたには\nこれで十分よ",
+   "speech": "あんたには、これでじゅうぶんよ",
+   "seconds": 1.4,
+   "speaker": 18,
+   "layers": [
+    {
+     "src": "ob_doya.png",
+     "x": 320,
+     "y": 660,
+     "w": 784,
+     "keep": true,
+     "char": true,
+     "anim": "laugh",
+     "enter": "pop",
+     "srcW": 725
+    },
+    {
+     "src": "nk_taru.png",
+     "x": 780,
+     "y": 1100,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "enter": "drop",
+     "srcW": 562
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstRed",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "渡されたのは\n古いぬか床の樽だけ",
+   "speech": "わたされたのは、ふるいぬかどこのたるだけ",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "jr_cry.png",
+     "x": 540,
+     "y": 640,
+     "w": 868,
+     "keep": true,
+     "char": true,
+     "anim": "breathe",
+     "enter": "pop",
+     "srcW": 954
+    },
+    {
+     "src": "nk_taru.png",
+     "x": 540,
+     "y": 1280,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "enter": "pop",
+     "srcW": 562
+    }
+   ],
+   "shot": "bust",
+   "fx": "gloom"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "おばあちゃん…",
+   "speech": "おばあちゃん…",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "jr_cry.png",
+     "x": 540,
+     "y": 720,
+     "w": 1040,
+     "keep": true,
+     "char": true,
+     "anim": "breathe",
+     "enter": "pop",
+     "srcW": 954
+    }
+   ],
+   "shot": "face",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 760,
+     "y": 700,
+     "size": 110
+    }
+   ],
+   "intonation": 0.7
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ひと月後\n伯母から電話が来た",
+   "speech": "ひとつきご、おばから電話がきた",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "ob_tel_angry.png",
+     "x": 540,
+     "y": 700,
+     "w": 980,
+     "keep": true,
+     "char": true,
+     "anim": "rage",
+     "enter": "pop",
+     "srcW": 558
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "ちょっと！\nぬか床を返して！",
+   "speech": "ちょっと！ぬかどこをかえして！",
+   "seconds": 1.4,
+   "speaker": 18,
+   "layers": [
+    {
+     "src": "ob_tel_angry.png",
+     "x": 540,
+     "y": 700,
+     "w": 1040,
+     "keep": true,
+     "char": true,
+     "anim": "rage",
+     "enter": "pop",
+     "srcW": 558
+    }
+   ],
+   "shot": "anger",
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 780,
+     "y": 640,
+     "size": 170
+    }
+   ],
+   "intonation": 1.5,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "老舗の料亭が\nぬか床を探してた",
+   "speech": "しにせのりょうていが、ぬかどこを探してた",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "nk_ryotei.png",
+     "x": 540,
+     "y": 840,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_washitsu.png",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "百年続くぬか床に\n謝礼三百万円",
+   "speech": "ひゃくねん続くぬかどこに、しゃれいさんびゃくまんえん",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "nk_taru.png",
+     "x": 540,
+     "y": 1000,
+     "w": 760,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "stretch",
+     "enter": "pop",
+     "srcW": 562
+    }
+   ],
+   "shot": "face",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 860,
+     "y": 760,
+     "size": 160
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "あれはうちの物よ！\n今すぐ持ってきて！",
+   "speech": "あれはうちのものよ！今すぐもってきて！",
+   "seconds": 1.4,
+   "speaker": 18,
+   "layers": [
+    {
+     "src": "ob_tel_angry.png",
+     "x": 540,
+     "y": 700,
+     "w": 1040,
+     "keep": true,
+     "char": true,
+     "anim": "rage",
+     "enter": "pop",
+     "srcW": 558
+    }
+   ],
+   "shot": "anger",
+   "fx": "burstRed",
+   "intonation": 1.5,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "取り分ゼロって\n言ったよね？",
+   "speech": "とりぶんゼロって、言ったよね？",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "jr_peace.png",
+     "x": 540,
+     "y": 740,
+     "w": 1040,
+     "keep": true,
+     "char": true,
+     "anim": "wobble",
+     "enter": "pop",
+     "srcW": 954
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 640,
+     "size": 140
+    }
+   ],
+   "intonation": 1.2,
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "うっ…",
+   "speech": "うっ…",
+   "seconds": 1.4,
+   "speaker": 18,
+   "layers": [
+    {
+     "src": "ob_tel_cry.png",
+     "x": 540,
+     "y": 700,
+     "w": 1040,
+     "keep": true,
+     "char": true,
+     "anim": "tremble",
+     "enter": "pop",
+     "srcW": 558
+    }
+   ],
+   "shot": "face",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 760,
+     "y": 660,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ぬか床は毎日\n混ぜないと死ぬ",
+   "speech": "ぬかどこは毎日、まぜないとしぬ",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "jr_stand.png",
+     "x": 540,
+     "y": 680,
+     "w": 868,
+     "keep": true,
+     "char": true,
+     "anim": "bob",
+     "enter": "pop",
+     "srcW": 954
+    },
+    {
+     "src": "nk_taru.png",
+     "x": 540,
+     "y": 1260,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "enter": "pop",
+     "srcW": 562
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私は一日も\n休まず混ぜてきた",
+   "speech": "わたしはいちにちも、やすまずまぜてきた",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "jr_stand.png",
+     "x": 540,
+     "y": 660,
+     "w": 840,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "pop",
+     "srcW": 954
+    },
+    {
+     "src": "nk_taru.png",
+     "x": 540,
+     "y": 1260,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "enter": "pop",
+     "srcW": 562
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その夜、樽の底で\n指に何かが当たった",
+   "speech": "その夜、たるのそこで、ゆびになにかがあたった",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "nk_taru.png",
+     "x": 540,
+     "y": 940,
+     "w": 820,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "enter": "pop",
+     "srcW": 562
+    }
+   ],
+   "shot": "face",
+   "fx": "shuchu",
+   "marks": [
+    {
+     "type": "question",
+     "x": 840,
+     "y": 700,
+     "size": 170
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ビニールに包まれた\n封筒だった",
+   "speech": "ビニールにつつまれた、ふうとうだった",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "nk_futo.png",
+     "x": 540,
+     "y": 880,
+     "w": 820,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "enter": "rise",
+     "srcW": 800
+    }
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "私の名前の通帳と\n祖母の手紙",
+   "speech": "わたしの名前の通帳と、そぼの手紙",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "nk_tsucho.png",
+     "x": 540,
+     "y": 780,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "enter": "drop",
+     "srcW": 1000
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "毎日混ぜる子しか\n見つけられないよ",
+   "speech": "まいにちまぜる子しか、みつけられないよ",
+   "seconds": 1.4,
+   "speaker": 80,
+   "layers": [
+    {
+     "src": "nk_tegami.png",
+     "x": 540,
+     "y": 880,
+     "w": 760,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "anim": "float",
+     "enter": "pop",
+     "srcW": 900
+    }
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "speed": 1.0
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "日曜に来るたび\n千円ずつ貯めたよ",
+   "speech": "日曜にくるたび、千円ずつためたよ",
+   "seconds": 1.4,
+   "speaker": 80,
+   "layers": [
+    {
+     "src": "ba_smile.png",
+     "x": 540,
+     "y": 680,
+     "w": 1040,
+     "keep": true,
+     "char": true,
+     "anim": "nod",
+     "enter": "pop",
+     "srcW": 510
+    }
+   ],
+   "shot": "face",
+   "fx": "sparkle",
+   "speed": 1.0
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "12年で624回\n62万4千円",
+   "speech": "じゅうにねんで、ろっぴゃくにじゅうよんかい。ろくじゅうにまんよんせんえん",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "nk_tsucho.png",
+     "x": 540,
+     "y": 880,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "anim": "stretch",
+     "enter": "pop",
+     "srcW": 1000
+    }
+   ],
+   "shot": "face",
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "その服\nよく似合ってるよ",
+   "speech": "その服、よくにあってるよ",
+   "seconds": 1.4,
+   "speaker": 80,
+   "layers": [
+    {
+     "src": "ba_cry.png",
+     "x": 300,
+     "y": 680,
+     "w": 784,
+     "keep": true,
+     "char": true,
+     "anim": "nod",
+     "enter": "pop",
+     "srcW": 510
+    },
+    {
+     "src": "jr_cry.png",
+     "x": 790,
+     "y": 750,
+     "w": 784,
+     "keep": true,
+     "char": true,
+     "anim": "breathe",
+     "enter": "pop",
+     "srcW": 954
+    }
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 540,
+     "y": 640,
+     "size": 140
+    }
+   ],
+   "intonation": 1.2,
+   "speed": 0.95,
+   "se": {
+    "file": "heart2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ゼロなんかじゃ\nなかったよ",
+   "speech": "ゼロなんかじゃ、なかったよ",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "jr_jump.png",
+     "x": 540,
+     "y": 700,
+     "w": 1040,
+     "keep": true,
+     "char": true,
+     "anim": "jump",
+     "enter": "pop",
+     "srcW": 954
+    }
+   ],
+   "shot": "face",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 640,
+     "size": 160
+    }
+   ],
+   "intonation": 1.3,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ぬか床は 売らない\n今日も混ぜてる",
+   "speech": "ぬかどこは、うらない。きょうもまぜてる",
+   "seconds": 1.4,
+   "speaker": 8,
+   "layers": [
+    {
+     "src": "ba_smile.png",
+     "x": 260,
+     "y": 640,
+     "w": 532,
+     "keep": true,
+     "char": true,
+     "anim": "float",
+     "outline": true,
+     "enter": "pop",
+     "srcW": 510
+    },
+    {
+     "src": "jr_peace.png",
+     "x": 720,
+     "y": 680,
+     "w": 840,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "pop",
+     "srcW": 954
+    },
+    {
+     "src": "nk_taru.png",
+     "x": 720,
+     "y": 1280,
+     "w": 480,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "enter": "pop",
+     "srcW": 562
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_kitchen.jpg",
+   "bgBlur": true,
+   "intonation": 1.1
+  }
+ ]
+}
