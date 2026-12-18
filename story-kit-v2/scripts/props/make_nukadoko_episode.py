@@ -210,6 +210,8 @@ def main():
         if "se" in c:
             s["se"] = {"file": c["se"], "at": 0.0, "volume": 0.6}
         slides.append(s)
+    import sys; sys.path.insert(0, str(Path(__file__).parent)); from cta import add_cta
+    add_cta(slides, "jr_peace.png", HERO)
     ep = {
         "id": ID, "style": "chokotto", "fps": 30, "head": "one", "camera": "jiwatto", "seriesLabel": "スカッと感動",
         "capStyle": "outline",

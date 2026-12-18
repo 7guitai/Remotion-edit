@@ -214,6 +214,8 @@ def main():
         if "se" in c:
             s["se"] = {"file": c["se"], "at": 0.0, "volume": 0.6}
         slides.append(s)
+    import sys; sys.path.insert(0, str(Path(__file__).parent)); from cta import add_cta
+    add_cta(slides, "em_laugh.png", WA)
     ep = {
         "id": ID, "style": "chokotto", "fps": 30, "head": "two", "camera": "jiwatto",
         "capStyle": "outline",

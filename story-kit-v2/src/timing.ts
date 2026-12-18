@@ -27,9 +27,12 @@ export const calculateMetadata: CalculateMetadataFunction<StoryProps> = async ({
   const cuts: Cut[] = await Promise.all(
     ep.slides.map(async (slide, i) => {
       const path = `voice/${ep.id}/${String(i).padStart(3, "0")}.wav`;
-      const has = await exists(path);
+      // voiceSec（match_voices.py が書く）があればそれを使う：重い書き出し中に exists / 長さの取得が失敗すると
+      // カットが 1.4 秒に縮み、映像と音がずれる（2026-12-19 emachan で発生）
+      const known = (slide as { voiceSec?: number }).voiceSec;
+      const has = known !== undefined ? known > 0 : await exists(path);
       const last = i === ep.slides.length - 1;
-      const voiceSec = has ? (await getAudioDurationInSeconds(staticFile(path))) + tail(ep, last) : 0;
+      const voiceSec = has ? (known ?? (await getAudioDurationInSeconds(staticFile(path)))) + tail(ep, last) : 0;
       // v2 は読み上げの長さで決める（seconds は声がないカットだけ）
       const sec = has ? (isV2(ep) ? voiceSec + (slide.hold ?? 0) : Math.max(slide.seconds, voiceSec)) : slide.seconds;
       const fps = ep.fps ?? FPS;

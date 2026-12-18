@@ -111,7 +111,8 @@
     "file": "shock1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 1.674667
   },
   {
    "type": "story",
@@ -148,7 +149,8 @@
     "file": "surprise1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 1.205333
   },
   {
    "type": "story",
@@ -173,7 +175,8 @@
    ],
    "shot": "bust",
    "bg": "bg_washitsu.png",
-   "bgBlur": true
+   "bgBlur": true,
+   "voiceSec": 3.050667
   },
   {
    "type": "story",
@@ -211,7 +214,8 @@
     "file": "don-1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 1.781333
   },
   {
    "type": "story",
@@ -260,7 +264,8 @@
     "file": "stupid3.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 1.973333
   },
   {
    "type": "story",
@@ -284,7 +289,8 @@
    ],
    "shot": "bust",
    "fx": "gloom",
-   "intonation": 0.8
+   "intonation": 0.8,
+   "voiceSec": 2.368
   },
   {
    "type": "story",
@@ -331,7 +337,8 @@
     "file": "kira2.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 1.856
   },
   {
    "type": "story",
@@ -377,7 +384,8 @@
    ],
    "shot": "bust",
    "bg": "bg_kitchen.jpg",
-   "bgBlur": true
+   "bgBlur": true,
+   "voiceSec": 2.357333
   },
   {
    "type": "story",
@@ -403,7 +411,8 @@
    "bg": "bg_kitchen.jpg",
    "bgBlur": true,
    "speed": 1.1,
-   "pitch": -0.04
+   "pitch": -0.04,
+   "voiceSec": 2.656
   },
   {
    "type": "story",
@@ -443,7 +452,8 @@
     "file": "papa1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 1.546667
   },
   {
    "type": "story",
@@ -477,7 +487,8 @@
     }
    ],
    "shot": "bust",
-   "fx": "gloom"
+   "fx": "gloom",
+   "voiceSec": 2.421333
   },
   {
    "type": "story",
@@ -509,7 +520,8 @@
      "size": 110
     }
    ],
-   "intonation": 0.7
+   "intonation": 0.7,
+   "voiceSec": 0.629333
   },
   {
    "type": "story",
@@ -537,7 +549,8 @@
     "file": "surprise1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 1.994667
   },
   {
    "type": "story",
@@ -575,7 +588,8 @@
     "file": "don-1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 1.589333
   },
   {
    "type": "story",
@@ -604,7 +618,8 @@
     "file": "papa1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 2.389333
   },
   {
    "type": "story",
@@ -641,7 +656,8 @@
     "file": "chan-chan1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 2.816
   },
   {
    "type": "story",
@@ -671,7 +687,8 @@
     "file": "shock2.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 2.048
   },
   {
    "type": "story",
@@ -708,7 +725,8 @@
     "file": "tsukkomi-1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 1.92
   },
   {
    "type": "story",
@@ -745,7 +763,8 @@
     "file": "shock1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 0.309333
   },
   {
    "type": "story",
@@ -780,7 +799,8 @@
    ],
    "shot": "bust",
    "bg": "bg_kitchen.jpg",
-   "bgBlur": true
+   "bgBlur": true,
+   "voiceSec": 2.133333
   },
   {
    "type": "story",
@@ -815,7 +835,8 @@
    ],
    "shot": "bust",
    "bg": "bg_kitchen.jpg",
-   "bgBlur": true
+   "bgBlur": true,
+   "voiceSec": 2.346667
   },
   {
    "type": "story",
@@ -851,7 +872,8 @@
     "file": "surprise1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 2.88
   },
   {
    "type": "story",
@@ -879,7 +901,8 @@
     "file": "kira2.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 2.154667
   },
   {
    "type": "story",
@@ -908,7 +931,8 @@
     "file": "papa1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 2.368
   },
   {
    "type": "story",
@@ -934,7 +958,8 @@
    "shot": "bust",
    "fx": "sparkle",
    "speed": 1.1,
-   "pitch": -0.04
+   "pitch": -0.04,
+   "voiceSec": 2.496
   },
   {
    "type": "story",
@@ -959,7 +984,8 @@
    "shot": "face",
    "fx": "sparkle",
    "speed": 1.1,
-   "pitch": -0.04
+   "pitch": -0.04,
+   "voiceSec": 2.709333
   },
   {
    "type": "story",
@@ -988,7 +1014,8 @@
     "file": "chan-chan1.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 3.626667
   },
   {
    "type": "story",
@@ -1038,7 +1065,8 @@
     "file": "heart2.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 1.824
   },
   {
    "type": "story",
@@ -1075,7 +1103,8 @@
     "file": "kira2.mp3",
     "at": 0.0,
     "volume": 0.6
-   }
+   },
+   "voiceSec": 1.621333
   },
   {
    "type": "story",
@@ -1123,7 +1152,61 @@
    "shot": "bust",
    "bg": "bg_kitchen.jpg",
    "bgBlur": true,
-   "intonation": 1.1
+   "intonation": 1.1,
+   "hold": 0.5,
+   "voiceSec": 2.24
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "スカッとしたら\nチャンネル登録♪",
+   "speech": "スカッとしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.3,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "jr_peace.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 954
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 2.197333
   }
  ]
 }

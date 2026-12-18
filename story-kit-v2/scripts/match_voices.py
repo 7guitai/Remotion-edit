@@ -33,3 +33,11 @@ for i, s in enumerate(ep["slides"]):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(f), "-af", pre + "," + ln, "-ar", "48000", "-ac", "1", str(tmp)], check=True)
     tmp.replace(f)
     print(i, spk, "->", j["input_i"])
+
+# 読み上げの長さを台本に書く（timing.ts が使う。書き出し中に長さの取得が失敗してカットが縮むのを防ぐ）
+for i, s in enumerate(ep["slides"]):
+    f = vdir / f"{i:03d}.wav"
+    s["voiceSec"] = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)],
+                                         capture_output=True, text=True).stdout) if f.exists() else 0
+(ROOT / "src/episodes" / f"{sys.argv[1]}.json").write_text(json.dumps(ep, ensure_ascii=False, indent=1), encoding="utf-8")
+print("voiceSec written")
