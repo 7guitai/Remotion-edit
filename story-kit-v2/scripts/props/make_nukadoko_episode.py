@@ -79,7 +79,7 @@ def props():
 
 
 # ---------- 台本 ----------
-HERO, AUNT, BABA = 8, 497929760, 1717361472  # 春日部つむぎ（VOICEVOX）・morioki／みちのくあいり（AivisSpeech）
+HERO, AUNT, BABA = 3, 6, 0  # ずんだもん・四国めたん ツンツン・四国めたん あまあま（ユーザー指定 12/19：ずんだもんとめたんの2人）
 
 # (話者, 字幕, 読み, 画づくり)
 def L(src, x=540, y=1000, w=640, **kw):
@@ -202,13 +202,11 @@ def main():
         for k in ("marks", "intonation", "speed", "pitch"):
             if k in c:
                 s[k] = c[k]
-        if c["who"] == AUNT:  # AivisSpeech は自然な速さが 1.0 前後
-            s["speed"] = 1.12
-            s["intonation"] = min(1.3, c.get("intonation", 1.1))
+        if c["who"] == AUNT:
+            s["speed"] = 1.25
         if c["who"] == BABA:
-            s["speed"] = 0.98
-            s["pitchShift"] = -2
-            s.pop("intonation", None)
+            s["speed"] = 1.1
+            s["pitch"] = -0.04
         if "se" in c:
             s["se"] = {"file": c["se"], "at": 0.0, "volume": 0.6}
         slides.append(s)
@@ -217,8 +215,8 @@ def main():
         "capStyle": "outline",
         "title": "祖母の遺産「あんたの取り分はゼロ」と笑った伯母→1か月後、古いぬか床の樽を返せと電話してきた理由",
         "storyTitle": ["ちょこっと日和", "ぬか床の遺産"],
-        "voice": {"speaker": HERO, "speed": 1.33, "name": "春日部つむぎ"},
-        "voiceNames": [], "voiceCredit": "AivisSpeech（morioki・みちのくあいり）",
+        "voice": {"speaker": HERO, "speed": 1.3, "name": "ずんだもん"},
+        "voiceNames": ["四国めたん"],
         "bgm": {"file": "parade.mp3", "title": "Parade", "credit": "しゃろう", "opentracks": 9638, "page": "https://opentracks.com/bgm/detail/9638"},
         "bgmVolume": 0.18, "seCredit": "効果音ラボ", "illustrations": {"story": {"credit": "いらすとや"}},
         "cast": {"protagonist": "jr", "type": "auto", "others": ["ob_doya"], "firstFrame": "two", "thumbAt": 0.5, "generated": []},

@@ -1,0 +1,1274 @@
+{
+ "id": "emachan-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "two",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "いじめても笑顔で敬語の転校生「怒るのは苦手なので」→卒業式の答辞発表の日、クラスの女王が青ざめた理由",
+ "storyTitle": [
+  "スカッと迷言集",
+  "敬語のエマちゃん"
+ ],
+ "voice": {
+  "speaker": 3,
+  "speed": 1.3,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "oikakekko.mp3",
+  "title": "追いかけっこキャッハー",
+  "credit": "今川彰人オーケストラ",
+  "opentracks": 6371,
+  "page": "https://opentracks.com/bgm/detail/6371"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "em",
+  "type": "auto",
+  "others": [
+   "rn_angry"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": {
+  "style": "vs",
+  "quote": "怒るのは\n苦手なので♪",
+  "other": "em_smile.png",
+  "hero": "rn_angry.png",
+  "hook": "そして3月…",
+  "label": "いじめても笑顔の転校生",
+  "bg": "red"
+ },
+ "description": "上履きを隠されても、教科書に落書きされても、転校生のエマちゃんは笑顔で敬語のまま。毎日、小さなノートに何かを書いていた。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッと",
+  "スカッとする話",
+  "学校",
+  "いじめ",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "その敬語\nほんとウザい！",
+   "speech": "その敬語、ほんとウザい！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "layers": [
+    {
+     "src": "rn_angry.png",
+     "x": 300,
+     "y": 1213,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "rage",
+     "enter": "none",
+     "srcW": 524
+    },
+    {
+     "src": "em_smile.png",
+     "x": 790,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "bob",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "hook",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 420,
+     "y": 1000,
+     "size": 170
+    }
+   ],
+   "intonation": 1.5,
+   "speed": 1.3,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ご指摘ありがとう\nございます♪",
+   "speech": "ごしてき、ありがとうございます",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "em_smile.png",
+     "x": 540,
+     "y": 906,
+     "w": 940,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "face",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 900,
+     "size": 160
+    }
+   ],
+   "intonation": 1.3,
+   "speed": 1.2,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "転校生のエマは\nいつも笑顔で敬語",
+   "speech": "転校生のエマは、いつもえがおで敬語",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "em_laugh.png",
+     "x": 540,
+     "y": 997,
+     "w": 860,
+     "keep": true,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "speed": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "女王リナは\nそれが大嫌い",
+   "speech": "女王リナは、それが大嫌い",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "rn_angry.png",
+     "x": 540,
+     "y": 1047,
+     "w": 900,
+     "keep": true,
+     "char": true,
+     "anim": "wobble",
+     "enter": "none",
+     "srcW": 524
+    }
+   ],
+   "shot": "bust",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 540,
+     "y": 1100,
+     "size": 320
+    }
+   ],
+   "speed": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ある朝 エマの\n上履きが消えた",
+   "speech": "ある朝、エマの上ばきがきえた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "uwabaki.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "anim": "tremble",
+     "enter": "none",
+     "srcW": 627
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_rouka.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "question",
+     "x": 840,
+     "y": 820,
+     "size": 170
+    }
+   ],
+   "speed": 1.3,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "あれ〜？\n上履きないの〜？",
+   "speech": "あれー？上ばきないのー？",
+   "seconds": 1.4,
+   "speaker": 7,
+   "layers": [
+    {
+     "src": "rn_laugh.png",
+     "x": 540,
+     "y": 999,
+     "w": 920,
+     "keep": true,
+     "char": true,
+     "anim": "laugh",
+     "enter": "none",
+     "srcW": 509
+    }
+   ],
+   "shot": "face",
+   "bg": "bg_school_rouka.jpg",
+   "bgBlur": true,
+   "fx": "spiral",
+   "intonation": 1.5,
+   "speed": 1.3,
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "裸足の健康法\n始めてみますね♪",
+   "speech": "はだしの健康法、はじめてみますね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "em_idea.png",
+     "x": 540,
+     "y": 906,
+     "w": 940,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "face",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 850,
+     "y": 900,
+     "size": 150
+    }
+   ],
+   "intonation": 1.3,
+   "speed": 1.2,
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "は…？",
+   "speech": "は…？",
+   "seconds": 1.4,
+   "speaker": 7,
+   "layers": [
+    {
+     "src": "rn_surprise.png",
+     "x": 540,
+     "y": 999,
+     "w": 920,
+     "keep": true,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "srcW": 509
+    }
+   ],
+   "shot": "face",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 800,
+     "y": 950,
+     "size": 130
+    }
+   ],
+   "speed": 1.3,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "次の日は\n教科書に落書き",
+   "speech": "次の日は、教科書にらくがき",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "ema_kyokasho.png",
+     "x": 540,
+     "y": 860,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "speed": 1.3,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "この絵\nお上手なんですね♪",
+   "speech": "この絵、おじょうずなんですね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "em_laugh.png",
+     "x": 540,
+     "y": 906,
+     "w": 940,
+     "keep": true,
+     "char": true,
+     "anim": "laugh",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "face",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 840,
+     "y": 900,
+     "size": 130
+    }
+   ],
+   "intonation": 1.3,
+   "speed": 1.2,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "なんで\n怒らないのよ！",
+   "speech": "なんで怒らないのよ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "layers": [
+    {
+     "src": "rn_angry.png",
+     "x": 540,
+     "y": 985,
+     "w": 960,
+     "keep": true,
+     "char": true,
+     "anim": "rage",
+     "enter": "none",
+     "srcW": 524
+    }
+   ],
+   "shot": "face",
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 800,
+     "y": 900,
+     "size": 180
+    }
+   ],
+   "intonation": 1.6,
+   "speed": 1.3,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "エマは毎日\nノートに何か書く",
+   "speech": "エマは毎日、ノートになにか書く",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "em_think.png",
+     "x": 300,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "srcW": 511
+    },
+    {
+     "src": "ema_note.png",
+     "x": 800,
+     "y": 960,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "anim": "float",
+     "enter": "none",
+     "srcW": 900
+    }
+   ],
+   "shot": "panR",
+   "bg": "bg_school_back.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "question",
+     "x": 790,
+     "y": 980,
+     "size": 130
+    }
+   ],
+   "speed": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "エマちゃん…\n平気なの？",
+   "speech": "エマちゃん、へいきなの？",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "wa_uchiki.png",
+     "x": 300,
+     "y": 860,
+     "w": 640,
+     "keep": true,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none",
+     "srcW": 646
+    },
+    {
+     "src": "em_smile.png",
+     "x": 790,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "bob",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_back.jpg",
+   "bgBlur": true,
+   "intonation": 0.9,
+   "speed": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "平気ですよ♪\n書くのは得意で",
+   "speech": "へいきですよ。書くのはとくいで",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "em_smile.png",
+     "x": 540,
+     "y": 929,
+     "w": 920,
+     "keep": true,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "face",
+   "bg": "bg_school_back.jpg",
+   "bgBlur": true,
+   "intonation": 1.2,
+   "speed": 1.2,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "そして3月",
+   "speech": "そして、さんがつ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "em_smile.png",
+     "x": 300,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none",
+     "srcW": 511
+    },
+    {
+     "src": "rn_laugh.png",
+     "x": 790,
+     "y": 1191,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "laugh",
+     "enter": "none",
+     "srcW": 509
+    }
+   ],
+   "shot": "hook",
+   "bg": "bg_taiikukan.jpg",
+   "bgBlur": true,
+   "flash": true,
+   "speed": 1.3,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "答辞の代表が\n発表される日",
+   "speech": "とうじの代表が、はっぴょうされる日",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "ema_toji.png",
+     "x": 540,
+     "y": 860,
+     "w": 920,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "enter": "drop",
+     "srcW": 1000
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_taiikukan.jpg",
+   "bgBlur": true,
+   "speed": 1.3,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "代表はどうせ\nアタシでしょ♪",
+   "speech": "代表はどうせ、アタシでしょ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "layers": [
+    {
+     "src": "rn_laugh.png",
+     "x": 540,
+     "y": 956,
+     "w": 960,
+     "keep": true,
+     "char": true,
+     "anim": "laugh",
+     "enter": "none",
+     "srcW": 509
+    }
+   ],
+   "shot": "face",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 830,
+     "y": 900,
+     "size": 150
+    }
+   ],
+   "intonation": 1.4,
+   "speed": 1.3,
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "代表はリナさん\nではありません",
+   "speech": "代表は、リナさんではありません",
+   "seconds": 1.4,
+   "speaker": 4,
+   "layers": [
+    {
+     "src": "sensei_angry.png",
+     "x": 540,
+     "y": 806,
+     "w": 760,
+     "keep": true,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none",
+     "srcW": 558
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "fx": "shuchu",
+   "intonation": 1.1,
+   "speed": 1.15,
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "はぁ！？\nなんでよ！",
+   "speech": "はぁ！？なんでよ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "layers": [
+    {
+     "src": "rn_shock.png",
+     "x": 540,
+     "y": 985,
+     "w": 960,
+     "keep": true,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "srcW": 524
+    }
+   ],
+   "shot": "face",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 860,
+     "size": 220
+    }
+   ],
+   "intonation": 1.6,
+   "speed": 1.3,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "一年分の記録が\n校長に届きました",
+   "speech": "いちねんぶんの記録が、校長にとどきました",
+   "seconds": 1.4,
+   "speaker": 4,
+   "layers": [
+    {
+     "src": "sensei_angry.png",
+     "x": 300,
+     "y": 837,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "srcW": 558
+    },
+    {
+     "src": "ema_note.png",
+     "x": 790,
+     "y": 1000,
+     "w": 500,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "anim": "float",
+     "enter": "none",
+     "srcW": 900
+    }
+   ],
+   "shot": "panR",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "speed": 1.15,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "日付と出来事が\nびっしり",
+   "speech": "ひづけと出来事が、びっしり",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "ema_note.png",
+     "x": 540,
+     "y": 760,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "anim": "stretch",
+     "enter": "none",
+     "srcW": 900
+    }
+   ],
+   "shot": "face",
+   "fx": "shuchu",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 900,
+     "y": 800,
+     "size": 160
+    }
+   ],
+   "speed": 1.3,
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "あんたが\nチクったのね！？",
+   "speech": "あんたがチクったのね！？",
+   "seconds": 1.4,
+   "speaker": 7,
+   "layers": [
+    {
+     "src": "rn_angry.png",
+     "x": 300,
+     "y": 1213,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "lunge",
+     "enter": "none",
+     "srcW": 524
+    },
+    {
+     "src": "em_smile.png",
+     "x": 790,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "bob",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "face",
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 420,
+     "y": 1000,
+     "size": 170
+    }
+   ],
+   "intonation": 1.6,
+   "speed": 1.3,
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "いいえ 私の分は\nまだ出してません",
+   "speech": "いいえ。わたしのぶんは、まだ出してません",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "rn_shock.png",
+     "x": 300,
+     "y": 1213,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "srcW": 524
+    },
+    {
+     "src": "em_smile.png",
+     "x": 790,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "face",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "speed": 1.2,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "え…\n私の分！？",
+   "speech": "え…わたしのぶん！？",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "wa_uchiki.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "keep": true,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "srcW": 646
+    }
+   ],
+   "shot": "bust",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "question",
+     "x": 800,
+     "y": 820,
+     "size": 170
+    },
+    {
+     "type": "sweat",
+     "x": 700,
+     "y": 900,
+     "size": 120
+    }
+   ],
+   "intonation": 1.4,
+   "speed": 1.3,
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "書いていたのは\nクラス全員",
+   "speech": "書いていたのは、クラス全員",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "ema_notes.png",
+     "x": 540,
+     "y": 820,
+     "w": 1000,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "enter": "drop",
+     "srcW": 1000
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "speed": 1.3,
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "書き方を教えたのは\nエマだった",
+   "speech": "書き方を教えたのは、エマだった",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "wa_uchiki.png",
+     "x": 300,
+     "y": 860,
+     "w": 640,
+     "keep": true,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "srcW": 646
+    },
+    {
+     "src": "em_laugh.png",
+     "x": 790,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_back.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "heart",
+     "x": 540,
+     "y": 1000,
+     "size": 130
+    }
+   ],
+   "speed": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "う、うそでしょ…",
+   "speech": "う、うそでしょ…",
+   "seconds": 1.4,
+   "speaker": 7,
+   "layers": [
+    {
+     "src": "rn_cry.png",
+     "x": 540,
+     "y": 977,
+     "w": 940,
+     "keep": true,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "srcW": 510
+    }
+   ],
+   "shot": "face",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 540,
+     "y": 1100,
+     "size": 320
+    }
+   ],
+   "intonation": 0.8,
+   "speed": 1.3,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "怒るのは\n苦手なので",
+   "speech": "怒るのは、にがてなので",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "rn_cry.png",
+     "x": 300,
+     "y": 1191,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "srcW": 510
+    },
+    {
+     "src": "em_smile.png",
+     "x": 790,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "face",
+   "bg": "bg_school_room.jpg",
+   "bgBlur": true,
+   "intonation": 1.1,
+   "speed": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "記録で返すことに\nしたんです♪",
+   "speech": "記録でかえすことに、したんです",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "em_idea.png",
+     "x": 540,
+     "y": 883,
+     "w": 960,
+     "keep": true,
+     "char": true,
+     "anim": "stretch",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "face",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 880,
+     "size": 170
+    }
+   ],
+   "intonation": 1.3,
+   "speed": 1.2,
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "答辞を読んだのは\nエマだった",
+   "speech": "とうじを読んだのは、エマだった",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "em_laugh.png",
+     "x": 540,
+     "y": 1043,
+     "w": 820,
+     "keep": true,
+     "char": true,
+     "anim": "bob",
+     "enter": "none",
+     "srcW": 511
+    },
+    {
+     "src": "ema_toji.png",
+     "x": 540,
+     "y": 1300,
+     "w": 640,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "enter": "none",
+     "srcW": 1000
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_taiikukan.jpg",
+   "bgBlur": true,
+   "speed": 1.3,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "エマちゃん…\n最強じゃん",
+   "speech": "エマちゃん、さいきょうじゃん",
+   "seconds": 1.4,
+   "speaker": 3,
+   "layers": [
+    {
+     "src": "wa_uchiki.png",
+     "x": 300,
+     "y": 860,
+     "w": 640,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 646
+    },
+    {
+     "src": "em_laugh.png",
+     "x": 790,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "anim": "laugh",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "bust",
+   "bg": "bg_school_back.jpg",
+   "bgBlur": true,
+   "intonation": 1.2,
+   "speed": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "敬語って怒りを\n隠せるんですよ♪",
+   "speech": "敬語って、怒りをかくせるんですよ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "layers": [
+    {
+     "src": "em_smile.png",
+     "x": 540,
+     "y": 883,
+     "w": 960,
+     "keep": true,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "srcW": 511
+    }
+   ],
+   "shot": "face",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 850,
+     "y": 880,
+     "size": 170
+    }
+   ],
+   "intonation": 1.2,
+   "speed": 1.2,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  }
+ ]
+}

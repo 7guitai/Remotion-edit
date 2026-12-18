@@ -17,6 +17,16 @@ for i, s in enumerate(ep["slides"]):
     m = subprocess.run(["ffmpeg", "-i", str(f), "-af", pre + ",loudnorm=I=-19:TP=-3:LRA=7:print_format=json", "-f", "null", "-"],
                        capture_output=True, text=True).stderr
     j = json.loads(m[m.rindex("{"):m.rindex("}") + 1])
+    if j["input_i"] in ("-inf", "inf") or float(j["input_i"]) < -70:
+        # 0.4 秒未満の短い声は LUFS が測れない → 平均音量で合わせる（-19 LUFS ≈ 平均 -21 dB）
+        v = subprocess.run(["ffmpeg", "-i", str(f), "-af", pre + ",volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
+        mean = float(re.findall(r"mean_volume: (-?[\d.]+) dB", v)[-1])
+        tmp = f.with_suffix(".m.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(f), "-af", f"{pre},volume={-21 - mean}dB,alimiter=limit=0.7",
+                        "-ar", "48000", "-ac", "1", str(tmp)], check=True)
+        tmp.replace(f)
+        print(i, spk, "short clip, mean", mean)
+        continue
     ln = (f"loudnorm=I=-19:TP=-3:LRA=7:measured_I={j['input_i']}:measured_TP={j['input_tp']}:"
           f"measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
     tmp = f.with_suffix(".m.wav")

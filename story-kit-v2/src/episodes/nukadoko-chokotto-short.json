@@ -12,12 +12,13 @@
   "ぬか床の遺産"
  ],
  "voice": {
-  "speaker": 8,
-  "speed": 1.33,
-  "name": "春日部つむぎ"
+  "speaker": 3,
+  "speed": 1.3,
+  "name": "ずんだもん"
  },
- "voiceNames": [],
- "voiceCredit": "AivisSpeech（morioki・みちのくあいり）",
+ "voiceNames": [
+  "四国めたん"
+ ],
  "bgm": {
   "file": "parade.mp3",
   "title": "Parade",
@@ -69,7 +70,7 @@
    "text": "あんたの取り分？\nゼロよ",
    "speech": "あんたのとりぶん？ゼロよ",
    "seconds": 1.4,
-   "speaker": 497929760,
+   "speaker": 6,
    "layers": [
     {
      "src": "ob_doya.png",
@@ -105,7 +106,7 @@
     }
    ],
    "intonation": 1.3,
-   "speed": 1.12,
+   "speed": 1.25,
    "se": {
     "file": "shock1.mp3",
     "at": 0.0,
@@ -118,7 +119,7 @@
    "text": "えっ…\nゼロ！？",
    "speech": "えっ…ゼロ！？",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "jr_cry.png",
@@ -155,7 +156,7 @@
    "text": "祖母の葬式の翌日\n親戚が家に集まった",
    "speech": "そぼのそうしきのよくじつ、しんせきが家にあつまった",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "shinseki.png",
@@ -180,7 +181,7 @@
    "text": "家と預金は\n全部うちがもらうわ",
    "speech": "家とよきんは全部うちがもらうわ",
    "seconds": 1.4,
-   "speaker": 497929760,
+   "speaker": 6,
    "layers": [
     {
      "src": "ob_doya.png",
@@ -205,7 +206,7 @@
     }
    ],
    "intonation": 1.3,
-   "speed": 1.12,
+   "speed": 1.25,
    "se": {
     "file": "don-1.mp3",
     "at": 0.0,
@@ -218,7 +219,7 @@
    "text": "そんな格好の子に\n渡せるわけない",
    "speech": "そんなかっこうの子に、わたせるわけない",
    "seconds": 1.4,
-   "speaker": 497929760,
+   "speaker": 6,
    "layers": [
     {
      "src": "ob_doya.png",
@@ -254,8 +255,7 @@
      "size": 300
     }
    ],
-   "speed": 1.12,
-   "intonation": 1.1,
+   "speed": 1.25,
    "se": {
     "file": "stupid3.mp3",
     "at": 0.0,
@@ -268,7 +268,7 @@
    "text": "この服のせいで\nずっと笑われてきた",
    "speech": "この服のせいで、ずっとわらわれてきた",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "jr_cry.png",
@@ -292,7 +292,7 @@
    "text": "でも祖母だけは\n「かわいいね」って",
    "speech": "でもそぼだけは、かわいいねって",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "ba_smile.png",
@@ -339,7 +339,7 @@
    "text": "毎週日曜は祖母と\nぬか床を混ぜた",
    "speech": "まいしゅう日曜、そぼとぬかどこをまぜた",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "ba_smile.png",
@@ -385,7 +385,7 @@
    "text": "ぬか床はね 毎日\n混ぜないと死ぬのよ",
    "speech": "ぬかどこはね、毎日まぜないとしぬのよ",
    "seconds": 1.4,
-   "speaker": 1717361472,
+   "speaker": 0,
    "layers": [
     {
      "src": "ba_laugh.png",
@@ -402,8 +402,8 @@
    "shot": "face",
    "bg": "bg_kitchen.jpg",
    "bgBlur": true,
-   "speed": 0.98,
-   "pitchShift": -2
+   "speed": 1.1,
+   "pitch": -0.04
   },
   {
    "type": "story",
@@ -411,7 +411,7 @@
    "text": "あんたには\nこれで十分よ",
    "speech": "あんたには、これでじゅうぶんよ",
    "seconds": 1.4,
-   "speaker": 497929760,
+   "speaker": 6,
    "layers": [
     {
      "src": "ob_doya.png",
@@ -438,8 +438,7 @@
    ],
    "shot": "bust",
    "fx": "burstRed",
-   "speed": 1.12,
-   "intonation": 1.1,
+   "speed": 1.25,
    "se": {
     "file": "papa1.mp3",
     "at": 0.0,
@@ -452,7 +451,7 @@
    "text": "渡されたのは\n古いぬか床の樽だけ",
    "speech": "わたされたのは、ふるいぬかどこのたるだけ",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "jr_cry.png",
@@ -486,7 +485,7 @@
    "text": "おばあちゃん…",
    "speech": "おばあちゃん…",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "jr_cry.png",
@@ -518,7 +517,7 @@
    "text": "ひと月後\n伯母から電話が来た",
    "speech": "ひとつきご、おばから電話がきた",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "ob_tel_angry.png",
@@ -546,7 +545,7 @@
    "text": "ちょっと！\nぬか床を返して！",
    "speech": "ちょっと！ぬかどこをかえして！",
    "seconds": 1.4,
-   "speaker": 497929760,
+   "speaker": 6,
    "layers": [
     {
      "src": "ob_tel_angry.png",
@@ -570,8 +569,8 @@
      "size": 170
     }
    ],
-   "intonation": 1.3,
-   "speed": 1.12,
+   "intonation": 1.5,
+   "speed": 1.25,
    "se": {
     "file": "don-1.mp3",
     "at": 0.0,
@@ -584,7 +583,7 @@
    "text": "老舗の料亭が\nぬか床を探してた",
    "speech": "しにせのりょうていが、ぬかどこを探してた",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "nk_ryotei.png",
@@ -613,7 +612,7 @@
    "text": "百年続くぬか床に\n謝礼三百万円",
    "speech": "ひゃくねん続くぬかどこに、しゃれいさんびゃくまんえん",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "nk_taru.png",
@@ -650,7 +649,7 @@
    "text": "あれはうちの物よ！\n今すぐ持ってきて！",
    "speech": "あれはうちのものよ！今すぐもってきて！",
    "seconds": 1.4,
-   "speaker": 497929760,
+   "speaker": 6,
    "layers": [
     {
      "src": "ob_tel_angry.png",
@@ -666,8 +665,8 @@
    ],
    "shot": "face",
    "fx": "burstRed",
-   "intonation": 1.3,
-   "speed": 1.12,
+   "intonation": 1.5,
+   "speed": 1.25,
    "se": {
     "file": "shock2.mp3",
     "at": 0.0,
@@ -680,7 +679,7 @@
    "text": "取り分ゼロって\n言ったよね？",
    "speech": "とりぶんゼロって、言ったよね？",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "jr_peace.png",
@@ -717,7 +716,7 @@
    "text": "うっ…",
    "speech": "うっ…",
    "seconds": 1.4,
-   "speaker": 497929760,
+   "speaker": 6,
    "layers": [
     {
      "src": "ob_tel_cry.png",
@@ -741,8 +740,7 @@
      "size": 130
     }
    ],
-   "speed": 1.12,
-   "intonation": 1.1,
+   "speed": 1.25,
    "se": {
     "file": "shock1.mp3",
     "at": 0.0,
@@ -755,7 +753,7 @@
    "text": "ぬか床は毎日\n混ぜないと死ぬ",
    "speech": "ぬかどこは毎日、まぜないとしぬ",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "jr_stand.png",
@@ -790,7 +788,7 @@
    "text": "私は一日も\n休まず混ぜてきた",
    "speech": "わたしはいちにちも、やすまずまぜてきた",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "jr_stand.png",
@@ -825,7 +823,7 @@
    "text": "その夜、樽の底で\n指に何かが当たった",
    "speech": "その夜、たるのそこで、ゆびになにかがあたった",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "nk_taru.png",
@@ -861,7 +859,7 @@
    "text": "ビニールに包まれた\n封筒だった",
    "speech": "ビニールにつつまれた、ふうとうだった",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "nk_futo.png",
@@ -889,7 +887,7 @@
    "text": "私の名前の通帳と\n祖母の手紙",
    "speech": "わたしの名前の通帳と、そぼの手紙",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "nk_tsucho.png",
@@ -918,7 +916,7 @@
    "text": "毎日混ぜる子しか\n見つけられないよ",
    "speech": "まいにちまぜる子しか、みつけられないよ",
    "seconds": 1.4,
-   "speaker": 1717361472,
+   "speaker": 0,
    "layers": [
     {
      "src": "nk_tegami.png",
@@ -935,8 +933,8 @@
    ],
    "shot": "bust",
    "fx": "sparkle",
-   "speed": 0.98,
-   "pitchShift": -2
+   "speed": 1.1,
+   "pitch": -0.04
   },
   {
    "type": "story",
@@ -944,7 +942,7 @@
    "text": "日曜に来るたび\n千円ずつ貯めたよ",
    "speech": "日曜にくるたび、千円ずつためたよ",
    "seconds": 1.4,
-   "speaker": 1717361472,
+   "speaker": 0,
    "layers": [
     {
      "src": "ba_smile.png",
@@ -960,8 +958,8 @@
    ],
    "shot": "face",
    "fx": "sparkle",
-   "speed": 0.98,
-   "pitchShift": -2
+   "speed": 1.1,
+   "pitch": -0.04
   },
   {
    "type": "story",
@@ -969,7 +967,7 @@
    "text": "12年で624回\n62万4千円",
    "speech": "じゅうにねんで、ろっぴゃくにじゅうよんかい。ろくじゅうにまんよんせんえん",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "nk_tsucho.png",
@@ -998,7 +996,7 @@
    "text": "その服\nよく似合ってるよ",
    "speech": "その服、よくにあってるよ",
    "seconds": 1.4,
-   "speaker": 1717361472,
+   "speaker": 0,
    "layers": [
     {
      "src": "ba_cry.png",
@@ -1033,8 +1031,9 @@
      "size": 140
     }
    ],
-   "speed": 0.98,
-   "pitchShift": -2,
+   "intonation": 1.2,
+   "speed": 1.1,
+   "pitch": -0.04,
    "se": {
     "file": "heart2.mp3",
     "at": 0.0,
@@ -1047,7 +1046,7 @@
    "text": "ゼロなんかじゃ\nなかったよ",
    "speech": "ゼロなんかじゃ、なかったよ",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "jr_jump.png",
@@ -1084,7 +1083,7 @@
    "text": "ぬか床は 売らない\n今日も混ぜてる",
    "speech": "ぬかどこは、うらない。きょうもまぜてる",
    "seconds": 1.4,
-   "speaker": 8,
+   "speaker": 3,
    "layers": [
     {
      "src": "ba_smile.png",
