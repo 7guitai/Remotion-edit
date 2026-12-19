@@ -43,7 +43,8 @@ def B(src, pos="c", **kw):
     """胸から上の人物。下の切れ目は画面の外。pos: c=1 人, l/r=2 ショット"""
     sw, sh = Image.open(S / src).size
     x, w = POS[pos]
-    if sh / sw > 1.25:  # 全身の絵
+    bust = kw.pop("bust", False)
+    if sh / sw > 1.25 and not bust:  # 全身の絵
         w = min(w, 660)
         y = 1920 - round(sh * w / sw) - 60
     else:
@@ -68,7 +69,7 @@ def check_lines(cuts):
     return not bad
 
 
-def build(ID, band, title, desc, tags, cast, cuts, bgm, thumb, cta_hero, cta_who, speed=1.45, series="スカッと迷言集"):
+def build(ID, band, title, desc, tags, cast, cuts, bgm, thumb, cta_hero, cta_who, speed=1.45, series="スカッと迷言集", head="two", blur=True, credit=None, cta=None):
     check_lines(cuts)
     slides = []
     for i, c in enumerate(cuts):
@@ -93,7 +94,9 @@ def build(ID, band, title, desc, tags, cast, cuts, bgm, thumb, cta_hero, cta_who
         if marks:
             s["marks"] = marks
         if "bg" in c:
-            s["bg"], s["bgBlur"] = c["bg"], True
+            s["bg"], s["bgBlur"] = c["bg"], blur
+            if "bgPos" in c:
+                s["bgPos"] = c["bgPos"]
         elif c.get("fx", pr.get("fx")):
             s["fx"] = c.get("fx", pr.get("fx"))
         else:
@@ -106,6 +109,8 @@ def build(ID, band, title, desc, tags, cast, cuts, bgm, thumb, cta_hero, cta_who
         s["intonation"] = c.get("inton", pr["inton"])
         if c.get("flash", pr.get("flash")):
             s["flash"] = True
+        if "pitch" in who and "pitch" not in c:
+            s["pitch"] = who["pitch"]
         for k in ("hold", "pitch"):
             if k in c:
                 s[k] = c[k]
@@ -113,10 +118,11 @@ def build(ID, band, title, desc, tags, cast, cuts, bgm, thumb, cta_hero, cta_who
             s["shot"] = "face"
         slides.append(s)
     slides[0]["shot"] = "hook"
-    add_cta(slides, cta_hero, cast[cta_who]["spk"], speed=cast[cta_who].get("speed", speed))
+    add_cta(slides, cta_hero, cast[cta_who]["spk"], speed=cast[cta_who].get("speed", speed), **(cta or {}))
     ep = {
-        "id": ID, "style": "chokotto", "fps": 30, "head": "two", "camera": "jiwatto", "capStyle": "outline",
+        "id": ID, "style": "chokotto", "fps": 30, "head": head, "camera": "jiwatto", "capStyle": "outline",
         "title": title, "storyTitle": [series, band],
+        **({"bgCredit": credit} if credit else {}),
         "voice": {"speaker": 3, "speed": speed, "name": "ずんだもん"}, "voiceNames": ["四国めたん"],
         "bgm": bgm, "bgmVolume": 0.16, "seCredit": "効果音ラボ", "illustrations": {"story": {"credit": "いらすとや"}},
         "cast": {"protagonist": cta_hero.split("_")[0], "type": "auto", "others": [], "firstFrame": "two", "thumbAt": 0.5, "generated": []},

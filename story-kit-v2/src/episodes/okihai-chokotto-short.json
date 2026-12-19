@@ -1,0 +1,1307 @@
+{
+ "id": "okihai-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "one",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "📦置き配が3回連続で消えたので、罠をしかけたら…",
+ "storyTitle": [
+  "スカッと迷言集",
+  "置き配泥棒"
+ ],
+ "bgCredit": "みんちりえ",
+ "voice": {
+  "speaker": 3,
+  "speed": 1.45,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "honwaka-puppu.mp3",
+  "title": "ほんわかぷっぷー",
+  "credit": "もっぴーさうんど",
+  "opentracks": 1854,
+  "page": "https://opentracks.com/bgm/detail/1854"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "hr",
+  "type": "auto",
+  "others": [],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": null,
+ "description": "置き配が3回連続で消えた。カップ麺、お米、トイレットペーパー。犯人をあぶり出すため、空き箱に紙を1枚入れて置いてみたら…\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッと",
+  "ほっこり",
+  "置き配",
+  "一人暮らし",
+  "大家さん",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "置き配が\n3回連続で消えた",
+   "speech": "置き配が、さんかい連続で消えた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_shock.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "hook",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_apartment_hallway_1.jpg",
+   "bgBlur": false,
+   "bgPos": "62% 50%",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.898667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "一人暮らしを\n始めて半年",
+   "speech": "一人暮らしを始めて半年",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_smile.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_cluttered_room_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "intonation": 1.1,
+   "voiceSec": 1.578667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "1回目は\nカップ麺1箱",
+   "speech": "いっかいめは、カップめん、ひとはこ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_think.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    },
+    {
+     "src": "ok_cup.png",
+     "x": 790,
+     "y": 1050,
+     "w": 420,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 669,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_cluttered_room_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 2.026667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "2回目は\nお米10キロ",
+   "speech": "にかいめは、おこめ、じゅっキロ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_surprise.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    },
+    {
+     "src": "ok_kome.png",
+     "x": 790,
+     "y": 1050,
+     "w": 440,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 718,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_cluttered_room_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.738667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "3回目は\nトイレットペーパー",
+   "speech": "さんかいめは、トイレットペーパー",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_shock.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    },
+    {
+     "src": "ok_toilet.png",
+     "x": 790,
+     "y": 1050,
+     "w": 440,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 647,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.792
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "全部\n生活必需品だ…",
+   "speech": "ぜんぶ、生活必需品だ…",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_cry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 1.717333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "確かに\n置きましたよ",
+   "speech": "確かに置きましたよ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ok_haitatsu.png",
+     "x": 540,
+     "y": 1000,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 973,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_apartment_hallway_1.jpg",
+   "bgBlur": false,
+   "bgPos": "62% 50%",
+   "intonation": 1.1,
+   "voiceSec": 0.928
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "写真も\n残ってますし",
+   "speech": "写真も残ってますし",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ok_haitatsu.png",
+     "x": 540,
+     "y": 1000,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 973,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_apartment_hallway_1.jpg",
+   "bgBlur": false,
+   "bgPos": "62% 50%",
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.066667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "犯人は\nアパートの誰か",
+   "speech": "犯人は、このアパートの誰か",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "stretch"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_apartment_1.jpg",
+   "bgBlur": false,
+   "bgPos": "45% 50%",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.802667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "そこで\n罠をしかけた",
+   "speech": "そこで、わなを、しかけた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_niyari.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 759,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.504
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "空き箱に\n紙を1枚入れて",
+   "speech": "空き箱に、紙をいちまい入れて",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_niyari.png",
+     "x": 300,
+     "y": 1063,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 759,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_corridor.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 70%",
+   "intonation": 1.1,
+   "voiceSec": 1.781333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "「この箱は\n見張っています」",
+   "speech": "この箱は、見張っています",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ok_memo1.png",
+     "x": 540,
+     "y": 840,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 820,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.418667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "翌朝\nドアを開けると",
+   "speech": "翌朝、ドアを開けると",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_kangaechu.png",
+     "x": 300,
+     "y": 1025,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 759,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_corridor.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 60%",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.397333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "箱の横に\n鍋が置いてある",
+   "speech": "箱の横に、なべが置いてある",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_surprise.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    },
+    {
+     "src": "ok_nabe2.png",
+     "x": 820,
+     "y": 1100,
+     "w": 470,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "ag_corridor.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 60%",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.717333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "中身は…\n肉じゃが！？",
+   "speech": "中身は…にくじゃが！？",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ok_nikujaga.png",
+     "x": 540,
+     "y": 900,
+     "w": 820,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 568,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.237333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "毎日カップ麺じゃ\n体こわすよ",
+   "speech": "毎日カップめんじゃ、体こわすよ",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "ok_memo2.png",
+     "x": 540,
+     "y": 860,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.92
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "１階…？\nまさか",
+   "speech": "いっかい…？まさか",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_idea.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "stretch"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_apartment_1.jpg",
+   "bgBlur": false,
+   "bgPos": "45% 50%",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.194667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "1階に住む\n大家のトミさん",
+   "speech": "いっかいに住む、大家のトミさん",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "oba_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_retro_living_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "intonation": 1.1,
+   "voiceSec": 1.706667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "あら\nバレちゃった？",
+   "speech": "あら、バレちゃった？",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "oba_tehe.png",
+     "x": 540,
+     "y": 712,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_retro_living_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.130667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "僕の荷物\n返してください！",
+   "speech": "ぼくの荷物、返してください！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "oba_tehe.png",
+     "x": 790,
+     "y": 1127,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_retro_living_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.610667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "カップ麺は\n押し入れにあるよ",
+   "speech": "カップめんは、押し入れにあるよ",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "oba_laugh.png",
+     "x": 300,
+     "y": 1102,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "ok_cup.png",
+     "x": 790,
+     "y": 1050,
+     "w": 420,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 669,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_retro_living_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.589333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "お米は炊いて\n冷凍しといた",
+   "speech": "おこめは炊いて、冷凍しといた",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "oba_laugh.png",
+     "x": 300,
+     "y": 1102,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "ok_kome.png",
+     "x": 790,
+     "y": 1050,
+     "w": 440,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 718,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_retro_living_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.653333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "…トイレット\nペーパーは？",
+   "speech": "…トイレットペーパーは？",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_question.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_retro_living_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.173333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "共用トイレに\n補充しといた♪",
+   "speech": "共用トイレに、補充しといた",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "oba_tehe.png",
+     "x": 300,
+     "y": 1127,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "ok_toilet.png",
+     "x": 790,
+     "y": 1050,
+     "w": 440,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 647,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.6
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "それはもう\nただの泥棒です！",
+   "speech": "それはもう、ただのどろぼうです！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.493333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "だってあんた\n痩せてく一方だもの",
+   "speech": "だってあんた、やせてく一方だもの",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "oba_think.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_retro_living_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "intonation": 1.1,
+   "voiceSec": 1.845333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "今夜から\nうちで食べな",
+   "speech": "今夜から、うちで食べな",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "oba_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_retro_living_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.301333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "…断れなかった",
+   "speech": "…ことわれなかった",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_tehe.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_retro_living_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 0.885333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "今では毎晩\n大家さんちで夕飯",
+   "speech": "今では毎晩、大家さんちで夕飯",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_laugh.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "oba_laugh.png",
+     "x": 790,
+     "y": 1102,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_retro_living_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.984
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "食費が\n月2万円浮いた",
+   "speech": "食費が、つきにまんえん浮いた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "hr_niyari.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 759,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "hold": 0.5,
+   "voiceSec": 1.6
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "クスッとしたら\nチャンネル登録♪",
+   "speech": "クスッとしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "hr_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 569
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 1.984
+  }
+ ]
+}

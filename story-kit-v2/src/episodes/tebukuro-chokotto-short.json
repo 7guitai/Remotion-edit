@@ -1,0 +1,1190 @@
+{
+ "id": "tebukuro-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "one",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "🧤年末、義実家の大掃除で「嫁の掃除は私がチェックするわ」と白い手袋をはめたトメ。本職の私が本気を出したら…",
+ "storyTitle": [
+  "スカッと迷言集",
+  "白い手袋"
+ ],
+ "bgCredit": "みんちりえ",
+ "voice": {
+  "speaker": 3,
+  "speed": 1.45,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "harachame.mp3",
+  "title": "パーティーはハチャメチャ大騒ぎ",
+  "credit": "スエノブ",
+  "opentracks": 7120,
+  "page": "https://opentracks.com/bgm/detail/7120"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "iz",
+  "type": "auto",
+  "others": [],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": null,
+ "description": "年末の義実家の大掃除。白い手袋でサッシをなぞってはダメ出しするトメ。でも私の本職は掃除のプロ。本気を出したら、エアコンの奥から思わぬ物が…\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッと",
+  "クスッと",
+  "義実家",
+  "トメ",
+  "大掃除",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "嫁の掃除は\n私がチェックするわ",
+   "speech": "嫁の掃除は、私がチェックするわ",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm_laugh.png",
+     "x": 300,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "tm2_glove.png",
+     "x": 800,
+     "y": 1000,
+     "w": 360,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 520,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "hook",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "ag_genkan.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 60%",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.76
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "年末\n義実家の大掃除",
+   "speech": "年末、ぎじっかの大掃除",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "iz_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_genkan.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 60%",
+   "intonation": 1.1,
+   "voiceSec": 1.397333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "トメは白い手袋で\nサッシをなぞる人",
+   "speech": "トメは白い手袋で、サッシをなぞる人",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tm_smile.png",
+     "x": 300,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "breathe"
+    },
+    {
+     "src": "tm2_glove.png",
+     "x": 800,
+     "y": 1000,
+     "w": 360,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 520,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_japanese_corridor_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "intonation": 1.1,
+   "voiceSec": 1.909333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ほら\n真っ黒じゃない",
+   "speech": "ほら、まっくろじゃない",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm2_glove_dirty.png",
+     "x": 540,
+     "y": 820,
+     "w": 620,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 520,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 0.981333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "でも私には\n秘密がある",
+   "speech": "でも私には、秘密がある",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "iz_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.354667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "本職は掃除の\nプロなのだ",
+   "speech": "本職は、掃除のプロなのだ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "iz_laugh.png",
+     "x": 300,
+     "y": 975,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "stretch"
+    },
+    {
+     "src": "tm2_dougu.png",
+     "x": 800,
+     "y": 1040,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 675,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.397333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "そんなに道具を\n持ってきて何よ",
+   "speech": "そんなに道具を持ってきて、何よ",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm_question.png",
+     "x": 540,
+     "y": 723,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_tatami_tv_1.jpg",
+   "bgBlur": false,
+   "bgPos": "100% 50%",
+   "intonation": 1.1,
+   "voiceSec": 1.653333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "まずは窓\n15分で終了",
+   "speech": "まずは窓。じゅうごふんで終了",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "iz_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_tatami_tv_1.jpg",
+   "bgBlur": false,
+   "bgPos": "100% 50%",
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.536
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "…白い\n手袋が白い",
+   "speech": "…白い。手袋が白い",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm_shock.png",
+     "x": 300,
+     "y": 1158,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "tremble"
+    },
+    {
+     "src": "tm2_glove.png",
+     "x": 800,
+     "y": 1000,
+     "w": 360,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 520,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_tatami_tv_1.jpg",
+   "bgBlur": false,
+   "bgPos": "100% 50%",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.205333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "じゃあ\n換気扇は？",
+   "speech": "じゃあ、かんきせんは？",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm_tehe.png",
+     "x": 540,
+     "y": 758,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_island_kitchen_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.226667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "油汚れは\nお湯につけ置き",
+   "speech": "油汚れは、お湯につけおき",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "iz_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_island_kitchen_1.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 50%",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.482667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "…ピカピカ",
+   "speech": "…ピカピカ",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm_surprise.png",
+     "x": 540,
+     "y": 722,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 0.469333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "エアコンの中は\nさすがに無理よね",
+   "speech": "エアコンの中は、さすがに無理よね",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm_laugh.png",
+     "x": 540,
+     "y": 722,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_tatami_tv_1.jpg",
+   "bgBlur": false,
+   "bgPos": "100% 50%",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.642667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "分解します",
+   "speech": "分解します",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "iz_laugh.png",
+     "x": 300,
+     "y": 975,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "tm2_eakon.png",
+     "x": 800,
+     "y": 1040,
+     "w": 460,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 841,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_tatami_tv_1.jpg",
+   "bgBlur": false,
+   "bgPos": "100% 50%",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 0.629333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ちょ、ちょっと\n待って！",
+   "speech": "ちょ、ちょっと待って！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "kc_shock.png",
+     "x": 540,
+     "y": 748,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_tatami_tv_1.jpg",
+   "bgBlur": false,
+   "bgPos": "100% 50%",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "pitch": -0.04,
+   "voiceSec": 1.088
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "義父がなぜか\nあせっている",
+   "speech": "義父が、なぜか、あせっている",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "kc_surprise.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "fx": "spiralBlue",
+   "intonation": 1.1,
+   "voiceSec": 1.418667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "フィルターの奥から\n封筒が出てきた",
+   "speech": "フィルターの奥から、封筒が出てきた",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tm2_futo.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.696
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "中身は\n1万円札が30枚",
+   "speech": "中身は、いちまんえんさつが、さんじゅうまい",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tm2_futo.png",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.973333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "あなた！\nこれは何！？",
+   "speech": "あなた！これは何！？",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm_angry.png",
+     "x": 300,
+     "y": 1158,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "kc_shock.png",
+     "x": 790,
+     "y": 1151,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_tatami_tv_1.jpg",
+   "bgBlur": false,
+   "bgPos": "100% 50%",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.034667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "釣り竿を\n買うつもりで…",
+   "speech": "つりざおを、買うつもりで…",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "kc_think.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiral",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "pitch": -0.04,
+   "voiceSec": 1.493333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "全額\n没収です！",
+   "speech": "全額、没収です！",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm_angry.png",
+     "x": 540,
+     "y": 758,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.098667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "そんなぁ…",
+   "speech": "そんなぁ…",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "kc_think.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "pitch": -0.04,
+   "voiceSec": 0.522667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "…あなた\n掃除うまいのね",
+   "speech": "…あなた、掃除うまいのね",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm_smile.png",
+     "x": 540,
+     "y": 723,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_tatami_tv_1.jpg",
+   "bgBlur": false,
+   "bgPos": "100% 50%",
+   "intonation": 0.9,
+   "voiceSec": 1.205333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "来年も\nお願いできる？",
+   "speech": "来年も、お願いできる？",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm_heart.png",
+     "x": 540,
+     "y": 722,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_tatami_tv_1.jpg",
+   "bgBlur": false,
+   "bgPos": "100% 50%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.322667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "はい\n料金は3万円です",
+   "speech": "はい。料金は、さんまんえんです",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "iz_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.728
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "払うわ\nこの封筒から",
+   "speech": "払うわ。この封筒から",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tm_laugh.png",
+     "x": 300,
+     "y": 1134,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "tm2_futo.png",
+     "x": 800,
+     "y": 1000,
+     "w": 420,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_tatami_tv_1.jpg",
+   "bgBlur": false,
+   "bgPos": "100% 50%",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.258667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "それ僕の\nへそくり！",
+   "speech": "それ、ぼくのへそくり！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "kc_shock.png",
+     "x": 540,
+     "y": 748,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "pitch": -0.04,
+   "hold": 0.5,
+   "voiceSec": 1.28
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "スカッとしたら\nチャンネル登録♪",
+   "speech": "スカッとしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "iz_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 569
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 1.674667
+  }
+ ]
+}

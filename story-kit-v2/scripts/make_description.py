@@ -26,6 +26,8 @@ def main(eid: str) -> None:
         lines.append(f"効果音：{ep['seCredit']}")
     if ep.get("illustrations"):
         lines.append("イラスト：" + "、".join(dict.fromkeys(i.get("credit", "いらすとや") for i in ep["illustrations"].values())))
+    if ep.get("bgCredit"):
+        lines.append(f"背景：{ep['bgCredit']}")
     lines.append("")
     if ep.get("hashtags"):
         lines.append(" ".join(f"#{t}" for t in ep["hashtags"]))

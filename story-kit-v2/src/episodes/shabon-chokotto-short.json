@@ -1,0 +1,1221 @@
+{
+ "id": "shabon-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "one",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "🫧公園のベンチを独り占めして「ガキはあっち行け！」と怒鳴るおじさんに、シャボン玉で対抗したら…",
+ "storyTitle": [
+  "スカッと迷言集",
+  "シャボン玉戦争"
+ ],
+ "bgCredit": "みんちりえ",
+ "voice": {
+  "speaker": 3,
+  "speed": 1.45,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "dotabata.mp3",
+  "title": "どたばたハプニング！",
+  "credit": "MATSU",
+  "opentracks": 4647,
+  "page": "https://opentracks.com/bgm/detail/4647"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "bp",
+  "type": "auto",
+  "others": [],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": null,
+ "description": "公園のベンチを毎日独り占めして、大声の電話で子どもを追い払うおじさん。100円のシャボン玉で作戦を立てたら、思わぬ結末に…\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "スカッと",
+  "ほっこり",
+  "公園",
+  "子育て",
+  "シャボン玉",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "ガキは\nあっち行け！",
+   "speech": "ガキは、あっち行け！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tj_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "hook",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_small_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "30% 50%",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.216
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "近所の公園の\n困ったおじさん",
+   "speech": "近所の公園の、困ったおじさん",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tj_smile.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_small_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "30% 50%",
+   "intonation": 1.1,
+   "voiceSec": 1.92
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ベンチを毎日\n独り占めして",
+   "speech": "ベンチを毎日、ひとりじめして",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tj_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "bg": "mc_small_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "30% 50%",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 1.76
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "大声で電話して\n子どもを追い払う",
+   "speech": "大声で電話して、子どもを追い払う",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tj_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.952
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "娘とベビーカーで\n休みたいだけなのに",
+   "speech": "娘とベビーカーで、休みたいだけなのに",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "bp_sad.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "intonation": 1.1,
+   "voiceSec": 2.272
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "少しだけ\n座らせてください",
+   "speech": "少しだけ、座らせてください",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "bp_smile.png",
+     "x": 300,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    },
+    {
+     "src": "tj_smile.png",
+     "x": 790,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_small_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "30% 50%",
+   "intonation": 1.1,
+   "voiceSec": 1.653333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "先に座ったもん\n勝ちだろうが",
+   "speech": "先に座ったもん勝ちだろうが",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tj_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.514667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "…と開き直り",
+   "speech": "…と、ひらきなおり",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tj_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "fx": "gloom",
+   "intonation": 1.1,
+   "voiceSec": 1.034667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "そこで\n作戦を考えた",
+   "speech": "そこで、作戦を考えた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "bp_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.578667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "武器は100円の\nシャボン玉",
+   "speech": "武器は、ひゃくえんのシャボン玉",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sb_syabondama.png",
+     "x": 540,
+     "y": 820,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 647,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.610667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ベンチの風上で\nひたすら吹く",
+   "speech": "ベンチの風上で、ひたすら吹く",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sb_wave1.png",
+     "x": 540,
+     "y": 760,
+     "w": 600,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "float"
+    },
+    {
+     "src": "sb_syabondama.png",
+     "x": 540,
+     "y": 1080,
+     "w": 760,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 647,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_small_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "30% 50%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.792
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "なんだこれ！\nやめろ！",
+   "speech": "なんだこれ！やめろ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tj_angry.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "sb_syabondama.png",
+     "x": 800,
+     "y": 1000,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 647,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_small_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "30% 50%",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.109333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "でも\nやめなかった",
+   "speech": "でも、やめなかった",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "bp_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_small_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "30% 50%",
+   "intonation": 1.1,
+   "voiceSec": 1.130667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "そして\nジャンボ作戦",
+   "speech": "そして、ジャンボ作戦",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sb_wave2.png",
+     "x": 540,
+     "y": 760,
+     "w": 600,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 760,
+     "enter": "none",
+     "anim": "float"
+    },
+    {
+     "src": "sb_big.png",
+     "x": 540,
+     "y": 1020,
+     "w": 700,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 387,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstRed",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.290667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "電話の声が\n聞こえん！",
+   "speech": "電話の声が、きこえん！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tj_cry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.44
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "すると子どもが\n集まってきた",
+   "speech": "すると、子どもが集まってきた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sb_boy.png",
+     "x": 300,
+     "y": 980,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 999,
+     "enter": "none",
+     "anim": "float"
+    },
+    {
+     "src": "sb_girl.png",
+     "x": 780,
+     "y": 1040,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 882,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.664
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "すごーい！\nぼくもやる！",
+   "speech": "すごーい！ぼくもやる！",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "sb_boy.png",
+     "x": 540,
+     "y": 940,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 999,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.045333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ベンチのまわりは\nシャボン玉だらけ",
+   "speech": "ベンチのまわりは、シャボン玉だらけ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "sb_syabondama.png",
+     "x": 540,
+     "y": 860,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 647,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_small_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "30% 50%",
+   "intonation": 1.1,
+   "voiceSec": 1.92
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "もういい！\n帰る！",
+   "speech": "もういい！かえる！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tj_angry.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_small_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "30% 50%",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.12
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "これで平和に\nなったと思ったら",
+   "speech": "これで平和に、なったと思ったら",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "bp_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_small_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "30% 50%",
+   "intonation": 1.1,
+   "voiceSec": 1.834667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "翌日もベンチに\nおじさんがいた",
+   "speech": "翌日もベンチに、おじさんがいた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tj_smile.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_park_gazebo_bench_1.jpg",
+   "bgBlur": false,
+   "bgPos": "55% 50%",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.898667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "手には\nシャボン玉セット",
+   "speech": "手には、シャボン玉セット",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tj_smile.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "stretch"
+    },
+    {
+     "src": "sb_syabondama.png",
+     "x": 800,
+     "y": 1000,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 647,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_park_gazebo_bench_1.jpg",
+   "bgBlur": false,
+   "bgPos": "55% 50%",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.429333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "昨日のでかいの\nどうやるんだ",
+   "speech": "昨日のでかいの、どうやるんだ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tj_smile.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_park_gazebo_bench_1.jpg",
+   "bgBlur": false,
+   "bgPos": "55% 50%",
+   "intonation": 0.9,
+   "voiceSec": 1.568
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "来週\n孫が遊びに来るんだ",
+   "speech": "来週、孫が遊びに来るんだ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tj_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_park_gazebo_bench_1.jpg",
+   "bgBlur": false,
+   "bgPos": "55% 50%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.706667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "…電話の相手は\nお孫さんだった",
+   "speech": "…電話の相手は、おまごさんだった",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "bp_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_park_gazebo_bench_1.jpg",
+   "bgBlur": false,
+   "bgPos": "55% 50%",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.877333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ジャンボの作り方を\n全部教えた",
+   "speech": "ジャンボの作り方を、全部教えた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "bp_laugh.png",
+     "x": 300,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "hop"
+    },
+    {
+     "src": "tj_laugh.png",
+     "x": 790,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "mc_park_gazebo_bench_1.jpg",
+   "bgBlur": false,
+   "bgPos": "55% 50%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.016
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "今ではベンチは\nシャボン玉教室",
+   "speech": "今ではベンチは、シャボン玉教室",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tj_laugh.png",
+     "x": 300,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    },
+    {
+     "src": "sb_girl.png",
+     "x": 800,
+     "y": 1060,
+     "w": 480,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 882,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "intonation": 1.1,
+   "voiceSec": 1.941333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "ほら、ガキども\n一列に並べ！",
+   "speech": "ほら、ガキども、いちれつに並べ！",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.4,
+   "layers": [
+    {
+     "src": "tj_laugh.png",
+     "x": 540,
+     "y": 963,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_playground_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.834667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "口の悪さだけは\n治らない",
+   "speech": "口の悪さだけは、なおらない",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "bp_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "hold": 0.5,
+   "voiceSec": 1.610667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "クスッとしたら\nチャンネル登録♪",
+   "speech": "クスッとしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "bp_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 616
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 1.984
+  }
+ ]
+}

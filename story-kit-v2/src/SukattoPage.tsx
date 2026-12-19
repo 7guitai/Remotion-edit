@@ -551,7 +551,7 @@ export const SukattoPage: React.FC<{ slide: StorySlide; v2?: boolean; index?: nu
       <AbsoluteFill style={{ top: head, overflow: "hidden" }}>
         <div style={{ position: "absolute", inset: 0, transform: `translate(${shake.x}px, ${shake.y}px) scale(${punch}) rotate(${jw ? jw.rot : 0}deg)`, transformOrigin: (slide as { focus?: [number, number] }).focus ? `${(slide as { focus: [number, number] }).focus[0] * 100}% ${(slide as { focus: [number, number] }).focus[1] * 100}%` : "50% 45%", filter: slide.past ? "sepia(0.75) brightness(0.95)" : undefined }}>
           {slide.bg ? (
-            <Img src={staticFile(`story/${slide.bg}`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: slide.bgBlur ? "blur(6px)" : undefined }} />
+            <Img src={staticFile(`story/${slide.bg}`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", objectPosition: (slide as { bgPos?: string }).bgPos ?? "50% 50%", filter: slide.bgBlur ? "blur(6px)" : undefined }} />
           ) : (
             <div style={{ position: "absolute", inset: 0, background: slide.bgColor ?? "#dfefff" }} />
           )}
