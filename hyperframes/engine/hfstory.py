@@ -216,11 +216,15 @@ class Episode:
             for e in sorted(es):
                 f = imgfile(k, e)
                 imgs.append(f'<img class="ex" data-e="{e}" id="x_{k}_{e}" src="{src(f)}">')
-            actors_html.append(f'<div class="actor" id="a_{k}"><div class="bob">{"".join(imgs)}</div></div>')
+            mk = (f'<div class="mk gloom" id="mg_{k}"></div><div class="mk anger" id="ma_{k}">💢</div>'
+                  f'<div class="mk sweat" id="ms_{k}">💦</div><div class="mk tear" id="mt_{k}">💧</div>'
+                  f'<div class="mk tear2" id="mt2_{k}">💧</div><div class="mk excl" id="me_{k}">！</div>'
+                  f'<div class="mk heartm" id="mh_{k}">💕</div><div class="mk huh" id="mq_{k}">？</div><div class="mk pk" id="mp_{k}">〃</div>')
+            actors_html.append(f'<div class="actor" id="a_{k}"><div class="emo"><div class="bob">{"".join(imgs)}</div>{mk}</div></div>')
         bg_html = "".join(f'<img class="bgi" id="bg_{k}" src="{src(self.bgs[k][0])}" style="object-position:{self.bgs[k][1]};{self.bgs[k][2]}">' for k in bgused)
 
         # 字幕
-        caps = []
+        caps = []; CAPT = []
         for i, c in enumerate(self.cuts):
             cap = c["cap"]
             for a, b in self.capfix.items():
@@ -236,6 +240,7 @@ class Episode:
                     dur = T[i] + DUR[i] - t0
                 fs = min(100, int(1000 / max(len(l) for l in p)))
                 inner = "<br>".join(H.escape(l) for l in p)
+                CAPT.append([f"cap{i}_{j}", round(t0, 4)])
                 caps.append(f'<div id="cap{i}_{j}" class="clip cap" data-start="{round(t0, 4)}" data-duration="{round(dur, 4)}" data-track-index="5">'
                             f'<div class="capin" style="--c:{col};font-size:{fs}px">{inner}</div></div>')
                 t0 += dur
@@ -297,10 +302,28 @@ class Episode:
                 fxh.append(f'<div class="card {kind}" id="card{i}"><div class="cb">{body}</div></div>')
             if fx.get("prop"):
                 fxh.append(f'<img class="prop" id="prop{i}" src="{src(fx["prop"])}">')
-            if fx.get("ex") or fx.get("q") or fx.get("anger") or fx.get("sweat") or fx.get("heart"):
-                sym = "！？" if fx.get("ex") else "？" if fx.get("q") else "💢" if fx.get("anger") else "💦" if fx.get("sweat") else "💕"
+            if fx.get("ex") or fx.get("q"):
+                sym = "！？" if fx.get("ex") else "？"
                 fxh.append(f'<div class="sym" id="sym{i}">{sym}</div>')
 
+        # 集中背景（バースト）
+        for c in self.cuts:
+            fx = c["fx"]
+            if "burst" not in fx:
+                if fx.get("slam") or fx.get("flash"): fx["burst"] = "red"
+                elif fx.get("gaan"): fx["burst"] = "blue"
+                elif fx.get("heart"): fx["burst"] = "pink"
+                elif fx.get("good") or fx.get("chan"): fx["burst"] = "kira"
+                elif fx.get("q"): fx["burst"] = "swirl"
+                elif fx.get("anger"): fx["burst"] = "aura"
+            if fx.get("burst") == 1: fx["burst"] = "red"
+        bursts = sorted({c["fx"]["burst"] for c in self.cuts if c["fx"].get("burst")})
+        SPK = {"kira": "✨", "pink": "💕", "swirl": "？"}
+        def sparkles(b):
+            if b not in SPK: return ""
+            pts = [(820, 520), (1520, 600), (900, 1500), (1580, 1450), (760, 1000), (1650, 1030), (1100, 420), (1300, 1700)]
+            return "".join(f'<i style="left:{x}px;top:{y}px">{SPK[b]}</i>' for x, y in pts)
+        burst_html = "".join(f'<div class="burst {b}" id="burst_{b}">{sparkles(b)}</div>' for b in bursts)
         # JS のカット情報
         JC = []
         for i, c in enumerate(self.cuts):
@@ -325,9 +348,9 @@ class Episode:
 <body>
 <div id="root" data-composition-id="{self.id}" data-start="0" data-duration="{END}" data-width="1080" data-height="1920">
  <div id="stage" class="clip" data-start="0" data-duration="{END}" data-track-index="0">
-  <div id="shake"><div id="cam">{bg_html}{"".join(actors_html)}</div></div>
+  <div id="shake"><div id="cam">{bg_html}{burst_html}{"".join(actors_html)}</div></div>
   <div id="sepia"></div><div id="dark"></div><div id="redt"></div>
-  <div id="shu"></div>
+  <div id="shu"></div><div id="gogo"><span>ゴ</span><span>ゴ</span><span>ゴ</span><span>ゴ</span></div>
   {"".join(fxh)}
   <div id="flash"></div>
  </div>
@@ -339,7 +362,7 @@ class Episode:
 <script>
 const C = {json.dumps(JC, ensure_ascii=False)}, END = {END};
 const HMAP = {json.dumps(hmap)}, FLIP = {json.dumps(flips)}, SA = {json.dumps(speaker_actor)};
-const BGS = {json.dumps(bgused)}, ACT = {json.dumps(list(used.keys()))};
+const BGS = {json.dumps(bgused)}, ACT = {json.dumps(list(used.keys()))}, CAPT = {json.dumps(CAPT)}, BURSTS = {json.dumps(bursts)};
 {JS}
 window.__timelines = window.__timelines || {{}};
 window.__timelines["{self.id}"] = tl;
@@ -366,6 +389,29 @@ html,body { width:1080px; height:1920px; overflow:hidden; background:#000; }
 #redt { position:absolute; inset:0; z-index:4; opacity:0; background:radial-gradient(circle, rgba(255,60,40,.12) 30%, rgba(200,0,0,.5) 100%); }
 #shu { position:absolute; left:-660px; top:-150px; width:2400px; height:2400px; border-radius:50%; opacity:0; z-index:4;
   background:repeating-conic-gradient(rgba(0,0,0,.8) 0 1.1deg, transparent 1.1deg 6.5deg); -webkit-mask:radial-gradient(circle, transparent 28%, #000 60%); mask:radial-gradient(circle, transparent 28%, #000 60%); }
+.emo { position:absolute; left:0; bottom:0; transform-origin:50% 100%; }
+.mk { position:absolute; left:0; bottom:0; opacity:0; font-size:120px; line-height:1; transform-origin:50% 50%; white-space:nowrap; }
+.mk.excl { color:#ffe14d; -webkit-text-stroke:14px #c0392b; paint-order:stroke fill; }
+.mk.huh { color:#fff; -webkit-text-stroke:14px #2a5db0; paint-order:stroke fill; }
+.mk.pk { color:#ffd400; -webkit-text-stroke:6px #222; paint-order:stroke fill; transform:rotate(20deg); }
+.mk.gloom { width:300px; height:260px; background:repeating-linear-gradient(90deg, rgba(40,60,170,.75) 0 10px, transparent 10px 26px);
+  -webkit-mask:linear-gradient(#000 20%, transparent); mask:linear-gradient(#000 20%, transparent); }
+.burst { position:absolute; left:-660px; top:-60px; width:2400px; height:2400px; border-radius:50%; opacity:0; z-index:1; }
+.burst i { position:absolute; font-style:normal; font-size:130px; }
+.burst.red { background:repeating-conic-gradient(#ff3b2f 0 7deg, #ffb31a 7deg 14deg); }
+.burst.blue { background:repeating-conic-gradient(#1b2a6b 0 7deg, #3f5fc0 7deg 14deg); }
+.burst.pink { background:repeating-conic-gradient(#ff7eb6 0 7deg, #ffd1e5 7deg 14deg); }
+.burst.gold { background:repeating-conic-gradient(#ffd21a 0 7deg, #fff3a8 7deg 14deg); }
+.burst.kira { background:radial-gradient(circle, #fff8c8 10%, transparent 45%), repeating-conic-gradient(#ffc93a 0 5deg, #fff0a0 5deg 10deg); }
+.burst.purple { background:repeating-conic-gradient(#5b1e8c 0 7deg, #b04ad8 7deg 14deg); }
+.burst.swirl { background:repeating-conic-gradient(from 0deg, #6a2c9a 0 12deg, #a95fd6 12deg 20deg, #d9a6f2 20deg 24deg); }
+.burst.aura { background:radial-gradient(circle, #3a2350 15%, #160a24 55%), repeating-conic-gradient(#2a0f3d 0 10deg, #4b1f66 10deg 20deg); background-blend-mode:multiply; }
+.burst.vlines { border-radius:0; background:repeating-linear-gradient(90deg, rgba(255,255,255,.55) 0 4px, transparent 4px 46px), linear-gradient(#1a2c6e, #4c6fc4); }
+.burst.dots { border-radius:0; background:radial-gradient(circle, #fff 22%, transparent 24%) 0 0/90px 90px, linear-gradient(#bfe8ff, #7cc6f0); }
+#gogo { position:absolute; inset:0; z-index:6; opacity:0; pointer-events:none; }
+#gogo span { position:absolute; font-size:150px; color:#5b1e8c; -webkit-text-stroke:12px #fff; paint-order:stroke fill; }
+#gogo span:nth-child(1) { left:40px; top:760px; } #gogo span:nth-child(2) { left:70px; top:960px; }
+#gogo span:nth-child(3) { right:40px; top:760px; } #gogo span:nth-child(4) { right:70px; top:960px; }
 #flash { position:absolute; inset:0; background:#fff; z-index:7; opacity:0; }
 .slam { position:absolute; left:0; top:690px; width:1080px; text-align:center; white-space:nowrap; color:#ffe14d; -webkit-text-stroke:26px #c0392b; paint-order:stroke fill; opacity:0; z-index:6; }
 .chip { position:absolute; left:40px; top:690px; padding:10px 34px; background:#ffe14d; border:8px solid #222; border-radius:18px; font-size:64px; color:#222; opacity:0; z-index:6; white-space:nowrap; transform-origin:0 50%; }
@@ -396,106 +442,232 @@ const tl = gsap.timeline({ paused: true });
 const _ft = tl.fromTo.bind(tl);
 tl.fromTo = (t, a, b, pos) => _ft(t, a, (pos > 0.001 ? Object.assign({ immediateRender: false }, b) : b), pos);
 const POS = { L: [280, 940], R: [805, 940], C: [540, 1180] };
-const cur = {};          // actor -> {slot, e}
-let curBg = null, curFilter = "";
-const camScales = [1.0, 1.06];
+const cur = {};
+let curBg = null, curFilter = "", prevOx = 540, prevBgForCam = null;
+const hsh = n => (((n + 7) * 2654435761) >>> 0) % 997 / 997;
+const MK = ["mg", "ma", "ms", "mt", "mt2", "me", "mh", "mq"];
+const placed = {};
+function placeMarks(a, h, t) {
+  if (placed[a] === h) return; placed[a] = h;
+  const f = Math.round(h * 0.15);
+  const P = { mp: [0.30, 0.86], ma: [0.24, 0.80], ms: [-0.36, 0.78], mt: [-0.13, 0.60], mt2: [0.07, 0.60], me: [0.22, 0.86], mh: [0.22, 0.76], mq: [0.24, 0.82] };
+  Object.entries(P).forEach(([k, [px, py]]) => tl.set("#" + k + "_" + a, { left: Math.round(h * px - f / 2), bottom: Math.round(h * py), fontSize: (k === "me" || k === "mq") ? f * 1.3 : (k === "mt" || k === "mt2") ? f * 0.55 : f }, t));
+  tl.set("#mg_" + a, { left: Math.round(-h * 0.22), bottom: Math.round(h * 0.8), width: Math.round(h * 0.44), height: Math.round(h * 0.2) }, t);
+}
+function rep(d, step) { return Math.max(0, 2 * Math.floor(d / (2 * step)) - 1); }   // 奇数回 yoyo で元に戻る
+function emotion(a, e, t, d, strong, speaking) {
+  const E = "#a_" + a + " .emo", m = k => "#" + k + "_" + a;
+  if (e === "angry") {
+    tl.fromTo(E, { x: -5 }, { x: 5, duration: 0.045, yoyo: true, repeat: rep(Math.min(d, strong ? 1.0 : 0.5), 0.045), ease: "none" }, t);
+    tl.set(E, { x: 0 }, t + Math.min(d, 1.05));
+    tl.fromTo(m("ma"), { opacity: 1, scale: 0 }, { opacity: 1, scale: 1, duration: 0.18, ease: "back.out(3)" }, t + 0.05);
+    tl.fromTo(m("ma"), { scale: 1 }, { scale: 1.25, duration: 0.2, yoyo: true, repeat: rep(d - 0.3, 0.2), ease: "sine.inOut" }, t + 0.25);
+  } else if (e === "shock") {
+    if (strong) {
+      tl.fromTo(E, { y: 0, scaleY: 1 }, { y: -60, scaleY: 1.06, duration: 0.12, ease: "power2.out" }, t);
+      tl.to(E, { y: 0, scaleY: 1, duration: 0.25, ease: "bounce.out" }, t + 0.12);
+    }
+    tl.fromTo(E, { x: -2.5 }, { x: 2.5, duration: 0.035, yoyo: true, repeat: rep(Math.min(d, 1.6), 0.035), ease: "none" }, t + (strong ? 0.37 : 0));
+    tl.set(E, { x: 0 }, t + Math.min(d, 2.0));
+    if (strong) tl.fromTo(m("mp"), { opacity: 1, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.15, yoyo: true, repeat: 3, ease: "power2.out" }, t);
+    tl.fromTo(m("mg"), { opacity: 0, y: -40 }, { opacity: 0.9, y: 0, duration: 0.3, ease: "power2.out" }, t + 0.05);
+  } else if (e === "surprise") {
+    tl.fromTo(E, { y: 0, scaleY: 1, scaleX: 1 }, { y: strong ? -95 : -45, scaleY: 1.1, scaleX: 0.95, duration: 0.13, ease: "power2.out" }, t);
+    tl.to(E, { y: 0, scaleY: 1, scaleX: 1, duration: 0.3, ease: "bounce.out" }, t + 0.13);
+    tl.fromTo(m("mp"), { opacity: 1, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.15, yoyo: true, repeat: 3, ease: "power2.out" }, t);
+    tl.fromTo(m("me"), { opacity: 1, scale: 0, rotation: -20 }, { opacity: 1, scale: 1, rotation: 8, duration: 0.2, ease: "back.out(3)" }, t + 0.05);
+  } else if (e === "cry") {
+    tl.fromTo(E, { y: 0, rotation: 0 }, { y: 22, rotation: -3, duration: 0.45, ease: "power2.out" }, t);
+    if (d > 0.9) tl.fromTo(E, { rotation: -3 }, { rotation: -0.5, duration: 0.6, yoyo: true, repeat: rep(d - 0.45, 0.6), ease: "sine.inOut" }, t + 0.45);
+    ["mt", "mt2"].forEach((k, j) => tl.fromTo(m(k), { opacity: 1, y: 0 }, { opacity: 0, y: 150, duration: 0.7, repeat: Math.max(0, Math.floor((d - 0.2 - j * 0.35) / 0.7) - 1), ease: "power1.in" }, t + 0.15 + j * 0.35));
+  } else if (e === "laugh") {
+    tl.fromTo(E, { y: 0, rotation: -2 }, { y: -22, rotation: 2, duration: 0.15, yoyo: true, repeat: rep(Math.min(d, 2.4), 0.15), ease: "power1.out" }, t);
+    tl.set(E, { y: 0, rotation: 0 }, t + Math.min(d, 2.5));
+  } else if (e === "think") {
+    tl.fromTo(E, { rotation: 0 }, { rotation: 6, duration: 0.5, ease: "power2.out" }, t);
+    if (strong) tl.fromTo(m("mq"), { opacity: 1, scale: 0, y: 0 }, { opacity: 1, scale: 1, y: -10, duration: 0.3, ease: "back.out(2)" }, t + 0.1);
+  } else {
+    tl.fromTo(E, { rotation: -2 }, { rotation: 2, duration: 0.55, yoyo: true, repeat: rep(Math.min(d, 3), 0.55), ease: "sine.inOut" }, t);
+    if (strong) tl.fromTo(E, { y: 0 }, { y: -30, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, t);
+  }
+}
+function showMark(a, k, t, d) {
+  tl.fromTo("#" + k + "_" + a, { opacity: 1, scale: 0 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(3)" }, t + 0.05);
+  if (k === "ms") tl.fromTo("#" + k + "_" + a, { y: 0 }, { y: 40, duration: 0.6, repeat: Math.max(0, Math.floor((d - 0.3) / 0.6) - 1), ease: "power1.in" }, t + 0.25);
+  else tl.fromTo("#" + k + "_" + a, { scale: 1 }, { scale: 1.2, duration: 0.25, yoyo: true, repeat: rep(d - 0.3, 0.25), ease: "sine.inOut" }, t + 0.25);
+}
+
 C.forEach((c, i) => {
-  const t = c.t, fx = c.fx;
-  // 背景
-  if (c.bg !== curBg) {
+  const t = c.t, d = c.d, fx = c.fx;
+  const newScene = c.bg !== curBg;
+  if (newScene) {
     BGS.forEach(b => tl.set("#bg_" + b, { opacity: b === c.bg ? 1 : 0 }, t));
+    if (i > 0) tl.fromTo("#bg_" + c.bg, { x: (i % 2 ? 160 : -160) }, { x: 0, duration: 0.4, ease: "power3.out" }, t);
     curBg = c.bg;
   }
-  // 役者
   const here = {};
   Object.entries(c.slots).forEach(([slot, [a, e]]) => { here[a] = [slot, e]; });
+  const sa = SA[c.spk];
+  const spkHere = sa && here[sa];
+  const shrink = !!(fx.prop || fx.card);
   ACT.forEach(a => {
-    const was = cur[a];
-    const now = here[a];
+    const was = cur[a], now = here[a];
     if (!now) { if (was) tl.set("#a_" + a, { opacity: 0 }, t); delete cur[a]; return; }
     const [slot, e] = now;
     const [x, h0] = POS[slot];
     const h = HMAP[a] ? HMAP[a] * (slot === "C" ? 1.15 : 1) : h0;
+    const A = "#a_" + a;
+    const sc = shrink ? 0.74 : 1;
+    tl.set(A + " .emo", { x: 0, y: 0, rotation: 0, scaleX: 1, scaleY: 1 }, t);
+    tl.set(A + " .mk", { opacity: 0, y: 0 }, t);
+    let entered = false;
     if (!was || was.slot !== slot) {
-      const fromX = !was ? (slot === "R" ? x + 520 : slot === "L" ? x - 520 : x) : POS[was.slot][0];
-      tl.set("#a_" + a, { opacity: 1 }, t);
-      if (!was && i > 0 && !fx.noslide) tl.fromTo("#a_" + a, { x: fromX - 540 }, { x: x - 540, duration: 0.28, ease: "back.out(1.4)" }, t);
-      else tl.set("#a_" + a, { x: x - 540 }, t);
-      tl.set("#a_" + a + " .ex", { height: h }, t);
-    }
+      tl.set(A, { opacity: 1, y: 0 }, t);
+      tl.set(A + " .ex", { height: h }, t);
+      placeMarks(a, h, t);
+      if (!was && i > 0 && !fx.noslide) {
+        entered = true;
+        const kind = fx.walk ? "walk" : ["slide", "pop", "drop", "slide", "pop"][Math.floor(hsh(i * 3 + a.length) * 5)];
+        const side = slot === "R" ? 1 : slot === "L" ? -1 : (i % 2 ? 1 : -1);
+        if (kind === "walk") {
+          tl.fromTo(A, { x: x - 540 + side * 700, scale: sc }, { x: x - 540, scale: sc, duration: 0.9, ease: "power1.out" }, t);
+          tl.fromTo(A + " .emo", { y: 0, rotation: -4 }, { y: -26, rotation: 4, duration: 0.15, yoyo: true, repeat: 5, ease: "sine.inOut" }, t);
+        } else if (kind === "slide") {
+          tl.set(A, { scale: sc }, t);
+          tl.fromTo(A, { x: x - 540 + side * 560 }, { x: x - 540, duration: 0.3, ease: "back.out(1.5)" }, t);
+        } else if (kind === "pop") {
+          tl.set(A, { x: x - 540 }, t);
+          tl.fromTo(A, { scale: 0 }, { scale: sc, duration: 0.3, ease: "back.out(2.2)" }, t);
+        } else {
+          tl.set(A, { x: x - 540, scale: sc }, t);
+          tl.fromTo(A, { y: -1300 }, { y: 0, duration: 0.45, ease: "bounce.out" }, t);
+        }
+      } else tl.set(A, { x: x - 540 }, t);
+    } else tl.set(A, { x: x - 540, zIndex: 2 }, t);
     if (!was || was.e !== e || was.slot !== slot) {
-      tl.set("#a_" + a + " .ex", { opacity: 0 }, t);
+      tl.set(A + " .ex", { opacity: 0 }, t);
       tl.set("#x_" + a + "_" + e, { opacity: 1 }, t);
-      if (was && was.e !== e) tl.fromTo("#a_" + a + " .bob", { scaleY: 0.92, scaleX: 1.05 }, { scaleY: 1, scaleX: 1, duration: 0.25, ease: "back.out(3)" }, t);
     }
-    const fl = (FLIP[a] ? -1 : 1) * (slot === "L" ? 1 : slot === "R" ? -1 : 1) * (FLIP[a] ? 1 : 1);
-    tl.set("#a_" + a + " .bob", { scaleX: 1 }, t);
-    cur[a] = { slot, e };
+    if (!entered) {
+      if (shrink && (!was || !was.shrink)) tl.fromTo(A, { scale: 1 }, { scale: 0.74, duration: 0.25, ease: "power2.out" }, t);
+      else tl.set(A, { scale: sc }, t);
+    }
+    const changed = was && was.e !== e;
+    const speaking = sa === a;
+    if (!(entered && fx.walk)) {
+      if (changed || speaking || !was) emotion(a, e, t + (entered ? 0.3 : 0), d - (entered ? 0.3 : 0), changed || (!was && i > 0), speaking);
+      else tl.fromTo(A + " .emo", { scaleY: 1 }, { scaleY: 1.012, duration: 0.9, yoyo: true, repeat: rep(d, 0.9), ease: "sine.inOut" }, t);
+    }
+    cur[a] = { slot, e, shrink };
   });
-  // 小道具が出るカットは人物を少し縮めて顔を隠さない
-  Object.keys(here).forEach(a => {
-    if (fx.prop || fx.card) tl.fromTo("#a_" + a, { scale: 1 }, { scale: 0.74, duration: 0.25, ease: "power2.out" }, t);
-    else tl.set("#a_" + a, { scale: 1 }, t);
-  });
-  // 話している人を跳ねさせる
-  const sa = SA[c.spk];
-  if (sa && here[sa]) {
-    tl.fromTo("#a_" + sa + " .bob", { y: 0 }, { y: -26, duration: 0.11, yoyo: true, repeat: 1, ease: "power1.out" }, c.vt);
-    const n = Math.max(0, Math.floor(c.vd / 0.5) - 1);
-    if (n > 0) tl.fromTo("#a_" + sa + " .bob", { rotation: 0 }, { rotation: 1.6, duration: 0.25, yoyo: true, repeat: n, ease: "sine.inOut" }, c.vt + 0.22);
-    tl.set("#a_" + sa + " .bob", { rotation: 0 }, c.t + c.d - 0.01);
-    // 話していない人は少し暗く
-    Object.keys(here).forEach(a => tl.set("#a_" + a, { filter: a === sa ? "brightness(1)" : "brightness(0.82)" }, t));
+  // 記号（話者の頭の上）
+  const tgt = spkHere ? sa : Object.keys(here)[0];
+  if (tgt) {
+    if (fx.anger) showMark(tgt, "ma", t, d);
+    if (fx.sweat) showMark(tgt, "ms", t, d);
+    if (fx.heart) showMark(tgt, "mh", t, d);
+  }
+  // 話している人：口パクの代わりに伸び縮み
+  if (spkHere) {
+    const B = "#a_" + sa + " .bob";
+    if (!fx.jump) tl.fromTo(B, { y: 0 }, { y: -24, duration: 0.1, yoyo: true, repeat: 1, ease: "power1.out" }, c.vt);
+    tl.fromTo(B, { scaleY: 1, scaleX: 1 }, { scaleY: 1.035, scaleX: 0.985, duration: 0.13, yoyo: true, repeat: rep(c.vd, 0.13), ease: "sine.inOut" }, c.vt);
+    tl.set(B, { scaleY: 1, scaleX: 1, y: 0 }, t + d - 0.01);
+    Object.keys(here).forEach(a => tl.set("#a_" + a, { filter: a === sa ? "brightness(1)" : "brightness(0.8)" }, t));
   } else {
     Object.keys(here).forEach(a => tl.set("#a_" + a, { filter: "brightness(1)" }, t));
   }
-  // カメラ：カットごとにゆっくり寄る／引く。focus で話者に寄る
-  let s0 = i % 2 ? 1.07 : 1.0, s1 = i % 2 ? 1.0 : 1.07, ox = 540;
-  if (fx.zoom) { s0 = 1.12; s1 = 1.28; }
-  if (sa && here[sa] && Object.keys(here).length > 1 && (fx.focus || i % 3 === 2)) { ox = POS[here[sa][0]][0]; s0 = 1.12; s1 = 1.2; }
-  tl.set("#cam", { transformOrigin: ox + "px 1250px" }, t);
-  tl.fromTo("#cam", { scale: s0 }, { scale: s1, duration: c.d, ease: "none" }, t);
+  // カメラ：ショットを切り替える
+  const n = Object.keys(here).length;
+  const drama = fx.red || fx.shake || fx.lines || fx.flash || fx.burst;
+  let shot = ["wide", "push", "pan", "pull", "close"][(i * 2 + (i % 3)) % 5];
+  if (fx.zoom) shot = "zoom";
+  else if (fx.focus) shot = "close";
+  else if (drama) shot = i % 2 ? "close" : "push";
+  if (!drama && !fx.zoom && !fx.focus && n === 2 && spkHere && !shrink && i % 4 === 1) shot = "ots";
+  if (n < 2 && (shot === "pan" || shot === "ots")) shot = "pull";
+  let ox = 540, oy = 1250, s0 = 1.0, s1 = 1.07, r = 0;
+  const spx = spkHere ? POS[here[sa][0]][0] : 540;
+  if (shot === "wide") { s0 = 1.0; s1 = 1.06; }
+  else if (shot === "push") { ox = spx; s0 = 1.04; s1 = 1.15; }
+  else if (shot === "pull") { ox = spx; s0 = 1.16; s1 = 1.0; }
+  else if (shot === "close") { ox = spx; oy = 1100; s0 = 1.18; s1 = 1.26; r = drama ? (i % 2 ? -2.5 : 2.5) : 0; }
+  else if (shot === "zoom") { ox = spx; s0 = 1.12; s1 = 1.3; }
+  if (shot === "ots") {
+    const ls = Object.keys(here).find(a => a !== sa);
+    const lslot = here[ls][0], sslot = here[sa][0];
+    const lx = lslot === "L" ? -40 : lslot === "R" ? 1120 : (sslot === "R" ? -40 : 1120);
+    const sx = lx < 540 ? 700 : 380;
+    tl.set("#a_" + ls, { x: lx - 540, scale: 1.55, zIndex: 3, filter: "blur(3px) brightness(0.7)" }, t);
+    tl.fromTo("#a_" + sa, { x: sx - 540 + (lx < 540 ? 40 : -40) }, { x: sx - 540, duration: d, ease: "none" }, t);
+    s0 = 1.04; s1 = 1.1; ox = sx;
+  } else if (shot === "pan") {
+    const fromL = spkHere ? here[sa][0] === "R" : i % 2;
+    tl.fromTo("#cam", { transformOrigin: (fromL ? 330 : 750) + "px 1250px" }, { transformOrigin: (fromL ? 750 : 330) + "px 1250px", duration: d, ease: "sine.inOut" }, t);
+    s0 = 1.14; s1 = 1.16; ox = fromL ? 750 : 330;
+  } else if (!newScene && Math.abs(prevOx - ox) > 50) {
+    tl.fromTo("#cam", { transformOrigin: prevOx + "px " + oy + "px" }, { transformOrigin: ox + "px " + oy + "px", duration: 0.22, ease: "power3.inOut" }, t);
+  } else tl.set("#cam", { transformOrigin: ox + "px " + oy + "px" }, t);
+  prevOx = ox;
+  tl.fromTo("#cam", { scale: s0, rotation: r }, { scale: s1, rotation: r, duration: d, ease: "none" }, t);
   if (fx.punch) tl.fromTo("#cam", { scale: s0 * 1.18 }, { scale: s0, duration: 0.3, ease: "power3.out" }, t);
-  // 画面効果
   const filt = fx.sepia ? "sepia(0.85) brightness(0.95)" : fx.mono ? "grayscale(1) brightness(0.8)" : "none";
   if (filt !== curFilter) { tl.set("#cam", { filter: filt }, t); curFilter = filt; }
   tl.set("#sepia", { opacity: fx.sepia ? 1 : 0 }, t);
   tl.set("#dark", { opacity: fx.dark ? 1 : 0 }, t);
   tl.set("#redt", { opacity: fx.red ? 1 : 0 }, t);
-  if (fx.lines) { tl.set("#shu", { opacity: 1 }, t); tl.fromTo("#shu", { rotation: 0 }, { rotation: 12, duration: c.d, ease: "none" }, t); }
+  BURSTS.forEach(b => tl.set("#burst_" + b, { opacity: fx.burst === b ? 1 : 0 }, t));
+  if (fx.burst) {
+    const B = "#burst_" + fx.burst;
+    if (fx.burst === "vlines") tl.fromTo(B, { y: -300 }, { y: 0, duration: d, ease: "none" }, t);
+    else if (fx.burst === "dots" || fx.burst === "aura") tl.fromTo(B, { scale: 1.1, rotation: 0 }, { scale: 1, rotation: fx.burst === "aura" ? 20 : 0, duration: d, ease: "none" }, t);
+    else tl.fromTo(B, { rotation: 0, scale: 1.25 }, { rotation: fx.burst === "swirl" ? 120 : 30, scale: 1, duration: d, ease: "none" }, t);
+    if (fx.burst === "kira" || fx.burst === "pink" || fx.burst === "swirl") tl.fromTo(B + " i", { scale: 0.3, opacity: 0.2 }, { scale: 1.2, opacity: 1, duration: 0.35, yoyo: true, repeat: rep(d, 0.35), stagger: 0.12, ease: "sine.inOut" }, t);
+  }
+  if (fx.lines) { tl.set("#shu", { opacity: 1 }, t); tl.fromTo("#shu", { rotation: 0 }, { rotation: 12, duration: d, ease: "none" }, t); }
   else tl.set("#shu", { opacity: 0 }, t);
-  if (fx.shake) tl.fromTo("#shake", { x: 0 }, { keyframes: { x: [-26, 22, -16, 12, -6, 0] }, duration: 0.42, ease: "none" }, t);
+  if (fx.gogo || (fx.red && fx.lines)) {
+    tl.set("#gogo", { opacity: 1 }, t);
+    tl.fromTo("#gogo span", { x: -5, scale: 0.9 }, { x: 5, scale: 1.05, duration: 0.06, yoyo: true, repeat: rep(d, 0.06), ease: "none", stagger: 0.03 }, t);
+  } else tl.set("#gogo", { opacity: 0 }, t);
+  if (fx.shake) tl.fromTo("#shake", { x: 0, y: 0 }, { keyframes: { x: [-30, 26, -18, 14, -6, 0], y: [10, -8, 6, -4, 2, 0] }, duration: 0.45, ease: "none" }, t);
   if (fx.flash) tl.fromTo("#flash", { opacity: 0.95 }, { opacity: 0, duration: 0.35, ease: "power2.out" }, t);
   if (fx.slam) {
-    tl.fromTo("#slam" + i, { opacity: 1, scale: 2.4, rotation: -8 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.22, ease: "back.out(2)" }, t + 0.05);
-    tl.set("#slam" + i, { opacity: 0 }, t + c.d);
+    tl.fromTo("#slam" + i, { opacity: 1, scale: 2.6, rotation: -10 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.22, ease: "back.out(2)" }, t + 0.05);
+    tl.fromTo("#slam" + i, { y: 0 }, { y: -10, duration: 0.3, yoyo: true, repeat: rep(d - 0.3, 0.3), ease: "sine.inOut" }, t + 0.27);
+    tl.set("#slam" + i, { opacity: 0 }, t + d);
   }
   if (fx.chip) {
-    tl.fromTo("#chip" + i, { opacity: 1, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.25, ease: "back.out(2)" }, t);
-    tl.set("#chip" + i, { opacity: 0 }, t + c.d);
+    tl.fromTo("#chip" + i, { opacity: 1, scaleX: 0, rotation: -4 }, { opacity: 1, scaleX: 1, rotation: -2, duration: 0.25, ease: "back.out(2)" }, t);
+    tl.set("#chip" + i, { opacity: 0 }, t + d);
   }
   if (fx.card) {
-    tl.fromTo("#card" + i, { opacity: 1, y: 300, scale: 0.6 }, { opacity: 1, y: 0, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, t + 0.05);
-    tl.set("#card" + i, { opacity: 0 }, t + c.d);
+    tl.fromTo("#card" + i, { opacity: 1, y: 400, rotation: 12, scale: 0.6 }, { opacity: 1, y: 0, rotation: 0, scale: 1, duration: 0.35, ease: "back.out(1.6)" }, t + 0.05);
+    tl.fromTo("#card" + i, { scale: 1 }, { scale: 1.03, duration: 0.6, yoyo: true, repeat: rep(d - 0.4, 0.6), ease: "sine.inOut" }, t + 0.4);
+    tl.set("#card" + i, { opacity: 0 }, t + d);
   }
   if (fx.prop) {
-    tl.fromTo("#prop" + i, { opacity: 1, scale: 0, rotation: -20 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2)" }, t + 0.05);
-    tl.fromTo("#prop" + i, { y: 0 }, { y: -14, duration: 0.5, yoyo: true, repeat: Math.max(0, Math.floor((c.d - 0.4) / 0.5) - 1), ease: "sine.inOut" }, t + 0.4);
-    tl.set("#prop" + i, { opacity: 0 }, t + c.d);
+    tl.fromTo("#prop" + i, { opacity: 1, scale: 0, rotation: -25 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.32, ease: "back.out(2)" }, t + 0.05);
+    tl.fromTo("#prop" + i, { y: 0, rotation: 0 }, { y: -16, rotation: 3, duration: 0.5, yoyo: true, repeat: rep(d - 0.4, 0.5), ease: "sine.inOut" }, t + 0.4);
+    tl.set("#prop" + i, { opacity: 0 }, t + d);
   }
   if (document.getElementById("sym" + i)) {
     let sx = 700;
-    if (sa && here[sa]) sx = POS[here[sa][0]][0] + 120;
+    if (spkHere) sx = POS[here[sa][0]][0] + 120;
     else { const ks = Object.values(here); if (ks.length) sx = POS[ks[0][0]][0] + 120; }
     tl.set("#sym" + i, { x: Math.min(sx, 860) - 700 }, t);
     tl.fromTo("#sym" + i, { opacity: 1, scale: 0 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(3)" }, t + 0.05);
-    tl.set("#sym" + i, { opacity: 0 }, t + c.d);
+    tl.fromTo("#sym" + i, { rotation: -6 }, { rotation: 6, duration: 0.18, yoyo: true, repeat: rep(d - 0.25, 0.18), ease: "sine.inOut" }, t + 0.25);
+    tl.set("#sym" + i, { opacity: 0 }, t + d);
   }
-  if (fx.jump && sa && here[sa]) tl.fromTo("#a_" + sa + " .bob", { y: 0 }, { y: -90, duration: 0.16, yoyo: true, repeat: 1, ease: "power2.out" }, t);
-  if (fx.shrink && sa && here[sa]) tl.fromTo("#a_" + sa + " .bob", { scale: 1 }, { scale: 0.85, duration: 0.4, ease: "power2.out" }, t);
+  if (fx.jump && spkHere) tl.fromTo("#a_" + sa + " .bob", { y: 0 }, { y: -100, duration: 0.16, yoyo: true, repeat: 1, ease: "power2.out" }, t);
+  if (fx.shrink && spkHere) tl.fromTo("#a_" + sa + " .bob", { scale: 1 }, { scale: 0.85, duration: 0.4, ease: "power2.out" }, t);
   if (fx.cta) {
     tl.fromTo("#cta .btn", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(2.5)" }, t + 0.15);
-    tl.to("#cta .btn", { scale: 1.06, duration: 0.25, yoyo: true, repeat: Math.max(0, Math.floor((c.d - 0.45) / 0.25) - 1), ease: "sine.inOut" }, t + 0.4);
+    tl.to("#cta .btn", { scale: 1.06, duration: 0.25, yoyo: true, repeat: Math.max(0, Math.floor((d - 0.45) / 0.25) - 1), ease: "sine.inOut" }, t + 0.4);
+    tl.fromTo("#cta .who2", { y: 0, rotation: -3 }, { y: -30, rotation: 3, duration: 0.3, yoyo: true, repeat: rep(d - 0.2, 0.3), ease: "sine.inOut" }, t + 0.1);
   }
 });
+CAPT.forEach(([id, t]) => tl.fromTo("#" + id + " .capin", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(2.5)" }, t));
+
 """
