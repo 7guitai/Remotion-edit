@@ -1,0 +1,1115 @@
+{
+ "id": "miso-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "one",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "🥢「ダシから取れよ」と文句を言う夫に、ダシ係を任せてみたら…",
+ "storyTitle": [
+  "スカッと迷言集",
+  "味噌汁戦争"
+ ],
+ "bgCredit": "みんちりえ",
+ "voice": {
+  "speaker": 3,
+  "speed": 1.45,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "crazy-cooking.mp3",
+  "title": "クレイジークッキング",
+  "credit": "稿屋 隆",
+  "opentracks": 95,
+  "page": "https://opentracks.com/bgm/detail/95"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "tz",
+  "type": "auto",
+  "others": [],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": null,
+ "description": "「この味噌汁、ダシが死んでる」と文句ばかりの夫。それなら明日からダシ係はあなたね、と任せてみたら、夫は思わぬ方向に…\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "クスッと",
+  "夫婦",
+  "味噌汁",
+  "だし",
+  "義母",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "この味噌汁\nダシが死んでる",
+   "speech": "この味噌汁、ダシが死んでる",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_angry.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "rage"
+    },
+    {
+     "src": "ms3_zuzu.png",
+     "x": 330,
+     "y": 700,
+     "w": 520,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "hook",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "ag_daidokoro_asa.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 60%",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.610667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "ダシは昆布と\nかつおで取れよ",
+   "speech": "ダシは、昆布とかつおで取れよ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_angry.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 525,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.696
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "結婚3年目\n夫は口だけ番長",
+   "speech": "結婚さんねんめ。夫は、口だけ番長",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tz_think.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 506,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_daidokoro_asa.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 60%",
+   "intonation": 1.1,
+   "voiceSec": 2.058667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "朝6時に起きて\n作ってるのに",
+   "speech": "朝ろくじに起きて、作ってるのに",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tz_angry.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 524,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.6
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "…そうだ",
+   "speech": "…そうだ",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tz_idea.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "stretch"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "shuchu",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 0.362667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "じゃあ明日から\nダシ係はあなたね",
+   "speech": "じゃあ明日から、ダシ係は、あなたね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tz_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.781333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "えっ\nおれが？",
+   "speech": "えっ、おれが？",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_cry.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 505,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.024
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "翌朝5時\n昆布を水に漬ける夫",
+   "speech": "翌朝ごじ。昆布を水に漬ける夫",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ms3_konbu.png",
+     "x": 540,
+     "y": 820,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_daidokoro_asa.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 60%",
+   "intonation": 1.1,
+   "voiceSec": 1.834667
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "眠い…\nあと30分待つの？",
+   "speech": "ねむい…あとさんじっぷん待つの？",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_cry.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 505,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "bg": "ag_daidokoro_asa.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 60%",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 1.802667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "3日でやめると\n思っていた",
+   "speech": "みっかでやめると、思っていた",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tz_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_daidokoro_asa.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 60%",
+   "intonation": 1.1,
+   "voiceSec": 1.386667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "1週間後\n台所がこうなった",
+   "speech": "いっしゅうかんご、台所がこうなった",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [],
+   "shot": "bust",
+   "bg": "ag_daidokoro_kanbutsu.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "gogogogo1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.621333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "今日は干し椎茸と\n煮干しの合わせ",
+   "speech": "今日は、ほししいたけと、にぼしの合わせ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_laugh.png",
+     "x": 300,
+     "y": 991,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 515,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "ot2_shiitake.png",
+     "x": 800,
+     "y": 760,
+     "w": 400,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 886,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1080,
+     "size": 160
+    }
+   ],
+   "bg": "ag_daidokoro_kanbutsu.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.229333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "昆布は\n60度で1時間だ",
+   "speech": "こんぶは、ろくじゅうどで、いちじかんだ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 515,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 2.08
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ハマりすぎ…",
+   "speech": "ハマりすぎ…",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tz_surprise.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 0.501333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "給料日には\n利尻昆布まで登場",
+   "speech": "給料日には、りしりこんぶまで登場",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ms3_konbu.png",
+     "x": 540,
+     "y": 880,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_daidokoro_kanbutsu.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "intonation": 1.1,
+   "voiceSec": 1.792
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "母さんの味に\nやっと近づいた",
+   "speech": "母さんの味に、やっと近づいた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_single_room3_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.941333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "そこへ\n義母から電話",
+   "speech": "そこへ、義母から電話",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gb_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_single_room3_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.152
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "母さん！おれも\nダシ取ってる！",
+   "speech": "かあさん！おれもダシとってる！",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 515,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_single_room3_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.536
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "ダシなんて\n取ってたの？",
+   "speech": "あら、ダシなんて取ってたの？",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gb_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "mc_single_room3_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "intonation": 1.1,
+   "pitch": -0.05,
+   "voiceSec": 1.461333
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "うちは昔から\n顆粒だしよ",
+   "speech": "うちは昔から、かりゅうだしよ",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ms3_kanryu.png",
+     "x": 540,
+     "y": 620,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 620,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "pitch": -0.05,
+   "voiceSec": 1.536
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "え…",
+   "speech": "え…",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_cry.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 505,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiral",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "hold": 0.3,
+   "voiceSec": 0.288
+  },
+  {
+   "type": "story",
+   "cap": "orange",
+   "text": "あんた昔\nこの味が一番って",
+   "speech": "あんた昔、この味が一番って",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "gb_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 569,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "mc_single_room3_1.jpg",
+   "bgBlur": false,
+   "bgPos": "40% 50%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "pitch": -0.05,
+   "voiceSec": 1.728
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "夫は\n膝から崩れ落ちた",
+   "speech": "夫は、ひざから崩れ落ちた",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_cry.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 505,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "fx": "gloom",
+   "intonation": 1.1,
+   "voiceSec": 1.429333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "次の朝\n台所に行くと",
+   "speech": "次の朝、台所に行くと",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [],
+   "shot": "bust",
+   "bg": "ag_daidokoro_kanbutsu.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "intonation": 1.1,
+   "voiceSec": 1.461333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "昆布の水出し\n仕込んどいた",
+   "speech": "昆布の水出し、仕込んどいた",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_daidokoro_asa.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 60%",
+   "intonation": 1.1,
+   "voiceSec": 1.685333
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "もう顆粒には\n戻れない体だ",
+   "speech": "もう顆粒には、戻れない体だ",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "ot_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 515,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.781333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ダシ係は\n一生あなたね",
+   "speech": "ダシ係は、一生あなたね",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tz_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "ag_daidokoro_asa.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 60%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.397333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私は\n30分長く寝ている",
+   "speech": "わたしは、さんじっぷん長く寝ている",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "tz_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "hold": 0.5,
+   "voiceSec": 1.557333
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "クスッとしたら\nチャンネル登録♪",
+   "speech": "クスッとしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "tz_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 509
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 1.685333
+  }
+ ]
+}

@@ -1,0 +1,1182 @@
+{
+ "id": "nawatobi-chokotto-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "one",
+ "camera": "jiwatto",
+ "capStyle": "outline",
+ "title": "🏢毎晩10時、上の階から「ドンドン！」→赤ちゃんが起きるので文句を言いに行ったら…",
+ "storyTitle": [
+  "スカッと迷言集",
+  "夜10時の足音"
+ ],
+ "bgCredit": "みんちりえ",
+ "voice": {
+  "speaker": 3,
+  "speed": 1.45,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "yume-ippai.mp3",
+  "title": "夢いっぱいをもう一度",
+  "credit": "稿屋 隆",
+  "opentracks": 114,
+  "page": "https://opentracks.com/bgm/detail/114"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "my",
+  "type": "auto",
+  "others": [],
+  "firstFrame": "two",
+  "thumbAt": 0.5,
+  "generated": []
+ },
+ "thumb": null,
+ "description": "毎晩10時になると、上の階から響くドンドンという音。やっと寝た赤ちゃんが起きてしまう。今日こそ文句を言おうとチャイムを押したら、出てきたのは…\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "ほっこり",
+  "マンション",
+  "騒音",
+  "子育て",
+  "縄跳び",
+  "創作",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "毎晩10時\n天井が鳴る",
+   "speech": "毎晩じゅうじ、天井が鳴る",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nw_don.png",
+     "x": 540,
+     "y": 760,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "hook",
+   "bg": "ag_yoru_room.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 40%",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.44
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "赤ちゃんが\nやっと寝たのに",
+   "speech": "赤ちゃんが、やっと寝たのに",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_sad.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "bg": "ag_yoru_room.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 40%",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 1.290667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "もう1週間\nずっと続いている",
+   "speech": "もういっしゅうかん、ずっと続いている",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_sad.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "fx": "gloom",
+   "intonation": 1.1,
+   "voiceSec": 1.653333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "今日こそ\n文句を言ってやる",
+   "speech": "今日こそ、文句を言ってやる",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_angry.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "rage"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.28
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "上の階の\nチャイムを押した",
+   "speech": "上の階の、チャイムを押した",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nw_button.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 762,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_yoru_rouka.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.322667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "出てきたのは\n小学生の男の子",
+   "speech": "出てきたのは、小学生の男の子",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "rn2_cry.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "ag_yoru_rouka.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.738667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ご、ごめん\nなさい…",
+   "speech": "ご、ごめんなさい…",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "rn2_cry.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiral",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.109333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "手には\n縄跳びがあった",
+   "speech": "手には、なわとびがあった",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nw_nawa.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 800,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_yoru_rouka.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "voiceSec": 1.152
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "明日 二重跳びの\nテストなんです",
+   "speech": "あした、にじゅうとびの、テストなんです",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "rn2_cry.png",
+     "x": 300,
+     "y": 1128,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "breathe"
+    },
+    {
+     "src": "nw_nawa.png",
+     "x": 800,
+     "y": 1080,
+     "w": 420,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 800,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_yoru_rouka.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "intonation": 1.1,
+   "voiceSec": 2.133333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "できないの\nクラスで僕だけ",
+   "speech": "できないの、クラスで、ぼくだけ",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "rn2_cry.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiral",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.005333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "お母さん\n夜まで仕事で…",
+   "speech": "お母さん、夜まで仕事で…",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "rn2_cry.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_yoru_rouka.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "intonation": 1.1,
+   "voiceSec": 1.717333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "一人で公園は\nダメって言われてて",
+   "speech": "一人で公園は、ダメって言われてて",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "rn2_cry.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "voiceSec": 2.197333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "…怒る気が\nなくなった",
+   "speech": "…おこる気が、なくなった",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_yoru_rouka.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "intonation": 1.1,
+   "voiceSec": 1.013333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "明日の朝\n公園で練習しよう",
+   "speech": "あしたの朝、公園で練習しよう",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "ag_yoru_rouka.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.674667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "えっ？",
+   "speech": "えっ？",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "rn2_smile.png",
+     "x": 540,
+     "y": 714,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 0.298667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私 昔は\n二重跳びの女王",
+   "speech": "わたし、むかしは、にじゅうとびの女王",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 1.770667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "翌朝6時\n公園で特訓",
+   "speech": "よくあさろくじ、公園で特訓",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_smile.png",
+     "x": 300,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    },
+    {
+     "src": "rn2_smile.png",
+     "x": 790,
+     "y": 1128,
+     "w": 740,
+     "keep": true,
+     "char": true,
+     "srcW": 509,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_fuyu_koen.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.504
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "コツは手首\n腕は回さない",
+   "speech": "コツは手首。腕は回さない",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nw_nawa.png",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 800,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_fuyu_koen.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "intonation": 1.1,
+   "voiceSec": 1.44
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "できた！\n1回できた！",
+   "speech": "できた！いっかいできた！",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "rn2_laugh.png",
+     "x": 540,
+     "y": 716,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "burstRed",
+   "se": {
+    "file": "correct2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.44
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "その日の夕方\nチャイムが鳴った",
+   "speech": "その日の夕方、チャイムが鳴った",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nw_button.png",
+     "x": 540,
+     "y": 860,
+     "w": 640,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 762,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_yoru_rouka.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.1,
+   "voiceSec": 1.514667
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "テスト\n合格しました！",
+   "speech": "テスト、ごうかくしました！",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "rn2_laugh.png",
+     "x": 540,
+     "y": 716,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "sparkle",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.461333
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "師匠に教わったって\nみんなに言った！",
+   "speech": "ししょうに教わったって、みんなに言った！",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "rn2_laugh.png",
+     "x": 540,
+     "y": 716,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "ag_yoru_rouka.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.4,
+   "voiceSec": 2.24
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "師匠…？",
+   "speech": "ししょう…？",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "fx": "spiralBlue",
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 0.437333
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "次の朝\n公園に行くと",
+   "speech": "次の朝、公園に行くと",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "face",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "ag_fuyu_koen.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.5,
+   "voiceSec": 1.376
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "子どもが10人\n並んでいた",
+   "speech": "子どもが、じゅうにん、並んでいた",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "nw_oonawa.png",
+     "x": 540,
+     "y": 820,
+     "w": 900,
+     "keep": true,
+     "char": false,
+     "outline": true,
+     "srcW": 1200,
+     "enter": "none",
+     "anim": "float"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_fuyu_koen.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.2,
+   "flash": true,
+   "voiceSec": 1.6
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "師匠！よろしく\nお願いします！",
+   "speech": "ししょう！よろしくおねがいします！",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.5,
+   "layers": [
+    {
+     "src": "rn2_laugh.png",
+     "x": 540,
+     "y": 716,
+     "w": 1100,
+     "keep": true,
+     "char": true,
+     "srcW": 510,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "ag_fuyu_koen.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.664
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "今では毎朝\n縄跳び教室",
+   "speech": "今では毎朝、なわとび教室",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_laugh.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 980,
+     "size": 160
+    }
+   ],
+   "bg": "ag_fuyu_koen.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 55%",
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.3,
+   "voiceSec": 1.632
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "天井の音は\n止まった",
+   "speech": "天井の音は、止まった",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_smile.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "bust",
+   "bg": "ag_yoru_room.jpg",
+   "bgBlur": false,
+   "bgPos": "50% 40%",
+   "intonation": 1.1,
+   "voiceSec": 1.162667
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "代わりに私が\n毎日筋肉痛",
+   "speech": "代わりに私が、毎日筋肉痛",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "layers": [
+    {
+     "src": "my_sad.png",
+     "x": 540,
+     "y": 700,
+     "w": 660,
+     "keep": true,
+     "char": true,
+     "srcW": 616,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "bust",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 820,
+     "y": 1060,
+     "size": 300
+    }
+   ],
+   "fx": "gloom",
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 0.8,
+   "hold": 0.5,
+   "voiceSec": 1.706667
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "ほっこりしたら\nチャンネル登録♪",
+   "speech": "ほっこりしたら、チャンネル登録してね！",
+   "seconds": 1.4,
+   "speaker": 2,
+   "speed": 1.45,
+   "shot": "bust",
+   "fx": "sparkle",
+   "hold": 0.6,
+   "intonation": 1.3,
+   "layers": [
+    {
+     "src": "my_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 700,
+     "keep": true,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "srcW": 616
+    },
+    {
+     "src": "cta_button.png",
+     "x": 540,
+     "y": 1360,
+     "w": 860,
+     "keep": true,
+     "char": false,
+     "outline": false,
+     "anim": "breathe",
+     "enter": "drop",
+     "srcW": 900
+    }
+   ],
+   "marks": [
+    {
+     "type": "heart",
+     "x": 860,
+     "y": 900,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "voiceSec": 1.706667
+  }
+ ]
+}

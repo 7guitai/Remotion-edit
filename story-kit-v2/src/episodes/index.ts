@@ -56,6 +56,8 @@ import mugonChokottoShort from "./mugon-chokotto-short.json";
 import ayamariChokottoShort from "./ayamari-chokotto-short.json";
 import nukadokoChokottoShort from "./nukadoko-chokotto-short.json";
 import emachanChokottoShort from "./emachan-chokotto-short.json";
+import misoChokottoShort from "./miso-chokotto-short.json";
+import nawatobiChokottoShort from "./nawatobi-chokotto-short.json";
 import tebukuroChokottoShort from "./tebukuro-chokotto-short.json";
 import hayaneChokottoShort from "./hayane-chokotto-short.json";
 import shabonChokottoShort from "./shabon-chokotto-short.json";
@@ -210,6 +212,8 @@ export const EPISODES: Episode[] = [
   ayamariChokottoShort,
   nukadokoChokottoShort,
   emachanChokottoShort,
+  misoChokottoShort,
+  nawatobiChokottoShort,
   tebukuroChokottoShort,
   hayaneChokottoShort,
   shabonChokottoShort,
