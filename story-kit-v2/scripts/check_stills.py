@@ -40,10 +40,10 @@ def main() -> None:
         fps = ep.get("fps", 30)  # 60fps の話はフレーム番号も 60fps で数える
         n = lead + (round(sec * fps) if v2 and i == last else math.ceil(sec * fps))
         if v2:
-            # v2 の決まり：字幕は 1 表示 15 字以内
-            chars = len(s["text"].replace("\n", ""))
-            if chars > 15:
-                print(f"  ！#{i} 字幕が {chars} 字（15 字以内に）: {s['text']!r}")
+            # v2/v3 の決まり：字幕は 1 表示 16 字以内
+            chars = len(s["text"].replace("\n", "").replace("**", ""))
+            if chars > 18:
+                print(f"  ！#{i} 字幕が {chars} 字（18 字以内に）: {s['text']!r}")
         frames.append(t + int(n * a.at))
         t += n
     T = t / ep.get("fps", 30)

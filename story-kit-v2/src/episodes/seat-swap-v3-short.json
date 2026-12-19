@@ -1,0 +1,1657 @@
+{
+  "id": "seat-swap-v3-short",
+  "style": "chokotto",
+  "fps": 30,
+  "head": "pill",
+  "capStyle": "pop",
+  "charStyle": "clean",
+  "camera": "jiwatto",
+  "storyTitle": [
+    "学園スカッと劇場",
+    "席替えクジを"
+  ],
+  "headAccent": "奪うギャル…",
+  "headGlow": "rgba(255, 160, 40, 0.92)",
+  "title": "【スカッと】席替えでイケメンの隣を狙うギャルが俺の17番クジを強奪→先生が「表を上下逆にして座れ」と言った結果www #2ch #スカッと #shorts",
+  "bgm": {
+    "file": "v3_honey_lemon.mp3",
+    "title": "しゅわしゅわハニーレモン350ml",
+    "credit": "しゃろう",
+    "opentracks": 14621,
+    "page": "https://opentracks.com/bgm/detail/14621"
+  },
+  "bgmVolume": 0.16,
+  "seCredit": "効果音ラボ",
+  "illustrations": {
+    "story": {
+      "credit": "いらすとや"
+    }
+  },
+  "cast": {
+    "protagonist": "seat_boy",
+    "type": "teen-boy",
+    "others": [
+      "seat_gal",
+      "seat_sensei",
+      "seat_ikemen"
+    ],
+    "firstFrame": "prop",
+    "thumbAt": 44.0,
+    "generated": [
+      "v3_bg/school_classroom.jpg"
+    ],
+    "irasutoyaCount": 15
+  },
+  "thumb": {
+    "style": "vs",
+    "other": "v3_props/seat_gal_smug.png",
+    "hero": "v3_props/seat_boy_smug.png",
+    "prop": "v3_props/seat_kuji_17.png",
+    "quote": "17番よこしなさい！\n地味は端っこね♪",
+    "hook": "表が上下逆だと気づいた瞬間…",
+    "label": "席替えクジ強奪の末路",
+    "bg": "yellow"
+  },
+  "voice": {
+    "speaker": 3,
+    "speed": 1.32,
+    "name": "ずんだもん"
+  },
+  "voiceNames": [
+    "四国めたん",
+    "青山龍星"
+  ],
+  "description": "席替えで後列の17番を引いた俺。イケメンの隣を狙うギャルに17番を奪われ、最前列の1番を押し付けられてしまう。ところが担任の先生が一言「表を上下逆にして座れ」――！？\n\n※このお話はオリジナルのフィクションです。",
+  "hashtags": [
+    "スカッと",
+    "学園コント",
+    "2ch",
+    "席替え",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "type": "story",
+      "cap": "pink",
+      "text": "**17番**はアタシ！\nアンタ1番ね♪",
+      "speech": "17番はアタシ！アンタ1番ね！",
+      "seconds": 1.933,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "hook",
+      "speaker": 6,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_kuji_17.png",
+          "x": 265,
+          "y": 760,
+          "w": 440,
+          "char": false,
+          "enter": "none",
+          "anim": "float",
+          "rot": -8,
+          "outline": true
+        },
+        {
+          "src": "v3_props/seat_gal_smug.png",
+          "x": 730,
+          "y": 740,
+          "w": 890,
+          "char": true,
+          "enter": "none",
+          "anim": "wobble",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "burstYellow",
+      "se": {
+        "file": "don-1.mp3",
+        "at": 0,
+        "volume": 0.6
+      },
+      "marks": [
+        {
+          "type": "shockWedges",
+          "x": 730,
+          "y": 790,
+          "size": 210
+        },
+        {
+          "type": "glint",
+          "x": 420,
+          "y": 820,
+          "size": 85
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "席替えで俺\n**神席**を引いた",
+      "speech": "席替えで俺が神席を引いた",
+      "seconds": 1.833,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_kuji17.png",
+          "x": 540,
+          "y": 730,
+          "w": 1040,
+          "char": true,
+          "enter": "none",
+          "anim": "hop",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "se": {
+        "file": "school-chime1.mp3",
+        "at": 0,
+        "volume": 0.28
+      },
+      "marks": [
+        {
+          "type": "sparkle",
+          "x": 850,
+          "y": 1150,
+          "size": 95
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "なんと後ろの\n**17番**だ！",
+      "speech": "後ろの17番だ！",
+      "seconds": 1.267,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_laugh.png",
+          "x": 580,
+          "y": 730,
+          "w": 1020,
+          "char": true,
+          "enter": "none",
+          "anim": "bob",
+          "srcW": 1080,
+          "speaking": true
+        },
+        {
+          "src": "v3_props/seat_kuji_17.png",
+          "x": 230,
+          "y": 780,
+          "w": 340,
+          "char": false,
+          "enter": "none",
+          "anim": "float",
+          "rot": -10,
+          "outline": true
+        }
+      ],
+      "se": {
+        "file": "papa1.mp3",
+        "at": 0,
+        "volume": 0.5
+      },
+      "marks": [
+        {
+          "type": "glint",
+          "x": 340,
+          "y": 830,
+          "size": 75
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "スマホもバレず\n**最高**すぎる",
+      "speech": "スマホもバレず最高すぎる",
+      "seconds": 1.6,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_smug.png",
+          "x": 540,
+          "y": 730,
+          "w": 1020,
+          "char": true,
+          "enter": "none",
+          "anim": "wobble",
+          "srcW": 1080
+        }
+      ],
+      "marks": [
+        {
+          "type": "sparkle",
+          "x": 820,
+          "y": 840,
+          "size": 95
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "モテ男**ハルト**\n後ろ希望で",
+      "speech": "モテ男ハルトは後ろ希望",
+      "seconds": 1.667,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_ikemen_smile.png",
+          "x": 540,
+          "y": 660,
+          "w": 940,
+          "char": true,
+          "enter": "none",
+          "anim": "nod",
+          "srcW": 1080
+        }
+      ],
+      "se": {
+        "file": "kira1.mp3",
+        "at": 0,
+        "volume": 0.5
+      },
+      "marks": [
+        {
+          "type": "sparkle",
+          "x": 790,
+          "y": 760,
+          "size": 90
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "orange",
+      "text": "後ろの席が\nいいなぁ",
+      "speech": "後ろの席がいいなあ",
+      "seconds": 1.167,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 13,
+      "speed": 1.3,
+      "layers": [
+        {
+          "src": "v3_props/seat_ikemen_laugh.png",
+          "x": 540,
+          "y": 660,
+          "w": 940,
+          "char": true,
+          "enter": "none",
+          "anim": "hop",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "pink",
+      "text": "ハルトくん\n**後ろ**狙い！？",
+      "speech": "ハルトくん後ろ狙い！？",
+      "seconds": 1.1,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "face",
+      "speaker": 6,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_peace.png",
+          "x": 540,
+          "y": 700,
+          "w": 1080,
+          "char": true,
+          "enter": "none",
+          "anim": "stretch",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "shuchu",
+      "se": {
+        "file": "eye-shine1.mp3",
+        "at": 0,
+        "volume": 0.55
+      },
+      "marks": [
+        {
+          "type": "glint",
+          "x": 720,
+          "y": 820,
+          "size": 90
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "だがギャルは\n**1番**を引いた",
+      "speech": "だがギャルは1番を引いた",
+      "seconds": 1.5,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_shock.png",
+          "x": 340,
+          "y": 860,
+          "w": 920,
+          "char": true,
+          "enter": "none",
+          "anim": "tremble",
+          "srcW": 1080
+        },
+        {
+          "src": "v3_props/seat_kuji_1.png",
+          "x": 805,
+          "y": 790,
+          "w": 380,
+          "char": false,
+          "enter": "none",
+          "anim": "float",
+          "rot": 8,
+          "outline": true
+        }
+      ],
+      "fx": "gloom",
+      "se": {
+        "file": "shock1.mp3",
+        "at": 0,
+        "volume": 0.5
+      },
+      "marks": [
+        {
+          "type": "gloomLines",
+          "x": 335,
+          "y": 770,
+          "size": 110
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "**1番**はなんと\n教卓の前！",
+      "speech": "1番は教卓の前！",
+      "seconds": 1.467,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "still",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [],
+      "bgBlur": true,
+      "se": {
+        "file": "message-display1.mp3",
+        "at": 0,
+        "volume": 0.55
+      },
+      "card": {
+        "type": "seating",
+        "title": "席替え座席表",
+        "rows": 4,
+        "cols": 5,
+        "highlightSeat": 17,
+        "badSeat": 1,
+        "rotated": false,
+        "targetLabel": "ギャルの狙い：17番",
+        "x": 540,
+        "y": 1200,
+        "w": 960
+      },
+      "hold": 0.05
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "ギャルが俺の\n机に迫った",
+      "speech": "ギャルが俺の机に迫った",
+      "seconds": 1.633,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "panR",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_smile.png",
+          "x": 300,
+          "y": 990,
+          "w": 720,
+          "char": true,
+          "enter": "none",
+          "anim": "breathe",
+          "srcW": 1080
+        },
+        {
+          "src": "v3_props/seat_gal_stand.png",
+          "x": 765,
+          "y": 830,
+          "w": 800,
+          "char": true,
+          "enter": "slideR",
+          "anim": "hop",
+          "srcW": 1080
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "pink",
+      "text": "ねぇそれ\n**17番**よね？",
+      "speech": "ねえそれ17番よね？",
+      "seconds": 1.367,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 6,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_smug.png",
+          "x": 540,
+          "y": 700,
+          "w": 1060,
+          "char": true,
+          "enter": "none",
+          "anim": "wobble",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "burstYellow",
+      "se": {
+        "file": "text-impact1.mp3",
+        "at": 0,
+        "volume": 0.55
+      },
+      "intonation": 1.25
+    },
+    {
+      "type": "story",
+      "cap": "red",
+      "text": "**17**よこしな\n地味は1番！",
+      "speech": "17番よこしな！地味は1番！",
+      "seconds": 1.9,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "anger",
+      "speaker": 6,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_kuji17.png",
+          "x": 540,
+          "y": 700,
+          "w": 1080,
+          "char": true,
+          "enter": "none",
+          "anim": "lunge",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "burstRed",
+      "se": {
+        "file": "don-1.mp3",
+        "at": 0,
+        "volume": 0.62
+      },
+      "marks": [
+        {
+          "type": "anger",
+          "x": 850,
+          "y": 760,
+          "size": 120
+        },
+        {
+          "type": "zigzag",
+          "x": 540,
+          "y": 690,
+          "size": 110
+        }
+      ],
+      "camera": "shake",
+      "intonation": 1.35,
+      "pitch": 0.03
+    },
+    {
+      "type": "story",
+      "cap": "blue",
+      "text": "えっ 俺が\n引いたのに",
+      "speech": "えっ俺が引いたのに",
+      "seconds": 1.2,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_angry.png",
+          "x": 540,
+          "y": 730,
+          "w": 1040,
+          "char": true,
+          "enter": "none",
+          "anim": "shake",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "se": {
+        "file": "tsukkomi-1.mp3",
+        "at": 0,
+        "volume": 0.55
+      },
+      "marks": [
+        {
+          "type": "sweat",
+          "x": 830,
+          "y": 820,
+          "size": 95
+        }
+      ],
+      "intonation": 1.2
+    },
+    {
+      "type": "story",
+      "cap": "pink",
+      "text": "ハルトの隣は\n**アタシ**の席♪",
+      "speech": "ハルトの隣はアタシの席",
+      "seconds": 1.467,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 6,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_jump.png",
+          "x": 540,
+          "y": 740,
+          "w": 1140,
+          "char": true,
+          "enter": "none",
+          "anim": "laugh",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "shuchu",
+      "marks": [
+        {
+          "type": "heart",
+          "x": 820,
+          "y": 770,
+          "size": 95
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "pink",
+      "text": "最前列で\nお勉強しな",
+      "speech": "最前列でお勉強しな",
+      "seconds": 1.4,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "panL",
+      "speaker": 6,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_smug.png",
+          "x": 315,
+          "y": 830,
+          "w": 800,
+          "char": true,
+          "enter": "none",
+          "anim": "laugh",
+          "srcW": 1080,
+          "speaking": true
+        },
+        {
+          "src": "v3_props/seat_boy_kuji1.png",
+          "x": 775,
+          "y": 990,
+          "w": 720,
+          "char": true,
+          "enter": "none",
+          "anim": "sink",
+          "srcW": 1080
+        }
+      ],
+      "se": {
+        "file": "boyon1.mp3",
+        "at": 0,
+        "volume": 0.5
+      },
+      "marks": [
+        {
+          "type": "word",
+          "text": "強奪！",
+          "color": "#ff3d77",
+          "x": 540,
+          "y": 730,
+          "size": 92,
+          "rot": -10
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "強引に**1番**\n押し付けられ",
+      "speech": "強引に1番押し付けられ",
+      "seconds": 1.633,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_gloom.png",
+          "x": 540,
+          "y": 730,
+          "w": 1040,
+          "char": true,
+          "enter": "none",
+          "anim": "sink",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "gloom",
+      "se": {
+        "file": "despair1.mp3",
+        "at": 0,
+        "volume": 0.5
+      },
+      "marks": [
+        {
+          "type": "gloomLines",
+          "x": 540,
+          "y": 760,
+          "size": 120
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "blue",
+      "text": "あ どうぞ\n**1番**でいいよ",
+      "speech": "あどうぞ1番でいいよ",
+      "seconds": 1.533,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 1,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_kuji1.png",
+          "x": 540,
+          "y": 730,
+          "w": 1040,
+          "char": true,
+          "enter": "none",
+          "anim": "nod",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "pink",
+      "text": "サンキュ♪\n後ろ**サイコー**",
+      "speech": "サンキュ！後ろサイコー",
+      "seconds": 1.4,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 0,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_peace.png",
+          "x": 540,
+          "y": 700,
+          "w": 1080,
+          "char": true,
+          "enter": "none",
+          "anim": "hop",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "sparkle",
+      "se": {
+        "file": "kira2.mp3",
+        "at": 0,
+        "volume": 0.52
+      },
+      "marks": [
+        {
+          "type": "sparkle",
+          "x": 260,
+          "y": 760,
+          "size": 100
+        },
+        {
+          "type": "heart",
+          "x": 830,
+          "y": 790,
+          "size": 95
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "pink",
+      "text": "ハルトくんも\n後ろがいいな",
+      "speech": "ハルトくんも後ろがいいな",
+      "seconds": 1.3,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "panR",
+      "speaker": 0,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_uruuru.png",
+          "x": 315,
+          "y": 920,
+          "w": 840,
+          "char": true,
+          "enter": "none",
+          "anim": "sway",
+          "srcW": 1080,
+          "speaking": true
+        },
+        {
+          "src": "v3_props/seat_ikemen_smile.png",
+          "x": 770,
+          "y": 820,
+          "w": 720,
+          "char": true,
+          "enter": "none",
+          "anim": "breathe",
+          "srcW": 1080
+        }
+      ],
+      "marks": [
+        {
+          "type": "heart",
+          "x": 430,
+          "y": 760,
+          "size": 95
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "orange",
+      "text": "まだクジ\n見てないや",
+      "speech": "まだクジ見てないや",
+      "seconds": 1.0,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 13,
+      "speed": 1.3,
+      "layers": [
+        {
+          "src": "v3_props/seat_ikemen_smile.png",
+          "x": 540,
+          "y": 660,
+          "w": 940,
+          "char": true,
+          "enter": "none",
+          "anim": "nod",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "marks": [
+        {
+          "type": "sweat",
+          "x": 790,
+          "y": 770,
+          "size": 90
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "そこへ**先生**\n一言放った",
+      "speech": "そこへ先生がひとこと放った",
+      "seconds": 1.8,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_sensei_smile.png",
+          "x": 540,
+          "y": 650,
+          "w": 920,
+          "char": true,
+          "enter": "slideR",
+          "anim": "nod",
+          "srcW": 1080
+        }
+      ],
+      "se": {
+        "file": "flash1.mp3",
+        "at": 0,
+        "volume": 0.55
+      },
+      "marks": [
+        {
+          "type": "exclaim",
+          "x": 830,
+          "y": 750,
+          "size": 130
+        }
+      ],
+      "flash": true
+    },
+    {
+      "type": "story",
+      "cap": "green",
+      "text": "印刷ミスで\n**上下逆**です",
+      "speech": "印刷ミスで上下逆です",
+      "seconds": 1.7,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "face",
+      "speaker": 4,
+      "speed": 1.26,
+      "layers": [
+        {
+          "src": "v3_props/seat_sensei_smile.png",
+          "x": 540,
+          "y": 560,
+          "w": 1120,
+          "char": true,
+          "enter": "none",
+          "anim": "breathe",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "shuchu",
+      "se": {
+        "file": "shock2.mp3",
+        "at": 0,
+        "volume": 0.55
+      },
+      "marks": [
+        {
+          "type": "shockWedges",
+          "x": 540,
+          "y": 640,
+          "size": 210
+        }
+      ],
+      "intonation": 1.25
+    },
+    {
+      "type": "story",
+      "cap": "green",
+      "text": "表を**逆**にし\n座りなさい！",
+      "speech": "逆にして座りなさい",
+      "seconds": 1.4,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 4,
+      "speed": 1.26,
+      "layers": [
+        {
+          "src": "v3_props/seat_sensei_laugh.png",
+          "x": 540,
+          "y": 655,
+          "w": 950,
+          "char": true,
+          "enter": "none",
+          "anim": "hop",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "burstYellow",
+      "se": {
+        "file": "don-1.mp3",
+        "at": 0,
+        "volume": 0.62
+      },
+      "marks": [
+        {
+          "type": "glint",
+          "x": 760,
+          "y": 760,
+          "size": 95
+        },
+        {
+          "type": "word",
+          "text": "逆転！",
+          "color": "#ffe600",
+          "x": 280,
+          "y": 760,
+          "size": 92,
+          "rot": -10
+        }
+      ],
+      "flash": true,
+      "intonation": 1.3
+    },
+    {
+      "type": "story",
+      "cap": "pink",
+      "text": "はぁ？\n上下…**逆**？",
+      "speech": "はぁ？上下逆？",
+      "seconds": 1.533,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 36,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_stand.png",
+          "x": 540,
+          "y": 700,
+          "w": 1060,
+          "char": true,
+          "enter": "none",
+          "anim": "tremble",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "se": {
+        "file": "tin1.mp3",
+        "at": 0,
+        "volume": 0.52
+      },
+      "marks": [
+        {
+          "type": "question",
+          "x": 830,
+          "y": 760,
+          "size": 130
+        },
+        {
+          "type": "sweat",
+          "x": 250,
+          "y": 820,
+          "size": 90
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "180度回転\n**17**が最前列！",
+      "speech": "回転して17が前！",
+      "seconds": 1.6,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "still",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [],
+      "bgBlur": true,
+      "se": {
+        "file": "shakin1.mp3",
+        "at": 0,
+        "volume": 0.58
+      },
+      "card": {
+        "type": "seating",
+        "title": "席替え座席表【上下逆】",
+        "rows": 4,
+        "cols": 5,
+        "highlightSeat": 1,
+        "badSeat": 17,
+        "rotated": true,
+        "targetLabel": "17番＝教卓目の前！",
+        "x": 540,
+        "y": 1200,
+        "w": 960
+      },
+      "flash": true,
+      "hold": 0.12
+    },
+    {
+      "type": "story",
+      "cap": "red",
+      "text": "**17番**が\n教卓の前！？",
+      "speech": "17番が教卓の前！？",
+      "seconds": 1.5,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "face",
+      "speaker": 6,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_shock.png",
+          "x": 540,
+          "y": 740,
+          "w": 1090,
+          "char": true,
+          "enter": "none",
+          "anim": "tremble",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "spiralBlue",
+      "se": {
+        "file": "shock3.mp3",
+        "at": 0,
+        "volume": 0.56
+      },
+      "marks": [
+        {
+          "type": "shockWedges",
+          "x": 540,
+          "y": 740,
+          "size": 210
+        },
+        {
+          "type": "wavy",
+          "x": 540,
+          "y": 1080,
+          "size": 110
+        }
+      ],
+      "intonation": 1.4
+    },
+    {
+      "type": "story",
+      "cap": "green",
+      "text": "そこ居眠り\n**即バレ**席よ",
+      "speech": "そこ居眠り即バレ席よ",
+      "seconds": 1.733,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 4,
+      "speed": 1.26,
+      "layers": [
+        {
+          "src": "v3_props/seat_sensei_laugh.png",
+          "x": 540,
+          "y": 655,
+          "w": 940,
+          "char": true,
+          "enter": "none",
+          "anim": "nod",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "marks": [
+        {
+          "type": "sparkle",
+          "x": 810,
+          "y": 760,
+          "size": 90
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "逆に**1番**は\n後ろの端！",
+      "speech": "1番は後ろの端！",
+      "seconds": 1.3,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_kuji1.png",
+          "x": 540,
+          "y": 730,
+          "w": 1040,
+          "char": true,
+          "enter": "none",
+          "anim": "hop",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "burstYellow",
+      "se": {
+        "file": "flash2.mp3",
+        "at": 0,
+        "volume": 0.52
+      },
+      "marks": [
+        {
+          "type": "glint",
+          "x": 820,
+          "y": 820,
+          "size": 85
+        },
+        {
+          "type": "accent",
+          "x": 540,
+          "y": 840,
+          "size": 480
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "ハルトも\nクジを開くと",
+      "speech": "ハルトもクジを開くと",
+      "seconds": 1.367,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_ikemen_smile.png",
+          "x": 540,
+          "y": 660,
+          "w": 940,
+          "char": true,
+          "enter": "none",
+          "anim": "breathe",
+          "srcW": 1080
+        }
+      ],
+      "se": {
+        "file": "drum-roll1.mp3",
+        "at": 0,
+        "volume": 0.52
+      },
+      "marks": [
+        {
+          "type": "exclaim",
+          "x": 800,
+          "y": 750,
+          "size": 130
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "orange",
+      "text": "俺**2番**だ！\n後ろの端！",
+      "speech": "俺2番だ！後ろの端！",
+      "seconds": 1.533,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "face",
+      "speaker": 83,
+      "speed": 1.3,
+      "layers": [
+        {
+          "src": "v3_props/seat_ikemen_laugh.png",
+          "x": 540,
+          "y": 560,
+          "w": 1120,
+          "char": true,
+          "enter": "none",
+          "anim": "hop",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "burstYellow",
+      "se": {
+        "file": "jajean1.mp3",
+        "at": 0,
+        "volume": 0.58
+      },
+      "marks": [
+        {
+          "type": "sparkle",
+          "x": 260,
+          "y": 760,
+          "size": 100
+        },
+        {
+          "type": "accent",
+          "x": 540,
+          "y": 690,
+          "size": 460
+        }
+      ],
+      "flash": true,
+      "intonation": 1.25
+    },
+    {
+      "type": "story",
+      "cap": "orange",
+      "text": "1番お前か\n**隣**よろしく",
+      "speech": "1番お前か！隣よろしく",
+      "seconds": 1.667,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "panR",
+      "speaker": 83,
+      "speed": 1.3,
+      "layers": [
+        {
+          "src": "v3_props/seat_ikemen_laugh.png",
+          "x": 320,
+          "y": 820,
+          "w": 720,
+          "char": true,
+          "enter": "none",
+          "anim": "bob",
+          "srcW": 1080,
+          "speaking": true
+        },
+        {
+          "src": "v3_props/seat_boy_smile.png",
+          "x": 760,
+          "y": 980,
+          "w": 720,
+          "char": true,
+          "enter": "none",
+          "anim": "hop",
+          "srcW": 1080
+        }
+      ],
+      "se": {
+        "file": "kira1.mp3",
+        "at": 0,
+        "volume": 0.5
+      },
+      "marks": [
+        {
+          "type": "sparkle",
+          "x": 540,
+          "y": 820,
+          "size": 95
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "red",
+      "text": "ウソでしょ\n**1番**返して！",
+      "speech": "ウソでしょ1番返して",
+      "seconds": 1.233,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "anger",
+      "speaker": 6,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_haku.png",
+          "x": 540,
+          "y": 690,
+          "w": 1060,
+          "char": true,
+          "enter": "none",
+          "anim": "tremble",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "spiral",
+      "se": {
+        "file": "incorrect1.mp3",
+        "at": 0,
+        "volume": 0.58
+      },
+      "marks": [
+        {
+          "type": "shock",
+          "x": 850,
+          "y": 760,
+          "size": 120
+        },
+        {
+          "type": "wavy",
+          "x": 540,
+          "y": 1040,
+          "size": 110
+        }
+      ],
+      "camera": "shake",
+      "intonation": 1.5,
+      "pitch": 0.04
+    },
+    {
+      "type": "story",
+      "cap": "pink",
+      "text": "お願いよ\n戻してぇ…",
+      "speech": "お願いよ戻してえ",
+      "seconds": 1.033,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 36,
+      "speed": 1.34,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_uruuru.png",
+          "x": 540,
+          "y": 730,
+          "w": 1090,
+          "char": true,
+          "enter": "none",
+          "anim": "shake",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "se": {
+        "file": "stunned1.mp3",
+        "at": 0,
+        "volume": 0.52
+      },
+      "marks": [
+        {
+          "type": "sweat",
+          "x": 840,
+          "y": 780,
+          "size": 95
+        },
+        {
+          "type": "gloomLines",
+          "x": 540,
+          "y": 760,
+          "size": 120
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "green",
+      "text": "交換は**自己責任**\n前へどうぞ",
+      "speech": "交換は自己責任！前へどうぞ",
+      "seconds": 2.433,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 4,
+      "speed": 1.26,
+      "layers": [
+        {
+          "src": "v3_props/seat_sensei_laugh.png",
+          "x": 540,
+          "y": 655,
+          "w": 940,
+          "char": true,
+          "enter": "none",
+          "anim": "nod",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "shuchu",
+      "se": {
+        "file": "ban1.mp3",
+        "at": 0,
+        "volume": 0.56
+      },
+      "marks": [
+        {
+          "type": "glint",
+          "x": 760,
+          "y": 760,
+          "size": 95
+        },
+        {
+          "type": "finger",
+          "x": 840,
+          "y": 1560,
+          "size": 270,
+          "rot": -16
+        }
+      ],
+      "intonation": 1.2
+    },
+    {
+      "type": "story",
+      "cap": "blue",
+      "text": "もう**交換**\n確定でしょ？",
+      "speech": "もう交換確定でしょ",
+      "seconds": 1.333,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "face",
+      "speaker": 7,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_smug_kuji1.png",
+          "x": 540,
+          "y": 670,
+          "w": 1120,
+          "char": true,
+          "enter": "none",
+          "anim": "wobble",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "burstManga",
+      "se": {
+        "file": "shakin1.mp3",
+        "at": 0,
+        "volume": 0.58
+      },
+      "marks": [
+        {
+          "type": "stamp",
+          "text": "自業自得！",
+          "color": "#e8121e",
+          "x": 280,
+          "y": 1460,
+          "size": 76,
+          "rot": -12
+        },
+        {
+          "type": "accent",
+          "x": 540,
+          "y": 780,
+          "size": 500
+        }
+      ],
+      "intonation": 1.25
+    },
+    {
+      "type": "story",
+      "cap": "blue",
+      "text": "譲ってくれ\nマジ**感謝**♪",
+      "speech": "譲ってくれてマジ感謝",
+      "seconds": 1.333,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "face",
+      "speaker": 7,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_smug.png",
+          "x": 540,
+          "y": 670,
+          "w": 1120,
+          "char": true,
+          "enter": "none",
+          "anim": "laugh",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "burstYellow",
+      "se": {
+        "file": "text-impact2.mp3",
+        "at": 0,
+        "volume": 0.58
+      },
+      "marks": [
+        {
+          "type": "glint",
+          "x": 790,
+          "y": 780,
+          "size": 95
+        },
+        {
+          "type": "accent",
+          "x": 540,
+          "y": 780,
+          "size": 500
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "ギャルは前で\n**監視**地獄…",
+      "speech": "ギャルは前で監視地獄",
+      "seconds": 1.5,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_gal_shock.png",
+          "x": 315,
+          "y": 910,
+          "w": 840,
+          "char": true,
+          "enter": "none",
+          "anim": "sink",
+          "srcW": 1080
+        },
+        {
+          "src": "v3_props/seat_sensei_smile.png",
+          "x": 775,
+          "y": 820,
+          "w": 720,
+          "char": true,
+          "enter": "none",
+          "anim": "nod",
+          "srcW": 1080
+        }
+      ],
+      "fx": "gloom",
+      "se": {
+        "file": "chan-chan1.mp3",
+        "at": 0,
+        "volume": 0.48
+      },
+      "marks": [
+        {
+          "type": "gloomLines",
+          "x": 315,
+          "y": 790,
+          "size": 100
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "navy",
+      "text": "俺とハルト\n後ろで**快適**",
+      "speech": "俺とハルト後ろで快適",
+      "seconds": 1.6,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "panL",
+      "speaker": 3,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_laugh.png",
+          "x": 310,
+          "y": 980,
+          "w": 720,
+          "char": true,
+          "enter": "none",
+          "anim": "hop",
+          "srcW": 1080,
+          "speaking": true
+        },
+        {
+          "src": "v3_props/seat_ikemen_laugh.png",
+          "x": 765,
+          "y": 820,
+          "w": 720,
+          "char": true,
+          "enter": "none",
+          "anim": "laugh",
+          "srcW": 1080
+        }
+      ],
+      "fx": "sparkle",
+      "se": {
+        "file": "kira2.mp3",
+        "at": 0,
+        "volume": 0.5
+      },
+      "marks": [
+        {
+          "type": "sparkle",
+          "x": 540,
+          "y": 820,
+          "size": 95
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "cap": "blue",
+      "text": "強奪**17番**\nお似合いだぜ",
+      "speech": "奪った17お似合いだぜ",
+      "seconds": 1.567,
+      "bg": "v3_bg/school_classroom.jpg",
+      "shot": "bust",
+      "speaker": 7,
+      "speed": 1.38,
+      "layers": [
+        {
+          "src": "v3_props/seat_boy_smug_kuji1.png",
+          "x": 540,
+          "y": 700,
+          "w": 1060,
+          "char": true,
+          "enter": "none",
+          "anim": "wobble",
+          "srcW": 1080,
+          "speaking": true
+        }
+      ],
+      "fx": "burstYellow",
+      "se": {
+        "file": "chan-chan2.mp3",
+        "at": 0,
+        "volume": 0.55
+      },
+      "marks": [
+        {
+          "type": "glint",
+          "x": 820,
+          "y": 820,
+          "size": 90
+        },
+        {
+          "type": "stamp",
+          "text": "スカッと！",
+          "color": "#1d3aa6",
+          "x": 280,
+          "y": 1460,
+          "size": 76,
+          "rot": -10
+        }
+      ],
+      "hold": 0.05
+    }
+  ]
+}

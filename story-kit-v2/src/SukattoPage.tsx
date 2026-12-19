@@ -1,8 +1,9 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { CardOverlay } from "./CardOverlay";
 import { Mark, StorySlide } from "./episodes";
 import { motion } from "./StoryPage";
-import { fontFamily } from "./theme";
+import { fontFamily, popFamily } from "./theme";
 
 // 2ch スカッと風（縦型 1080×1920）：上に黒い帯＋金色のタイトル。その下いっぱいに場面。
 // カットの頭でパンチイン、字幕は色文字＋白フチ＋黒フチでポンと出る。人物は白フチで大きく。
@@ -12,9 +13,30 @@ const V2_CAP = 118;
 const W = 1080;
 const H = 1920 - HEAD_S;
 
-const CAP: Record<string, string> = { red: "#e8121e", blue: "#1a4fd6", green: "#12872c", orange: "#f07800", black: "#222222", navy: "#1d3aa6", pink: "#e2307c" };
+const CAP: Record<string, string> = {
+  red: "#e8121e",
+  blue: "#1a4fd6",
+  green: "#12872c",
+  orange: "#f07800",
+  black: "#222222",
+  navy: "#1d3aa6",
+  pink: "#e2307c",
+  purple: "#7e22ce",
+};
+const CAP_GRAD: Record<string, [string, string]> = {
+  red: ["#ff616e", "#c40014"],
+  blue: ["#5ca8ff", "#103ad6"],
+  green: ["#48ef70", "#088628"],
+  orange: ["#ffbe3b", "#d95600"],
+  black: ["#4f5463", "#181a20"],
+  navy: ["#5c88ff", "#12288a"],
+  pink: ["#ff7ac2", "#cf1275"],
+  purple: ["#cf75ff", "#6e15c4"],
+};
 // head: "two"（2 行の帯）のときの帯の高さ。参考動画（2ch おもしろ料理店）に合わせて画面の約 18%
 export const HEAD_TWO = 340;
+// head: "pill"（v3 参考動画・スカッとネコ準拠）：シリーズ発光見出し＋白ピル赤強調題
+export const HEAD_PILL = 350;
 // v2 で動きの計算に使う「30fps 換算のフレーム」（60fps で書き出しても動きの速さは変わらない）
 const F30 = 30;
 
@@ -134,10 +156,95 @@ const Spiral: React.FC<{ frame: number; blue?: boolean }> = ({ frame, blue }) =>
   );
 };
 
+// v3：参考動画（oar3）準拠の黄〜橙〜赤放射＋鋭い黒集中線
+const BurstManga: React.FC<{ frame: number }> = ({ frame }) => {
+  const cx = W / 2;
+  const cy = H * 0.44;
+  const n = 28;
+  const R = 2200;
+  const rot = frame * 0.45;
+  const seed = Math.floor(frame / 2);
+  return (
+    <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+      <defs>
+        <radialGradient id="mangaGrad" cx="50%" cy="44%" r="72%">
+          <stop offset="0%" stopColor="#fff76a" />
+          <stop offset="45%" stopColor="#ff9d1c" />
+          <stop offset="85%" stopColor="#e61515" />
+          <stop offset="100%" stopColor="#8c0009" />
+        </radialGradient>
+      </defs>
+      <rect width={W} height={H} fill="url(#mangaGrad)" />
+      <g transform={`rotate(${rot} ${cx} ${cy})`} opacity={0.45}>
+        {Array.from({ length: n }).map((_, i) => {
+          const a0 = (i / n) * Math.PI * 2;
+          const a1 = ((i + 0.45) / n) * Math.PI * 2;
+          return <polygon key={i} points={`${cx},${cy} ${cx + R * Math.cos(a0)},${cy + R * Math.sin(a0)} ${cx + R * Math.cos(a1)},${cy + R * Math.sin(a1)}`} fill="#fff475" />;
+        })}
+      </g>
+      {Array.from({ length: 84 }).map((_, i) => {
+        const a = (i / 84) * Math.PI * 2 + (random(`bm${seed}-${i}`) - 0.5) * 0.035;
+        const r0 = 360 + random(`bmr${seed}-${i}`) * 240;
+        const wid = 0.004 + random(`bmw${seed}-${i}`) * 0.009;
+        return (
+          <polygon
+            key={`k${i}`}
+            points={`${cx + r0 * Math.cos(a)},${cy + r0 * 1.25 * Math.sin(a)} ${cx + 1600 * Math.cos(a - wid)},${cy + 1600 * Math.sin(a - wid)} ${cx + 1600 * Math.cos(a + wid)},${cy + 1600 * Math.sin(a + wid)}`}
+            fill="#141414"
+            opacity={0.82}
+          />
+        );
+      })}
+    </svg>
+  );
+};
+
+// v3：ミステリー・ゾッと系の冷暗ビネット
+const DarkVignette: React.FC<{ frame: number }> = ({ frame }) => (
+  <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+    <defs>
+      <radialGradient id="dvg" cx="50%" cy="44%" r="72%">
+        <stop offset="10%" stopColor="#1f2942" stopOpacity={0.35} />
+        <stop offset="65%" stopColor="#0e1426" stopOpacity={0.76} />
+        <stop offset="100%" stopColor="#04060d" stopOpacity={0.94} />
+      </radialGradient>
+    </defs>
+    <rect width={W} height={H} fill="url(#dvg)" />
+    {Array.from({ length: 14 }).map((_, i) => {
+      const x = random(`dvx${i}`) * W;
+      const y = ((random(`dvy${i}`) * H - frame * (2 + random(`dvs${i}`) * 2)) % H + H) % H;
+      return <circle key={i} cx={x} cy={y} r={3 + random(`dvr${i}`) * 4} fill="#90b8ff" opacity={0.18 + 0.12 * Math.sin(frame * 0.15 + i)} />;
+    })}
+  </svg>
+);
+
+// v3：感動・温もり系のソフトボケ光彩
+const WarmGlow: React.FC<{ frame: number }> = ({ frame }) => (
+  <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+    <defs>
+      <radialGradient id="wg" cx="50%" cy="40%" r="75%">
+        <stop offset="0%" stopColor="#fff9ec" stopOpacity={0.72} />
+        <stop offset="60%" stopColor="#ffe5bc" stopOpacity={0.45} />
+        <stop offset="100%" stopColor="#ffcb8f" stopOpacity={0.62} />
+      </radialGradient>
+    </defs>
+    <rect width={W} height={H} fill="url(#wg)" />
+    {Array.from({ length: 14 }).map((_, i) => {
+      const x = random(`wgx${i}`) * W;
+      const y = ((random(`wgy${i}`) * H - frame * (1.8 + random(`wgs${i}`) * 2)) % H + H) % H;
+      const r = 18 + random(`wgr${i}`) * 34;
+      return <circle key={i} cx={x} cy={y} r={r} fill="#fff7d6" opacity={0.32 + 0.18 * Math.sin(frame * 0.12 + i)} />;
+    })}
+  </svg>
+);
+
 const Fx: React.FC<{ fx: StorySlide["fx"]; color?: string; frame: number }> = ({ fx, color, frame }) => {
   if (fx === "shuchu") return <Shuchu frame={frame} color={color ?? "#ffffff"} />;
   if (fx === "burstRed") return <Rays frame={frame} colors={["#e60012", "#ff5a3c"]} edge="#5a0000" />;
   if (fx === "burstYellow") return <Rays frame={frame} colors={["#ffd400", "#ffae00"]} edge="#c05a00" />;
+  if (fx === "burstManga") return <BurstManga frame={frame} />;
+  if (fx === "darkVignette") return <DarkVignette frame={frame} />;
+  if (fx === "warmGlow") return <WarmGlow frame={frame} />;
   if (fx === "gloom") return <Gloom frame={frame} />;
   if (fx === "sparkle") return <Sparkle frame={frame} />;
   if (fx === "spiral" || fx === "spiralBlue") return <Spiral frame={frame} blue={fx === "spiralBlue"} />;
@@ -353,6 +460,94 @@ const MarkView: React.FC<{ m: Mark; frame: number; fps: number; ready?: boolean;
         ))}
       </g>
     );
+  } else if (m.type === "glint") {
+    // v3：参考動画（oardefault/oar3）の金色4芒星キラッ光彩
+    const pulse = 0.85 + 0.25 * Math.sin(f * 0.45);
+    const rot = (m.rot ?? 12) + Math.sin(f * 0.18) * 8;
+    inner = (
+      <g transform={`rotate(${rot}) scale(${pulse})`}>
+        <circle cx={0} cy={0} r={z * 0.55} fill="#ffe854" opacity={0.28} />
+        <path d={star(0, 0, z * 0.85)} fill="#fff685" stroke="#ffffff" strokeWidth={4} />
+        <path d={star(0, 0, z * 0.52)} fill="#ffffff" />
+      </g>
+    );
+  } else if (m.type === "shockWedges") {
+    // v3：参考動画（oar2）の頭周囲の鋭角黄色ショック線
+    const k = Math.floor(f / 5) % 2 === 0 ? 1 : 0.84;
+    const wedge = (ang: number, dx: number, dy: number, i: number) => (
+      <polygon
+        key={i}
+        points={`${-z * 0.09},0 ${z * 0.09},0 0,${-z * 0.85 * k}`}
+        transform={`translate(${dx}, ${dy}) rotate(${ang})`}
+        fill="#ffe600"
+        stroke="#1b1b1b"
+        strokeWidth={6}
+        strokeLinejoin="round"
+      />
+    );
+    inner = (
+      <g>
+        {wedge(-52, -z * 0.95, z * 0.15, 0)}
+        {wedge(-26, -z * 0.55, -z * 0.15, 1)}
+        {wedge(0, 0, -z * 0.28, 2)}
+        {wedge(26, z * 0.55, -z * 0.15, 3)}
+        {wedge(52, z * 0.95, z * 0.15, 4)}
+      </g>
+    );
+    s = 1;
+  } else if (m.type === "gloomMask") {
+    // v3：参考動画（oardefault）の額にかかる暗いガーン影グラデーション
+    const w = z * 1.45;
+    const h = z * 0.72;
+    const gid = `gm_${Math.round(m.x)}_${Math.round(m.y)}`;
+    inner = (
+      <g opacity={0.86}>
+        <defs>
+          <linearGradient id={gid} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#1b1538" stopOpacity={0.95} />
+            <stop offset="65%" stopColor="#2c224f" stopOpacity={0.8} />
+            <stop offset="100%" stopColor="#2c224f" stopOpacity={0} />
+          </linearGradient>
+        </defs>
+        <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={w * 0.18} fill={`url(#${gid})`} />
+        {[-0.36, -0.22, -0.08, 0.08, 0.22, 0.36].map((kx, i) => (
+          <line key={i} x1={w * kx} y1={-h * 0.42} x2={w * kx} y2={h * 0.25} stroke="#0f0b24" strokeWidth={5} strokeLinecap="round" opacity={0.55} />
+        ))}
+      </g>
+    );
+    s = 1;
+  } else if (m.type === "stamp") {
+    // v3：決めの一言・論破スタンプ（ドスンと押し出す）
+    const p = Math.min(1, f / 6);
+    const sc = p < 0.7 ? 1.8 - (p / 0.7) * 0.88 : 0.92 + ((p - 0.7) / 0.3) * 0.08;
+    const col = m.color ?? "#e8121e";
+    const label = m.text ?? "論破！";
+    const bw = Math.max(240, label.length * z * 0.95 + 64);
+    const bh = z * 1.45;
+    inner = (
+      <g transform={`rotate(${m.rot ?? -12}) scale(${sc})`}>
+        <rect x={-bw / 2} y={-bh / 2} width={bw} height={bh} rx={18} fill="rgba(255,255,255,0.92)" stroke={col} strokeWidth={12} />
+        <rect x={-bw / 2 + 12} y={-bh / 2 + 12} width={bw - 24} height={bh - 24} rx={10} fill="none" stroke={col} strokeWidth={4} />
+        <text x={0} y={z * 0.36} textAnchor="middle" fontFamily={popFamily} fontWeight={900} fontSize={z} fill={col}>
+          {label}
+        </text>
+      </g>
+    );
+    s = 1;
+  } else if (m.type === "finger") {
+    // v3：参考動画（oar3）の手前から突き出す太線コミカル指差しハンド
+    inner = (
+      <g transform={`scale(${z / 260}) rotate(${m.rot ?? -18})`}>
+        <path
+          d="M -70,120 C -90,90 -90,30 -60,-10 L -150,-10 C -175,-10 -175,-48 -150,-48 L -40,-54 L -35,-175 C -35,-205 15,-205 15,-175 L 22,-55 C 55,-58 80,-40 80,-10 C 102,-2 110,25 98,48 C 110,72 95,105 68,118 L 45,145 L -55,145 Z"
+          fill="#f7d2ae"
+          stroke="#1b1b1b"
+          strokeWidth={14}
+          strokeLinejoin="round"
+        />
+        <path d="M 18,-35 Q 52,-32 68,-12 M 22,8 Q 62,12 82,36 M 20,52 Q 58,56 72,82" fill="none" stroke="#1b1b1b" strokeWidth={9} strokeLinecap="round" />
+      </g>
+    );
   }
   return (
     <g transform={`translate(${m.x}, ${m.y - head}) scale(${s})`} style={{ filter: "drop-shadow(0 4px 6px rgba(0,0,0,0.3))" }}>
@@ -368,6 +563,80 @@ const OUTLINE = [
   "drop-shadow(0 -5px 0 #fff)",
   "drop-shadow(0 10px 14px rgba(0,0,0,0.28))",
 ].join(" ");
+const CLEAN_SHADOW = "drop-shadow(0 8px 8px rgba(0,0,0,0.32))";
+
+// v3：参考動画（スカッとネコ）準拠の帯＝黒帯＋強力発光シリーズ名＋白角丸ピル（黒字＋赤強調）
+export const SukattoTitlePill: React.FC<{ series: string; text: string; accent?: string; glow?: string }> = ({
+  series,
+  text,
+  accent,
+  glow = "rgba(255, 208, 45, 0.92)",
+}) => {
+  const s1 = Math.min(126, Math.floor(1010 / Math.max(1, series.length)));
+  const fullLen = text.length + (accent?.length ?? 0);
+  const s2 = Math.min(66, Math.floor(920 / Math.max(1, fullLen)));
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: HEAD_PILL, background: "#000", zIndex: 10 }}>
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          right: 0,
+          top: 28,
+          height: 162,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+        }}
+      >
+        <div style={{ position: "relative", fontFamily: popFamily, fontWeight: 900, fontSize: s1, letterSpacing: "0.03em", lineHeight: 1.04, whiteSpace: "nowrap" }}>
+          <div
+            style={{
+              position: "absolute",
+              inset: 0,
+              color: "#1e1200",
+              WebkitTextStroke: `${Math.round(s1 * 0.2)}px #1e1200`,
+              textShadow: `0 0 22px ${glow}, 0 0 10px ${glow}, 0 4px 10px rgba(0,0,0,0.9)`,
+            }}
+          >
+            {series}
+          </div>
+          <div
+            style={{
+              position: "relative",
+              background: "linear-gradient(180deg, #ffffff 0%, #fffbe0 55%, #ffe67a 100%)",
+              WebkitBackgroundClip: "text",
+              backgroundClip: "text",
+              color: "transparent",
+            }}
+          >
+            {series}
+          </div>
+        </div>
+      </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 204, display: "flex", justifyContent: "center" }}>
+        <div
+          style={{
+            background: "#ffffff",
+            borderRadius: 18,
+            padding: "15px 34px 17px",
+            maxWidth: 990,
+            boxShadow: "0 6px 18px rgba(0,0,0,0.45)",
+            fontFamily,
+            fontWeight: 900,
+            fontSize: s2,
+            lineHeight: 1.08,
+            letterSpacing: "0.02em",
+            whiteSpace: "nowrap",
+          }}
+        >
+          <span style={{ color: "#141414" }}>{text}</span>
+          {accent ? <span style={{ color: "#d60016" }}>{accent}</span> : null}
+        </div>
+      </div>
+    </div>
+  );
+};
 
 // 2 行の帯：1 行目＝シリーズ名（金）、2 行目＝話の題（白＋黒フチ＋黄色の光）
 export const SukattoTitle2: React.FC<{ series: string; text: string }> = ({ series, text }) => {
@@ -506,7 +775,54 @@ const jiwatto = (slide: StorySlide, index: number, frame: number, dur: number) =
   return { scale: Math.max(1, scale), x, y, rot };
 };
 
-export const SukattoPage: React.FC<{ slide: StorySlide; v2?: boolean; index?: number; head?: number; capMode?: "outline"; cam?: "jiwatto" }> = ({ slide, v2 = false, index = 0, head = HEAD_S, capMode, cam }) => {
+const stripAccent = (t: string) => t.replace(/\*\*/g, "");
+
+const renderPlainLines = (text: string) =>
+  text.split("\n").map((line, li) => <div key={li}>{line}</div>);
+
+const renderPopFillLines = (text: string, grad: [string, string], accentColor = "#ffe600") => {
+  const lines = text.split("\n");
+  return lines.map((line, li) => {
+    const parts = line.split(/(\*\*[^*]+\*\*)/g).filter(Boolean);
+    return (
+      <div key={li}>
+        {parts.map((part, pi) => {
+          const isAccent = part.startsWith("**") && part.endsWith("**") && part.length > 4;
+          const label = isAccent ? part.slice(2, -2) : part;
+          return (
+            <span
+              key={pi}
+              style={
+                isAccent
+                  ? {
+                      color: accentColor,
+                    }
+                  : {
+                      background: `linear-gradient(180deg, ${grad[0]} 0%, ${grad[1]} 100%)`,
+                      WebkitBackgroundClip: "text",
+                      backgroundClip: "text",
+                      color: "transparent",
+                    }
+              }
+            >
+              {label}
+            </span>
+          );
+        })}
+      </div>
+    );
+  });
+};
+
+export const SukattoPage: React.FC<{
+  slide: StorySlide;
+  v2?: boolean;
+  index?: number;
+  head?: number;
+  capMode?: "outline" | "pop";
+  charStyle?: "sticker" | "clean";
+  cam?: "jiwatto";
+}> = ({ slide, v2 = false, index = 0, head = HEAD_S, capMode, charStyle = "sticker", cam }) => {
   // 動きはすべて 30fps 換算のフレームで計算する（60fps で書き出しても速さは同じで、なめらかになる）
   const { fps: realFps, durationInFrames: realDur } = useVideoConfig();
   const frame = (useCurrentFrame() * F30) / realFps;
@@ -522,34 +838,62 @@ export const SukattoPage: React.FC<{ slide: StorySlide; v2?: boolean; index?: nu
   if (kb) shake.x += kb.x;
   if (jw) shake.y += jw.y;
 
-  const text = slide.text;
-  const longest = Math.max(...text.split("\n").map((l) => l.length));
-  // v2：字幕は大きく（最大 140px）、画面の上 20〜30% に置く
-  // v2：字幕は大きさ固定（118px・1 行 8 字まで）。9 字以上の行があるときだけ縮む（台本側で行を分けること）
+  const rawText = slide.text;
+  const plainText = stripAccent(rawText);
+  const longest = Math.max(...plainText.split("\n").map((l) => l.length));
+  const isPop = capMode === "pop";
   const outline = v2 && capMode === "outline";
-  // outline（参考動画の字幕）：白い文字＋話し手の色の太いフチ。大きさ固定 104px・1 行 9 字まで（10 字以上の行だけ縮む）
-  const size = slide.textSize ?? (outline ? (longest <= 9 ? 104 : Math.floor(1000 / longest)) : v2 ? (longest <= 8 ? V2_CAP : Math.floor(1010 / Math.max(1, longest))) : Math.min(100, Math.floor(980 / Math.max(1, longest))));
-  const capScale = first ? 1 : frame < 3 ? 0.7 + (frame / 3) * 0.38 : frame < 5 ? 1.08 - ((frame - 3) / 2) * 0.08 : 1;
-  const lines = text.split("\n").length;
-  const capTop = outline ? head + 34 : v2 ? Math.round(1920 * 0.25 - (size * 1.18 * lines) / 2) : HEAD_S + 30;
-  // flash：カットの頭で白く光る（真相・気づきのカット）
+  // pop（v3 参考動画準拠）：極太ポップ体、7字以下108px・9字以下98px（10字以上だけ縮小）
+  const size =
+    slide.textSize ??
+    (isPop
+      ? longest <= 7
+        ? 108
+        : longest <= 9
+          ? 98
+          : Math.floor(940 / Math.max(1, longest))
+      : outline
+        ? longest <= 9
+          ? 104
+          : Math.floor(1000 / longest)
+        : v2
+          ? longest <= 8
+            ? V2_CAP
+            : Math.floor(1010 / Math.max(1, longest))
+          : Math.min(100, Math.floor(980 / Math.max(1, longest))));
+  const capScale = first ? 1 : frame < 3 ? 0.72 + (frame / 3) * 0.36 : frame < 5 ? 1.08 - ((frame - 3) / 2) * 0.08 : 1;
+  const lines = plainText.split("\n").length;
+  const capTop = isPop ? head + 24 : outline ? head + 34 : v2 ? Math.round(1920 * 0.25 - (size * 1.18 * lines) / 2) : HEAD_S + 30;
+  // flash：カットの頭で光る（真相・気づき・衝撃のカット）
   const flash = slide.flash ? Math.max(0, 1 - frame / 9) : 0;
   const capStyle: React.CSSProperties = {
     position: "absolute",
     inset: 0,
-    fontFamily,
+    fontFamily: isPop ? popFamily : fontFamily,
     fontWeight: 900,
     fontSize: size,
-    lineHeight: 1.18,
+    lineHeight: isPop ? 1.14 : 1.18,
     whiteSpace: "pre",
     textAlign: "center",
     paintOrder: "stroke fill",
   };
+  const capKey = slide.cap ?? "blue";
+  const capGrad = CAP_GRAD[capKey] ?? CAP_GRAD.blue;
+  const warmBg = slide.fx === "burstYellow" || slide.fx === "burstManga" || slide.fx === "sparkle" || slide.fx === "warmGlow" || capKey === "orange";
+  const accentColor = slide.capHighlight ?? (warmBg ? "#ff1e38" : "#ffe600");
 
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <AbsoluteFill style={{ top: head, overflow: "hidden" }}>
-        <div style={{ position: "absolute", inset: 0, transform: `translate(${shake.x}px, ${shake.y}px) scale(${punch}) rotate(${jw ? jw.rot : 0}deg)`, transformOrigin: (slide as { focus?: [number, number] }).focus ? `${(slide as { focus: [number, number] }).focus[0] * 100}% ${(slide as { focus: [number, number] }).focus[1] * 100}%` : "50% 45%", filter: slide.past ? "sepia(0.75) brightness(0.95)" : undefined }}>
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            transform: `translate(${shake.x}px, ${shake.y}px) scale(${punch}) rotate(${jw ? jw.rot : 0}deg)`,
+            transformOrigin: (slide as { focus?: [number, number] }).focus ? `${(slide as { focus: [number, number] }).focus[0] * 100}% ${(slide as { focus: [number, number] }).focus[1] * 100}%` : "50% 45%",
+            filter: slide.past ? "sepia(0.75) brightness(0.95)" : undefined,
+          }}
+        >
           {slide.bg ? (
             <Img src={staticFile(`story/${slide.bg}`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: slide.bgBlur ? "blur(6px)" : undefined }} />
           ) : (
@@ -557,11 +901,14 @@ export const SukattoPage: React.FC<{ slide: StorySlide; v2?: boolean; index?: nu
           )}
           <Fx fx={slide.fx} color={slide.fxColor} frame={frame} />
           {(slide.layers ?? []).map((l, i) => {
-            // v2 の最初のカット：0 フレーム目から人物が出そろった完成画面（出方のアニメなし）
+            // v2/v3 の最初のカット：0 フレーム目から人物が出そろった完成画面（出方のアニメなし）
             let f = frame - fps * (l.at ?? 0);
             if (first && !l.at) l = { ...l, enter: "none" };
-            // v2：ぽよん（pop）は小さすぎるコマを飛ばし、6 割の大きさから出す（カットの頭が空っぽに見えないように）
+            // ぽよん（pop）は小さすぎるコマを飛ばし、6 割の大きさから出す（カットの頭が空っぽに見えないように）
             if (v2 && (l.enter ?? "pop") === "pop" && f >= 0) f += 4;
+            const useClean = charStyle === "clean" ? l.outline !== true : l.outline === false;
+            const speakBounce = l.speaking && f >= 0 ? Math.abs(Math.sin(f * 0.52)) * 7 : 0;
+            const speakScale = l.speaking && f >= 0 ? 1 + 0.014 * Math.abs(Math.sin(f * 0.52)) : 1;
             return (
               <div key={i} style={{ position: "absolute", left: l.x - l.w / 2, top: l.y - head, width: l.w }}>
                 <Img
@@ -570,44 +917,72 @@ export const SukattoPage: React.FC<{ slide: StorySlide; v2?: boolean; index?: nu
                     display: "block",
                     width: "100%",
                     transformOrigin: "50% 100%",
-                    transform: `${motion(l, f)} ${l.flip ? "scaleX(-1)" : ""} rotate(${l.rot ?? 0}deg)`,
+                    transform: `translateY(${-speakBounce}px) scale(${speakScale}) ${motion(l, f)} ${l.flip ? "scaleX(-1)" : ""} rotate(${l.rot ?? 0}deg)`,
                     opacity: f >= 0 ? ((l.enter ?? "pop") === "fade" ? Math.min(1, f / 8) : 1) : 0,
-                    filter: l.outline === false ? "drop-shadow(0 8px 12px rgba(0,0,0,0.25))" : OUTLINE,
+                    filter: useClean ? CLEAN_SHADOW : OUTLINE,
                   }}
                 />
               </div>
             );
           })}
-          <svg width={W} height={H} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+          {slide.card ? <CardOverlay card={slide.card} frame={frame} head={head} first={first} /> : null}
+          <svg width={W} height={H} style={{ position: "absolute", inset: 0, overflow: "visible", zIndex: 6 }}>
             {(slide.marks ?? []).map((m, i) => (
               <MarkView key={i} m={m} frame={frame} fps={fps} ready={first} head={head} />
             ))}
           </svg>
         </div>
       </AbsoluteFill>
-      {flash > 0 ? <AbsoluteFill style={{ top: head, background: "#fff", opacity: flash }} /> : null}
-      {/* 字幕：outline＝白フチ（外）→ 色フチ → 白い文字。それ以外＝黒フチ → 白フチ → 色文字 */}
-      <div style={{ position: "absolute", left: 20, right: 20, top: capTop, height: size * 3.6, transform: `scale(${capScale})`, transformOrigin: "50% 30%" }}>
-        {outline ? (
+      {flash > 0 ? <AbsoluteFill style={{ top: head, background: slide.flashColor ?? "#fff", opacity: flash }} /> : null}
+      {/* 字幕：pop＝黒外縁 → 白中縁 → 話者グラデ塗り、outline＝白外縁 → 色中縁 → 白文字、従来＝黒外縁 → 白中縁 → 色文字 */}
+      <div style={{ position: "absolute", left: 20, right: 20, top: capTop, height: size * 3.8, transform: `scale(${capScale})`, transformOrigin: "50% 30%", zIndex: 8 }}>
+        {isPop ? (
           <>
-            <div style={{ ...capStyle, color: "#fff", WebkitTextStroke: `${Math.round(size * (cam ? 0.34 : 0.42))}px #ffffff`, filter: "drop-shadow(0 5px 6px rgba(0,0,0,0.45))" }}>{text}</div>
-            <div style={{ ...capStyle, color: CAP[slide.cap ?? "navy"], WebkitTextStroke: `${Math.round(size * (cam ? 0.2 : 0.26))}px ${CAP[slide.cap ?? "navy"]}` }}>{text}</div>
-            <div style={{ ...capStyle, color: "#fff" }}>{text}</div>
+            <div style={{ ...capStyle, color: "#0b0b0b", WebkitTextStroke: `${Math.round(size * 0.36)}px #0b0b0b`, textShadow: "0 6px 10px rgba(0,0,0,0.72)" }}>{renderPlainLines(plainText)}</div>
+            <div style={{ ...capStyle, color: "#ffffff", WebkitTextStroke: `${Math.round(size * 0.21)}px #ffffff` }}>{renderPlainLines(plainText)}</div>
+            <div style={{ ...capStyle }}>{renderPopFillLines(rawText, capGrad, accentColor)}</div>
+          </>
+        ) : outline ? (
+          <>
+            <div style={{ ...capStyle, color: "#fff", WebkitTextStroke: `${Math.round(size * (cam ? 0.34 : 0.42))}px #ffffff`, filter: "drop-shadow(0 5px 6px rgba(0,0,0,0.45))" }}>{plainText}</div>
+            <div style={{ ...capStyle, color: CAP[slide.cap ?? "navy"], WebkitTextStroke: `${Math.round(size * (cam ? 0.2 : 0.26))}px ${CAP[slide.cap ?? "navy"]}` }}>{plainText}</div>
+            <div style={{ ...capStyle, color: "#fff" }}>{plainText}</div>
           </>
         ) : (
           <>
-            <div style={{ ...capStyle, color: "#1b1b1b", WebkitTextStroke: `${Math.round(size * (v2 ? 0.38 : 0.34))}px #1b1b1b`, filter: "drop-shadow(0 6px 8px rgba(0,0,0,0.35))" }}>{text}</div>
-            <div style={{ ...capStyle, color: "#fff", WebkitTextStroke: `${Math.round(size * 0.22)}px #ffffff` }}>{text}</div>
-            <div style={{ ...capStyle, color: CAP[slide.cap ?? "red"] }}>{text}</div>
+            <div style={{ ...capStyle, color: "#1b1b1b", WebkitTextStroke: `${Math.round(size * (v2 ? 0.38 : 0.34))}px #1b1b1b`, filter: "drop-shadow(0 6px 8px rgba(0,0,0,0.35))" }}>{plainText}</div>
+            <div style={{ ...capStyle, color: "#fff", WebkitTextStroke: `${Math.round(size * 0.22)}px #ffffff` }}>{plainText}</div>
+            <div style={{ ...capStyle, color: CAP[slide.cap ?? "red"] }}>{plainText}</div>
           </>
         )}
       </div>
       {/* 話し手の名札（字幕の左上） */}
       {v2 && slide.who ? (
-        <div style={{ position: "absolute", left: 36, top: capTop - 100, transform: `scale(${capScale})`, transformOrigin: "0% 100%", background: CAP[slide.cap ?? "red"], color: "#fff", fontFamily, fontWeight: 900, fontSize: 60, lineHeight: 1, padding: "10px 24px 12px", borderRadius: 16, border: "5px solid #fff", boxShadow: "0 4px 0 #1b1b1b, 0 6px 10px rgba(0,0,0,0.35)", letterSpacing: "0.04em" }}>
+        <div
+          style={{
+            position: "absolute",
+            left: 36,
+            top: capTop - 100,
+            transform: `scale(${capScale})`,
+            transformOrigin: "0% 100%",
+            background: CAP[slide.cap ?? "red"],
+            color: "#fff",
+            fontFamily,
+            fontWeight: 900,
+            fontSize: 60,
+            lineHeight: 1,
+            padding: "10px 24px 12px",
+            borderRadius: 16,
+            border: "5px solid #fff",
+            boxShadow: "0 4px 0 #1b1b1b, 0 6px 10px rgba(0,0,0,0.35)",
+            letterSpacing: "0.04em",
+            zIndex: 9,
+          }}
+        >
           {slide.who}
         </div>
       ) : null}
     </AbsoluteFill>
   );
 };
+

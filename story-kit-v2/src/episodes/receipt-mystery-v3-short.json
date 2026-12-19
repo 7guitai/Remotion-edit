@@ -1,0 +1,1575 @@
+{
+ "id": "receipt-mystery-v3-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "pill",
+ "capStyle": "pop",
+ "charStyle": "clean",
+ "camera": "jiwatto",
+ "storyTitle": [
+  "ゾッとする実話",
+  "深夜コンビニの"
+ ],
+ "headAccent": "長いレシート…",
+ "headGlow": "rgba(70, 175, 255, 0.92)",
+ "title": "【意味怖】深夜コンビニでパン1個だけ買ったのに店員が長いレシートを渡して「家で1人で見て」→交番の前で裏返した瞬間凍りついた理由… #意味怖 #ゾッとする話 #shorts",
+ "voice": {
+  "speaker": 3,
+  "speed": 1.25,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん",
+  "青山龍星"
+ ],
+ "bgm": {
+  "file": "v3_toshi_densetsu.mp3",
+  "title": "都市伝説",
+  "credit": "shimtone",
+  "opentracks": 7809,
+  "page": "https://opentracks.com/bgm/detail/7809"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "rec_girl",
+  "type": "teen-girl",
+  "others": [
+   "rec_clerk",
+   "rec_cop"
+  ],
+  "firstFrame": "scene",
+  "thumbAt": 34.0,
+  "generated": [
+   "v3_bg/konbini_night.jpg",
+   "v3_bg/koban_night.jpg"
+  ],
+  "irasutoyaCount": 13
+ },
+ "thumb": {
+  "style": "vs",
+  "other": "v3_props/rec_clerk_eerie.png",
+  "hero": "v3_props/rec_girl_shock.png",
+  "prop": "v3_props/rec_receipt_prop.png",
+  "quote": "絶対に…\n1人で見てください",
+  "hook": "レシートの裏を見た瞬間、凍りついた…",
+  "label": "深夜コンビニの恐怖",
+  "bg": "navy"
+ },
+ "description": "午前1時の深夜コンビニでパンとお茶だけ買ったのに、無言の店員が渡してきたのは40cmもの長いレシート。「家で1人で見て」の不気味な言葉に震えながら帰り、交番の明かりの下で裏返した瞬間——。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "意味怖",
+  "ゾッとする話",
+  "ゾッとする実話",
+  "コンビニ",
+  "ミステリー",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "purple",
+   "text": "これ…絶対に\n**1人で**見てね",
+   "speech": "これぜったいひとりでみてね",
+   "seconds": 1.3,
+   "speaker": 86,
+   "speed": 1.07,
+   "layers": [
+    {
+     "src": "v3_props/rec_clerk_eerie_receipt.png",
+     "x": 315,
+     "y": 900,
+     "w": 660,
+     "srcW": 900,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none",
+     "speaking": true
+    },
+    {
+     "src": "v3_props/rec_girl_surprise.png",
+     "x": 770,
+     "y": 915,
+     "w": 660,
+     "srcW": 900,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none"
+    }
+   ],
+   "shot": "hook",
+   "bg": "v3_bg/konbini_night.jpg",
+   "fx": "darkVignette",
+   "marks": [
+    {
+     "type": "gloomMask",
+     "x": 315,
+     "y": 1025,
+     "size": 150
+    },
+    {
+     "type": "glint",
+     "x": 525,
+     "y": 1270,
+     "size": 80
+    }
+   ],
+   "se": {
+    "file": "fear1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   "pitch": -0.02
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "深夜1時の\nコンビニ",
+   "speech": "しんやいちじのコンビニ",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_smile.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "bob",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/konbini_night.jpg",
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "パンとお茶\n1個ずつ",
+   "speech": "パンとおちゃいっこずつ",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_melonpan_tea.png",
+     "x": 540,
+     "y": 960,
+     "w": 800,
+     "srcW": 920,
+     "char": false,
+     "anim": "float",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/konbini_night.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "tin1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "310円\nですよね",
+   "speech": "さんびゃくじゅうえんですよね",
+   "seconds": 1.3,
+   "speaker": 2,
+   "speed": 1.1,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_smile.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/konbini_night.jpg"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店員は無言で\nレジを打つ",
+   "speech": "むごんでレジをうつ",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_clerk_ominous.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/konbini_night.jpg",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 540,
+     "y": 910,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "anxiety-piano1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "出たのは\n**40cm**の紙",
+   "speech": "よんじっせんちのかみ",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_receipt_prop.png",
+     "x": 540,
+     "y": 740,
+     "w": 480,
+     "srcW": 900,
+     "char": false,
+     "anim": "stretch",
+     "enter": "pop"
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/konbini_night.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "question",
+     "x": 830,
+     "y": 820,
+     "size": 115
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "パン1個で\n長すぎ…",
+   "speech": "パンいっこでながすぎ",
+   "seconds": 1.3,
+   "speaker": 2,
+   "speed": 1.1,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_with_receipt.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "sway",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/konbini_night.jpg",
+   "marks": [
+    {
+     "type": "question",
+     "x": 250,
+     "y": 920,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店員の目が\n暗く光る",
+   "speech": "てんいんのめがひかる",
+   "seconds": 1.3,
+   "speaker": 22,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_clerk_eerie.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none"
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/konbini_night.jpg",
+   "fx": "darkVignette",
+   "marks": [
+    {
+     "type": "gloomMask",
+     "x": 540,
+     "y": 1030,
+     "size": 195
+    },
+    {
+     "type": "glint",
+     "x": 650,
+     "y": 1160,
+     "size": 75
+    }
+   ],
+   "se": {
+    "file": "eye-shine1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "purple",
+   "text": "家で1人で見て\n今は開くな",
+   "speech": "いえでみていまはひらくな",
+   "seconds": 1.3,
+   "speaker": 86,
+   "speed": 1.07,
+   "layers": [
+    {
+     "src": "v3_props/rec_clerk_eerie_receipt.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "lunge",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/konbini_night.jpg",
+   "fx": "darkVignette",
+   "marks": [
+    {
+     "type": "gloomMask",
+     "x": 540,
+     "y": 1030,
+     "size": 195
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   "pitch": -0.02
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "え…何なの\nこれ…",
+   "speech": "なんなのこれ",
+   "seconds": 1.3,
+   "speaker": 37,
+   "speed": 1.1,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_dread.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/konbini_night.jpg",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 800,
+     "y": 980,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "shivering1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "震えながら\n夜道を歩く",
+   "speech": "ふるえてよみちをあるく",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_shock.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/koban_night.jpg",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1220,
+     "size": 100
+    }
+   ],
+   "se": {
+    "file": "approaching-fear1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "背後から\n嫌な気配",
+   "speech": "はいごからいやなけはい",
+   "seconds": 1.3,
+   "speaker": 22,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_stalker_shadow.png",
+     "x": 255,
+     "y": 880,
+     "w": 560,
+     "srcW": 900,
+     "char": true,
+     "anim": "sway",
+     "enter": "none"
+    },
+    {
+     "src": "v3_props/rec_girl_dread.png",
+     "x": 785,
+     "y": 1110,
+     "w": 620,
+     "srcW": 900,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none"
+    }
+   ],
+   "shot": "panL",
+   "bg": "v3_bg/koban_night.jpg",
+   "fx": "darkVignette",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 920,
+     "y": 1220,
+     "size": 85
+    }
+   ],
+   "se": {
+    "file": "fear1.mp3",
+    "at": 0.0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "気のせい…\n早く帰ろう",
+   "speech": "きのせいはやくかえろう",
+   "seconds": 1.3,
+   "speaker": 37,
+   "speed": 1.1,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_dread.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/koban_night.jpg",
+   "marks": [
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1220,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "交番の前で\n立ち止まる",
+   "speech": "こうばんのまえでとまる",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_with_receipt.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/koban_night.jpg",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 240,
+     "y": 930,
+     "size": 105
+    }
+   ],
+   "se": {
+    "file": "clearing1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "やっぱり\n長すぎる…",
+   "speech": "やっぱりながすぎる",
+   "seconds": 1.3,
+   "speaker": 2,
+   "speed": 1.1,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_with_receipt.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/koban_night.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "question",
+     "x": 240,
+     "y": 930,
+     "size": 105
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "光の下で\n広げてみた",
+   "speech": "ひかりのしたでひろげた",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_receipt_prop.png",
+     "x": 540,
+     "y": 740,
+     "w": 490,
+     "srcW": 900,
+     "char": false,
+     "anim": "float",
+     "enter": "none"
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/koban_night.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "glint",
+     "x": 755,
+     "y": 1350,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "message-display1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "一番下に\n**すぐ裏を見ろ**",
+   "speech": "いちばんしたにすぐうらをみろ",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [],
+   "shot": "still",
+   "bg": "v3_bg/koban_night.jpg",
+   "bgBlur": true,
+   "fx": "shuchu",
+   "fxColor": "#3f74e8",
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "card": {
+    "type": "receipt",
+    "store": "ミドリマート深夜店",
+    "date": "01:14",
+    "items": [
+     {
+      "name": "メロンパン",
+      "price": "¥160"
+     },
+     {
+      "name": "緑茶",
+      "price": "¥150"
+     },
+     {
+      "name": "すぐ裏を見ろ",
+      "price": "¥0",
+      "highlight": true
+     }
+    ],
+    "total": "¥310",
+    "x": 540,
+    "y": 1180,
+    "w": 940
+   },
+   "hold": 0.18
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…\n裏を見る？",
+   "speech": "えっうらをみる",
+   "seconds": 1.3,
+   "speaker": 37,
+   "speed": 1.1,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_shock_receipt.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/koban_night.jpg",
+   "bgBlur": true,
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "shockWedges",
+     "x": 540,
+     "y": 870,
+     "size": 190
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "震える手で\n裏返すと",
+   "speech": "ふるえてうらがえすと",
+   "seconds": 1.3,
+   "speaker": 22,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_dread.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none"
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/koban_night.jpg",
+   "bgBlur": true,
+   "fx": "darkVignette",
+   "marks": [
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1200,
+     "size": 100
+    }
+   ],
+   "se": {
+    "file": "drum-roll1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "裏の文字に\n凍りついた",
+   "speech": "うらのもじにこおりついた",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [],
+   "shot": "still",
+   "bg": "v3_bg/koban_night.jpg",
+   "bgBlur": true,
+   "fx": "shuchu",
+   "fxColor": "#ff2233",
+   "se": {
+    "file": "shock3.mp3",
+    "at": 0.0,
+    "volume": 0.65
+   },
+   "flash": true,
+   "flashColor": "#ff2233",
+   "card": {
+    "type": "receipt",
+    "store": "ミドリマート深夜店",
+    "items": [],
+    "backNote": "後ろの黒い男に\n300m つけられてる。\n今すぐ交番に入れ！\n警察は俺が呼んだ",
+    "showBack": true,
+    "stamp": "緊急警告",
+    "x": 540,
+    "y": 1180,
+    "w": 940
+   },
+   "hold": 0.25
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "**300m**も\n後ろに！？",
+   "speech": "さんびゃくメートルもうしろに",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_shock.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none"
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/koban_night.jpg",
+   "bgBlur": true,
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 840,
+     "size": 210
+    }
+   ],
+   "se": {
+    "file": "stunned1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ずっと後ろに\nいたの…",
+   "speech": "ずっとうしろにいたの",
+   "seconds": 1.3,
+   "speaker": 37,
+   "speed": 1.1,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_cry.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/koban_night.jpg",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 790,
+     "y": 980,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "恐る恐る\n振り返ると",
+   "speech": "そっとふりかえると",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_dread.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "shake",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/koban_night.jpg",
+   "fx": "darkVignette",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 240,
+     "y": 920,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "gust1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "暗がりに\n**黒い影**！！",
+   "speech": "くらがりにくろいかげ！",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_stalker_shadow.png",
+     "x": 540,
+     "y": 740,
+     "w": 800,
+     "srcW": 900,
+     "char": true,
+     "anim": "slam",
+     "enter": "none"
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/koban_night.jpg",
+   "fx": "shuchu",
+   "fxColor": "#0e1426",
+   "marks": [
+    {
+     "type": "shockWedges",
+     "x": 540,
+     "y": 790,
+     "size": 210
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.7
+   },
+   "flash": true,
+   "flashColor": "#ff2233"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ひっ…！\n本当にいた！",
+   "speech": "ひっ！ほんとうにいた！",
+   "seconds": 1.3,
+   "speaker": 2,
+   "speed": 1.1,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_shock.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "rage",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "anger",
+   "bg": "v3_bg/koban_night.jpg",
+   "fx": "spiral",
+   "marks": [
+    {
+     "type": "shockWedges",
+     "x": 540,
+     "y": 850,
+     "size": 210
+    },
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1220,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "shock4.mp3",
+    "at": 0.0,
+    "volume": 0.65
+   },
+   "pitch": 0.04,
+   "intonation": 1.4
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その瞬間\n警官が！！",
+   "speech": "そのしゅんかんけいかんが！",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_cop_serious.png",
+     "x": 540,
+     "y": 680,
+     "w": 740,
+     "srcW": 900,
+     "char": true,
+     "anim": "lunge",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/koban_night.jpg",
+   "fx": "shuchu",
+   "fxColor": "#2266ff",
+   "se": {
+    "file": "emergency-alert1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   "flash": true,
+   "flashColor": "#2266ff"
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "**確保だ！**\n動くな！！",
+   "speech": "かくほだ！うごくな！",
+   "seconds": 1.3,
+   "speaker": 81,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "v3_props/rec_cop_serious.png",
+     "x": 540,
+     "y": 645,
+     "w": 880,
+     "srcW": 900,
+     "char": true,
+     "anim": "rage",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "anger",
+   "bg": "v3_bg/koban_night.jpg",
+   "fx": "burstManga",
+   "marks": [
+    {
+     "type": "finger",
+     "x": 860,
+     "y": 1580,
+     "size": 260,
+     "rot": -18
+    },
+    {
+     "type": "glint",
+     "x": 670,
+     "y": 860,
+     "size": 115
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0.0,
+    "volume": 0.7
+   },
+   "flash": true,
+   "flashColor": "#ff2233",
+   "pitch": 0.02,
+   "intonation": 1.35
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "男をその場で\n即確保！",
+   "speech": "おとこをそくかくほ！",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_stalker_shadow.png",
+     "x": 290,
+     "y": 960,
+     "w": 560,
+     "srcW": 900,
+     "char": true,
+     "anim": "sink",
+     "enter": "none"
+    },
+    {
+     "src": "v3_props/rec_cop_serious.png",
+     "x": 780,
+     "y": 720,
+     "w": 690,
+     "srcW": 900,
+     "char": true,
+     "anim": "slam",
+     "enter": "none"
+    }
+   ],
+   "shot": "panR",
+   "bg": "v3_bg/koban_night.jpg",
+   "marks": [
+    {
+     "type": "stamp",
+     "text": "確保！",
+     "color": "#e8121e",
+     "rot": -12,
+     "x": 310,
+     "y": 1020,
+     "size": 68
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.65
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "もう安全\nですよ",
+   "speech": "もうあんぜんですよ",
+   "seconds": 1.3,
+   "speaker": 13,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "v3_props/rec_cop_shirt.png",
+     "x": 310,
+     "y": 700,
+     "w": 670,
+     "srcW": 900,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "speaking": true
+    },
+    {
+     "src": "v3_props/rec_girl_cry.png",
+     "x": 775,
+     "y": 915,
+     "w": 650,
+     "srcW": 900,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/koban_night.jpg",
+   "se": {
+    "file": "correct1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   "pitch": 0.02
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "通報って\nまさか…",
+   "speech": "つうほうってまさか",
+   "seconds": 1.3,
+   "speaker": 2,
+   "speed": 1.1,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_surprise.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "bob",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/koban_night.jpg",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 820,
+     "y": 930,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "kira1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "店員さんが\n呼んだんです",
+   "speech": "てんいんさんがよんだんです",
+   "seconds": 1.3,
+   "speaker": 13,
+   "speed": 1.15,
+   "layers": [
+    {
+     "src": "v3_props/rec_cop_smile.png",
+     "x": 540,
+     "y": 680,
+     "w": 740,
+     "srcW": 900,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/koban_night.jpg",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 790,
+     "y": 820,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "mobile-phone-pickup1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "pitch": 0.02
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "急いで店へ\n戻ると…",
+   "speech": "みせにもどると",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_clerk_warm.png",
+     "x": 310,
+     "y": 900,
+     "w": 660,
+     "srcW": 900,
+     "char": true,
+     "anim": "nod",
+     "enter": "none"
+    },
+    {
+     "src": "v3_props/rec_girl_cry.png",
+     "x": 775,
+     "y": 915,
+     "w": 660,
+     "srcW": 900,
+     "char": true,
+     "anim": "bob",
+     "enter": "none"
+    }
+   ],
+   "shot": "panL",
+   "bg": "v3_bg/konbini_night.jpg",
+   "se": {
+    "file": "clearing1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "なぜあんな\n言い方を…",
+   "speech": "なぜあんないいかたを",
+   "seconds": 1.3,
+   "speaker": 0,
+   "speed": 1.1,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_cry.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/konbini_night.jpg"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "声に出すと\n**犯人にバレる**",
+   "speech": "こえだと、はんにんにバレる",
+   "seconds": 1.3,
+   "speaker": 84,
+   "speed": 1.07,
+   "layers": [
+    {
+     "src": "v3_props/rec_clerk_warm.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/konbini_night.jpg",
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 790,
+     "y": 980,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "flash": true,
+   "pitch": -0.02
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "長い紙なら\n外で気づくかと",
+   "speech": "ながいかみなら、そとできづくかと",
+   "seconds": 1.3,
+   "speaker": 84,
+   "speed": 1.07,
+   "layers": [
+    {
+     "src": "v3_props/rec_clerk_warm.png",
+     "x": 310,
+     "y": 900,
+     "w": 660,
+     "srcW": 900,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "speaking": true
+    },
+    {
+     "src": "v3_props/rec_girl_relieved.png",
+     "x": 775,
+     "y": 915,
+     "w": 660,
+     "srcW": 900,
+     "char": true,
+     "anim": "bob",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/konbini_night.jpg",
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 540,
+     "y": 920,
+     "size": 85
+    }
+   ],
+   "pitch": -0.02
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "怖い芝居も\n守るため…",
+   "speech": "こわいしばいも、まもるため",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_relieved.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "bob",
+     "enter": "none"
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/konbini_night.jpg",
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 820,
+     "y": 960,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "eye-shine1.mp3",
+    "at": 0.0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "purple",
+   "text": "私の**命の\n恩人**だ…！",
+   "speech": "わたしの、いのちのおんじんだ",
+   "seconds": 1.3,
+   "speaker": 0,
+   "speed": 1.3,
+   "layers": [
+    {
+     "src": "v3_props/rec_girl_relieved.png",
+     "x": 540,
+     "y": 865,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/konbini_night.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 250,
+     "y": 940,
+     "size": 95
+    },
+    {
+     "type": "heart",
+     "x": 820,
+     "y": 940,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "気をつけて\n帰ってね",
+   "speech": "きをつけてかえってね",
+   "seconds": 1.3,
+   "speaker": 84,
+   "speed": 1.07,
+   "layers": [
+    {
+     "src": "v3_props/rec_clerk_warm.png",
+     "x": 310,
+     "y": 900,
+     "w": 660,
+     "srcW": 900,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "speaking": true
+    },
+    {
+     "src": "v3_props/rec_girl_smile.png",
+     "x": 775,
+     "y": 915,
+     "w": 660,
+     "srcW": 900,
+     "char": true,
+     "anim": "hop",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/konbini_night.jpg",
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 540,
+     "y": 920,
+     "size": 85
+    }
+   ],
+   "se": {
+    "file": "kira1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   "pitch": -0.02
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "深夜の優しい\nヒーロー",
+   "speech": "しんやのやさしいヒーロー",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.13,
+   "layers": [
+    {
+     "src": "v3_props/rec_clerk_warm.png",
+     "x": 310,
+     "y": 900,
+     "w": 660,
+     "srcW": 900,
+     "char": true,
+     "anim": "bob",
+     "enter": "none"
+    },
+    {
+     "src": "v3_props/rec_girl_smile.png",
+     "x": 775,
+     "y": 915,
+     "w": 660,
+     "srcW": 900,
+     "char": true,
+     "anim": "bob",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/konbini_night.jpg",
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 540,
+     "y": 920,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.0,
+    "volume": 0.45
+   }
+  }
+ ]
+}

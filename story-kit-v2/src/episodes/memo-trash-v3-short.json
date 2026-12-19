@@ -1,0 +1,1557 @@
+{
+ "id": "memo-trash-v3-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "pill",
+ "capStyle": "pop",
+ "charStyle": "clean",
+ "camera": "jiwatto",
+ "storyTitle": [
+  "ちょこっと名言集",
+  "毎朝メモを"
+ ],
+ "headAccent": "捨てる先輩…",
+ "headGlow": "rgba(255, 195, 75, 0.92)",
+ "title": "【感動】毎朝私の引き継ぎメモをゴミ箱に捨てて「もう帰って」と冷たい先輩→机のファイルを見つけた瞬間、涙が止まらなくなった理由… #ちょこっと日和 #感動 #shorts",
+ "voice": {
+  "speaker": 3,
+  "speed": 1.25,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん",
+  "青山龍星"
+ ],
+ "bgm": {
+  "file": "v3_morning.mp3",
+  "title": "Morning",
+  "credit": "しゃろう",
+  "opentracks": 2445,
+  "page": "https://opentracks.com/bgm/detail/2445"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "memo_mom",
+  "type": "mother-30s",
+  "others": [
+   "memo_senpai"
+  ],
+  "firstFrame": "face",
+  "thumbAt": 46.0,
+  "generated": [
+   "v3_bg/office_day.jpg",
+   "v3_bg/office_evening.jpg"
+  ],
+  "irasutoyaCount": 15
+ },
+ "thumb": {
+  "style": "vs",
+  "other": "v3_props/memo_senpai_cold.png",
+  "hero": "v3_props/memo_mom_cry.png",
+  "prop": "v3_props/memo_note_crumpled.png",
+  "quote": "このメモ不要。\n早く帰って。",
+  "hook": "ファイル棚の真実を知った瞬間…",
+  "label": "毎朝メモを捨てる先輩",
+  "bg": "teal"
+ },
+ "description": "16時退社の時短勤務。周りに迷惑をかけたくなくて毎朝ていねいに引き継ぎメモを残していた私。それなのに先輩は目の前でメモをゴミ箱へ捨て「もういい、帰って」と冷たく突き放す。忘れ物を取りに戻った夕方のオフィスで、先輩の机に分厚いファイルを見つけた瞬間――。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "ちょこっと日和",
+  "感動",
+  "泣ける話",
+  "ワーママ",
+  "職場",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "このメモ**不要**。\n早く帰って",
+   "speech": "このメモふよう。早く帰って",
+   "seconds": 1.3,
+   "speaker": 82,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_senpai_cold.png",
+     "x": 540,
+     "y": 640,
+     "w": 960,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "hook",
+   "pitch": -0.02,
+   "intonation": 0.8,
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true,
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 210,
+     "y": 770,
+     "size": 120
+    },
+    {
+     "type": "exclaim",
+     "x": 860,
+     "y": 720,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0.0,
+    "volume": 0.65
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…今\n**捨てた**！？",
+   "speech": "えっ、いますてた！？",
+   "seconds": 1.3,
+   "speaker": 6,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_shock.png",
+     "x": 540,
+     "y": 680,
+     "w": 940,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "shake",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 660,
+     "size": 180
+    },
+    {
+     "type": "sweat",
+     "x": 830,
+     "y": 790,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   },
+   "intonation": 1.35
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "時短勤務の\n私",
+   "speech": "じたんきんむのわたし",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_smile.png",
+     "x": 540,
+     "y": 720,
+     "w": 820,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "nod"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "16時のお迎え\n毎日必死",
+   "speech": "じゅうろくじのおむかえまいにちひっし",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_idea.png",
+     "x": 540,
+     "y": 720,
+     "w": 800,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "bob"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 770,
+     "size": 230
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "引き継ぎメモ\n書きました！",
+   "speech": "ひきつぎメモかきました！",
+   "seconds": 1.3,
+   "speaker": 2,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_laugh.png",
+     "x": 540,
+     "y": 710,
+     "w": 840,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "hop",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 850,
+     "y": 740,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "kira1.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   },
+   "intonation": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "丁寧にメモを\n残すのに",
+   "speech": "ていねいにメモをのこすのに",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_smile.png",
+     "x": 280,
+     "y": 940,
+     "w": 660,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "nod"
+    },
+    {
+     "src": "v3_ir/memo_senpai_think.png",
+     "x": 790,
+     "y": 830,
+     "w": 650,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "none"
+    }
+   ],
+   "shot": "panR",
+   "bg": "v3_bg/office_day.jpg"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌朝 先輩は\n無言で",
+   "speech": "よくあさせんぱいはむごんで",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_senpai_cold.png",
+     "x": 540,
+     "y": 680,
+     "w": 860,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "glint",
+     "x": 760,
+     "y": 770,
+     "size": 85
+    }
+   ],
+   "se": {
+    "file": "eye-shine1.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "**ゴミ箱**へ\n捨ててしまう",
+   "speech": "ゴミばこへすててしまう",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_note_crumpled.png",
+     "x": 540,
+     "y": 770,
+     "w": 720,
+     "char": false,
+     "srcW": 771,
+     "enter": "drop",
+     "anim": "shake",
+     "outline": false
+    }
+   ],
+   "shot": "face",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 850,
+     "y": 740,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "昨日も\n今日も…",
+   "speech": "きのうもきょうも",
+   "seconds": 1.3,
+   "speaker": 2,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_think.png",
+     "x": 540,
+     "y": 720,
+     "w": 820,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "breathe",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 810,
+     "y": 800,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "忙しいのかと\n耐えていた",
+   "speech": "いそがしいのかとたえていた",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_ir/memo_senpai_ponder.png",
+     "x": 540,
+     "y": 700,
+     "w": 820,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 240,
+     "y": 780,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "16時直前\n急な変更",
+   "speech": "じゅうろくじちょくぜんきゅうなへんこう",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_surprise.png",
+     "x": 540,
+     "y": 720,
+     "w": 840,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "shake"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 850,
+     "y": 720,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "warning1.mp3",
+    "at": 0.0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "これだけ\n引き継がせて！",
+   "speech": "これだけひきつがせて！",
+   "seconds": 1.3,
+   "speaker": 6,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_angry.png",
+     "x": 280,
+     "y": 940,
+     "w": 660,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "lunge",
+     "speaking": true
+    },
+    {
+     "src": "v3_props/memo_senpai_cold.png",
+     "x": 790,
+     "y": 830,
+     "w": 650,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "none"
+    }
+   ],
+   "shot": "panL",
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true,
+   "fx": "shuchu",
+   "fxColor": "#1c2d52",
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   "intonation": 1.4
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "もういい\n帰って",
+   "speech": "もういい、かえって",
+   "seconds": 1.3,
+   "speaker": 82,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_senpai_cold.png",
+     "x": 540,
+     "y": 670,
+     "w": 920,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "rage",
+     "speaking": true
+    }
+   ],
+   "shot": "anger",
+   "pitch": -0.02,
+   "intonation": 0.85,
+   "fx": "burstRed",
+   "camera": "shake",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 830,
+     "y": 700,
+     "size": 150
+    },
+    {
+     "type": "zigzag",
+     "x": 540,
+     "y": 710,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0.0,
+    "volume": 0.65
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "私って…\n**戦力外**ですか…",
+   "speech": "わたしってせんりょくがいですか",
+   "seconds": 1.3,
+   "speaker": 6,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_cry.png",
+     "x": 540,
+     "y": 680,
+     "w": 920,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "tremble",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 230,
+     "y": 780,
+     "size": 120
+    },
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1120,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "despair1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   "intonation": 1.1
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "先輩は\n背を向けた",
+   "speech": "せんぱいはせをむけた",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_ir/memo_senpai_think.png",
+     "x": 540,
+     "y": 690,
+     "w": 820,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "泣きながら\n会社を出た",
+   "speech": "なきながらかいしゃをでた",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_gloom.png",
+     "x": 540,
+     "y": 720,
+     "w": 840,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "sink"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "fx": "darkVignette",
+   "se": {
+    "file": "shock3.mp3",
+    "at": 0.0,
+    "volume": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "忘れ物で\n席へ戻る",
+   "speech": "わすれものでせきへもどる",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_surprise.png",
+     "x": 540,
+     "y": 740,
+     "w": 800,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "nod"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_evening.jpg",
+   "se": {
+    "file": "sceneswitch1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "机の上に\n**青いファイル**",
+   "speech": "つくえのうえにあおいファイル",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_binder.png",
+     "x": 540,
+     "y": 700,
+     "w": 740,
+     "char": false,
+     "srcW": 828,
+     "enter": "pop",
+     "anim": "float",
+     "outline": false
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "question",
+     "x": 860,
+     "y": 730,
+     "size": 140
+    }
+   ],
+   "se": {
+    "file": "eye-shine1.mp3",
+    "at": 0.05,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "業務\nマニュアル？",
+   "speech": "ぎょうむマニュアル？",
+   "seconds": 1.3,
+   "speaker": 2,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_surprise.png",
+     "x": 540,
+     "y": 700,
+     "w": 860,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "word",
+     "x": 840,
+     "y": 720,
+     "size": 110,
+     "text": "ハッ！",
+     "rot": 10
+    }
+   ],
+   "intonation": 1.25
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "表紙をそっと\n開くと",
+   "speech": "ひょうしをそっとひらくと",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_binder.png",
+     "x": 540,
+     "y": 680,
+     "w": 800,
+     "char": false,
+     "srcW": 828,
+     "enter": "none",
+     "anim": "stretch",
+     "outline": false
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "flash": true,
+   "marks": [
+    {
+     "type": "glint",
+     "x": 820,
+     "y": 720,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…これ\n**私のメモ**！？",
+   "speech": "えっこれわたしのメモ！？",
+   "seconds": 1.3,
+   "speaker": 2,
+   "speed": 1.22,
+   "layers": [],
+   "shot": "bust",
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "card": {
+    "type": "document",
+    "docType": "manual",
+    "header": "業務改善マニュアル",
+    "subheader": "起案：佐藤（時短）",
+    "lines": [
+     {
+      "label": "01 引継手順",
+      "text": "16時前チェック表（佐藤案）"
+     },
+     {
+      "label": "02 誤記防止",
+      "text": "請求書・納期ダブル確認ルール"
+     },
+     {
+      "label": "03 共有形式",
+      "text": "5分で読める定型連絡メモ"
+     },
+     {
+      "label": "起案者",
+      "text": "佐藤（時短勤務）",
+      "accent": true
+     }
+    ],
+    "x": 540,
+    "y": 1220,
+    "w": 960
+   },
+   "hold": 0.05,
+   "se": {
+    "file": "flash1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   "intonation": 1.35
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "起案者も\n**私の名前**…！",
+   "speech": "きあんしゃもわたしのなまえ！",
+   "seconds": 1.3,
+   "speaker": 2,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_idea.png",
+     "x": 540,
+     "y": 680,
+     "w": 920,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "hop",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "fx": "shuchu",
+   "fxColor": "#ffe17d",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 860,
+     "y": 700,
+     "size": 150
+    }
+   ],
+   "se": {
+    "file": "kira1.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   "intonation": 1.35
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "奥に一枚の\n付箋が",
+   "speech": "おくにいちまいのふせんが",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_binder.png",
+     "x": 540,
+     "y": 700,
+     "w": 740,
+     "char": false,
+     "srcW": 828,
+     "enter": "none",
+     "anim": "float",
+     "outline": false
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 760,
+     "size": 220
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0.0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "手書きだと\n他部署が責める",
+   "speech": "てがきだとたぶしょがせめる",
+   "seconds": 1.3,
+   "speaker": 84,
+   "speed": 1.18,
+   "layers": [],
+   "shot": "bust",
+   "intonation": 1.15,
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "card": {
+    "type": "document",
+    "docType": "memo",
+    "header": "先輩のメモ裏の付箋",
+    "lines": [
+     {
+      "text": "手書きのまま回すと「誰が雑に書いた」と\n他部署が時短を責める。",
+      "accent": true
+     },
+     {
+      "text": "俺が清書して名前ごと本社へ通した。"
+     },
+     {
+      "text": "元の紙は情報漏洩防止で即破棄。"
+     }
+    ],
+    "x": 540,
+    "y": 1220,
+    "w": 960
+   },
+   "se": {
+    "file": "message-display1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "清書し本社へ\n原本は破棄",
+   "speech": "せいしょし、ほんしゃへ。げんぽんははき",
+   "seconds": 1.3,
+   "speaker": 84,
+   "speed": 1.18,
+   "layers": [],
+   "shot": "bust",
+   "intonation": 1.25,
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "card": {
+    "type": "document",
+    "docType": "memo",
+    "header": "先輩のメモ裏の付箋",
+    "lines": [
+     {
+      "text": "手書きのまま回すと「誰が雑に書いた」と\n他部署が時短を責める。"
+     },
+     {
+      "text": "俺が清書して名前ごと本社へ通した。",
+      "accent": true
+     },
+     {
+      "text": "元の紙は情報漏洩防止で即破棄。"
+     }
+    ],
+    "stamp": "本社採用",
+    "x": 540,
+    "y": 1220,
+    "w": 960
+   },
+   "hold": 0.05,
+   "se": {
+    "file": "correct1.mp3",
+    "at": 0.1,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "**守って**\nくれてたの…",
+   "speech": "まもってくれてたの",
+   "seconds": 1.3,
+   "speaker": 0,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_cry.png",
+     "x": 540,
+     "y": 680,
+     "w": 920,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "tremble",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 850,
+     "y": 740,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   "intonation": 1.2
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "そこへ\n先輩が戻る",
+   "speech": "そこへせんぱいがもどる",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_ir/memo_senpai_ponder.png",
+     "x": 540,
+     "y": 700,
+     "w": 820,
+     "char": true,
+     "srcW": 900,
+     "enter": "slideR",
+     "anim": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_evening.jpg",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 820,
+     "y": 720,
+     "size": 130
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "知らずに\nすみません！",
+   "speech": "しらずにすみません！",
+   "seconds": 1.3,
+   "speaker": 0,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_ir/memo_senpai_cry.png",
+     "x": 290,
+     "y": 840,
+     "w": 650,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "none"
+    },
+    {
+     "src": "v3_props/memo_mom_cry.png",
+     "x": 790,
+     "y": 940,
+     "w": 660,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "bow",
+     "speaking": true
+    }
+   ],
+   "shot": "panR",
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 450,
+     "y": 820,
+     "size": 100
+    }
+   ],
+   "intonation": 1.25
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "いや\n悪かったな",
+   "speech": "いや、わるかったな",
+   "seconds": 1.3,
+   "speaker": 84,
+   "speed": 1.12,
+   "layers": [
+    {
+     "src": "v3_ir/memo_senpai_cry.png",
+     "x": 540,
+     "y": 680,
+     "w": 860,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "intonation": 1.25,
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "昔俺も介護時短で\n冷たくされたから…",
+   "speech": "むかしおれもかいごじたんでつめたくされたから",
+   "seconds": 1.3,
+   "speaker": 84,
+   "speed": 1.12,
+   "layers": [
+    {
+     "src": "v3_ir/memo_senpai_think.png",
+     "x": 540,
+     "y": 670,
+     "w": 920,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "breathe",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "intonation": 1.3,
+   "fx": "gloom",
+   "se": {
+    "file": "anxiety-piano1.mp3",
+    "at": 0.0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "工夫は\n否定させない",
+   "speech": "くふうはひていさせない",
+   "seconds": 1.3,
+   "speaker": 84,
+   "speed": 1.12,
+   "layers": [
+    {
+     "src": "v3_ir/memo_senpai_ponder.png",
+     "x": 540,
+     "y": 690,
+     "w": 840,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "intonation": 1.3,
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 760,
+     "size": 230
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "君のメモは\n**職場の宝**だ",
+   "speech": "きみのメモはしょくばのたからだ",
+   "seconds": 1.3,
+   "speaker": 84,
+   "speed": 1.12,
+   "layers": [
+    {
+     "src": "v3_ir/memo_senpai_smile.png",
+     "x": 540,
+     "y": 670,
+     "w": 900,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "intonation": 1.35,
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 790,
+     "y": 740,
+     "size": 100
+    },
+    {
+     "type": "sparkle",
+     "x": 240,
+     "y": 780,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "clearing1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "先輩…\n泣けてきます",
+   "speech": "せんぱい、なけてきます",
+   "seconds": 1.3,
+   "speaker": 0,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_cry.png",
+     "x": 540,
+     "y": 680,
+     "w": 920,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/office_evening.jpg",
+   "bgBlur": true,
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 850,
+     "y": 740,
+     "size": 130
+    }
+   ],
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌朝 先輩が\n来た",
+   "speech": "よくあさせんぱいがきた",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_senpai_binder.png",
+     "x": 540,
+     "y": 680,
+     "w": 820,
+     "char": true,
+     "srcW": 900,
+     "enter": "slideL",
+     "anim": "nod"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "fx": "warmGlow",
+   "se": {
+    "file": "sceneswitch1.mp3",
+    "at": 0.0,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "**本社採用**だ\n胸を張れ",
+   "speech": "ほんしゃさいようだ、むねをはれ",
+   "seconds": 1.3,
+   "speaker": 84,
+   "speed": 1.12,
+   "layers": [
+    {
+     "src": "v3_props/memo_senpai_binder.png",
+     "x": 540,
+     "y": 670,
+     "w": 880,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "intonation": 1.3,
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true,
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 250,
+     "y": 760,
+     "size": 120
+    },
+    {
+     "type": "glint",
+     "x": 820,
+     "y": 740,
+     "size": 105
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "16時\n笑顔の私に",
+   "speech": "じゅうろくじえがおのわたしに",
+   "seconds": 1.3,
+   "speaker": 3,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_smile.png",
+     "x": 540,
+     "y": 690,
+     "w": 880,
+     "char": true,
+     "srcW": 900,
+     "enter": "pop",
+     "anim": "hop"
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true,
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 830,
+     "y": 730,
+     "size": 110
+    },
+    {
+     "type": "sparkle",
+     "x": 230,
+     "y": 800,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "correct1.mp3",
+    "at": 0.0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "佐藤さん、今日も\n**お先にどうぞ**",
+   "speech": "さとうさん、きょうもおさきにどうぞ",
+   "seconds": 1.3,
+   "speaker": 84,
+   "speed": 1.12,
+   "layers": [
+    {
+     "src": "v3_props/memo_senpai_binder.png",
+     "x": 540,
+     "y": 670,
+     "w": 880,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "intonation": 1.3,
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true,
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 860,
+     "y": 740,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "pa1.mp3",
+    "at": 0.05,
+    "volume": 0.45
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "はい！**ありがとう**\nございます！",
+   "speech": "はい！ありがとうございます！",
+   "seconds": 1.3,
+   "speaker": 0,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/memo_mom_blush.png",
+     "x": 540,
+     "y": 690,
+     "w": 900,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "hop",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true,
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "blush",
+     "x": 540,
+     "y": 1110,
+     "size": 160
+    },
+    {
+     "type": "heart",
+     "x": 830,
+     "y": 760,
+     "size": 120
+    },
+    {
+     "type": "sparkle",
+     "x": 240,
+     "y": 780,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   "intonation": 1.35
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "全部 **優しさ**\nだった",
+   "speech": "ぜんぶ、やさしさだった",
+   "seconds": 1.3,
+   "speaker": 1,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/memo_senpai_binder.png",
+     "x": 280,
+     "y": 860,
+     "w": 650,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "nod"
+    },
+    {
+     "src": "v3_props/memo_mom_blush.png",
+     "x": 790,
+     "y": 940,
+     "w": 660,
+     "char": true,
+     "srcW": 900,
+     "enter": "none",
+     "anim": "hop"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "bgBlur": true,
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 540,
+     "y": 760,
+     "size": 130
+    },
+    {
+     "type": "sparkle",
+     "x": 870,
+     "y": 780,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0.15,
+    "volume": 0.4
+   }
+  }
+ ]
+}

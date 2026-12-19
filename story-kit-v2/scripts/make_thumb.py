@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 ROOT = Path(__file__).resolve().parents[1]
 STORY = ROOT / "public" / "story"
 F9 = str(ROOT / "public" / "fonts" / "NotoSansJP-900.ttf")
+POP_FONT = str(ROOT / "public" / "fonts" / "MochiyPopOne-Regular.ttf")
 CAP = {"red": "#e8121e", "blue": "#1a4fd6", "green": "#12872c", "orange": "#f07800", "navy": "#1d3aa6", "pink": "#e2307c", "black": "#222222"}
 BG = {"red": ((255, 70, 60), (200, 0, 20)), "blue": ((90, 150, 255), (20, 50, 170)), "yellow": ((255, 230, 80), (250, 150, 0)), "teal": ((40, 150, 150), (10, 80, 90)), "navy": ((50, 70, 150), (15, 25, 80)), "green": ((60, 150, 70), (15, 80, 30))}
 W, H, BAND = 1080, 1920, 330
@@ -146,8 +147,48 @@ def sticker(im, c, x, y, rim=18):
     im.paste(sh, (x + 14, y + 18), sh); im.paste(wh, (x, y), wh); im.paste(c, (x, y), c)
 
 
+def draw_header(im, ep):
+    d = ImageDraw.Draw(im)
+    head_mode = ep.get("head")
+    if head_mode == "pill":
+        band = 350
+        d.rectangle([0, 0, W, band], fill="black")
+        series = ep.get("storyTitle", ["スカッと迷言集"])[0]
+        title = ep.get("storyTitle", ["", ep["title"]])[1]
+        accent = ep.get("headAccent") or (ep.get("storyTitle", ["", "", ""])[2] if len(ep.get("storyTitle", [])) > 2 else "")
+        s1 = min(124, 1000 // max(1, len(series)))
+        f1 = ImageFont.truetype(POP_FONT, s1)
+        sh = Image.new("L", im.size, 0)
+        ImageDraw.Draw(sh).text((W / 2, 108), series, font=f1, fill=255, anchor="mm", stroke_width=max(6, s1 // 8))
+        glow = sh.filter(ImageFilter.GaussianBlur(18))
+        im.paste(Image.new("RGB", im.size, (255, 210, 45)), (0, 0), glow.point(lambda v: min(255, int(v * 0.95))))
+        d = ImageDraw.Draw(im)
+        d.text((W / 2, 108), series, font=f1, fill="#fffdf0", anchor="mm", stroke_width=max(6, s1 // 8), stroke_fill="#1e1200")
+        full = title + accent
+        s2 = min(64, 900 // max(1, len(full)))
+        f2 = ImageFont.truetype(F9, s2)
+        tw1 = d.textlength(title, font=f2)
+        tw2 = d.textlength(accent, font=f2) if accent else 0
+        pw = min(980, tw1 + tw2 + 72)
+        d.rounded_rectangle([W / 2 - pw / 2, 204, W / 2 + pw / 2, 304], 18, fill="white")
+        x0 = W / 2 - (tw1 + tw2) / 2
+        d.text((x0, 254), title, font=f2, fill="#141414", anchor="lm")
+        if accent:
+            d.text((x0 + tw1, 254), accent, font=f2, fill="#d60016", anchor="lm")
+        return band
+    d.rectangle([0, 0, W, BAND], fill="black")
+    if ep.get("seriesLabel"):
+        f = ImageFont.truetype(F9, 44)
+        tw = d.textlength(ep["seriesLabel"], font=f)
+        d.rounded_rectangle([W / 2 - tw / 2 - 20, 52, W / 2 + tw / 2 + 20, 112], 10, fill="#c8102e")
+        d.text((W / 2, 82), ep["seriesLabel"], font=f, fill="white", anchor="mm")
+    gold_text(im, ep["storyTitle"][-1], 220)
+    return BAND
+
+
 def vs(ep, t, eid):
     """VS型：相手の理不尽な一言（吹き出し）＋相手と怒る主人公の2人＋鍵の物＋続きが気になる一言。"""
+    band = 350 if ep.get("head") == "pill" else BAND
     im = burst(t.get("bg", "red"))
     d = ImageDraw.Draw(im)
     # 相手（左下）と主人公（右・大）
@@ -163,19 +204,23 @@ def vs(ep, t, eid):
     anger(im, 930, H - hero.height + 60, 220)
     # 稲妻（2人の間）
     d.polygon([(560, 980), (470, 1220), (560, 1210), (480, 1460), (680, 1150), (580, 1160), (660, 980)], fill="#ffe600", outline="#111", width=8)
-    # 鍵の物（左上寄り・赤丸と「？」）
+    # 鍵の物（左下・顔にかぶらない大きさ）
     if t.get("prop"):
-        pr = load(t["prop"], w=t.get("propW", 360)).rotate(8, expand=True, resample=Image.BICUBIC)
-        px, py = 60, H - 230 - pr.height
-        sticker(im, pr, px, py, 12)
-        d.ellipse([px - 30, py - 30, px + pr.width + 30, py + pr.height + 30], outline="#e8121e", width=14)
-        f = ImageFont.truetype(F9, 170)
-        d.text((px + pr.width + 10, py - 40), "？", font=f, fill="#ffe600", stroke_width=14, stroke_fill="#111")
+        pw = t.get("propW", 250)
+        pr = load(t["prop"], w=pw)
+        if pr.height > 340:
+            pr = load(t["prop"], h=340)
+        pr = pr.rotate(8, expand=True, resample=Image.BICUBIC)
+        px, py = 36, H - 198 - pr.height
+        sticker(im, pr, px, py, 10)
+        d.ellipse([px - 22, py - 22, px + pr.width + 22, py + pr.height + 22], outline="#e8121e", width=12)
+        f = ImageFont.truetype(F9, 136)
+        d.text((px + pr.width + 4, py - 30), "？", font=f, fill="#ffe600", stroke_width=12, stroke_fill="#111")
     # 吹き出し（相手の一言）
     q = t["quote"].split("\n")
     size = min(150, int(940 / max(len(l) for l in q)))
     f = ImageFont.truetype(F9, size)
-    top = BAND + (110 if t.get("label") else 60)
+    top = band + (110 if t.get("label") else 60)
     bh = int(len(q) * size * 1.2 + 80)
     d.rounded_rectangle([40, top, W - 40, top + bh], 60, fill="white", outline="#111", width=12)
     d.polygon([(220, top + bh - 6), (150, top + bh + 120), (330, top + bh - 6)], fill="white", outline="#111")
@@ -198,30 +243,17 @@ def vs(ep, t, eid):
     if t.get("label"):
         f = ImageFont.truetype(F9, 56)
         tw = d.textlength(t["label"], font=f)
-        d.rounded_rectangle([W / 2 - tw / 2 - 24, BAND + 10, W / 2 + tw / 2 + 24, BAND + 90], 14, fill="#111")
-        d.text((W / 2, BAND + 50), t["label"], font=f, fill="white", anchor="mm")
-    d.rectangle([0, 0, W, BAND], fill="black")
-    if ep.get("seriesLabel"):
-        f = ImageFont.truetype(F9, 44)
-        tw = d.textlength(ep["seriesLabel"], font=f)
-        d.rounded_rectangle([W / 2 - tw / 2 - 20, 52, W / 2 + tw / 2 + 20, 112], 10, fill="#c8102e")
-        d.text((W / 2, 82), ep["seriesLabel"], font=f, fill="white", anchor="mm")
-    gold_text(im, ep["storyTitle"][-1], 220)
+        d.rounded_rectangle([W / 2 - tw / 2 - 24, band + 10, W / 2 + tw / 2 + 24, band + 90], 14, fill="#111")
+        d.text((W / 2, band + 50), t["label"], font=f, fill="white", anchor="mm")
+    draw_header(im, ep)
     out = ROOT / "out" / f"{eid}-thumb.jpg"
     im.convert("RGB").save(out, quality=90)
     print(out)
 
 
 def finish(im, ep, t, eid):
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 0, W, BAND], fill="black")
-    if ep.get("seriesLabel"):
-        f = ImageFont.truetype(F9, 44)
-        tw = d.textlength(ep["seriesLabel"], font=f)
-        d.rounded_rectangle([W / 2 - tw / 2 - 20, 52, W / 2 + tw / 2 + 20, 112], 10, fill="#c8102e")
-        d.text((W / 2, 82), ep["seriesLabel"], font=f, fill="white", anchor="mm")
-    gold_text(im, ep["storyTitle"][-1], 220)
-    caption(im, t["text"], t.get("cap", "red"), BAND + 40)
+    band = draw_header(im, ep)
+    caption(im, t["text"].replace("**", ""), t.get("cap", "red"), band + 36)
     out = ROOT / "out" / f"{eid}-thumb.jpg"
     im.convert("RGB").save(out, quality=90)
     print(out)
@@ -229,3 +261,4 @@ def finish(im, ep, t, eid):
 
 if __name__ == "__main__":
     main(sys.argv[1])
+

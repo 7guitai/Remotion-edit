@@ -56,6 +56,11 @@ import mugonChokottoShort from "./mugon-chokotto-short.json";
 import ayamariChokottoShort from "./ayamari-chokotto-short.json";
 import nukadokoChokottoShort from "./nukadoko-chokotto-short.json";
 import emachanChokottoShort from "./emachan-chokotto-short.json";
+import vipClaimerV3Short from "./vip-claimer-v3-short.json";
+import seatSwapV3Short from "./seat-swap-v3-short.json";
+import receiptMysteryV3Short from "./receipt-mystery-v3-short.json";
+import memoTrashV3Short from "./memo-trash-v3-short.json";
+import noisePlaylistV3Short from "./noise-playlist-v3-short.json";
 
 // enter＝出方（最初の0.4秒）、anim＝そのあとずっと続く動き。どちらも足もと（下の真ん中）を軸に動く
 export type Layer = {
@@ -71,14 +76,34 @@ export type Layer = {
   outline?: boolean; // sukatto 形式：白いフチ（既定 true。物は false にしてもよい）
   srcW?: number; // 元画像の横の画素数（jiwatto カメラはこれ以上に引き伸ばさない。scripts/jiwatto.py が入れる）
   char?: boolean; // 人物（ズーム上限の計算に使う）
+  speaking?: boolean; // v3：話者のみ発話リズムの微バウンス＆強調
 };
 
 // sukatto 形式（2ch スカッと風）だけで使う演出
 export type Mark = {
-  type: "accent" | "anger" | "sweat" | "shock" | "exclaim" | "question" | "sparkle" | "gloomLines" | "blush" | "heart" | "word" | "zigzag" | "wavy" | "spike";
-  text?: string; // word：書き文字（「ハッ！」など）
-  color?: string; // word の色
-  rot?: number; // word の傾き
+  type:
+    | "accent"
+    | "anger"
+    | "sweat"
+    | "shock"
+    | "exclaim"
+    | "question"
+    | "sparkle"
+    | "gloomLines"
+    | "blush"
+    | "heart"
+    | "word"
+    | "zigzag"
+    | "wavy"
+    | "spike"
+    | "glint"
+    | "shockWedges"
+    | "gloomMask"
+    | "stamp"
+    | "finger";
+  text?: string; // word / stamp：書き文字（「ハッ！」「論破！」など）
+  color?: string; // word / stamp の色
+  rot?: number; // word / stamp / finger の傾き
   x: number;
   y: number;
   size: number;
@@ -86,9 +111,71 @@ export type Mark = {
 };
 export type Se = { file: string; at?: number; volume?: number }; // public/se/ の効果音
 
+// v3：Remotion ネイティブ高精細インサート小道具カード
+export type CardProp =
+  | {
+      type: "line";
+      sender: string;
+      time?: string;
+      messages: { from: "me" | "them"; text: string; time?: string; read?: boolean }[];
+      highlightIdx?: number;
+      x?: number;
+      y?: number;
+      w?: number;
+    }
+  | {
+      type: "receipt";
+      store: string;
+      date?: string;
+      items: { name: string; price: string; highlight?: boolean }[];
+      total?: string;
+      backNote?: string;
+      showBack?: boolean;
+      stamp?: string;
+      x?: number;
+      y?: number;
+      w?: number;
+    }
+  | {
+      type: "seating";
+      title?: string;
+      rows?: number;
+      cols?: number;
+      seatLabels?: string[];
+      highlightSeat?: number;
+      badSeat?: number;
+      rotated?: boolean;
+      targetLabel?: string;
+      x?: number;
+      y?: number;
+      w?: number;
+    }
+  | {
+      type: "playlist";
+      db: number;
+      time?: string;
+      title?: string;
+      tracks: { title: string; detail?: string; duration?: string; highlight?: boolean }[];
+      status?: string;
+      x?: number;
+      y?: number;
+      w?: number;
+    }
+  | {
+      type: "document";
+      docType?: "card" | "manual" | "memo" | "passbook" | "report";
+      header: string;
+      subheader?: string;
+      lines: { label?: string; text: string; accent?: boolean }[];
+      stamp?: string;
+      x?: number;
+      y?: number;
+      w?: number;
+    };
+
 export type StorySlide = {
   type: "story";
-  text: string; // 字幕（\n で改行。1行10文字前後・2〜3行）
+  text: string; // 字幕（\n で改行。1行10文字前後・2〜3行。**強調語** 可）
   speech?: string; // 読み上げ用（「、」で間。誤読はひらがなで）
   seconds: number; // カットの長さ。読み上げがあれば「読み上げ＋0.8秒」より短くならない
   textSize?: number; // 字幕の大きさ（省略で自動：一番長い行が横幅に収まる大きさ、最大92px）
@@ -101,8 +188,10 @@ export type StorySlide = {
   pile?: boolean; // 山のようなメモ（弁当のメモの話専用。最後の1枚は「今日も\nがんばれ」）
   endCard?: boolean; // 最後の言葉だけの暗い画面
   // ↓ sukatto 形式
-  cap?: "red" | "blue" | "green" | "orange" | "black" | "navy" | "pink"; // 字幕の色（話し手の色分け。capStyle outline ではフチの色）
-  flash?: boolean; // カットの頭で白く光る
+  cap?: "red" | "blue" | "green" | "orange" | "black" | "navy" | "pink" | "purple"; // 字幕の色（話し手の色分け）
+  capHighlight?: string; // v3：字幕内のハイライト色（#ffe600 等）
+  flash?: boolean; // カットの頭で光る
+  flashColor?: string; // v3：フラッシュの色（既定 #fff）
   bgmMute?: boolean; // このカットだけ BGM を止める（決めの一言）
   hold?: number; // v2：読み上げのあとに足す間（秒）
   pitch?: number; // VOICEVOX pitchScale（感情の強いセリフだけ +0.03〜0.06）
@@ -110,9 +199,20 @@ export type StorySlide = {
   focus?: [number, number]; // カメラの注目点（0〜1）
   z?: [number, number]; // カメラのズーム（始め, 終わり）
   who?: string; // v2：字幕の上に出す話し手の名札（例「田村先輩」）
-  fx?: "shuchu" | "burstRed" | "burstYellow" | "gloom" | "sparkle" | "spiral" | "spiralBlue"; // 背景の上・人物の下の演出
+  fx?:
+    | "shuchu"
+    | "burstRed"
+    | "burstYellow"
+    | "gloom"
+    | "sparkle"
+    | "spiral"
+    | "spiralBlue"
+    | "burstManga"
+    | "darkVignette"
+    | "warmGlow"; // 背景の上・人物の下の演出
   fxColor?: string;
   marks?: Mark[];
+  card?: CardProp; // v3：高精細インサート小道具カード
   camera?: "shake";
   se?: Se | Se[];
   speaker?: number; // このカットだけ声を変える（VOICEVOX）
@@ -123,10 +223,10 @@ export type StorySlide = {
 
 export type Episode = {
   id: string;
-  style?: "story" | "sukatto" | "chokotto"; // sukatto＝2ch スカッと風（SukattoPage）、chokotto＝v2（SukattoPage＋0秒目完成画面・ループ終わり・ケンバーンズ）
+  style?: "story" | "sukatto" | "chokotto"; // sukatto＝2ch スカッと風（SukattoPage）、chokotto＝v2/v3（SukattoPage＋0秒目完成画面・ループ終わり）
   seCredit?: string;
   title: string;
-  storyTitle: string[]; // 上の帯 [シリーズ名, 作品名]
+  storyTitle: string[]; // 上の帯 [シリーズ名, 作品名]（pill 時は [シリーズ名, 前半黒字, 赤強調後半] も可）
   voice?: { speaker: number; speed: number; name: string };
   bgm?: { file: string; title: string; credit: string; page?: string; opentracks?: number; track?: number };
   bgmVolume?: number;
@@ -139,10 +239,13 @@ export type Episode = {
   bgm3At?: number;
   bgm3Volume?: number;
   fps?: number; // 書き出しのフレームレート（既定 30。chokotto は 60 にできる）
-  head?: "two" | "one"; // two＝2 行の帯。one＝題（storyTitle[1]）だけを金文字 1 行で
+  head?: "two" | "one" | "pill"; // two＝2 行の帯。one＝金文字 1 行。pill＝v3 参考動画準拠（発光シリーズ＋白ピル赤強調）
+  headAccent?: string; // v3 pill：白ピル内で赤文字にする後半フレーズ
+  headGlow?: string; // v3 pill：シリーズ見出しの発光色（既定 rgba(255,210,50,0.85)）
   seriesLabel?: string; // head one：帯の左上に小さく出すシリーズ名（例「感動の名セリフ集」）
   camera?: "jiwatto"; // カメラの型：jiwatto＝ハードカット・1カット1回の等速ズーム・パン・怒りの揺れ（docs/camera-spec-jiwatto.md）
-  capStyle?: "outline"; // 字幕を「白い文字＋話し手の色のフチ」にする（参考動画の型）
+  capStyle?: "outline" | "pop"; // outline＝白文字＋色フチ、pop＝v3 参考動画準拠（3層極太ポップ体＋縦グラデ＋白中縁＋黒外縁）
+  charStyle?: "sticker" | "clean"; // v3：clean＝安っぽい白縁なし＋立体シャドウ
   voiceNames?: string[];
   description?: string;
   hashtags?: string[];
@@ -151,11 +254,11 @@ export type Episode = {
 };
 
 export const EPISODES: Episode[] = [
-  mizuyoToomawariChokottoShort as Episode,
-  getsuyoDenwaChokottoShort as Episode,
-  ichibanSaigoChokottoShort as Episode,
-  mizuyoSakuraChokottoShort as Episode,
-  kinyoV3ChokottoShort as Episode,
+  mizuyoToomawariChokottoShort as unknown as Episode,
+  getsuyoDenwaChokottoShort as unknown as Episode,
+  ichibanSaigoChokottoShort as unknown as Episode,
+  mizuyoSakuraChokottoShort as unknown as Episode,
+  kinyoV3ChokottoShort as unknown as Episode,
   hakenKaigiChokottoShort as unknown as Episode,
   basuteiSofuStoryShort,
   bentoMemoStoryShort,
@@ -208,6 +311,11 @@ export const EPISODES: Episode[] = [
   kaigoChokottoShort,
   sobaChokottoShort,
   laundryChokottoShort,
+  vipClaimerV3Short,
+  seatSwapV3Short,
+  receiptMysteryV3Short,
+  memoTrashV3Short,
+  noisePlaylistV3Short,
 ] as unknown as Episode[];
 
 export const getEpisode = (id: string): Episode => {

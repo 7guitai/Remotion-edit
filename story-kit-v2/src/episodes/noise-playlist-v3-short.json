@@ -1,0 +1,1607 @@
+{
+ "id": "noise-playlist-v3-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "pill",
+ "capStyle": "pop",
+ "charStyle": "clean",
+ "camera": "jiwatto",
+ "storyTitle": [
+  "2ch伝説の撃退法",
+  "深夜2時の騒音"
+ ],
+ "headAccent": "無言で撃退w",
+ "headGlow": "rgba(95, 240, 165, 0.90)",
+ "title": "【2ch伝説】深夜2時に爆音で騒ぐ上階カップルに注意したら「証拠あんの？w」→親友の助言で「無言の反撃」を仕掛けた結果www #2ch #スカッと #shorts",
+ "voice": {
+  "speaker": 13,
+  "speed": 1.28,
+  "name": "青山龍星"
+ },
+ "voiceNames": [
+  "ずんだもん",
+  "四国めたん"
+ ],
+ "bgm": {
+  "file": "v3_odore_glockenspiel.mp3",
+  "title": "おどれグロッケンシュピール",
+  "credit": "しゃろう",
+  "opentracks": 8662,
+  "page": "https://opentracks.com/bgm/detail/8662"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "noise_ore",
+  "type": "man-30s",
+  "others": [
+   "noise_friend",
+   "noise_gal",
+   "noise_guy"
+  ],
+  "firstFrame": "scene",
+  "thumbAt": 46.0,
+  "generated": [
+   "v3_bg/apartment_night.jpg",
+   "v3_bg/office_day.jpg"
+  ],
+  "irasutoyaCount": 19
+ },
+ "thumb": {
+  "style": "vs",
+  "other": "v3_props/noise_gal_laugh.png",
+  "hero": "v3_props/noise_ore_smug.png",
+  "prop": "v3_props/noise_phone_db.png",
+  "quote": "生活音だしw\n証拠あんの？",
+  "hook": "Bluetooth名を変えた翌朝…",
+  "label": "深夜騒音カップル撃退",
+  "bg": "blue"
+ },
+ "description": "毎晩深夜2時に爆音と大声で騒ぐ上階カップル。注意すると「生活音だしw 証拠あんの？w」と逆ギレ嘲笑。\n職場の親友の助言で、俺は「無言の反撃」を仕掛けた――。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "2ch",
+  "スカッと",
+  "2ch伝説",
+  "騒音トラブル",
+  "撃退",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "深夜2時の爆音\nもう限界だ…",
+   "speech": "しんやにじのばくおんもうげんかい",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_ore_gloom.png",
+     "x": 540,
+     "y": 846,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble",
+     "speaking": true
+    }
+   ],
+   "shot": "hook",
+   "bg": "v3_bg/apartment_night.jpg",
+   "marks": [
+    {
+     "type": "gloomMask",
+     "x": 540,
+     "y": 1030,
+     "size": 250
+    },
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1240,
+     "size": 95
+    }
+   ],
+   "intonation": 0.9,
+   "se": {
+    "file": "door-dondon1.mp3",
+    "at": 0,
+    "volume": 0.72
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎晩のように\n天井が揺れる",
+   "speech": "まいばんてんじょうがゆれる",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_ore_shock_gloom.png",
+     "x": 540,
+     "y": 852,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "shake",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "darkVignette",
+   "marks": [
+    {
+     "type": "shockWedges",
+     "x": 540,
+     "y": 825,
+     "size": 170
+    }
+   ],
+   "se": {
+    "file": "anxiety-piano1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "上階203号室\n騒音カップル",
+   "speech": "うえのにーまるさんそうおんカップル",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_gal_laugh.png",
+     "x": 295,
+     "y": 1000,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "laugh"
+    },
+    {
+     "src": "v3_props/noise_guy_laugh.png",
+     "x": 785,
+     "y": 850,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "laugh"
+    }
+   ],
+   "shot": "panR",
+   "bg": "v3_bg/apartment_night.jpg"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "音楽ガンガン\n最高じゃん♪",
+   "speech": "おんがくガンガンさいこうじゃん",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_gal_laugh.png",
+     "x": 540,
+     "y": 783,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "laugh",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 900,
+     "size": 95
+    }
+   ],
+   "intonation": 1.35,
+   "se": {
+    "file": "stupid1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "重低音マジ\nアガるわ〜",
+   "speech": "じゅうていおんマジあがる",
+   "seconds": 1.4,
+   "speaker": 82,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_guy_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 800,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "wobble",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "burstYellow",
+   "pitch": 0.03,
+   "intonation": 1.3
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "眠れず俺は\n注意しに行く",
+   "speech": "ねむれずちゅういにいった",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_ir/noise_ore_angry.png",
+     "x": 540,
+     "y": 852,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "se": {
+    "file": "sceneswitch1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "深夜は少し\n静かにしろ",
+   "speech": "しんやしずかにしてくれ",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_ir/noise_ore_angry.png",
+     "x": 295,
+     "y": 1056,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "lunge",
+     "speaking": true
+    },
+    {
+     "src": "v3_props/noise_gal_angry.png",
+     "x": 785,
+     "y": 1000,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "panR",
+   "bg": "v3_bg/apartment_night.jpg",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 450,
+     "y": 1140,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "は？**生活音**だ\n普通だが？w",
+   "speech": "はぁ？せいかつおんだふつうだが？",
+   "seconds": 1.4,
+   "speaker": 6,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_gal_laugh.png",
+     "x": 295,
+     "y": 1000,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "laugh",
+     "speaking": true
+    },
+    {
+     "src": "v3_props/noise_guy_laugh.png",
+     "x": 785,
+     "y": 850,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "wobble"
+    }
+   ],
+   "shot": "anger",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 540,
+     "y": 980,
+     "size": 115
+    }
+   ],
+   "camera": "shake",
+   "intonation": 1.45,
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.68
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "てか騒音の\n**証拠あんの？**w",
+   "speech": "てかそうおんのしょうこあんの？",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_gal_smile.png",
+     "x": 540,
+     "y": 755,
+     "w": 860,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "wobble",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "word",
+     "x": 810,
+     "y": 920,
+     "size": 95,
+     "text": "ニヤッ",
+     "rot": 12
+    }
+   ],
+   "intonation": 1.4,
+   "se": {
+    "file": "ban1.mp3",
+    "at": 0,
+    "volume": 0.65
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "神経質すぎw\nドア閉めろ",
+   "speech": "しんけいしつすぎドアしめろ",
+   "seconds": 1.4,
+   "speaker": 82,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_guy_laugh.png",
+     "x": 540,
+     "y": 720,
+     "w": 820,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "laugh",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "spiral",
+   "marks": [
+    {
+     "type": "word",
+     "x": 820,
+     "y": 890,
+     "size": 100,
+     "text": "ウザw",
+     "rot": 10
+    }
+   ],
+   "pitch": 0.03,
+   "intonation": 1.35,
+   "se": {
+    "file": "text-impact2.mp3",
+    "at": 0,
+    "volume": 0.65
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "揉めれば逆に\n報復される…",
+   "speech": "もめればぎゃくにやられる",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_ir/noise_ore_cry.png",
+     "x": 540,
+     "y": 820,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "sink",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomMask",
+     "x": 540,
+     "y": 1020,
+     "size": 250
+    },
+    {
+     "type": "sweat",
+     "x": 770,
+     "y": 1060,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "despair1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌日、職場で\n親友に相談",
+   "speech": "よくじつしんゆうにそうだん",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_ir/noise_ore_think.png",
+     "x": 295,
+     "y": 1030,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    },
+    {
+     "src": "v3_props/noise_friend_think.png",
+     "x": 785,
+     "y": 999,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "breathe"
+    }
+   ],
+   "shot": "panL",
+   "bg": "v3_bg/office_day.jpg",
+   "se": {
+    "file": "sceneswitch1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "「証拠あんの」\nと言ったのか",
+   "speech": "しょうこあんのといったのか",
+   "seconds": 1.4,
+   "speaker": 3,
+   "speed": 1.26,
+   "layers": [
+    {
+     "src": "v3_props/noise_friend_think.png",
+     "x": 540,
+     "y": 782,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg"
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "**直接言うな。**\n**無言で詰ませろ！**",
+   "speech": "ちょくせついうな。むごんでつませろ！",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.26,
+   "layers": [
+    {
+     "src": "v3_props/noise_friend_idea.png",
+     "x": 540,
+     "y": 790,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "jump",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/office_day.jpg",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 740,
+     "y": 930,
+     "size": 85
+    },
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 820,
+     "size": 175
+    }
+   ],
+   "flash": true,
+   "intonation": 1.35,
+   "se": {
+    "file": "flash1.mp3",
+    "at": 0,
+    "volume": 0.72
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "えっ…無言で\n反撃だと？",
+   "speech": "えっむごんではんげき？",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_ir/noise_ore_surprise.png",
+     "x": 540,
+     "y": 821,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "marks": [
+    {
+     "type": "question",
+     "x": 830,
+     "y": 860,
+     "size": 135
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "証拠を揃えて\n**アレ**を変えろ",
+   "speech": "しょうこをそろえてあれをかえろ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.26,
+   "layers": [
+    {
+     "src": "v3_props/noise_friend_laugh.png",
+     "x": 540,
+     "y": 802,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "wobble",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/office_day.jpg",
+   "fx": "shuchu",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 730,
+     "y": 930,
+     "size": 80
+    }
+   ],
+   "intonation": 1.25,
+   "se": {
+    "file": "shakin1.mp3",
+    "at": 0,
+    "volume": 0.62
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その夜から\n反撃開始だ",
+   "speech": "そのよるから、はんげき、かいし",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_ir/noise_ore_idea.png",
+     "x": 540,
+     "y": 820,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "毎晩の爆音を\nスマホで記録",
+   "speech": "まいばんのばくおんをろくおん",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_ore_phone.png",
+     "x": 540,
+     "y": 820,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 780,
+     "y": 1150,
+     "size": 75
+    }
+   ],
+   "se": {
+    "file": "camera-shutter1.mp3",
+    "at": 0,
+    "volume": 0.62
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "**74デシベル**を\n管理会社へ",
+   "speech": "ななじゅうよんデシベルをていしゅつ",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [],
+   "shot": "still",
+   "bg": "v3_bg/apartment_night.jpg",
+   "bgBlur": true,
+   "card": {
+    "type": "playlist",
+    "db": 74,
+    "time": "02:14",
+    "title": "深夜騒音証拠ログ",
+    "tracks": [
+     {
+      "title": "重低音クラブ曲",
+      "detail": "203号室・日時録音一致",
+      "duration": "74 dB",
+      "highlight": true
+     },
+     {
+      "title": "男女の大声・足音",
+      "detail": "壁振動動画 14日分",
+      "duration": "71 dB"
+     }
+    ],
+    "status": "管理会社＆大家へ提出完了",
+    "x": 540,
+    "y": 1220,
+    "w": 960
+   },
+   "se": {
+    "file": "warning1.mp3",
+    "at": 0,
+    "volume": 0.65
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "さらに俺は\nスマホ設定へ",
+   "speech": "さらにおれはスマホせっていへ",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_ore_smug_phone.png",
+     "x": 540,
+     "y": 820,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 730,
+     "y": 950,
+     "size": 78
+    }
+   ],
+   "se": {
+    "file": "message-display1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "Bluetooth\n**名前を変更**w",
+   "speech": "ブルートゥースめいをへんこう",
+   "seconds": 1.4,
+   "speaker": 83,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_ore_smug.png",
+     "x": 540,
+     "y": 820,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "wobble",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 740,
+     "y": 960,
+     "size": 85
+    }
+   ],
+   "intonation": 1.2,
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "その夜2時\n奴らが動く",
+   "speech": "そのよるにじやつらがうごく",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_gal_smile.png",
+     "x": 295,
+     "y": 1000,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "bob"
+    },
+    {
+     "src": "v3_props/noise_guy_laugh.png",
+     "x": 785,
+     "y": 850,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "nod"
+    }
+   ],
+   "shot": "panR",
+   "bg": "v3_bg/apartment_night.jpg"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "スピーカー\nどれだっけ？",
+   "speech": "スピーカーどれだっけ？",
+   "seconds": 1.4,
+   "speaker": 0,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_gal_smile.png",
+     "x": 540,
+     "y": 783,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "sway",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "marks": [
+    {
+     "type": "question",
+     "x": 820,
+     "y": 860,
+     "size": 125
+    }
+   ],
+   "se": {
+    "file": "mobile-phone-pickup1.mp3",
+    "at": 0,
+    "volume": 0.65
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "画面に出た\n**この表示**！",
+   "speech": "がめんにでたこのひょうじ！",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [],
+   "shot": "still",
+   "bg": "v3_bg/apartment_night.jpg",
+   "bgBlur": true,
+   "card": {
+    "type": "document",
+    "docType": "card",
+    "header": "Bluetooth 接続可能デバイス",
+    "subheader": "02:15",
+    "lines": [
+     {
+      "label": "検出",
+      "text": "203号室_深夜2時騒音\n管理会社へ提出済",
+      "accent": true
+     },
+     {
+      "label": "状態",
+      "text": "録音14日分 共有中"
+     }
+    ],
+    "stamp": "提出済",
+    "x": 540,
+    "y": 1200,
+    "w": 960
+   },
+   "flash": true,
+   "se": {
+    "file": "emergency-alert1.mp3",
+    "at": 0,
+    "volume": 0.68
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "えっ…何これ\n**提出済**！？",
+   "speech": "えっなにこれていしゅつずみ！？",
+   "seconds": 1.4,
+   "speaker": 36,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_gal_panic.png",
+     "x": 540,
+     "y": 783,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "shockWedges",
+     "x": 540,
+     "y": 820,
+     "size": 165
+    },
+    {
+     "type": "sweat",
+     "x": 790,
+     "y": 980,
+     "size": 95
+    }
+   ],
+   "intonation": 1.35,
+   "se": {
+    "file": "shock3.mp3",
+    "at": 0,
+    "volume": 0.7
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "俺らの曲まで\nバレてる！？",
+   "speech": "おれらのきょくまでバレてる！？",
+   "seconds": 1.4,
+   "speaker": 85,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_guy_panic.png",
+     "x": 540,
+     "y": 720,
+     "w": 800,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 540,
+     "y": 790,
+     "size": 130
+    },
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1180,
+     "size": 95
+    }
+   ],
+   "pitch": 0.03,
+   "intonation": 1.4,
+   "se": {
+    "file": "shock4.mp3",
+    "at": 0,
+    "volume": 0.68
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "さらに大家が\n規約を調査",
+   "speech": "さらにおおやがきやくをちょうさ",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_ore_smug.png",
+     "x": 540,
+     "y": 820,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "shuchu",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 740,
+     "y": 950,
+     "size": 85
+    }
+   ],
+   "se": {
+    "file": "flash2.mp3",
+    "at": 0,
+    "volume": 0.65
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "実はあの男\n**無断同棲**だ",
+   "speech": "じつはあのおとこむだんどうせいだ",
+   "seconds": 1.4,
+   "speaker": 7,
+   "speed": 1.26,
+   "layers": [
+    {
+     "src": "v3_props/noise_friend_laugh.png",
+     "x": 540,
+     "y": 802,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "fx": "shuchu",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 820,
+     "y": 870,
+     "size": 125
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "しかも深夜の\n音響も禁止",
+   "speech": "しかもしんやのおんきょうもきんし",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_guy_gloom.png",
+     "x": 540,
+     "y": 720,
+     "w": 800,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "sink",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "darkVignette",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 540,
+     "y": 1150,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "doon1.mp3",
+    "at": 0,
+    "volume": 0.68
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "翌朝ポストに\n**退去通告**が！",
+   "speech": "よくあさ、たいきょ、つうこくが！",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [],
+   "shot": "still",
+   "bg": "v3_bg/apartment_night.jpg",
+   "bgBlur": true,
+   "card": {
+    "type": "document",
+    "docType": "report",
+    "header": "管理会社・大家 通告書",
+    "subheader": "203号室 御中",
+    "lines": [
+     {
+      "label": "違反内容",
+      "text": "深夜2時 74dB重低音騒音\n(録音・日時ログ14日一致)",
+      "accent": true
+     },
+     {
+      "label": "追加違反",
+      "text": "無断同居・深夜スピーカー禁止",
+      "accent": true
+     },
+     {
+      "label": "処分",
+      "text": "即時退去勧告"
+     }
+    ],
+    "stamp": "退去通告",
+    "x": 540,
+    "y": 1220,
+    "w": 960
+   },
+   "flash": true,
+   "se": {
+    "file": "ban1.mp3",
+    "at": 0,
+    "volume": 0.72
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "なんで日時まで\n**バレてんの！？**",
+   "speech": "なんでにちじまでバレてんの！？",
+   "seconds": 1.4,
+   "speaker": 36,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_gal_panic.png",
+     "x": 540,
+     "y": 783,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "rage",
+     "speaking": true
+    }
+   ],
+   "shot": "anger",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "burstManga",
+   "marks": [
+    {
+     "type": "shockWedges",
+     "x": 540,
+     "y": 820,
+     "size": 170
+    },
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1220,
+     "size": 95
+    }
+   ],
+   "camera": "shake",
+   "intonation": 1.4,
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.72
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "**強制退去**とか\nマジ無理！",
+   "speech": "きょうせい、たいきょとか、むり！",
+   "seconds": 1.4,
+   "speaker": 85,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_guy_panic.png",
+     "x": 540,
+     "y": 720,
+     "w": 800,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "rage",
+     "speaking": true
+    }
+   ],
+   "shot": "anger",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "burstManga",
+   "marks": [
+    {
+     "type": "shockWedges",
+     "x": 540,
+     "y": 790,
+     "size": 165
+    },
+    {
+     "type": "sweat",
+     "x": 790,
+     "y": 980,
+     "size": 95
+    }
+   ],
+   "camera": "shake",
+   "pitch": 0.03,
+   "intonation": 1.45,
+   "se": {
+    "file": "stunned1.mp3",
+    "at": 0,
+    "volume": 0.7
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "慌てて2人が\n謝罪に来た",
+   "speech": "あわててふたりがしゃざいにきた",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_gal_cry.png",
+     "x": 295,
+     "y": 1000,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble"
+    },
+    {
+     "src": "v3_props/noise_guy_cry.png",
+     "x": 785,
+     "y": 850,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble"
+    }
+   ],
+   "shot": "panL",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 540,
+     "y": 1150,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "**生活音**でしょ\n知りませんw",
+   "speech": "せいかつおんでしょ？しりません",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_ore_smug.png",
+     "x": 540,
+     "y": 820,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "wobble",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "shuchu",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 730,
+     "y": 950,
+     "size": 90
+    },
+    {
+     "type": "finger",
+     "x": 860,
+     "y": 1580,
+     "size": 270,
+     "rot": -18
+    }
+   ],
+   "intonation": 1.25,
+   "se": {
+    "file": "shakin1.mp3",
+    "at": 0,
+    "volume": 0.7
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "そんなぁ…\n許してくれ！",
+   "speech": "そんなぁゆるしてくれ！",
+   "seconds": 1.4,
+   "speaker": 85,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_gal_panic.png",
+     "x": 295,
+     "y": 1000,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble"
+    },
+    {
+     "src": "v3_props/noise_guy_panic.png",
+     "x": 785,
+     "y": 850,
+     "w": 680,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "tremble",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "spiral",
+   "marks": [
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1220,
+     "size": 100
+    }
+   ],
+   "pitch": 0.03,
+   "intonation": 1.35,
+   "se": {
+    "file": "tin1.mp3",
+    "at": 0,
+    "volume": 0.62
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "数日後2人は\n**即退去**した",
+   "speech": "すうじつご、ふたりは、そくたいきょ",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_ir/noise_ore_laugh.png",
+     "x": 540,
+     "y": 821,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "hop",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "burstYellow",
+   "se": {
+    "file": "chan-chan1.mp3",
+    "at": 0,
+    "volume": 0.65
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "お前エグすぎ\n完璧だなw",
+   "speech": "おまえエグすぎかんぺきだな！",
+   "seconds": 1.4,
+   "speaker": 1,
+   "speed": 1.26,
+   "layers": [
+    {
+     "src": "v3_props/noise_friend_laugh.png",
+     "x": 540,
+     "y": 802,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "laugh",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/office_day.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 800,
+     "y": 890,
+     "size": 95
+    }
+   ],
+   "intonation": 1.3,
+   "se": {
+    "file": "kira1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "戻ってきた\n静かな夜",
+   "speech": "もどってきたしずかなよる",
+   "seconds": 1.4,
+   "speaker": 13,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_ir/noise_ore_smile.png",
+     "x": 540,
+     "y": 820,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "breathe",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "se": {
+    "file": "clearing1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "今夜はよく\n**眠れそうだ♪**",
+   "speech": "こんやはよくねむれそうだ",
+   "seconds": 1.4,
+   "speaker": 83,
+   "speed": 1.24,
+   "layers": [
+    {
+     "src": "v3_props/noise_ore_coffee.png",
+     "x": 540,
+     "y": 820,
+     "w": 840,
+     "srcW": 900,
+     "char": true,
+     "enter": "none",
+     "anim": "nod",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/apartment_night.jpg",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 270,
+     "y": 900,
+     "size": 95
+    },
+    {
+     "type": "glint",
+     "x": 740,
+     "y": 940,
+     "size": 85
+    },
+    {
+     "type": "stamp",
+     "text": "完全撃破！",
+     "color": "#12872c",
+     "x": 780,
+     "y": 1460,
+     "size": 76,
+     "rot": -10
+    }
+   ],
+   "intonation": 1.2,
+   "hold": 0.08,
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.65
+   }
+  }
+ ]
+}

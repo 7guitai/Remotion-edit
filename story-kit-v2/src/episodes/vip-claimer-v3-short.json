@@ -1,0 +1,1670 @@
+{
+ "id": "vip-claimer-v3-short",
+ "style": "chokotto",
+ "fps": 30,
+ "head": "pill",
+ "capStyle": "pop",
+ "charStyle": "clean",
+ "camera": "jiwatto",
+ "storyTitle": [
+  "スカッと迷言集",
+  "自称VIPの"
+ ],
+ "headAccent": "無理な要求…",
+ "headGlow": "rgba(255, 210, 45, 0.92)",
+ "title": "【スカッと】自称VIPの客「俺は社長の親友だ！全品タダにしろ！」→新人店員が本物の社長にスピーカー通話した結果www #2ch #スカッと #shorts",
+ "voice": {
+  "speaker": 3,
+  "speed": 1.32,
+  "name": "ずんだもん"
+ },
+ "voiceNames": [
+  "四国めたん",
+  "青山龍星"
+ ],
+ "bgm": {
+  "file": "v3_crazy_cooking.mp3",
+  "title": "クレイジークッキング",
+  "credit": "稿屋 隆",
+  "opentracks": 95,
+  "page": "https://opentracks.com/bgm/detail/95"
+ },
+ "bgmVolume": 0.16,
+ "seCredit": "効果音ラボ",
+ "illustrations": {
+  "story": {
+   "credit": "いらすとや"
+  }
+ },
+ "cast": {
+  "protagonist": "vip_clerk",
+  "type": "woman-30s",
+  "others": [
+   "vip_man",
+   "vip_boss"
+  ],
+  "firstFrame": "two",
+  "thumbAt": 46.0,
+  "generated": [
+   "v3_bg/cafe_interior.jpg"
+  ],
+  "irasutoyaCount": 15
+ },
+ "thumb": {
+  "style": "vs",
+  "other": "v3_props/vip_man_angry.png",
+  "hero": "v3_props/vip_clerk_smug.png",
+  "prop": "v3_props/vip_card_held.png",
+  "quote": "タダにしろ！\n社長の親友だぞ",
+  "hook": "スピーカーで社長に繋いだ結果…",
+  "label": "自称VIPの末路",
+  "bg": "red"
+ },
+ "description": "おしゃれなカフェに現れた自称VIPの客「俺は社長の親友だ！全品タダにしろ！」\n新人店員が冷静に本物の社長へスピーカー通話で繋いだ結果――。\n\n※このお話はオリジナルのフィクションです。",
+ "hashtags": [
+  "2ch",
+  "スカッと",
+  "スカッと迷言集",
+  "自称VIP",
+  "Shorts"
+ ],
+ "slides": [
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "タダにしろ！\n俺は**VIP**だぞ",
+   "speech": "ただにしろ おれはVIPだぞ",
+   "seconds": 1.35,
+   "speaker": 81,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_smile.png",
+     "x": 805,
+     "y": 650,
+     "w": 720,
+     "srcW": 1050,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none"
+    },
+    {
+     "src": "v3_props/vip_man_angry_card.png",
+     "x": 295,
+     "y": 765,
+     "w": 750,
+     "srcW": 1050,
+     "char": true,
+     "anim": "rage",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "hook",
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 150,
+     "y": 780,
+     "size": 120
+    },
+    {
+     "type": "glint",
+     "x": 950,
+     "y": 745,
+     "size": 92
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "intonation": 1.35
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "バイト初日の\n昼のこと",
+   "speech": "バイトしょにちのひる",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_smile.png",
+     "x": 540,
+     "y": 680,
+     "w": 740,
+     "srcW": 1050,
+     "char": true,
+     "anim": "bob",
+     "enter": "slideR"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 820,
+     "y": 760,
+     "size": 75
+    }
+   ],
+   "se": {
+    "file": "papa1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "横柄な客が\nレジに来た",
+   "speech": "おうへいなきゃくがレジにきた",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_think.png",
+     "x": 540,
+     "y": 770,
+     "w": 770,
+     "srcW": 1050,
+     "char": true,
+     "anim": "sway",
+     "enter": "slideL"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "marks": [
+    {
+     "type": "gloomMask",
+     "x": 540,
+     "y": 910,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "一番高いやつ\n全部出せ！",
+   "speech": "いちばんたかいやつぜんぶだせ",
+   "seconds": 1.35,
+   "speaker": 82,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_laugh.png",
+     "x": 540,
+     "y": 750,
+     "w": 810,
+     "srcW": 1050,
+     "char": true,
+     "anim": "wobble",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "se": {
+    "file": "text-impact1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "お会計\n1万2千円です",
+   "speech": "おかいけいいちまんにせんえんです",
+   "seconds": 1.35,
+   "speaker": 2,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_smile_bill.png",
+     "x": 540,
+     "y": 670,
+     "w": 750,
+     "srcW": 1050,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 840,
+     "y": 770,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "俺の顔も\n**知らん**のか",
+   "speech": "おれのかおもしらんのか",
+   "seconds": 1.35,
+   "speaker": 82,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_angry_gloom.png",
+     "x": 540,
+     "y": 740,
+     "w": 840,
+     "srcW": 1050,
+     "char": true,
+     "anim": "lunge",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "fx": "darkVignette",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 790,
+     "y": 820,
+     "size": 120
+    },
+    {
+     "type": "glint",
+     "x": 340,
+     "y": 860,
+     "size": 85
+    }
+   ],
+   "se": {
+    "file": "shock1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "社長の親友だ\n**タダ**にしろ！",
+   "speech": "しゃちょうのしんゆうだ ただにしろ",
+   "seconds": 1.35,
+   "speaker": 81,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_angry.png",
+     "x": 540,
+     "y": 740,
+     "w": 860,
+     "srcW": 1050,
+     "char": true,
+     "anim": "rage",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "anger",
+   "fx": "burstRed",
+   "marks": [
+    {
+     "type": "zigzag",
+     "x": 540,
+     "y": 770,
+     "size": 110
+    },
+    {
+     "type": "anger",
+     "x": 810,
+     "y": 840,
+     "size": 120
+    }
+   ],
+   "se": {
+    "file": "ban1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "intonation": 1.35
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "ドヤ顔で\n出したのは",
+   "speech": "ドヤ顔でだしたのは",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_laugh_card.png",
+     "x": 540,
+     "y": 750,
+     "w": 840,
+     "srcW": 1050,
+     "char": true,
+     "anim": "wobble",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "jajean1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ほら見ろ！\n特注**VIP**だ",
+   "speech": "ほらみろ とくちゅうVIPだ",
+   "seconds": 1.35,
+   "speaker": 82,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_laugh_card.png",
+     "x": 540,
+     "y": 720,
+     "w": 900,
+     "srcW": 1050,
+     "char": true,
+     "anim": "slam",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "fx": "shuchu",
+   "fxColor": "#ffe14a",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 880,
+     "size": 300
+    },
+    {
+     "type": "glint",
+     "x": 830,
+     "y": 1520,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "flash1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "…お客様\nよく見ますと",
+   "speech": "おきゃくさま よくみますと",
+   "seconds": 1.35,
+   "speaker": 2,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_smug.png",
+     "x": 540,
+     "y": 670,
+     "w": 760,
+     "srcW": 1050,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "marks": [
+    {
+     "type": "question",
+     "x": 810,
+     "y": 770,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "よく見たら\nまさかの事実",
+   "speech": "よくみたらまさかのじじつ",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [],
+   "shot": "still",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "bgBlur": true,
+   "fx": "shuchu",
+   "fxColor": "#3f74e8",
+   "se": {
+    "file": "stupid3.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "card": {
+    "type": "document",
+    "docType": "card",
+    "header": "VIP PLATINUM",
+    "subheader": "自称・特別会員",
+    "lines": [
+     {
+      "label": "名義",
+      "text": "田中 太郎 様"
+     },
+     {
+      "label": "実態",
+      "text": "ただの期限切れ\nポイントカード",
+      "accent": true
+     }
+    ],
+    "stamp": "無効",
+    "x": 540,
+    "y": 1200,
+    "w": 960
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "**期限切れ**の\nポイントカード",
+   "speech": "きげんぎれのポイントカード",
+   "seconds": 1.35,
+   "speaker": 6,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_smug.png",
+     "x": 540,
+     "y": 660,
+     "w": 820,
+     "srcW": 1050,
+     "char": true,
+     "anim": "bob",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "stamp",
+     "text": "バレバレ",
+     "color": "#e8121e",
+     "rot": -13,
+     "x": 240,
+     "y": 900,
+     "size": 68
+    },
+    {
+     "type": "glint",
+     "x": 810,
+     "y": 780,
+     "size": 90
+    }
+   ],
+   "se": {
+    "file": "tsukkomi-1.mp3",
+    "at": 0,
+    "volume": 0.65
+   }
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "うるさい！\n社長を呼べ！",
+   "speech": "うるさい しゃちょうをよべ",
+   "seconds": 1.35,
+   "speaker": 81,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_angry_gloom.png",
+     "x": 540,
+     "y": 740,
+     "w": 870,
+     "srcW": 1050,
+     "char": true,
+     "anim": "rage",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "anger",
+   "fx": "spiral",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 800,
+     "y": 820,
+     "size": 120
+    },
+    {
+     "type": "zigzag",
+     "x": 540,
+     "y": 770,
+     "size": 100
+    }
+   ],
+   "se": {
+    "file": "shock2.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "intonation": 1.35
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "店内も\nザワつき始め…",
+   "speech": "てんないもざわつきはじめ",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_angry.png",
+     "x": 290,
+     "y": 790,
+     "w": 730,
+     "srcW": 1050,
+     "char": true,
+     "anim": "rage",
+     "enter": "none"
+    },
+    {
+     "src": "v3_props/vip_clerk_gloom.png",
+     "x": 790,
+     "y": 695,
+     "w": 720,
+     "srcW": 1050,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 930,
+     "y": 840,
+     "size": 90
+    }
+   ],
+   "se": {
+    "file": "anxiety-piano1.mp3",
+    "at": 0,
+    "volume": 0.5
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "お望み通り\nお繋ぎします",
+   "speech": "おのぞみどおりおつなぎします",
+   "seconds": 1.35,
+   "speaker": 2,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_smile_phone.png",
+     "x": 540,
+     "y": 670,
+     "w": 780,
+     "srcW": 1050,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 820,
+     "y": 1460,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "mobile-phone-pickup1.mp3",
+    "at": 0,
+    "volume": 0.65
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "スマホを\n**スピーカー**に！",
+   "speech": "スマホをスピーカーに",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_smug_phone.png",
+     "x": 540,
+     "y": 660,
+     "w": 840,
+     "srcW": 1050,
+     "char": true,
+     "anim": "bob",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "bgBlur": true,
+   "fx": "shuchu",
+   "fxColor": "#ffffff",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 250,
+     "y": 820,
+     "size": 110
+    },
+    {
+     "type": "glint",
+     "x": 840,
+     "y": 1460,
+     "size": 100
+    }
+   ],
+   "se": {
+    "file": "mobile-phone-ringtone1.mp3",
+    "at": 0,
+    "volume": 0.5
+   },
+   "flash": true
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "ビビって\n謝る気か？w",
+   "speech": "ビビってあやまるきか？",
+   "seconds": 1.35,
+   "speaker": 82,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_laugh.png",
+     "x": 310,
+     "y": 780,
+     "w": 680,
+     "srcW": 1050,
+     "char": true,
+     "anim": "laugh",
+     "enter": "none",
+     "speaking": true
+    },
+    {
+     "src": "v3_props/vip_clerk_smug_phone.png",
+     "x": 765,
+     "y": 695,
+     "w": 660,
+     "srcW": 1050,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none"
+    }
+   ],
+   "shot": "panR",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "se": {
+    "file": "boyon1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "社長、**親友**が\nタダにと",
+   "speech": "しゃちょう しんゆうがただにと",
+   "seconds": 1.35,
+   "speaker": 0,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_smug_phone.png",
+     "x": 540,
+     "y": 670,
+     "w": 800,
+     "srcW": 1050,
+     "char": true,
+     "anim": "bob",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 870,
+     "size": 290
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "俺だ！\n田中だよ！",
+   "speech": "おれだ たなかだよ",
+   "seconds": 1.35,
+   "speaker": 82,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_smile.png",
+     "x": 540,
+     "y": 750,
+     "w": 800,
+     "srcW": 1050,
+     "char": true,
+     "anim": "wobble",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg"
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "すると\n冷たい声が…",
+   "speech": "すると冷たい声が",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [
+    {
+     "src": "v3_props/vip_boss_phone_smile.png",
+     "x": 540,
+     "y": 670,
+     "w": 760,
+     "srcW": 1050,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "fx": "darkVignette",
+   "marks": [
+    {
+     "type": "question",
+     "x": 810,
+     "y": 770,
+     "size": 100
+    }
+   ],
+   "se": {
+    "file": "gust1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "…誰だ？\n田中など知らん",
+   "speech": "だれだ たなかなどしらん",
+   "seconds": 1.35,
+   "speaker": 13,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/vip_boss_phone_angry.png",
+     "x": 540,
+     "y": 665,
+     "w": 830,
+     "srcW": 1050,
+     "char": true,
+     "anim": "slam",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "shockWedges",
+     "x": 540,
+     "y": 730,
+     "size": 210
+    }
+   ],
+   "se": {
+    "file": "don-1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "flash": true,
+   "pitch": -0.04,
+   "hold": 0.1
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "えっ！？\n社長の声…",
+   "speech": "えっ しゃちょうのこえ",
+   "seconds": 1.35,
+   "speaker": 85,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_surprise.png",
+     "x": 290,
+     "y": 780,
+     "w": 740,
+     "srcW": 1050,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "speaking": true
+    },
+    {
+     "src": "v3_props/vip_clerk_smug_phone.png",
+     "x": 790,
+     "y": 695,
+     "w": 720,
+     "srcW": 1050,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none"
+    }
+   ],
+   "shot": "panL",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "marks": [
+    {
+     "type": "shock",
+     "x": 160,
+     "y": 830,
+     "size": 105
+    },
+    {
+     "type": "sweat",
+     "x": 430,
+     "y": 880,
+     "size": 85
+    }
+   ],
+   "se": {
+    "file": "surprise1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "親族でも\n**全額払え**",
+   "speech": "しんぞくでもぜんがくはらえ",
+   "seconds": 1.35,
+   "speaker": 81,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/vip_boss_phone_angry.png",
+     "x": 540,
+     "y": 660,
+     "w": 860,
+     "srcW": 1050,
+     "char": true,
+     "anim": "rage",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "fx": "shuchu",
+   "fxColor": "#1b1b1b",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 810,
+     "y": 790,
+     "size": 115
+    }
+   ],
+   "se": {
+    "file": "text-impact2.mp3",
+    "at": 0,
+    "volume": 0.6
+   },
+   "pitch": -0.04,
+   "intonation": 1.25
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "チッ…\n電話越しに…",
+   "speech": "チッ でんわごしに",
+   "seconds": 1.35,
+   "speaker": 85,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_think.png",
+     "x": 540,
+     "y": 770,
+     "w": 790,
+     "srcW": 1050,
+     "char": true,
+     "anim": "sink",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomLines",
+     "x": 540,
+     "y": 810,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ちなみに\n社長は今…",
+   "speech": "ちなみにしゃちょうはいま",
+   "seconds": 1.35,
+   "speaker": 0,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_smug.png",
+     "x": 540,
+     "y": 660,
+     "w": 830,
+     "srcW": 1050,
+     "char": true,
+     "anim": "bob",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 790,
+     "y": 820,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "eye-shine1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "**奥で試食中**\nですよ♪",
+   "speech": "おくでししょくちゅうですよ",
+   "seconds": 1.35,
+   "speaker": 6,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_laugh.png",
+     "x": 540,
+     "y": 660,
+     "w": 850,
+     "srcW": 1050,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "accent",
+     "x": 540,
+     "y": 875,
+     "size": 290
+    },
+    {
+     "type": "sparkle",
+     "x": 830,
+     "y": 790,
+     "size": 85
+    }
+   ],
+   "se": {
+    "file": "shakin1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "flash": true
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "は？\n**おく…！？**",
+   "speech": "はぁ おく？",
+   "seconds": 1.35,
+   "speaker": 85,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_shock.png",
+     "x": 540,
+     "y": 740,
+     "w": 880,
+     "srcW": 1050,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "face",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "shockWedges",
+     "x": 540,
+     "y": 740,
+     "size": 220
+    },
+    {
+     "type": "sweat",
+     "x": 810,
+     "y": 880,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "stunned1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "hold": 0.1
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "奥から本物が\n出てきた！",
+   "speech": "おくからほんものがでてきた",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [
+    {
+     "src": "v3_props/vip_boss_smile.png",
+     "x": 540,
+     "y": 680,
+     "w": 780,
+     "srcW": 1050,
+     "char": true,
+     "anim": "slam",
+     "enter": "slideR"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "marks": [
+    {
+     "type": "exclaim",
+     "x": 820,
+     "y": 780,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "door-dondon1.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "偽物とは\nいい度胸だ",
+   "speech": "にせものとはいいどきょうだ",
+   "seconds": 1.35,
+   "speaker": 81,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/vip_boss_angry.png",
+     "x": 540,
+     "y": 840,
+     "w": 920,
+     "srcW": 1050,
+     "char": true,
+     "anim": "lunge",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "fx": "darkVignette",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 635,
+     "y": 980,
+     "size": 100
+    }
+   ],
+   "se": {
+    "file": "doon1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "pitch": -0.04,
+   "intonation": 1.25
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "悪用は**即通報**\nだぞ！",
+   "speech": "あくようはそくつうほうだぞ",
+   "seconds": 1.35,
+   "speaker": 81,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/vip_boss_angry.png",
+     "x": 540,
+     "y": 730,
+     "w": 1080,
+     "srcW": 1050,
+     "char": true,
+     "anim": "rage",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "anger",
+   "fx": "burstManga",
+   "marks": [
+    {
+     "type": "glint",
+     "x": 660,
+     "y": 900,
+     "size": 120
+    },
+    {
+     "type": "finger",
+     "x": 860,
+     "y": 1580,
+     "size": 280,
+     "rot": -18
+    }
+   ],
+   "se": {
+    "file": "text-impact3.mp3",
+    "at": 0,
+    "volume": 0.7
+   },
+   "pitch": -0.04,
+   "intonation": 1.35
+  },
+  {
+   "type": "story",
+   "cap": "red",
+   "text": "ヒィッ！\n本物かよ！",
+   "speech": "ヒィッ ほんものかよ",
+   "seconds": 1.35,
+   "speaker": 85,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_panic.png",
+     "x": 540,
+     "y": 740,
+     "w": 880,
+     "srcW": 1050,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "fx": "spiralBlue",
+   "marks": [
+    {
+     "type": "shockWedges",
+     "x": 540,
+     "y": 740,
+     "size": 210
+    },
+    {
+     "type": "wavy",
+     "x": 540,
+     "y": 1160,
+     "size": 95
+    }
+   ],
+   "se": {
+    "file": "shock4.mp3",
+    "at": 0,
+    "volume": 0.6
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "男はもう\n全身ガクガク",
+   "speech": "おとこはもうぜんしんガクガク",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_panic.png",
+     "x": 265,
+     "y": 810,
+     "w": 700,
+     "srcW": 1050,
+     "char": true,
+     "anim": "tremble",
+     "enter": "none"
+    },
+    {
+     "src": "v3_props/vip_boss_angry.png",
+     "x": 795,
+     "y": 910,
+     "w": 880,
+     "srcW": 1050,
+     "char": true,
+     "anim": "lunge",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "gloomMask",
+     "x": 265,
+     "y": 920,
+     "size": 165
+    },
+    {
+     "type": "anger",
+     "x": 945,
+     "y": 970,
+     "size": 110
+    }
+   ],
+   "se": {
+    "file": "shivering1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "blue",
+   "text": "すみません！\n**払います**！",
+   "speech": "すみません はらいます",
+   "seconds": 1.35,
+   "speaker": 85,
+   "speed": 1.28,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_cry_gloom.png",
+     "x": 540,
+     "y": 770,
+     "w": 820,
+     "srcW": 1050,
+     "char": true,
+     "anim": "bow",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "fx": "gloom",
+   "marks": [
+    {
+     "type": "sweat",
+     "x": 790,
+     "y": 900,
+     "size": 95
+    },
+    {
+     "type": "gloomLines",
+     "x": 540,
+     "y": 820,
+     "size": 100
+    }
+   ],
+   "se": {
+    "file": "despair1.mp3",
+    "at": 0,
+    "volume": 0.55
+   }
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "震える手で\n財布を出し…",
+   "speech": "ふるえるてでさいふをだし",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_cry_gloom.png",
+     "x": 310,
+     "y": 790,
+     "w": 680,
+     "srcW": 1050,
+     "char": true,
+     "anim": "sink",
+     "enter": "none"
+    },
+    {
+     "src": "v3_props/vip_clerk_bill.png",
+     "x": 765,
+     "y": 695,
+     "w": 670,
+     "srcW": 1050,
+     "char": true,
+     "anim": "bob",
+     "enter": "none"
+    }
+   ],
+   "shot": "panL",
+   "bg": "v3_bg/cafe_interior.jpg"
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "VIP様\n**一万二千円**♪",
+   "speech": "VIPさま いちまんにせんえん",
+   "seconds": 1.35,
+   "speaker": 0,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_bill.png",
+     "x": 540,
+     "y": 660,
+     "w": 860,
+     "srcW": 1050,
+     "char": true,
+     "anim": "wobble",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "fx": "burstYellow",
+   "marks": [
+    {
+     "type": "stamp",
+     "text": "完敗！",
+     "color": "#e8121e",
+     "rot": -12,
+     "x": 245,
+     "y": 910,
+     "size": 68
+    },
+    {
+     "type": "sparkle",
+     "x": 850,
+     "y": 780,
+     "size": 85
+    }
+   ],
+   "se": {
+    "file": "correct1.mp3",
+    "at": 0,
+    "volume": 0.65
+   },
+   "flash": true
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "満額きっちり\nお支払い！",
+   "speech": "まんがくきっちりおしはらい",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [],
+   "shot": "still",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "bgBlur": true,
+   "se": {
+    "file": "decision1.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "card": {
+    "type": "receipt",
+    "store": "カフェ・ルミエール",
+    "date": "本日 お会計",
+    "items": [
+     {
+      "name": "人気メニュー全品",
+      "price": "¥12,000",
+      "highlight": true
+     },
+     {
+      "name": "VIP割引",
+      "price": "¥0"
+     }
+    ],
+    "total": "¥12,000",
+    "x": 540,
+    "y": 1220,
+    "w": 920
+   }
+  },
+  {
+   "type": "story",
+   "cap": "green",
+   "text": "新人なのに\nナイスだ",
+   "speech": "しんじんなのにナイスだ",
+   "seconds": 1.35,
+   "speaker": 13,
+   "speed": 1.22,
+   "layers": [
+    {
+     "src": "v3_props/vip_boss_smile.png",
+     "x": 290,
+     "y": 695,
+     "w": 720,
+     "srcW": 1050,
+     "char": true,
+     "anim": "nod",
+     "enter": "none",
+     "speaking": true
+    },
+    {
+     "src": "v3_props/vip_clerk_laugh.png",
+     "x": 790,
+     "y": 695,
+     "w": 720,
+     "srcW": 1050,
+     "char": true,
+     "anim": "hop",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "fx": "warmGlow",
+   "marks": [
+    {
+     "type": "sparkle",
+     "x": 540,
+     "y": 760,
+     "size": 90
+    }
+   ],
+   "se": {
+    "file": "kira2.mp3",
+    "at": 0,
+    "volume": 0.55
+   },
+   "pitch": -0.04
+  },
+  {
+   "type": "story",
+   "cap": "pink",
+   "text": "ありがとう\nございます♪",
+   "speech": "ありがとうございます",
+   "seconds": 1.35,
+   "speaker": 0,
+   "speed": 1.25,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_blush.png",
+     "x": 540,
+     "y": 670,
+     "w": 820,
+     "srcW": 1050,
+     "char": true,
+     "anim": "hop",
+     "enter": "none",
+     "speaking": true
+    }
+   ],
+   "shot": "bust",
+   "fx": "sparkle",
+   "marks": [
+    {
+     "type": "heart",
+     "x": 810,
+     "y": 790,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "男は慌てて\n逃げたが…",
+   "speech": "おとこはあわててにげたが",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [
+    {
+     "src": "v3_props/vip_man_cry_gloom.png",
+     "x": 540,
+     "y": 780,
+     "w": 780,
+     "srcW": 1050,
+     "char": true,
+     "anim": "sink",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "marks": [
+    {
+     "type": "gloomMask",
+     "x": 540,
+     "y": 910,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "cap": "navy",
+   "text": "今日もカフェに\nクレーマーが…",
+   "speech": "きょうもカフェにクレーマーが",
+   "seconds": 1.35,
+   "speaker": 3,
+   "speed": 1.32,
+   "layers": [
+    {
+     "src": "v3_props/vip_clerk_smile.png",
+     "x": 820,
+     "y": 700,
+     "w": 700,
+     "srcW": 1050,
+     "char": true,
+     "anim": "breathe",
+     "enter": "none"
+    },
+    {
+     "src": "v3_props/vip_man_angry_card.png",
+     "x": 280,
+     "y": 815,
+     "w": 740,
+     "srcW": 1050,
+     "char": true,
+     "anim": "rage",
+     "enter": "none"
+    }
+   ],
+   "shot": "bust",
+   "bg": "v3_bg/cafe_interior.jpg",
+   "marks": [
+    {
+     "type": "anger",
+     "x": 150,
+     "y": 820,
+     "size": 100
+    },
+    {
+     "type": "glint",
+     "x": 960,
+     "y": 790,
+     "size": 80
+    }
+   ],
+   "se": {
+    "file": "chan-chan2.mp3",
+    "at": 0,
+    "volume": 0.45
+   }
+  }
+ ]
+}
