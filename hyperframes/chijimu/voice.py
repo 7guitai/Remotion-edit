@@ -39,7 +39,7 @@ for i,(s,sp,pi,it,x,pre,post,cap,col) in enumerate(L):
     q.update(speedScale=sp,pitchScale=pi,intonationScale=it,prePhonemeLength=.02,postPhonemeLength=.04,outputSamplingRate=SR,pauseLengthScale=1.7 if s0==M else 1.15 if s0==O else .7)
     b=urllib.request.urlopen(urllib.request.Request((f'{VV}/synthesis_morphing?base_speaker=3&target_speaker=76&morph_rate=0.45' if s0==M else f'{VV}/synthesis?speaker={s}'),data=json.dumps(q).encode(),headers={'Content-Type':'application/json'},method='POST')).read()
     open(f'wv/{i:02d}.wav','wb').write(b);w=wave.open(f'wv/{i:02d}.wav');a=np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(np.float32)/32768
-    if s0==O: a=np.interp(np.arange(0,len(a),.93),np.arange(len(a)),a).astype(np.float32);q['speedScale']=sp=sp*.93  # 声の太さごと少し下げる
+    if s0 in(O,M): r0=.93 if s0==O else .95;a=np.interp(np.arange(0,len(a),r0),np.arange(len(a)),a).astype(np.float32);q['speedScale']=sp=sp*r0  # 声の太さごと少し下げる
     r=np.sqrt((a[np.abs(a)>.02]**2).mean());a=np.clip(a*.16/r,-.95,.95);np.save(f'wv/{i:02d}.npy',a);d=len(a)/SR
     # 読点・句点の位置で字幕を切り替える
     mor=[];tt=q['prePhonemeLength']/sp
