@@ -22,13 +22,13 @@ L=[
 (O,1.12,-.05,1.3,'ああ、それ。母ちゃんの身長。',.05,.15,'ああ、それ/母ちゃんの身長',PK),
 (O,1.05,-.05,1.35,'あんたがいないと、柱がさみしそうでね。',.05,.65,'あんたがいないと/柱がさみしそうでね',PK),
 (Z,1.18,-.03,1.15,'158センチが、152センチになってた。',.05,.35,'158センチが/152センチになってた',B),
-(M,1.12,-.04,1.2,'俺が、大きくなったんじゃない。',.2,.3,'俺が\n大きくなったんじゃない',PU),
-(M,.98,-.05,1.3,'母ちゃんが、小さくなってたんだ。',.3,.8,'母ちゃんが/小さくなってたんだ',PU),
-(M,1.08,-.03,1.2,'母ちゃん。動くな。かかとつけろ。',.05,.25,'母ちゃん/動くな/かかとつけろ',GR),
+(M,1.05,-.04,1.45,'俺が、大きくなったんじゃない。',.35,.45,'俺が\n大きくなったんじゃない',PU),
+(M,.93,-.05,1.6,'母ちゃんが、小さくなってたんだ。',.35,.9,'母ちゃんが/小さくなってたんだ',PU),
+(M,1.02,-.03,1.5,'母ちゃん。動くな。かかとつけろ。',.05,.25,'母ちゃん/動くな/かかとつけろ',GR),
 (O,1.15,-.03,1.6,'ええっ？',.02,.35,'ええっ！？',PK),
 (Z,1.3,0,1.1,'21本目の線は、俺が引いた。',.05,.5,'21本目の線は/俺が引いた',B),
 (Z,1.3,.01,1.3,'あれ？去年より、3センチ高い。',.1,.45,'あれ？/去年より\n3センチ高い',B),
-(Z,1.18,-.01,1.35,'母ちゃん。かかと浮いてる。',.05,.55,'母ちゃん/かかと浮いてる',GR),
+(Z,1.15,-.01,1.45,'母ちゃん。かかと浮いてる。',.05,.55,'母ちゃん/かかと浮いてる',GR),
 (O,1.1,-.03,1.6,'バレた？',.1,.35,'……バレた？',PK),
 (T,1.25,.02,1.5,'失格！',.02,1.0,'失格！',R),
 (O,1.35,-.02,1.45,'背伸びした人は、チャンネル登録してね！',.05,.3,'背伸びした人は/チャンネル登録してね♪',PK)]
@@ -36,7 +36,7 @@ SR=48000;V=[];t=.0;pcm=[]
 for i,(s,sp,pi,it,x,pre,post,cap,col) in enumerate(L):
     s0=s;s={'morph':3,'old':2}.get(s,s)
     q=json.load(urllib.request.urlopen(urllib.request.Request(f'{VV}/audio_query?text={urllib.parse.quote(x)}&speaker={s}',method='POST')))
-    q.update(speedScale=sp,pitchScale=pi,intonationScale=it,prePhonemeLength=.02,postPhonemeLength=.04,outputSamplingRate=SR,pauseLengthScale=1.15 if s0 in(M,O) else .7)
+    q.update(speedScale=sp,pitchScale=pi,intonationScale=it,prePhonemeLength=.02,postPhonemeLength=.04,outputSamplingRate=SR,pauseLengthScale=1.7 if s0==M else 1.15 if s0==O else .7)
     b=urllib.request.urlopen(urllib.request.Request((f'{VV}/synthesis_morphing?base_speaker=3&target_speaker=76&morph_rate=0.45' if s0==M else f'{VV}/synthesis?speaker={s}'),data=json.dumps(q).encode(),headers={'Content-Type':'application/json'},method='POST')).read()
     open(f'wv/{i:02d}.wav','wb').write(b);w=wave.open(f'wv/{i:02d}.wav');a=np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(np.float32)/32768
     if s0==O: a=np.interp(np.arange(0,len(a),.93),np.arange(len(a)),a).astype(np.float32);q['speedScale']=sp=sp*.93  # 声の太さごと少し下げる
