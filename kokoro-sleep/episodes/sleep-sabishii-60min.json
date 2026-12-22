@@ -1,0 +1,4174 @@
+{
+ "id": "sleep-sabishii-60min",
+ "channel": "kokoro_story",
+ "title": "【睡眠導入・聞き流し60分】ひとりの夜がさみしいときに。さみしさがやわらいでいく心理学の話｜ちょこっと日和",
+ "eyebrow": "ちょこっと日和  |  夜の心理学・脳科学",
+ "mainTitle": "ひとりの夜がさみしいときに。",
+ "subTitle": "さみしさがやわらいでいく心理学の話",
+ "thumbnailPill": "睡眠導入・聞き流し 60分",
+ "thumbnailHeadline": "ひとりの夜が\nさみしいときに。",
+ "thumbnailPhoto": "rain_bokeh_warm",
+ "speaker": 13,
+ "bgm": {
+  "opentracks": 21565,
+  "track": 1,
+  "title": "Chill night,fall a sleep",
+  "credit": "蒲鉾さちこ",
+  "file": "chill_night_21565.mp3"
+ },
+ "hashtags": [
+  "睡眠導入",
+  "心理学",
+  "さみしい夜",
+  "聞き流し",
+  "寝落ち",
+  "ちょこっと日和"
+ ],
+ "descriptionIntro": "ひとりの夜、ふとさみしさがこみあげてくる。年末の街のにぎやかさに、少し取り残されたような気持ちになる。そんな夜のための、静かな心理学の話です。\nさみしさが生まれる心の仕組みから、ひとりでいることとさみしいことの違い、小さなつながりが心をあたためる理由、そして体をゆるめて眠りへ向かう時間まで、21章でゆっくりお話しします。\n覚えようとしなくて大丈夫です。途中で眠ってしまっても、そのままラジオのように流しておいて構いません。\n最後の約11分間は、音楽だけの静かな時間です。",
+ "photos": [
+  {
+   "id": "rain_window",
+   "slug": "photo-1643287146701-93c795880dda",
+   "fallback": "photo-1588283683604-7f1af9bedf0a"
+  },
+  {
+   "id": "rain_bokeh_warm",
+   "slug": "photo-1760895608576-0eba77561d3f",
+   "fallback": "photo-1643287146701-93c795880dda"
+  },
+  {
+   "id": "rain_glass_dark",
+   "slug": "photo-1588283683604-7f1af9bedf0a",
+   "fallback": "photo-1643287146701-93c795880dda"
+  },
+  {
+   "id": "starry_lake",
+   "slug": "photo-1760373832094-bd374f524817",
+   "fallback": "photo-1755012237895-d86ce5751cf2"
+  },
+  {
+   "id": "calm_night_sky",
+   "slug": "photo-1755012237895-d86ce5751cf2",
+   "fallback": "photo-1606764765380-105d13e2918b"
+  },
+  {
+   "id": "dusk_moon_sky",
+   "slug": "photo-1606764765380-105d13e2918b",
+   "fallback": "photo-1755012237895-d86ce5751cf2"
+  },
+  {
+   "id": "night_sky_glow",
+   "slug": "photo-1657260463935-503a412bedf7",
+   "fallback": "photo-1760373832094-bd374f524817"
+  },
+  {
+   "id": "warm_candle",
+   "slug": "photo-1508093989287-061d64de7324",
+   "fallback": "photo-1769794370990-614f765fa360"
+  },
+  {
+   "id": "candle_desk",
+   "slug": "photo-1769794370990-614f765fa360",
+   "fallback": "photo-1508093989287-061d64de7324"
+  },
+  {
+   "id": "blue_candle_night",
+   "slug": "photo-1774608425880-c0964c0b5116",
+   "fallback": "photo-1508093989287-061d64de7324"
+  }
+ ],
+ "segments": [
+  {
+   "type": "title_card",
+   "photo": "rain_bokeh_warm",
+   "chapter": "",
+   "duration": 6.5,
+   "title": "ひとりの夜がさみしいときに。",
+   "subtitle": "さみしさがやわらいでいく心理学の話"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "こんばんは。ちょこっと日和です。",
+   "speech": "こんばんは。ちょこっと日和です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "今夜は、ひとりで過ごしている夜でしょうか。",
+   "speech": "今夜は、ひとりで過ごしている夜でしょうか。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 0.6,
+   "text": "部屋が静かすぎて、\nふと、さみしさがこみあげてくる。",
+   "speech": "部屋が静かすぎて、ふと、さみしさがこみあげてくる。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "そんな夜もありますよね。",
+   "speech": "そんな夜もありますよね。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "今夜は、ひとりの夜がさみしいときに、\nさみしさが、少しずつやわらいでいく心理学の話をします。",
+   "speech": "今夜は、ひとりの夜がさみしいときに、さみしさが、少しずつやわらいでいく心理学の話をします。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "覚えようとしなくて大丈夫です。\n途中で眠ってしまっても、そのままで構いません。",
+   "speech": "覚えようとしなくて大丈夫です。途中で眠ってしまっても、そのままで構いません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "音量は、少し小さいと感じるくらいで。\nラジオのように、そっと聞き流してみてください。",
+   "speech": "音量は、少し小さいと感じるくらいで。ラジオのように、そっと聞き流してみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "はじめに",
+   "speed": 0.9,
+   "hold": 2.05,
+   "text": "ここにも、ひとつ、声があります。\nゆっくりと始めていきましょう。",
+   "speech": "ここにも、ひとつ、声があります。ゆっくりと始めていきましょう。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "duration": 4.5,
+   "chapterNum": "第 1 章",
+   "title": "さみしさを感じるのは、\n心がつながりを求めているから"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "さみしい、と感じるとき、\n胸のあたりが、きゅっとすることがあります。",
+   "speech": "さみしい、と感じるとき、胸のあたりが、きゅっとすることがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "誰かと話したい。\n誰かに、そばにいてほしい。",
+   "speech": "誰かと話したい。誰かに、そばにいてほしい。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "そんな気持ちが、\n静かな夜には、とくに強くなります。",
+   "speech": "そんな気持ちが、静かな夜には、とくに強くなります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "さみしさを感じると、\n自分は弱いのかな、と思ってしまうかもしれません。",
+   "speech": "さみしさを感じると、自分は弱いのかな、と思ってしまうかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "でも、さみしさは、弱さではありません。",
+   "speech": "でも、さみしさは、弱さではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "さみしさは、\n心が、人とのつながりを、",
+   "speech": "さみしさは、心が、人とのつながりを、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "大切に思っているからこそ、生まれる気持ちです。",
+   "speech": "大切に思っているからこそ、生まれる気持ちです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "人は、昔から、\n仲間と支え合って生きてきました。",
+   "speech": "人は、昔から、仲間と支え合って生きてきました。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "ひとりでは、\n生きていくのが難しかったからです。",
+   "speech": "ひとりでは、生きていくのが難しかったからです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "だから、私たちの心には、\n人とつながっていたい、という気持ちが、",
+   "speech": "だから、私たちの心には、人とつながっていたい、という気持ちが、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "深く刻まれています。",
+   "speech": "深く刻まれています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "さみしさは、その気持ちの、\n裏返しのようなものなんです。",
+   "speech": "さみしさは、その気持ちの、裏返しのようなものなんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "さみしいと感じるあなたは、\n人とのつながりを、",
+   "speech": "さみしいと感じるあなたは、人とのつながりを、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "大切にできる人です。",
+   "speech": "大切にできる人です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "それは、とても、すてきなことです。",
+   "speech": "それは、とても、すてきなことです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "今夜は、そのさみしさを、\n追い払おうとしなくていい。",
+   "speech": "今夜は、そのさみしさを、追い払おうとしなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "さみしいね、と、\n自分の気持ちを、そっと認めてあげましょう。",
+   "speech": "さみしいね、と、自分の気持ちを、そっと認めてあげましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "気持ちを認めるだけで、\n胸のきゅっとした感じが、",
+   "speech": "気持ちを認めるだけで、胸のきゅっとした感じが、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "少しだけ、ゆるむことがあります。",
+   "speech": "少しだけ、ゆるむことがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "今夜は、この声が、\nあなたのそばにいます。",
+   "speech": "今夜は、この声が、あなたのそばにいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "ひとりだけど、ひとりじゃない。",
+   "speech": "ひとりだけど、ひとりじゃない。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "01  さみしさはつながりを求める心",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "そんな夜にしていきましょう。",
+   "speech": "そんな夜にしていきましょう。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "duration": 4.5,
+   "chapterNum": "第 2 章",
+   "title": "さみしさは、\n心からの大切なサイン"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "おなかがすくと、\n私たちは、何かを食べたくなります。",
+   "speech": "おなかがすくと、私たちは、何かを食べたくなります。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "のどがかわくと、\n水を飲みたくなります。",
+   "speech": "のどがかわくと、水を飲みたくなります。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "ある心理学者は、\nさみしさも、それと同じようなものだ、と考えました。",
+   "speech": "ある心理学者は、さみしさも、それと同じようなものだ、と考えました。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "おなかがすいたときに、\n食べ物を求めるように。",
+   "speech": "おなかがすいたときに、食べ物を求めるように。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "さみしいときには、\n心が、人とのつながりを求めている。",
+   "speech": "さみしいときには、心が、人とのつながりを求めている。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "さみしさは、\n心が、つながりが少し足りないよ、と",
+   "speech": "さみしさは、心が、つながりが少し足りないよ、と"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "教えてくれている、サインなんです。",
+   "speech": "教えてくれている、サインなんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "だから、さみしさを感じるのは、\nおかしなことではありません。",
+   "speech": "だから、さみしさを感じるのは、おかしなことではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "心が、ちゃんと、\n自分の状態を、知らせてくれているということです。",
+   "speech": "心が、ちゃんと、自分の状態を、知らせてくれているということです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "サインに気づいたら、\n少しだけ、つながりを足してあげればいい。",
+   "speech": "サインに気づいたら、少しだけ、つながりを足してあげればいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "大きなことでなくて、構いません。",
+   "speech": "大きなことでなくて、構いません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "誰かに、短いメッセージを送ってみる。",
+   "speech": "誰かに、短いメッセージを送ってみる。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "明日、誰かに、\nあいさつをしてみる。",
+   "speech": "明日、誰かに、あいさつをしてみる。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "今夜なら、\nこの声を聞いているだけでも、",
+   "speech": "今夜なら、この声を聞いているだけでも、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "小さなつながりになります。",
+   "speech": "小さなつながりになります。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "おなかがすいたときに、\n少しずつ食べればいいように。",
+   "speech": "おなかがすいたときに、少しずつ食べればいいように。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "さみしいときも、\n少しずつ、つながりを足していけばいいんです。",
+   "speech": "さみしいときも、少しずつ、つながりを足していけばいいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "今夜は、そのサインを、\nやさしく受け止めてあげましょう。",
+   "speech": "今夜は、そのサインを、やさしく受け止めてあげましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "02  さみしさは大切なサイン",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "教えてくれて、ありがとう、と。",
+   "speech": "教えてくれて、ありがとう、と。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "duration": 4.5,
+   "chapterNum": "第 3 章",
+   "title": "年末の夜に\nさみしくなりやすい理由"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "年の瀬が近づくと、\n街は、にぎやかになります。",
+   "speech": "年の瀬が近づくと、街は、にぎやかになります。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "きらきらした飾り。",
+   "speech": "きらきらした飾り。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "楽しそうな人たちの声。",
+   "speech": "楽しそうな人たちの声。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "家族や友だちと過ごす人たちの姿。",
+   "speech": "家族や友だちと過ごす人たちの姿。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "そんな景色を見ていると、\nひとりでいる自分が、",
+   "speech": "そんな景色を見ていると、ひとりでいる自分が、"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "少し取り残されたように感じることがあります。",
+   "speech": "少し取り残されたように感じることがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "年末は、一年のうちでも、\nさみしさを感じやすい時期だと言われています。",
+   "speech": "年末は、一年のうちでも、さみしさを感じやすい時期だと言われています。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "みんなが誰かと過ごしている、という\nイメージが、あちこちにあふれていて、",
+   "speech": "みんなが誰かと過ごしている、というイメージが、あちこちにあふれていて、"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "つい、自分と比べてしまうからです。",
+   "speech": "つい、自分と比べてしまうからです。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "でも、本当は、\n年末をひとりで過ごしている人は、",
+   "speech": "でも、本当は、年末をひとりで過ごしている人は、"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "たくさんいます。",
+   "speech": "たくさんいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "仕事をしている人。",
+   "speech": "仕事をしている人。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "離れて暮らしている人。",
+   "speech": "離れて暮らしている人。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "静かに過ごしたい人。",
+   "speech": "静かに過ごしたい人。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "にぎやかな景色の裏側には、\nあなたと同じように、",
+   "speech": "にぎやかな景色の裏側には、あなたと同じように、"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "静かな夜を過ごしている人が、\nたくさんいるんです。",
+   "speech": "静かな夜を過ごしている人が、たくさんいるんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "年末だから、誰かと過ごさなきゃ、と\n思わなくていい。",
+   "speech": "年末だから、誰かと過ごさなきゃ、と思わなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "年末の夜も、\nふだんの夜と、何も変わりません。",
+   "speech": "年末の夜も、ふだんの夜と、何も変わりません。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "あなたのペースで、\nあなたらしく過ごしていいんです。",
+   "speech": "あなたのペースで、あなたらしく過ごしていいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "今夜は、にぎやかな景色から、\n少しだけ、離れましょう。",
+   "speech": "今夜は、にぎやかな景色から、少しだけ、離れましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "03  年末の夜のさみしさ",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "静かな部屋で、\nゆっくり休む夜にしましょう。",
+   "speech": "静かな部屋で、ゆっくり休む夜にしましょう。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "duration": 4.5,
+   "chapterNum": "第 4 章",
+   "title": "画面の向こうのにぎやかさは、\nほんの一部の景色"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "スマートフォンを開くと、\n楽しそうな写真が、たくさん並んでいます。",
+   "speech": "スマートフォンを開くと、楽しそうな写真が、たくさん並んでいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "みんなで集まって、笑っている写真。",
+   "speech": "みんなで集まって、笑っている写真。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "すてきなお店で、乾杯している写真。",
+   "speech": "すてきなお店で、乾杯している写真。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "それを見ていると、\n自分だけが、ひとりぼっちのように",
+   "speech": "それを見ていると、自分だけが、ひとりぼっちのように"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "感じてしまうことがあります。",
+   "speech": "感じてしまうことがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "でも、画面に並んでいるのは、\nそれぞれの人の、",
+   "speech": "でも、画面に並んでいるのは、それぞれの人の、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "いちばん楽しい瞬間だけです。",
+   "speech": "いちばん楽しい瞬間だけです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "写真を撮ったあと、\nひとりで電車に揺られて、",
+   "speech": "写真を撮ったあと、ひとりで電車に揺られて、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "さみしく帰っているかもしれません。",
+   "speech": "さみしく帰っているかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "にぎやかな写真を載せた人も、\n別の夜には、ひとりで、",
+   "speech": "にぎやかな写真を載せた人も、別の夜には、ひとりで、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "静かに過ごしているかもしれません。",
+   "speech": "静かに過ごしているかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "画面の向こうの景色は、\nその人の一日の、ほんの一部なんです。",
+   "speech": "画面の向こうの景色は、その人の一日の、ほんの一部なんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "研究でも、他の人の楽しそうな投稿を、\n長い時間見ていると、",
+   "speech": "研究でも、他の人の楽しそうな投稿を、長い時間見ていると、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "さみしさや落ちこみが\n強くなりやすいことが、指摘されています。",
+   "speech": "さみしさや落ちこみが強くなりやすいことが、指摘されています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "だから、さみしい夜は、\n画面を、そっと閉じてしまいましょう。",
+   "speech": "だから、さみしい夜は、画面を、そっと閉じてしまいましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "比べる相手のいない時間を、\n自分にあげてください。",
+   "speech": "比べる相手のいない時間を、自分にあげてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "画面を閉じても、\n世界は、ちゃんと続いています。",
+   "speech": "画面を閉じても、世界は、ちゃんと続いています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "そして、あなたも、\nちゃんと、その世界の一員です。",
+   "speech": "そして、あなたも、ちゃんと、その世界の一員です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 0.6,
+   "text": "今は、画面の光ではなく、\n部屋のやさしい暗さに、",
+   "speech": "今は、画面の光ではなく、部屋のやさしい暗さに、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_window",
+   "chapter": "04  画面の向こうはほんの一部",
+   "speed": 0.89,
+   "hold": 2.05,
+   "text": "包まれていましょう。",
+   "speech": "包まれていましょう。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "duration": 4.5,
+   "chapterNum": "第 5 章",
+   "title": "ひとりでいることと、\nさみしいことは、違う"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "ひとりでいることと、\nさみしいことは、",
+   "speech": "ひとりでいることと、さみしいことは、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "似ているようで、少し違います。",
+   "speech": "似ているようで、少し違います。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "大勢の人の中にいても、\nさみしいと感じることがあります。",
+   "speech": "大勢の人の中にいても、さみしいと感じることがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "反対に、ひとりでいても、\n満ち足りた気持ちで過ごせることもあります。",
+   "speech": "反対に、ひとりでいても、満ち足りた気持ちで過ごせることもあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "心理学では、\nさみしさは、まわりに人がいるかどうかよりも、",
+   "speech": "心理学では、さみしさは、まわりに人がいるかどうかよりも、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "心が、つながりを感じられているかどうかで、\n決まると考えられています。",
+   "speech": "心が、つながりを感じられているかどうかで、決まると考えられています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ひとりの時間は、\nさみしさの時間とは、限りません。",
+   "speech": "ひとりの時間は、さみしさの時間とは、限りません。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "好きな音楽を聴く時間。",
+   "speech": "好きな音楽を聴く時間。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "温かいお茶を飲む時間。",
+   "speech": "温かいお茶を飲む時間。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "本を読んだり、\nぼんやり窓の外を眺めたりする時間。",
+   "speech": "本を読んだり、ぼんやり窓の外を眺めたりする時間。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そういう時間は、\nひとりだからこそ、味わえるものです。",
+   "speech": "そういう時間は、ひとりだからこそ、味わえるものです。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "ひとりの時間を、\n自分を大切にする時間、と",
+   "speech": "ひとりの時間を、自分を大切にする時間、と"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "呼びかえてみると、\n少し、景色が変わって見えます。",
+   "speech": "呼びかえてみると、少し、景色が変わって見えます。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今夜も、あなたは、ひとりかもしれません。",
+   "speech": "今夜も、あなたは、ひとりかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "でも、それは、\nさみしい夜、と決まっているわけではありません。",
+   "speech": "でも、それは、さみしい夜、と決まっているわけではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "自分のための、静かな夜。",
+   "speech": "自分のための、静かな夜。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そう思って、\nこの時間を、過ごしてみましょう。",
+   "speech": "そう思って、この時間を、過ごしてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "布団のあたたかさを、感じながら。",
+   "speech": "布団のあたたかさを、感じながら。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "05  ひとりとさみしいは違う",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "この声を、そっと聞きながら。",
+   "speech": "この声を、そっと聞きながら。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "duration": 4.5,
+   "chapterNum": "第 6 章",
+   "title": "ひとりの時間を楽しめるのは、\n大切な力"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ひとりの時間を、\n上手に過ごせる人がいます。",
+   "speech": "ひとりの時間を、上手に過ごせる人がいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ひとりで、カフェに入って、\nゆっくりコーヒーを飲む。",
+   "speech": "ひとりで、カフェに入って、ゆっくりコーヒーを飲む。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ひとりで、散歩に出かけて、\n季節の花を眺める。",
+   "speech": "ひとりで、散歩に出かけて、季節の花を眺める。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ひとりで、映画を観て、\n心ゆくまで、物語にひたる。",
+   "speech": "ひとりで、映画を観て、心ゆくまで、物語にひたる。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そういう時間を楽しめるのは、\nじつは、とても大切な力です。",
+   "speech": "そういう時間を楽しめるのは、じつは、とても大切な力です。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "心理学では、ひとりの時間を、\n心の回復や、考えの整理に、",
+   "speech": "心理学では、ひとりの時間を、心の回復や、考えの整理に、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "役立つ時間としてとらえる考え方があります。",
+   "speech": "役立つ時間としてとらえる考え方があります。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "人と一緒にいる時間も大切ですが、\nひとりの時間があるからこそ、",
+   "speech": "人と一緒にいる時間も大切ですが、ひとりの時間があるからこそ、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "また人と会いたい、と思えるんです。",
+   "speech": "また人と会いたい、と思えるんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ひとりの時間を楽しむ力は、\n少しずつ、育てていくことができます。",
+   "speech": "ひとりの時間を楽しむ力は、少しずつ、育てていくことができます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "最初は、短い時間でいい。",
+   "speech": "最初は、短い時間でいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "好きな飲み物をいれて、\n五分だけ、ゆっくり味わってみる。",
+   "speech": "好きな飲み物をいれて、五分だけ、ゆっくり味わってみる。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "窓を開けて、\n外の空気を、深く吸ってみる。",
+   "speech": "窓を開けて、外の空気を、深く吸ってみる。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "小さな、ひとりの楽しみを、\nひとつずつ、見つけていけばいいんです。",
+   "speech": "小さな、ひとりの楽しみを、ひとつずつ、見つけていけばいいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今夜のこの時間も、\nひとりの楽しみのひとつにしてみましょう。",
+   "speech": "今夜のこの時間も、ひとりの楽しみのひとつにしてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あたたかい布団。",
+   "speech": "あたたかい布団。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "静かな声。",
+   "speech": "静かな声。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "やさしい音楽。",
+   "speech": "やさしい音楽。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "06  ひとりの時間を楽しむ力",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "これは、あなただけの、\nぜいたくな時間です。",
+   "speech": "これは、あなただけの、ぜいたくな時間です。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "duration": 4.5,
+   "chapterNum": "第 7 章",
+   "title": "小さなつながりも、\n心をちゃんとあたためる"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "つながり、と聞くと、\n家族や、親しい友だちとの関係を、",
+   "speech": "つながり、と聞くと、家族や、親しい友だちとの関係を、"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "思い浮かべるかもしれません。",
+   "speech": "思い浮かべるかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "でも、心をあたためてくれるのは、\n深い関係だけではありません。",
+   "speech": "でも、心をあたためてくれるのは、深い関係だけではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "ある研究では、\n毎日のちょっとした会話が、",
+   "speech": "ある研究では、毎日のちょっとした会話が、"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "人の気持ちを、明るくしてくれることが\nわかってきています。",
+   "speech": "人の気持ちを、明るくしてくれることがわかってきています。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "コーヒーショップで、\n店員さんと、ひとこと話した人は、",
+   "speech": "コーヒーショップで、店員さんと、ひとこと話した人は、"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "何も話さなかった人よりも、\n気持ちが明るくなった、という報告もあります。",
+   "speech": "何も話さなかった人よりも、気持ちが明るくなった、という報告もあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "顔見知りの人と、\nあいさつを交わすこと。",
+   "speech": "顔見知りの人と、あいさつを交わすこと。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "近所の人と、\n天気の話をすること。",
+   "speech": "近所の人と、天気の話をすること。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そんな、小さなつながりも、\n心を、ちゃんとあたためてくれるんです。",
+   "speech": "そんな、小さなつながりも、心を、ちゃんとあたためてくれるんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "深い関係がなくても、\nさみしさは、少しずつ、やわらげることができます。",
+   "speech": "深い関係がなくても、さみしさは、少しずつ、やわらげることができます。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今日、あなたは、\n誰かと言葉を交わしたでしょうか。",
+   "speech": "今日、あなたは、誰かと言葉を交わしたでしょうか。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "レジの人に、ありがとう、と言った。",
+   "speech": "レジの人に、ありがとう、と言った。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "宅配の人に、おつかれさまです、と言った。",
+   "speech": "宅配の人に、おつかれさまです、と言った。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それも、立派なつながりです。",
+   "speech": "それも、立派なつながりです。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "小さなつながりは、\n気づいていないだけで、",
+   "speech": "小さなつながりは、気づいていないだけで、"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "毎日の中に、たくさんあります。",
+   "speech": "毎日の中に、たくさんあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "candle_desk",
+   "chapter": "07  小さなつながりも心をあたためる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今夜は、その一つひとつを、\nゆっくり思い出してみましょう。",
+   "speech": "今夜は、その一つひとつを、ゆっくり思い出してみましょう。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "duration": 4.5,
+   "chapterNum": "第 8 章",
+   "title": "誰かを思い出すことも、\nつながりのひとつ"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今、そばに誰もいなくても、\n心の中で、誰かを思い出すことはできます。",
+   "speech": "今、そばに誰もいなくても、心の中で、誰かを思い出すことはできます。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "小さいころに、\nやさしくしてくれた人。",
+   "speech": "小さいころに、やさしくしてくれた人。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "学生時代に、\n一緒に笑った友だち。",
+   "speech": "学生時代に、一緒に笑った友だち。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今は会えなくなってしまった、\n大切な人。",
+   "speech": "今は会えなくなってしまった、大切な人。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "誰かを思い出すとき、\n心は、その人と、",
+   "speech": "誰かを思い出すとき、心は、その人と、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "もう一度つながっています。",
+   "speech": "もう一度つながっています。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "心理学では、\n大切な人を思い浮かべるだけで、",
+   "speech": "心理学では、大切な人を思い浮かべるだけで、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "心が落ち着きやすくなる、と考えられています。",
+   "speech": "心が落ち着きやすくなる、と考えられています。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "その人が、そばにいてくれたときの、\n安心した気持ちが、",
+   "speech": "その人が、そばにいてくれたときの、安心した気持ちが、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "心の中に、よみがえるからです。",
+   "speech": "心の中に、よみがえるからです。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "今夜は、ひとりだけ、\nあたたかい気持ちになれる人を、",
+   "speech": "今夜は、ひとりだけ、あたたかい気持ちになれる人を、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "思い浮かべてみてください。",
+   "speech": "思い浮かべてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "その人の笑顔。",
+   "speech": "その人の笑顔。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "その人の声。",
+   "speech": "その人の声。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "その人が、かけてくれた言葉。",
+   "speech": "その人が、かけてくれた言葉。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "思い出すだけで、\n胸のあたりが、少し、",
+   "speech": "思い出すだけで、胸のあたりが、少し、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あたたかくなるかもしれません。",
+   "speech": "あたたかくなるかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "その人は、今、\nそばにいなくても、",
+   "speech": "その人は、今、そばにいなくても、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたの心の中に、ちゃんといます。",
+   "speech": "あなたの心の中に、ちゃんといます。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そして、その人の心の中にも、\nきっと、あなたがいます。",
+   "speech": "そして、その人の心の中にも、きっと、あなたがいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "08  誰かを思い出すことも",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "離れていても、\nつながりは、なくなりません。",
+   "speech": "離れていても、つながりは、なくなりません。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "duration": 4.5,
+   "chapterNum": "第 9 章",
+   "title": "大切な人に、\n手紙を書くような気持ちで"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "もし、さっき思い浮かべた人に、\n手紙を書くとしたら。",
+   "speech": "もし、さっき思い浮かべた人に、手紙を書くとしたら。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "どんなことを、書きたいでしょうか。",
+   "speech": "どんなことを、書きたいでしょうか。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ありがとう。",
+   "speech": "ありがとう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あのとき、うれしかった。",
+   "speech": "あのとき、うれしかった。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "元気にしていますか。",
+   "speech": "元気にしていますか。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "心理学には、感謝の気持ちを、\n手紙に書いてみる、という方法があります。",
+   "speech": "心理学には、感謝の気持ちを、手紙に書いてみる、という方法があります。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "実際に送らなくても、\n書くだけで、心が、",
+   "speech": "実際に送らなくても、書くだけで、心が、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あたたかくなることがあるそうです。",
+   "speech": "あたたかくなることがあるそうです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "感謝の気持ちを思い出すと、\n自分が、たくさんの人に、",
+   "speech": "感謝の気持ちを思い出すと、自分が、たくさんの人に、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "支えられてきたことに、気づくからかもしれません。",
+   "speech": "支えられてきたことに、気づくからかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今夜は、布団の中なので、\n心の中で、手紙を書いてみましょう。",
+   "speech": "今夜は、布団の中なので、心の中で、手紙を書いてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "最初の一行は、\nその人の名前から。",
+   "speech": "最初の一行は、その人の名前から。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それから、\n伝えたかったことを、ゆっくりと。",
+   "speech": "それから、伝えたかったことを、ゆっくりと。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "上手な言葉でなくて、いいんです。",
+   "speech": "上手な言葉でなくて、いいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "思いつくままに、\n心の便せんに、書いていきます。",
+   "speech": "思いつくままに、心の便せんに、書いていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "書き終わったら、\nそっと、封筒に入れて。",
+   "speech": "書き終わったら、そっと、封筒に入れて。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "いつか、渡せる日が来たら、\n渡せばいい。",
+   "speech": "いつか、渡せる日が来たら、渡せばいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "来なくても、\nその気持ちは、ちゃんと、",
+   "speech": "来なくても、その気持ちは、ちゃんと、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_glass_dark",
+   "chapter": "09  手紙を書くような気持ちで",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたの心を、あたためてくれています。",
+   "speech": "あなたの心を、あたためてくれています。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "duration": 4.5,
+   "chapterNum": "第 10 章",
+   "title": "動物や植物とのつながりも、\n心をなぐさめてくれる"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "つながりは、\n人とのあいだだけに、あるものではありません。",
+   "speech": "つながりは、人とのあいだだけに、あるものではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "動物と暮らしている人は、\nそのぬくもりに、",
+   "speech": "動物と暮らしている人は、そのぬくもりに、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "何度も助けられているかもしれません。",
+   "speech": "何度も助けられているかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "帰ってきたときに、\nうれしそうに迎えてくれる姿。",
+   "speech": "帰ってきたときに、うれしそうに迎えてくれる姿。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そばで、すやすやと眠る寝息。",
+   "speech": "そばで、すやすやと眠る寝息。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そんな動物とのつながりも、\n心を、やさしく満たしてくれます。",
+   "speech": "そんな動物とのつながりも、心を、やさしく満たしてくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "植物も、同じです。",
+   "speech": "植物も、同じです。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "窓辺の小さな鉢植えに、\n毎朝、水をあげる。",
+   "speech": "窓辺の小さな鉢植えに、毎朝、水をあげる。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "新しい葉っぱが、\n少しずつ、のびていくのを眺める。",
+   "speech": "新しい葉っぱが、少しずつ、のびていくのを眺める。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "誰かを、何かを、\nお世話することは、",
+   "speech": "誰かを、何かを、お世話することは、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "心に、あたたかさをくれると言われています。",
+   "speech": "心に、あたたかさをくれると言われています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "自分が、誰かの役に立っている、と\n感じられるからかもしれません。",
+   "speech": "自分が、誰かの役に立っている、と感じられるからかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "もし、動物や植物がそばにいなくても、\n窓の外の鳥や、",
+   "speech": "もし、動物や植物がそばにいなくても、窓の外の鳥や、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "道ばたの花に、目を向けてみる。",
+   "speech": "道ばたの花に、目を向けてみる。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それだけでも、\n心は、世界と、少しつながります。",
+   "speech": "それだけでも、心は、世界と、少しつながります。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今夜は、どこかで眠っている、\n小さな生き物たちを、思い浮かべてみましょう。",
+   "speech": "今夜は、どこかで眠っている、小さな生き物たちを、思い浮かべてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "巣の中で、身を寄せ合う鳥たち。",
+   "speech": "巣の中で、身を寄せ合う鳥たち。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "草むらで、丸くなって眠る猫。",
+   "speech": "草むらで、丸くなって眠る猫。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "10  動物や植物とのつながり",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "みんな、同じ夜の中で、\n静かに休んでいます。",
+   "speech": "みんな、同じ夜の中で、静かに休んでいます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "duration": 4.5,
+   "chapterNum": "第 11 章",
+   "title": "いちばん近くで、\n自分の味方でいる"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "さみしい夜は、\n自分を、責めてしまいがちです。",
+   "speech": "さみしい夜は、自分を、責めてしまいがちです。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "どうして、私には、\n一緒に過ごす人がいないんだろう。",
+   "speech": "どうして、私には、一緒に過ごす人がいないんだろう。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "私に、何か足りないのかな。",
+   "speech": "私に、何か足りないのかな。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "でも、そんなふうに、\n自分を責めなくて大丈夫です。",
+   "speech": "でも、そんなふうに、自分を責めなくて大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "さみしさは、\nあなたに何かが足りないから、",
+   "speech": "さみしさは、あなたに何かが足りないから、"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "生まれるものではありません。",
+   "speech": "生まれるものではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "タイミングや、暮らし方や、\nちょっとした巡り合わせで、",
+   "speech": "タイミングや、暮らし方や、ちょっとした巡り合わせで、"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "誰にでも、さみしい夜は訪れます。",
+   "speech": "誰にでも、さみしい夜は訪れます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "こんな夜こそ、\n自分の、いちばんの味方でいてあげましょう。",
+   "speech": "こんな夜こそ、自分の、いちばんの味方でいてあげましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "もし、大切な友だちが、\nさみしいと打ち明けてきたら、",
+   "speech": "もし、大切な友だちが、さみしいと打ち明けてきたら、"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたは、どんな言葉をかけるでしょうか。",
+   "speech": "あなたは、どんな言葉をかけるでしょうか。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "きっと、\nそんな夜もあるよね、と",
+   "speech": "きっと、そんな夜もあるよね、と"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "やさしく、寄り添うはずです。",
+   "speech": "やさしく、寄り添うはずです。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "その言葉を、\n今夜は、自分自身にかけてあげてください。",
+   "speech": "その言葉を、今夜は、自分自身にかけてあげてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そんな夜もあるよね。",
+   "speech": "そんな夜もあるよね。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "よくがんばってるね。",
+   "speech": "よくがんばってるね。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "私は、私の味方だよ。",
+   "speech": "私は、私の味方だよ。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "声に出さなくても、\n心の中で言うだけで、ちゃんと届きます。",
+   "speech": "声に出さなくても、心の中で言うだけで、ちゃんと届きます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたの、いちばん近くにいるのは、\nいつだって、あなた自身です。",
+   "speech": "あなたの、いちばん近くにいるのは、いつだって、あなた自身です。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "11  自分の味方でいる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "その人と、今夜は、\nやさしく、過ごしましょう。",
+   "speech": "その人と、今夜は、やさしく、過ごしましょう。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "duration": 4.5,
+   "chapterNum": "第 12 章",
+   "title": "さみしい夜は、\nあたたかいものに触れる"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "さみしい、という気持ちと、\n寒い、という感覚は、",
+   "speech": "さみしい、という気持ちと、寒い、という感覚は、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "どこか、似ているところがあります。",
+   "speech": "どこか、似ているところがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "心が冷えている、と言ったりしますね。",
+   "speech": "心が冷えている、と言ったりしますね。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "ある研究では、\nあたたかい飲み物を手に持つと、",
+   "speech": "ある研究では、あたたかい飲み物を手に持つと、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "人の気持ちが、少しやわらかくなる、という\n報告もあります。",
+   "speech": "人の気持ちが、少しやわらかくなる、という報告もあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "体のあたたかさが、\n心のあたたかさにも、",
+   "speech": "体のあたたかさが、心のあたたかさにも、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "つながっているのかもしれません。",
+   "speech": "つながっているのかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "だから、さみしい夜は、\nあたたかいものに、触れてみてください。",
+   "speech": "だから、さみしい夜は、あたたかいものに、触れてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "温かいお茶を、両手で包むように持つ。",
+   "speech": "温かいお茶を、両手で包むように持つ。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "湯たんぽを、おなかに抱える。",
+   "speech": "湯たんぽを、おなかに抱える。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ふわふわの毛布に、くるまる。",
+   "speech": "ふわふわの毛布に、くるまる。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "お風呂に、ゆっくりつかる。",
+   "speech": "お風呂に、ゆっくりつかる。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "体があたたまると、\n心も、少しずつ、ほどけていきます。",
+   "speech": "体があたたまると、心も、少しずつ、ほどけていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今、あなたは、\n布団の中にいるでしょうか。",
+   "speech": "今、あなたは、布団の中にいるでしょうか。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "布団のぬくもりを、\nゆっくり、感じてみてください。",
+   "speech": "布団のぬくもりを、ゆっくり、感じてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "足の先から、\nあたたかさが、のぼってきます。",
+   "speech": "足の先から、あたたかさが、のぼってきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "おなか、胸、肩へと。",
+   "speech": "おなか、胸、肩へと。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "体全体が、\nやさしいぬくもりに、包まれていきます。",
+   "speech": "体全体が、やさしいぬくもりに、包まれていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "そのぬくもりが、\n心の、冷えたところにも、",
+   "speech": "そのぬくもりが、心の、冷えたところにも、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "じんわりと、届いていきます。",
+   "speech": "じんわりと、届いていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "12  あたたかいものに触れる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ぬくもりに包まれて、\nゆっくり、ゆっくり。",
+   "speech": "ぬくもりに包まれて、ゆっくり、ゆっくり。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "duration": 4.5,
+   "chapterNum": "第 13 章",
+   "title": "思い出の中の、\nあたたかい場所へ"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "ここで、少しだけ、\n思い出の中の、あたたかい場所へ、",
+   "speech": "ここで、少しだけ、思い出の中の、あたたかい場所へ、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "出かけてみましょう。",
+   "speech": "出かけてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それは、どこでしょうか。",
+   "speech": "それは、どこでしょうか。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "子どものころに暮らした家。",
+   "speech": "子どものころに暮らした家。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "おばあちゃんの家の、こたつ。",
+   "speech": "おばあちゃんの家の、こたつ。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "いつも通っていた、\n小さな喫茶店。",
+   "speech": "いつも通っていた、小さな喫茶店。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "冬の夜に、家族で囲んだ、\nあたたかい鍋。",
+   "speech": "冬の夜に、家族で囲んだ、あたたかい鍋。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたにとっての、\nあたたかい場所を、ひとつ、思い浮かべてみてください。",
+   "speech": "あなたにとっての、あたたかい場所を、ひとつ、思い浮かべてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "その場所の、においは、どうでしょう。",
+   "speech": "その場所の、においは、どうでしょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "どんな音が、聞こえていたでしょう。",
+   "speech": "どんな音が、聞こえていたでしょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "誰が、そこにいたでしょう。",
+   "speech": "誰が、そこにいたでしょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "その場所で感じていた、\n安心した気持ちを、",
+   "speech": "その場所で感じていた、安心した気持ちを、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ゆっくり、思い出してみます。",
+   "speech": "ゆっくり、思い出してみます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "心理学では、\nなつかしい思い出を、思い浮かべることで、",
+   "speech": "心理学では、なつかしい思い出を、思い浮かべることで、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "さみしさがやわらぎ、\n人とのつながりを感じやすくなる、と",
+   "speech": "さみしさがやわらぎ、人とのつながりを感じやすくなる、と"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "考えられています。",
+   "speech": "考えられています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "思い出の中の場所は、\nいつでも、あなたを待っています。",
+   "speech": "思い出の中の場所は、いつでも、あなたを待っています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "どんなに時間がたっても、\nそのあたたかさは、なくなりません。",
+   "speech": "どんなに時間がたっても、そのあたたかさは、なくなりません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今夜は、その場所で、\nゆっくり休んでいきましょう。",
+   "speech": "今夜は、その場所で、ゆっくり休んでいきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "こたつのぬくもりの中で。",
+   "speech": "こたつのぬくもりの中で。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "なつかしい声を、遠くに聞きながら。",
+   "speech": "なつかしい声を、遠くに聞きながら。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "なつかしい、あたたかい場所。",
+   "speech": "なつかしい、あたたかい場所。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "そこでは、何も心配しなくていい。",
+   "speech": "そこでは、何も心配しなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "13  思い出のあたたかい場所",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ただ、ぬくもりの中で、\n休んでいればいいんです。",
+   "speech": "ただ、ぬくもりの中で、休んでいればいいんです。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "duration": 4.5,
+   "chapterNum": "第 14 章",
+   "title": "同じ夜空の下に、\n誰かがいる"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "窓の外には、\n夜空が広がっています。",
+   "speech": "窓の外には、夜空が広がっています。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "その夜空の下で、\n今、たくさんの人が、",
+   "speech": "その夜空の下で、今、たくさんの人が、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "それぞれの夜を過ごしています。",
+   "speech": "それぞれの夜を過ごしています。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたと同じように、\nひとりで、静かに過ごしている人。",
+   "speech": "あなたと同じように、ひとりで、静かに過ごしている人。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "眠れずに、\n天井を見つめている人。",
+   "speech": "眠れずに、天井を見つめている人。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "誰かのことを、\n思い出している人。",
+   "speech": "誰かのことを、思い出している人。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "この声を、\nあなたと同じ時間に、",
+   "speech": "この声を、あなたと同じ時間に、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "聞いている人も、いるかもしれません。",
+   "speech": "聞いている人も、いるかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "姿は見えなくても、\n同じ夜を、一緒に過ごしています。",
+   "speech": "姿は見えなくても、同じ夜を、一緒に過ごしています。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "同じ月を見上げて、\n同じ静けさの中にいます。",
+   "speech": "同じ月を見上げて、同じ静けさの中にいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "そう思うと、\nひとりの夜も、",
+   "speech": "そう思うと、ひとりの夜も、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "少しだけ、心強く感じられないでしょうか。",
+   "speech": "少しだけ、心強く感じられないでしょうか。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたは、ひとりで夜を過ごしているけれど、\nひとりぼっちでは、ありません。",
+   "speech": "あなたは、ひとりで夜を過ごしているけれど、ひとりぼっちでは、ありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "同じ夜空の下に、\nたくさんの仲間がいます。",
+   "speech": "同じ夜空の下に、たくさんの仲間がいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "今夜は、その仲間たちに、\n心の中で、そっと声をかけてみましょう。",
+   "speech": "今夜は、その仲間たちに、心の中で、そっと声をかけてみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "おつかれさま。",
+   "speech": "おつかれさま。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "おやすみなさい。",
+   "speech": "おやすみなさい。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "どこかで、誰かが、\n同じように、",
+   "speech": "どこかで、誰かが、同じように、"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたに声をかけてくれているかもしれません。",
+   "speech": "あなたに声をかけてくれているかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "夜空の星が、\n静かに、またたいています。",
+   "speech": "夜空の星が、静かに、またたいています。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "14  同じ夜空の下にいる誰か",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "みんなを、\n同じように見守っています。",
+   "speech": "みんなを、同じように見守っています。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "duration": 4.5,
+   "chapterNum": "第 15 章",
+   "title": "胸のあたりの力を、\nゆっくりゆるめていく"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ここからは、\n体を、ゆっくりゆるめていきましょう。",
+   "speech": "ここからは、体を、ゆっくりゆるめていきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "さみしいとき、\n胸のあたりが、きゅっと縮こまっていることがあります。",
+   "speech": "さみしいとき、胸のあたりが、きゅっと縮こまっていることがあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "まず、胸に、\n意識を向けてみてください。",
+   "speech": "まず、胸に、意識を向けてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "胸のまわりに、\n力が入っていませんか。",
+   "speech": "胸のまわりに、力が入っていませんか。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "息を吸うと、\n胸が、ふわっと、ふくらみます。",
+   "speech": "息を吸うと、胸が、ふわっと、ふくらみます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "息を吐くと、\n胸が、ゆっくり、しぼんでいきます。",
+   "speech": "息を吐くと、胸が、ゆっくり、しぼんでいきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "吐くたびに、\n胸の力が、少しずつ、抜けていきます。",
+   "speech": "吐くたびに、胸の力が、少しずつ、抜けていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "もし、よかったら、\n片方の手を、",
+   "speech": "もし、よかったら、片方の手を、"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "胸の上に、そっと置いてみてください。",
+   "speech": "胸の上に、そっと置いてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "手のひらの、\nあたたかさを感じます。",
+   "speech": "手のひらの、あたたかさを感じます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "その手は、あなた自身の手です。",
+   "speech": "その手は、あなた自身の手です。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あなたを、ずっと支えてきた手です。",
+   "speech": "あなたを、ずっと支えてきた手です。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "胸の奥のほうで、\n心臓が、とくん、とくんと、",
+   "speech": "胸の奥のほうで、心臓が、とくん、とくんと、"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "静かに動いています。",
+   "speech": "静かに動いています。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 0.6,
+   "text": "その音は、\nあなたが今、ここで、",
+   "speech": "その音は、あなたが今、ここで、"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ちゃんと生きているしるしです。",
+   "speech": "ちゃんと生きているしるしです。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "胸のきゅっとした感じが、\n少しずつ、ほどけていきます。",
+   "speech": "胸のきゅっとした感じが、少しずつ、ほどけていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "あたたかさが、\n胸いっぱいに、広がっていきます。",
+   "speech": "あたたかさが、胸いっぱいに、広がっていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ゆっくり吸って。",
+   "speech": "ゆっくり吸って。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "ゆっくり吐いて。",
+   "speech": "ゆっくり吐いて。"
+  },
+  {
+   "type": "narration",
+   "photo": "blue_candle_night",
+   "chapter": "15  胸のあたりをゆるめる",
+   "speed": 0.87,
+   "hold": 2.4,
+   "text": "吐くたびに、\n体の力が、抜けていきます。",
+   "speech": "吐くたびに、体の力が、抜けていきます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "duration": 4.5,
+   "chapterNum": "第 16 章",
+   "title": "毛布にくるまると、\n心が安心を思い出す"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "次は、体全体を、\nふわふわの毛布で、",
+   "speech": "次は、体全体を、ふわふわの毛布で、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "包みこまれているところを、想像してみましょう。",
+   "speech": "包みこまれているところを、想像してみましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "小さな子どもが、\nお気に入りの毛布を手放さないように。",
+   "speech": "小さな子どもが、お気に入りの毛布を手放さないように。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "やわらかいものに包まれると、\n人は、安心を感じやすくなります。",
+   "speech": "やわらかいものに包まれると、人は、安心を感じやすくなります。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "毛布の、ふんわりとした重さ。",
+   "speech": "毛布の、ふんわりとした重さ。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "肌に触れる、やわらかな感触。",
+   "speech": "肌に触れる、やわらかな感触。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "自分の体温で、\n毛布の中が、少しずつ、",
+   "speech": "自分の体温で、毛布の中が、少しずつ、"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あたたかくなっていきます。",
+   "speech": "あたたかくなっていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "まるで、誰かに、\nやさしく抱きしめられているように。",
+   "speech": "まるで、誰かに、やさしく抱きしめられているように。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "肩のあたりも、\n背中も、足の先も。",
+   "speech": "肩のあたりも、背中も、足の先も。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "全部が、やわらかく、\nあたたかく、包まれています。",
+   "speech": "全部が、やわらかく、あたたかく、包まれています。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "もう、何も心配しなくていい。",
+   "speech": "もう、何も心配しなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ここは、安心できる場所です。",
+   "speech": "ここは、安心できる場所です。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "毛布の中で、\n体が、ゆっくり、ほどけていきます。",
+   "speech": "毛布の中で、体が、ゆっくり、ほどけていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "腕の力が抜けて。",
+   "speech": "腕の力が抜けて。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "足の力が抜けて。",
+   "speech": "足の力が抜けて。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "背中が、布団に、\nやさしく沈んでいきます。",
+   "speech": "背中が、布団に、やさしく沈んでいきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あたたかい毛布の中で、\nゆっくり、呼吸を続けましょう。",
+   "speech": "あたたかい毛布の中で、ゆっくり、呼吸を続けましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ふんわり。",
+   "speech": "ふんわり。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ぬくぬく。",
+   "speech": "ぬくぬく。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "16  毛布にくるまる安心",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "やさしいぬくもりの中で、\nまぶたが、重たくなっていきます。",
+   "speech": "やさしいぬくもりの中で、まぶたが、重たくなっていきます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "duration": 4.5,
+   "chapterNum": "第 17 章",
+   "title": "遠くの灯りの、\n一つひとつに誰かがいる"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "今、あなたは、\n小高い丘の上から、",
+   "speech": "今、あなたは、小高い丘の上から、"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "夜の街を眺めています。",
+   "speech": "夜の街を眺めています。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "街には、たくさんの灯りが、\nぽつり、ぽつりと、ともっています。",
+   "speech": "街には、たくさんの灯りが、ぽつり、ぽつりと、ともっています。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "オレンジ色の灯り。",
+   "speech": "オレンジ色の灯り。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "白っぽい灯り。",
+   "speech": "白っぽい灯り。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ちらちらと揺れる灯り。",
+   "speech": "ちらちらと揺れる灯り。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "その一つひとつの灯りの下に、\n誰かが、暮らしています。",
+   "speech": "その一つひとつの灯りの下に、誰かが、暮らしています。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ごはんを食べ終えて、\nほっとしている人。",
+   "speech": "ごはんを食べ終えて、ほっとしている人。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "子どもを寝かしつけている人。",
+   "speech": "子どもを寝かしつけている人。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "本を読んでいる人。",
+   "speech": "本を読んでいる人。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ひとりで、\n静かにお茶を飲んでいる人。",
+   "speech": "ひとりで、静かにお茶を飲んでいる人。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "みんな、それぞれの夜を、\nそれぞれのペースで、過ごしています。",
+   "speech": "みんな、それぞれの夜を、それぞれのペースで、過ごしています。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "灯りは、ひとつ、またひとつと、\nゆっくり消えていきます。",
+   "speech": "灯りは、ひとつ、またひとつと、ゆっくり消えていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りにつく人たちの、\nおやすみなさいの合図です。",
+   "speech": "眠りにつく人たちの、おやすみなさいの合図です。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あなたの部屋の灯りも、\nその中のひとつです。",
+   "speech": "あなたの部屋の灯りも、その中のひとつです。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "街のみんなと一緒に、\nあなたも、そろそろ、",
+   "speech": "街のみんなと一緒に、あなたも、そろそろ、"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りにつく時間です。",
+   "speech": "眠りにつく時間です。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "灯りが、静かに消えていく街を、\nぼんやり、眺めていましょう。",
+   "speech": "灯りが、静かに消えていく街を、ぼんやり、眺めていましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "最後の灯りが、\nふっと、消えます。",
+   "speech": "最後の灯りが、ふっと、消えます。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "街は、静かな眠りに包まれました。",
+   "speech": "街は、静かな眠りに包まれました。"
+  },
+  {
+   "type": "narration",
+   "photo": "night_sky_glow",
+   "chapter": "17  遠くの灯り",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あなたも、\nゆっくり、目を閉じましょう。",
+   "speech": "あなたも、ゆっくり、目を閉じましょう。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "duration": 4.5,
+   "chapterNum": "第 18 章",
+   "title": "眠っているあいだに、\n心はゆっくりあたたまっていく"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りには、\n心を整える力があると言われています。",
+   "speech": "眠りには、心を整える力があると言われています。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "眠っているあいだに、\n脳は、その日の気持ちを、",
+   "speech": "眠っているあいだに、脳は、その日の気持ちを、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ゆっくりと、整理していきます。",
+   "speech": "ゆっくりと、整理していきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "さみしかった気持ちも、\n眠りの中で、少しずつ、",
+   "speech": "さみしかった気持ちも、眠りの中で、少しずつ、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "やわらいでいくかもしれません。",
+   "speech": "やわらいでいくかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "朝、目が覚めたとき、\n昨日の夜より、",
+   "speech": "朝、目が覚めたとき、昨日の夜より、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "少しだけ、心が軽くなっている。",
+   "speech": "少しだけ、心が軽くなっている。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "そんなことも、よくあります。",
+   "speech": "そんなことも、よくあります。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "だから、さみしい夜は、\n無理に答えを出そうとせず、",
+   "speech": "だから、さみしい夜は、無理に答えを出そうとせず、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りにまかせてしまえばいいんです。",
+   "speech": "眠りにまかせてしまえばいいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "夢の中で、\nなつかしい人に会えるかもしれません。",
+   "speech": "夢の中で、なつかしい人に会えるかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あたたかい場所に、\n戻れるかもしれません。",
+   "speech": "あたたかい場所に、戻れるかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "どんな夢でも、\nそれは、心が、",
+   "speech": "どんな夢でも、それは、心が、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あなたを、なぐさめようとしているしるしです。",
+   "speech": "あなたを、なぐさめようとしているしるしです。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "今は、ただ、\n眠りの中へ、ゆっくり、",
+   "speech": "今は、ただ、眠りの中へ、ゆっくり、"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "沈んでいくだけでいい。",
+   "speech": "沈んでいくだけでいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りが、あなたの心を、\nやさしく、あたためてくれます。",
+   "speech": "眠りが、あなたの心を、やさしく、あたためてくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "朝まで、ずっと。",
+   "speech": "朝まで、ずっと。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ゆっくり。",
+   "speech": "ゆっくり。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "とても、ゆっくり。",
+   "speech": "とても、ゆっくり。"
+  },
+  {
+   "type": "narration",
+   "photo": "starry_lake",
+   "chapter": "18  眠りが心をあたためる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "眠りの中へ。",
+   "speech": "眠りの中へ。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "duration": 4.5,
+   "chapterNum": "第 19 章",
+   "title": "明日、ひとつだけ、\n小さなあいさつをしてみる"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "眠りにつく前に、\n明日の自分に、",
+   "speech": "眠りにつく前に、明日の自分に、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ひとつだけ、小さな約束をしておきましょう。",
+   "speech": "ひとつだけ、小さな約束をしておきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "明日、誰かに、\nひとつだけ、あいさつをしてみること。",
+   "speech": "明日、誰かに、ひとつだけ、あいさつをしてみること。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "おはようございます。",
+   "speech": "おはようございます。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ありがとうございます。",
+   "speech": "ありがとうございます。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "今日は、寒いですね。",
+   "speech": "今日は、寒いですね。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ほんのひとことで、十分です。",
+   "speech": "ほんのひとことで、十分です。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "コンビニの店員さんでも、\n近所の人でも、",
+   "speech": "コンビニの店員さんでも、近所の人でも、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "職場の人でもいい。",
+   "speech": "職場の人でもいい。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "小さなあいさつは、\n小さなつながりを、生んでくれます。",
+   "speech": "小さなあいさつは、小さなつながりを、生んでくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "そして、その小さなつながりが、\nさみしさを、少しずつ、",
+   "speech": "そして、その小さなつながりが、さみしさを、少しずつ、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "やわらげてくれます。",
+   "speech": "やわらげてくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "もちろん、言えなくても、大丈夫です。",
+   "speech": "もちろん、言えなくても、大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "言えなかった日も、\n自分を責めなくていい。",
+   "speech": "言えなかった日も、自分を責めなくていい。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "また、次の日に、\n言えればいいんです。",
+   "speech": "また、次の日に、言えればいいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "明日のあなたは、\n今夜のあなたより、",
+   "speech": "明日のあなたは、今夜のあなたより、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "少しだけ、元気になっているはずです。",
+   "speech": "少しだけ、元気になっているはずです。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "その元気で、\nひとことだけ、",
+   "speech": "その元気で、ひとことだけ、"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "誰かに、声をかけてみてください。",
+   "speech": "誰かに、声をかけてみてください。"
+  },
+  {
+   "type": "narration",
+   "photo": "dusk_moon_sky",
+   "chapter": "19  明日の小さなあいさつ",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "約束は、それだけです。",
+   "speech": "約束は、それだけです。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "duration": 4.5,
+   "chapterNum": "第 20 章",
+   "title": "さみしさは、\nやがて通りすぎていく"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "さみしさは、\nずっと続くものでは、ありません。",
+   "speech": "さみしさは、ずっと続くものでは、ありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "雲が、空を流れていくように。",
+   "speech": "雲が、空を流れていくように。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "雨が、いつか、やむように。",
+   "speech": "雨が、いつか、やむように。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "さみしさも、\nいつかは、通りすぎていきます。",
+   "speech": "さみしさも、いつかは、通りすぎていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "今夜は、雲が、\n少し厚い夜かもしれません。",
+   "speech": "今夜は、雲が、少し厚い夜かもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "でも、雲の向こうには、\nいつも、星が光っています。",
+   "speech": "でも、雲の向こうには、いつも、星が光っています。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "雲が流れていけば、\nまた、星が見えてきます。",
+   "speech": "雲が流れていけば、また、星が見えてきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "これまでにも、\nさみしい夜は、あったかもしれません。",
+   "speech": "これまでにも、さみしい夜は、あったかもしれません。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "でも、あなたは、\nその夜を、ちゃんと越えてきました。",
+   "speech": "でも、あなたは、その夜を、ちゃんと越えてきました。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "そして、また、\n笑える日が、やってきました。",
+   "speech": "そして、また、笑える日が、やってきました。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "今夜も、きっと、同じです。",
+   "speech": "今夜も、きっと、同じです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "この夜を越えたら、\nまた、新しい朝がやってきます。",
+   "speech": "この夜を越えたら、また、新しい朝がやってきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "さみしさが、\nすっかり消えなくても、大丈夫。",
+   "speech": "さみしさが、すっかり消えなくても、大丈夫。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "少しずつ、\nやわらいでいけばいいんです。",
+   "speech": "少しずつ、やわらいでいけばいいんです。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "雲は、ゆっくり、\n流れていきます。",
+   "speech": "雲は、ゆっくり、流れていきます。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "流れて、\n遠くへ。",
+   "speech": "流れて、遠くへ。"
+  },
+  {
+   "type": "narration",
+   "photo": "calm_night_sky",
+   "chapter": "20  さみしさは通りすぎる",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "空は、また、静かに澄んでいきます。",
+   "speech": "空は、また、静かに澄んでいきます。"
+  },
+  {
+   "type": "chapter_card",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "duration": 4.5,
+   "chapterNum": "第 21 章",
+   "title": "ひとりの夜も、\n大丈夫"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "そろそろ、今夜の話も、\n終わりに近づいてきました。",
+   "speech": "そろそろ、今夜の話も、終わりに近づいてきました。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "さみしさは、\n心が、つながりを大切に思っているからこそ、",
+   "speech": "さみしさは、心が、つながりを大切に思っているからこそ、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "生まれる気持ちです。",
+   "speech": "生まれる気持ちです。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "弱さではありません。",
+   "speech": "弱さではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ひとりでいることと、\nさみしいことは、違います。",
+   "speech": "ひとりでいることと、さみしいことは、違います。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "小さなつながりも、\n心を、ちゃんとあたためてくれます。",
+   "speech": "小さなつながりも、心を、ちゃんとあたためてくれます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 0.6,
+   "text": "思い出の中の人も、\n同じ夜空の下にいる誰かも、",
+   "speech": "思い出の中の人も、同じ夜空の下にいる誰かも、"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "あなたと、つながっています。",
+   "speech": "あなたと、つながっています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "そして、あなたのいちばん近くには、\nいつも、あなた自身がいます。",
+   "speech": "そして、あなたのいちばん近くには、いつも、あなた自身がいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "だから、ひとりの夜も、大丈夫です。",
+   "speech": "だから、ひとりの夜も、大丈夫です。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "今夜も、ここに来てくれて、\nありがとうございました。",
+   "speech": "今夜も、ここに来てくれて、ありがとうございました。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "体は、あたたかく、\n布団に包まれています。",
+   "speech": "体は、あたたかく、布団に包まれています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "呼吸は、ゆっくりと続いています。",
+   "speech": "呼吸は、ゆっくりと続いています。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ゆっくり、ゆっくり、\n眠りのほうへ、沈んでいきましょう。",
+   "speech": "ゆっくり、ゆっくり、眠りのほうへ、沈んでいきましょう。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "おやすみなさい。",
+   "speech": "おやすみなさい。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "ひとりだけど、ひとりじゃない。",
+   "speech": "ひとりだけど、ひとりじゃない。"
+  },
+  {
+   "type": "narration",
+   "photo": "rain_bokeh_warm",
+   "chapter": "21  ひとりの夜も大丈夫",
+   "speed": 0.84,
+   "hold": 2.9,
+   "text": "やさしい夜が、\nあなたを包んでいます。",
+   "speech": "やさしい夜が、あなたを包んでいます。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "おわりに",
+   "speed": 0.83,
+   "hold": 3.0,
+   "text": "今夜は、ひとりの夜がさみしいときのための、\n心理学の話をしてきました。",
+   "speech": "今夜は、ひとりの夜がさみしいときのための、心理学の話をしてきました。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "おわりに",
+   "speed": 0.83,
+   "hold": 3.0,
+   "text": "ひとりの夜も、大丈夫。\nあなたは、ひとりぼっちではありません。",
+   "speech": "ひとりの夜も、大丈夫。あなたは、ひとりぼっちではありません。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "おわりに",
+   "speed": 0.83,
+   "hold": 3.0,
+   "text": "明日のことは、明日の自分に任せて。",
+   "speech": "明日のことは、明日の自分に任せて。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "おわりに",
+   "speed": 0.83,
+   "hold": 3.0,
+   "text": "またさみしい夜には、いつでも、\nここに来てくださいね。",
+   "speech": "またさみしい夜には、いつでも、ここに来てくださいね。"
+  },
+  {
+   "type": "narration",
+   "photo": "warm_candle",
+   "chapter": "おわりに",
+   "speed": 0.83,
+   "hold": 3.0,
+   "text": "どうか、ゆっくりとお休みください。\nおやすみなさい。",
+   "speech": "どうか、ゆっくりとお休みください。おやすみなさい。"
+  },
+  {
+   "type": "outro_music",
+   "photo": "calm_night_sky",
+   "chapter": "",
+   "duration": 690.0,
+   "title": "おやすみなさい",
+   "subtitle": "ちょこっと日和  |  夜の心理学・脳科学"
+  }
+ ],
+ "thumbCatch": "さみしい夜も大丈夫",
+ "outroSeconds": "690"
+}
