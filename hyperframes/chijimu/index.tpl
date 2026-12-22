@@ -1,5 +1,5 @@
 <!doctype html><html lang="ja" data-resolution="portrait"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
-<script src="gsap.min.js"></script><script src="lines.js"></script><script src="scene.js"></script>
+<script src="gsap.min.js"></script><script src="lines.js"></script><script src="mouth.js"></script><script src="scene.js"></script>
 <style>@font-face{font-family:Klee;src:url(f/KleeOne-SemiBold.ttf)}@font-face{font-family:Noto;font-weight:900;src:url(f/Noto900.ttf)}@font-face{font-family:Dela;src:url(f/Dela.ttf);font-weight:900}
 *{margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#000}canvas{display:block}.p{position:absolute;opacity:0}</style></head>
 <body><div id="root" data-composition-id="main" data-start="0" data-duration="__END__" data-width="1080" data-height="1920">
