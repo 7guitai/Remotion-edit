@@ -1,0 +1,5 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files','--disable-web-security']});const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file:///home/user/w/sna/index.html');await p.waitForFunction('window.fr');
+const d=await p.evaluate(()=>{TT=0;CI=0;g.setTransform(1,0,0,1,0,0);g.save();g.translate(0,-300);g.scale(1,1.2);book(0,{sc:0,z:1.12,hot:9999,rot:-.05});g.restore();const G=g.createLinearGradient(0,0,0,900);G.addColorStop(0,'rgba(16,10,30,1)');G.addColorStop(.72,'rgba(16,10,30,.94)');G.addColorStop(1,'rgba(16,10,30,0)');g.fillStyle=G;g.fillRect(0,0,W,900);
+spr('Ma',9,{x:620,y:1990,h:1080});
+st('父の通帳に',540,190,190,{c:'#fff',o:'#0b0818',f:'Dela',w:.16});st('知らない女',540,450,196,{c:'#ffd84a',o:'#7a0f1c',o2:'#fff',f:'Dela',w:.18});st('毎月3万円',540,665,120,{c:'#fff',o:'#7a0f1c',f:'Dela',w:.2});
+return document.getElementById('c').toDataURL('image/jpeg',.92)});fs.writeFileSync('out/thumb.jpg',Buffer.from(d.split(',')[1],'base64'));await b.close()})()
