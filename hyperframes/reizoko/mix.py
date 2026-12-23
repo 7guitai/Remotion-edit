@@ -30,13 +30,13 @@ for id,d,pk in(('4.1',.55,-10),('8.1',.85,-10),('30.1',.55,-10)): se('tin1.mp3',
 for id in('6.0','10.0','32.0'): se('se_whoosh.wav',T(id)+.32,-7);se('pafu1.mp3',T(id)+.45,-13)
 for id,d in(('4.0',.55),('8.1',.02),('16.0',.35),('30.0',.55),('0.0',.0)): se('gacha',T(id)+d,-12)
 se('don-1.mp3',T('16.1')+.55,-5);se('powerdown',T('16.1')+.7,-14)
-for k in range(5): se('gacha',T('20.1')+.9+k*.2,-17)
+for k in range(7): se('se_tick.wav',T('20.1')+.25+k*.2856,-9)
 for i in range(24,29): se('se_pencil.wav',V[i]['t'],-11,min(1.6,V[i]['d']))
 for i,d in((24,.35),(25,.35),(25,1.3),(26,.35),(26,1.2)): se('papa1.mp3',V[i]['s']+d,-18)
 se('tin1.mp3',T('29.1')+.15,-13,1.2);se('tsukkomi-1.mp3',V[33]['t']+.35,-6);se('kira2.mp3',T('33.0')+1.5,-13)
 b0=rd('bgm.mp3');b=np.concatenate([b0,b0])[:n];tt=np.arange(n)/SR
 k=int(.3*SR);cs=np.cumsum(np.insert(act,0,np.zeros(k)));dk=(cs[k:]-cs[:-k])[:n]/k;dk=np.pad(dk,(0,n-len(dk)))
-lv=np.interp(tt,[0,T('15.0'),T('16.1'),T('17.0'),T('20.0'),T('22.0'),T('28.0')+2.2,T('28.0')+2.8,T('29.0'),END-.5,END],[-12,-12,-16,-20,-20,-15,-14,-9,-11,-11,-20])-dk*7
+lv=np.interp(tt,[0,T('15.0'),T('16.1'),T('17.0'),T('20.0'),T('22.0'),T('28.0')+2.2,T('28.0')+2.9,T('29.0'),END-.5,END],[-12,-12,-16,-20,-20,-15,-14,-9,-11,-11,-20])-dk*7
 M=O*1.0+S*.75+b*10**(lv/20)[:,None];M.astype(np.float32).tofile('/tmp/m2.f32')
 subprocess.run('ffmpeg -v error -y -f f32le -ar 48000 -ac 2 -i /tmp/m2.f32 -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 mix.wav',shell=True)
 print(subprocess.run('ffmpeg -hide_banner -i mix.wav -af ebur128=peak=true -f null - 2>&1 | tail -14 | grep -E "I:|Peak:"',shell=True,capture_output=True,text=True).stdout)

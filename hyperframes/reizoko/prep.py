@@ -8,7 +8,10 @@ def outl(im,k=9,H=1400):
 CH=dict(yl='yo1_1',ya='yo1_2',ys='yo1_3',yc='yo1_4',yh='yo2_3',yt='yo2_4',ml='mo1_1',ms='mo1_3',mh='mo2_3',mt='mo2_4',mi='mo2_1')
 M={}
 for n,f in CH.items(): outl(Image.open(f'raw/{f}.png').convert('RGBA')).save(f'img/{n}.png')
-for n,f in dict(full='fr3_0',mayo='mayo_0',bag='bag_1',curry='cur_0',piman='pi2_0',coffee='cof_4',wasabi='wa2_0').items(): outl(Image.open(f'raw/{f}.png').convert('RGBA'),7,900).save(f'img/{n}.png')
+m=np.asarray(Image.open('raw/mayo_0.png').convert('RGBA')).copy();h,w=m.shape[:2];r=(m[...,0]>120)&(m[...,1]<60)&(m[...,2]<70)&(m[...,3]>200);ys,xs=np.where(r)
+# 口の赤いキャップより先（左下）を透明にする
+x0=xs[ys.argmax()];d=(np.arange(w)[None]*.69-np.arange(h)[:,None]*.72);m[d<(xs*.69-ys*.72).min()-2]=0;Image.fromarray(m).save('raw/mayo_cap.png')
+for n,f in dict(full='fr3_0',mayo='mayo_cap',bag='bag_1',curry='cur_0',piman='pi2_0',coffee='cof_4',wasabi='wa2_0').items(): outl(Image.open(f'raw/{f}.png').convert('RGBA'),7,900).save(f'img/{n}.png')
 im=Image.open('raw/ice_0.png').convert('RGBA');outl(im.crop((int(im.width*.505),0,im.width,im.height)),7,700).save('img/ice.png')
 for n in CH:
     im=Image.open(f'img/{n}.png');a=np.asarray(im).copy();b=a.astype(int);h,w=a.shape[:2]
