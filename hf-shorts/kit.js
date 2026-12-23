@@ -47,6 +47,19 @@ function footage(name, sec, x, y, w, h, z = 1, cy = 0.5) {
   g.drawImage(m, (m.width - sw) / 2, (m.height - sh) * cy, sw, sh, x, y, w, h);
 }
 
+/** 締めの場面。a から2行の誘い、b から見出し、btn で登録ボタンが出て押される */
+function subscribe(t, a, b, btn, l1, l2) {
+  const at = btn + 0.62, done = t >= at + 0.06;
+  if (t < b) { rise(l1, W / 2, 560, 190, WHITE, t, a + 0.1, { align: "center" }); rise(l2, W / 2, 860, Math.min(256, (256 * (W - 2 * M)) / width(l2, 256)), WHITE, t, a + 0.5, { align: "center" }); return; }
+  rise("AIの中身を", W / 2, 440, 172, WHITE, t, b, { align: "center" }); rise("数字で見る", W / 2, 660, 172, WHITE, t, b + 0.3, { align: "center" });
+  const c = btn - 0.1, k = ease(t, c, 0.45); if (t < c) return;
+  const z = (0.7 + 0.3 * k) * (1 - 0.07 * Math.sin(Math.PI * clamp((t - at + 0.1) / 0.28))), w = 800, h = 220;
+  g.save(); g.globalAlpha = clamp((t - c) / 0.1); g.translate(W / 2, 930); g.scale(z, z); g.fillStyle = done ? INK : WHITE; g.beginPath(); g.roundRect(-w / 2, -h / 2, w, h, h / 2); g.fill();
+  T(done ? "登録済み" : "チャンネル登録", 0, 36, 100, done ? WHITE : HEAT, { align: "center" }); g.restore();
+  const m = move(t, c + 0.15, 0.5), dn = 14 * Math.sin(Math.PI * clamp((t - at + 0.1) / 0.28)), x = 1130 - 330 * m, y = 1230 - 260 * m + dn; // カーソル
+  g.save(); g.translate(x, y); g.scale(5, 5); g.beginPath(); [[0, 0], [0, 24], [6, 19], [10, 28], [14, 26], [10, 17], [18, 17]].forEach((q, i) => (i ? g.lineTo(...q) : g.moveTo(...q))); g.closePath(); g.lineJoin = "round"; g.lineWidth = 3; g.strokeStyle = WHITE; g.stroke(); g.fillStyle = INK; g.fill(); g.restore();
+}
+
 /* ===== 字幕と立ち絵 ===== */
 function caption(cur, t, th) {
   const pg = L[cur].pages; let k = 0; while (k < pg.length - 1 && t >= p(cur, pg[k + 1][1]) - 0.06) k++;
@@ -84,6 +97,6 @@ async function setup(cv) {
   g = cv.getContext("2d");
   await Promise.all(Object.entries(IMAGES).map(async ([k, u]) => { const i = new Image(); i.src = u; await i.decode(); img[k] = i; }));
   await Promise.all(Object.entries(typeof CLIPS === "undefined" ? {} : CLIPS).map(async ([k, n]) => { clip[k] = await Promise.all(Array.from({ length: n }, (_, i) => new Promise((r) => { const m = new Image(); m.onload = () => r(m); m.src = `clips/${k}/${String(i + 1).padStart(4, "0")}.jpg`; }))); }));
-  const all = JSON.stringify(DATA.script) + CUTS.map((c) => c[1].toString()).join("") + "ABCD0123456789.%回目 −()+=";
+  const all = JSON.stringify(DATA.script) + CUTS.map((c) => c[1].toString()).join("") + subscribe + "答えはここに。次の動画で ABCD0123456789.%回目 −()+=";
   await Promise.all([`800 40px ${SANS}`, `700 40px ${SANS}`, `600 40px ${MONO}`].map((f) => document.fonts.load(f, all)));
 }

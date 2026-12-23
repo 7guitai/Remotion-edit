@@ -1,44 +1,4 @@
-/* draw(t): 時刻 t 秒の1コマを canvas に描く。前のコマに依存しない。
-   色の決まり: 揃っている間は冷たい背景と墨色だけ。答えがズレた所だけ、熱い色（HEAT）になる。
-   文字の下限は 40px。飾りの枠・影・バッジは使わない。 */
-const W = 1080, H = 1920, L = DATA.script.lines, TM = DATA.timing.lines, TOTAL = DATA.timing.total;
-const ICE = "#DCE8EE", INK = "#0B1C2C", MID = "#8FA6B4", PALE = "#C3D4DD", HEAT = "#FF4316", WHITE = "#FFFFFF";
-const COLD = { bg: ICE, fg: INK }, HOT = { bg: HEAT, fg: WHITE };
-const SANS = '"LINE Seed JP"', MONO = '"IBM Plex Mono"';
-const M = 72; // 左右の余白
-const s = (i) => TM[i].start, p = (i, j) => (j < 0 ? TM[i].start : TM[i].start + TM[i].pauses[j]);
-const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
-const lin = (t, a, b, x = 0, y = 1) => x + (y - x) * clamp((t - a) / (b - a));
-const out = (k) => (k >= 1 ? 1 : 1 - 2 ** (-10 * k));
-const inout = (k) => (k < 0.5 ? 16 * k ** 5 : 1 - (-2 * k + 2) ** 5 / 2);
-const ease = (t, a, d, x = 0, y = 1) => x + (y - x) * out(clamp((t - a) / d));
-const move = (t, a, d, x = 0, y = 1) => x + (y - x) * inout(clamp((t - a) / d));
-const rand = (n) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
-let g; const img = {};
-
-function font(size, o = {}) {
-  g.font = o.mono ? `600 ${size}px ${MONO}` : `${o.w || 800} ${size}px ${SANS}`;
-  g.letterSpacing = `${(o.track ?? (size > 90 ? -0.03 : -0.01)) * size}px`;
-}
-const width = (str, size, o) => { font(size, o); return g.measureText(str).width; };
-function T(str, x, y, size, color, o = {}) {
-  font(size, o); g.textAlign = o.align || "left"; g.textBaseline = "alphabetic"; g.fillStyle = color; g.fillText(str, x, y);
-}
-/** 行の下端から、せり上がって出る文字 */
-function rise(str, x, y, size, color, t, at, o = {}) {
-  const k = ease(t, at, o.d || 0.5); if (t < at) return;
-  g.save(); g.beginPath(); g.rect(-50, y - size * 1.02, W + 100, size * 1.28); g.clip(); T(str, x, y + size * 1.25 * (1 - k), size, color, o); g.restore();
-}
-const box = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(x, y, w, h); };
-function path(pts, color, lw, k = 1, cap = "butt") {
-  let len = 0; const seg = pts.slice(1).map((q, i) => { const d = Math.hypot(q[0] - pts[i][0], q[1] - pts[i][1]); len += d; return d; });
-  let rest = len * clamp(k); if (rest <= 0) return;
-  g.strokeStyle = color; g.lineWidth = lw; g.lineCap = cap; g.lineJoin = "round"; g.beginPath(); g.moveTo(...pts[0]);
-  for (let i = 0; i < seg.length && rest > 0; i++) { const r = Math.min(1, rest / seg[i]), a = pts[i], b = pts[i + 1]; g.lineTo(a[0] + (b[0] - a[0]) * r, a[1] + (b[1] - a[1]) * r); rest -= seg[i]; }
-  g.stroke();
-}
-const note = (str) => T(str, M, 1168, 40, INK, { w: 700 });
-
+/* 温度0でも答えが変わる理由。オレンジは、答えがズレた所。最後は次の動画の予告。 */
 /* ===== 場面（舞台は y 230〜1200） ===== */
 // 0: 同じ質問に、2つの答え
 const HEATED = () => 1.75;
@@ -200,44 +160,11 @@ function culprit(t) {
   rise("混み具合", W / 2, 560, 226, WHITE, t, a, { align: "center", d: 0.6 });
   ["足す順番が変わる", "答えが変わる"].forEach((n, i) => { const w = a + 0.55 + i * 0.4, y = 800 + i * 220; path([[W / 2, y - 180], [W / 2, y - 96]], WHITE, 10, lin(t, w - 0.1, w + 0.15)); rise(n, W / 2, y, 104, WHITE, t, w, { align: "center" }); });
 }
-const CUTS = [[0, hook, COLD], [s(1), argmax, COLD], [s(2), thousand, COLD], [p(2, 2) - 0.1, eighty, HOT], [s(4), branch, COLD], [s(6), order, COLD], [s(7), digits, COLD], [s(8), same, COLD], [s(9), batch, COLD], [s(10), tree, COLD], [s(11), flip, COLD], [s(12), fix, COLD], [p(12, 1) + 0.3, slower, COLD], [s(13), notRandom, COLD], [p(13, 0) - 0.1, culprit, HOT]];
-
-/* ===== 字幕と立ち絵 ===== */
-function caption(cur, t, th) {
-  const pg = L[cur].pages; let k = 0; while (k < pg.length - 1 && t >= p(cur, pg[k + 1][1]) - 0.06) k++;
-  const at = k ? p(cur, pg[k][1]) - 0.06 : s(cur) - 0.03, rows = pg[k][0].split("\n"), size = 66;
-  const y = rows.length > 1 ? 1312 : 1354, up = cur + k ? 16 * (1 - ease(t, at, 0.22)) : 0;
-  rows.forEach((r, i) => T(r, W / 2, y + i * 86 + up, size, th.fg, { align: "center" }));
+// 14: 次の動画の予告。Anthropic公式の映像を引用
+function tease(t) {
+  const at = p(14, 2) - 0.02, k = move(t, at, 0.5);
+  footage("syrup", t - s(14), 0, 216, W, 890 - 262 * k, 1.02 + 0.006 * (t - s(14)));
+  rise("コードだけ", W / 2, 1052, 196, HEAT, t, at + 0.36, { align: "center" }); note("映像　Anthropic公式発表");
 }
-function chara(who, cur, t) {
-  const talk = L[cur].who === who; let k = cur; while (k >= 0 && L[k].who !== who) k--;
-  const d = t - TM[cur].start, open = talk && TM[cur].mouth.some(([a, b]) => d >= a - 0.02 && d < a + (b - a) * 0.72);
-  const im = img[`${who}_${k >= 0 ? L[k].face : "normal"}${open ? "_talk" : ""}`], h = who === "z" ? 700 : 730, w = (h * im.width) / im.height;
-  // 話している方が前に出る。黙っている方は少し沈む
-  const start = TM[cur].start, prev = cur > 0 && L[cur - 1].who === who, f = talk ? (prev || !cur ? 1 : ease(t, start - 0.03, 0.35)) : !cur ? 0 : prev ? 1 - ease(t, start - 0.03, 0.35) : 0;
-  const nod = talk ? Math.sin(d * 7) * 3 * Math.exp(-d * 0.6) : 0, z = 0.86 + 0.14 * f;
-  g.save(); g.translate(who === "z" ? 770 : 290, 1452 + h + 34 * (1 - f) + nod); g.scale(z, z); g.drawImage(im, -w / 2, -h, w, h); g.restore();
-}
-function frame(t, c, th) {
-  box(0, 0, W, H, th.bg); g.save(); g.beginPath(); g.rect(0, 216, W, 1010); g.clip(); c[1](t); g.restore();
-}
-function over(t, cur, th) { T(DATA.script.title, W / 2, 172, 62, th.fg, { align: "center" }); caption(cur, t, th); chara("m", cur, t); chara("z", cur, t); }
-function draw(t) {
-  let cur = 0; while (cur < L.length - 1 && t >= s(cur + 1) - 0.03) cur++;
-  let k = 0; while (k < CUTS.length - 1 && t >= CUTS[k + 1][0] - 0.03) k++;
-  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1;
-  const c = CUTS[k], pv = CUTS[k - 1], e = k ? move(t, c[0] - 0.03, 0.34) : 1;
-  if (e >= 1) { frame(t, c, c[2]); return over(t, cur, c[2]); }
-  if (c[2] !== pv[2]) { // 熱い画面との境目は、全面を下から塗り替える
-    frame(t, pv, pv[2]); over(t, cur, pv[2]);
-    g.save(); g.beginPath(); g.rect(0, H * (1 - e), W, H * e); g.clip(); frame(t, c, c[2]); over(t, cur, c[2]); g.restore(); return;
-  }
-  box(0, 0, W, H, c[2].bg); g.save(); g.beginPath(); g.rect(0, 216, W, 1010); g.clip(); // 同じ背景どうしは、舞台だけ横に送る
-  g.save(); g.translate(-W * e, 0); pv[1](t); g.restore(); g.translate(W * (1 - e), 0); c[1](t); g.restore(); over(t, cur, c[2]);
-}
-async function setup(cv) {
-  g = cv.getContext("2d");
-  await Promise.all(Object.entries(IMAGES).map(async ([k, u]) => { const i = new Image(); i.src = u; await i.decode(); img[k] = i; }));
-  const all = JSON.stringify(DATA.script) + CUTS.map((c) => c[1].toString()).join("") + "ABCD0123456789.%回目 −()+=";
-  await Promise.all([`800 40px ${SANS}`, `700 40px ${SANS}`, `600 40px ${MONO}`].map((f) => document.fonts.load(f, all)));
-}
+const join = (t) => subscribe(t, s(15), p(15, 1), p(15, 3), "くわしくは", "次の動画で");
+const CUTS = [[0, hook, COLD], [s(1), argmax, COLD], [s(2), thousand, COLD], [p(2, 2) - 0.1, eighty, HOT], [s(4), branch, COLD], [s(6), order, COLD], [s(7), digits, COLD], [s(8), same, COLD], [s(9), batch, COLD], [s(10), tree, COLD], [s(11), flip, COLD], [s(12), fix, COLD], [p(12, 1) + 0.3, slower, COLD], [s(13), notRandom, COLD], [p(13, 0) - 0.1, culprit, HOT], [s(14), tease, COLD], [s(15), join, HOT]];
