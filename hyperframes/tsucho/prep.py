@@ -40,3 +40,9 @@ a=np.asarray(Image.open('img/chichi.png')).copy();b=a.astype(int);h,w=a.shape[:2
 l,k=N.label(r);c=np.bincount(l.ravel());c[0]=0;m=l==c.argmax();ys,xs=np.where(m);d=N.binary_dilation(m,iterations=9)
 f=cv2.inpaint(cv2.cvtColor(a[...,:3],cv2.COLOR_RGB2BGR),d.astype(np.uint8)*255,9,cv2.INPAINT_TELEA);cx,cy=int(xs.mean()),int(ys.mean());cv2.ellipse(f,(cx,cy+16),(int((xs.max()-xs.min())*.30),12),0,200,340,(69,32,184),13,cv2.LINE_AA)
 a[...,:3]=cv2.cvtColor(f,cv2.COLOR_BGR2RGB);Image.fromarray(a).save('img/chichi2.png')
+
+# ママの手のグラスを服の地で消す（開店準備の場面に合わせる）
+a=np.asarray(Image.open('raw/mama_0.png').convert('RGBA')).copy();x0,y0,x1,y1=446,606,548,722;f=a[y0:y1,x0:x1].astype(int);R,G,B=f[...,0],f[...,1],f[...,2];xx=np.mgrid[y0:y1,x0:x1][1]
+dr=(abs(R-196)<30)&(abs(G-80)<30)&(abs(B-155)<35);sk=N.binary_opening((R>225)&(G>165)&(B>125)&(B<200)&(R-B>45)&(xx>503));mk=N.binary_dilation(~N.binary_dilation(sk)&~dr,iterations=2)&~sk;src=a[725:785,443:563].copy()
+for y,x in zip(*np.where(mk)): a[y0+y,x0+x]=src[y%60,x%120]
+Image.fromarray(a).save('img/mama.png')

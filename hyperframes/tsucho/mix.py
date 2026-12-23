@@ -34,7 +34,7 @@ se('chime',T('14.0')+.2,-13,1.3);se('gacha',T('14.0')+.12,-13)
 se('crash',T('18.2')+.2,-4,1.4);se('crash',T('25.0')+1.1,-8,1.2)
 se('don-1.mp3',T('19.1')+.3,-9);se('rback',T('22.2')+.02,-20)
 for k in range(9): se('se_tick.wav',T('1.2')+.1+k*.11,-17)
-for k in range(6): se('papa1.mp3',T('30.1')+.3+k*.13,-22,.3)
+se('peta1.mp3',T('30.1')+.6,-24,.5)
 b0=rd('bgm.mp3');b=np.concatenate([b0,b0])[:n];tt=np.arange(n)/SR
 k=int(.3*SR);cs=np.cumsum(np.insert(act,0,np.zeros(k)));dk=(cs[k:]-cs[:-k])[:n]/k;dk=np.pad(dk,(0,n-len(dk)))
 q=V[16]['t']+V[16]['d'];lv=np.interp(tt,[0,T('16.0')-.2,T('16.0')+.3,q+.9,T('18.0'),T('24.0'),T('28.2')+1.6,T('28.2')+2.2,T('30.0'),T('31.0'),V[33]['t']+V[33]['d'],V[33]['t']+V[33]['d']+.5,END-.4,END],[-14,-14,-24,-24,-14,-13,-12,-7,-13,-13,-12,-6,-8,-24])-dk*7
