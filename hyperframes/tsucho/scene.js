@@ -87,6 +87,8 @@ function wheel(x,y,R){g.fillStyle='#2c2a30';g.beginPath();g.moveTo(-80,y+30);g.q
 function mamaBig(u,z=1,dy=0){g.fillStyle='#2b1a12';g.fillRect(-80,296,1240,1640);const i=IM.mama,h=1900*z;g.save();g.beginPath();g.rect(0,300,W,1620);g.clip();g.drawImage(i,540-h*.527,1000-h*.36+dy,h,h);g.restore();vig(.5,'30,10,0')}
 // 仏壇の前
 function altar(u,z=1){g.fillStyle='#2a2135';g.fillRect(-80,296,1240,1640);room('tatami',u,{x:.2,blur:7,tint:'#544a78'});const G=g.createRadialGradient(540,1050,60,540,1050,820);G.addColorStop(0,'rgba(255,205,110,.55)');G.addColorStop(1,'rgba(255,205,110,0)');g.fillStyle=G;g.fillRect(0,300,W,1620);pic('butu',540,1150,1080*z)}
+// 登録ボタン。押されると「登録済み」に変わる
+function subscribe(u){const k=bk(pr(u,.02,.3)),on=u>1.15,p=1-.07*Math.exp(-Math.pow((u-1.15)*12,2));g.save();g.translate(540,800);g.scale(Math.max(.01,k)*p,Math.max(.01,k)*p);g.shadowColor='rgba(0,0,0,.45)';g.shadowBlur=30;g.shadowOffsetY=10;RR(-400,-85,800,170,85,on?'#e9e9ec':'#d61f1f');g.shadowBlur=0;g.shadowOffsetY=0;tx(on?'登録済み':'チャンネル登録',0,4,88,on?'#3a3a40':'#fff','Noto','center');g.restore()}
 const C=[
 // 0
 [(u)=>{book(u,{sc:0,z:1.12+.05*u,hot:u*3+.6,dx:-10,dy:-190});pic('iei',760,1590,680,{rot:.05,s:lerp(.92,1,out(pr(u,0,.3)))});vig(.35)},
@@ -188,7 +190,10 @@ const C=[
  (u)=>{pan(u,1.08,1.12,2,540,1200,()=>altar(1+u,.95));shade(.25);spr('Mc',9+u,{x:540,h:1130,y:1960,talk:say(),m:'breath'});vig(.35)}],
 // 33
 [(u)=>{room('rouka',2+u,{x:.5,blur:3,tint:'#4a4878'});spr('sc',u+9,{h:1200,m:'breath'});vig(.5)},
- (u)=>{soft(u,'#3a3050','#c08a5a');pan(u,1.0,1.14,4,540,1150,()=>pic('iei',540,1240,1100));motes(u);vig(.35,'30,10,20')}]];
+ (u)=>{soft(u,'#3a3050','#c08a5a');pan(u,1.0,1.14,4,540,1150,()=>pic('iei',540,1240,1100));motes(u);vig(.35,'30,10,20')}],
+// 34 登録のお願い
+[(u)=>{pan(u,1.0,1.04,2,540,1200,()=>front(9));shade(.3);spr('sn',u+9,{h:1130,m:'breath',talk:say()});vig(.4)},
+ (u)=>{pan(u+1.5,1.0,1.04,2,540,1200,()=>front(9));shade(.45);spr('sn',u+9,{h:1000,y:1960,m:'breath',talk:say()});subscribe(u);vig(.3)}]];
 const CUTS=[];V.forEach((v,i)=>{const T=[v.s,...v.b.map(b=>v.t+b)],E=i+1<V.length?V[i+1].s:END;if(T.length!==C[i].length)console.error('cut mismatch',i,T.length,C[i].length);T.forEach((a,j)=>CUTS.push({i,j,a,b:j+1<T.length?T[j+1]:E}))});
 const HARD=new Set(['18.2']);
 const SLIDE=new Map([['6.0',1],['13.0',1],['24.0',1],['31.0',1]]);
