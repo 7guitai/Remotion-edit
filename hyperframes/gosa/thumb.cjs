@@ -1,0 +1,6 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files','--disable-web-security']});const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file:///home/user/w/gosa/index.html');await p.waitForFunction('window.fr');
+const d=await p.evaluate(()=>{TT=0;CI=0;g.setTransform(1,0,0,1,0,0);g.save();g.translate(0,-420);g.scale(1,1.22);hers(1,.55,{blur:4});g.restore();g.fillStyle='rgba(20,10,40,.28)';g.fillRect(0,0,W,H);
+g.save();g.shadowColor='rgba(0,0,0,.5)';g.shadowBlur=30;RR(50,560,560,560,30,'#fff','#222',10);g.shadowBlur=0;['12/20','12/19','12/18','12/17'].forEach((q,i)=>{const y=630+i*138;if(i%2)RR(62,y-66,536,132,0,'#eef1fa');tx('ばあちゃん',82,y,54,'#d01818');tx('21:00',582,y,62,'#111','Noto','right')});g.restore();
+spr('b2',9,{x:640,y:2010,h:1010});phone(205,1690,400,{rot:-.08});
+st('毎晩9時に',540,190,190,{c:'#fff',o:'#1c2350',o2:'#fff',f:'Dela',w:.2});st('間違い電話',540,425,196,{c:'#ffe91f',o:'#c2187a',o2:'#fff',f:'Dela',w:.2});
+return document.getElementById('c').toDataURL('image/jpeg',.92)});fs.writeFileSync('out/thumb.jpg',Buffer.from(d.split(',')[1],'base64'));await b.close()})()
