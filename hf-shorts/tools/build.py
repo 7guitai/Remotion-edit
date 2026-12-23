@@ -6,7 +6,7 @@ shutil.rmtree(B, ignore_errors=True); os.makedirs(f"{B}/f"); os.makedirs(f"{B}/c
 s = json.load(open(f"{D}/script.json")); t = json.load(open(f"{D}/timing.json"))
 open(f"{B}/data.js", "w").write("const DATA=" + json.dumps({"script": s, "timing": t}, ensure_ascii=False))
 css = ""
-for pkg, w in [("noto-sans-jp", 700), ("noto-sans-jp", 900), ("jetbrains-mono", 700), ("jetbrains-mono", 800)]:
+for pkg, w in [("line-seed-jp", 700), ("line-seed-jp", 800), ("ibm-plex-mono", 600)]:
     c = open(f"{NM}/@fontsource/{pkg}/{w}.css").read()
     for f in re.findall(r"url\(\./files/([^)]+\.woff2)\)", c):
         shutil.copy(f"{NM}/@fontsource/{pkg}/files/{f}", f"{B}/f/{f}")
@@ -21,7 +21,7 @@ if os.path.exists(f"{D}/mix.wav"): shutil.copy(f"{D}/mix.wav", B)
 T = t["total"]
 open(f"{B}/index.html", "w").write(f"""<!doctype html><html lang="ja" data-resolution="portrait"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
 <link rel="stylesheet" href="fonts.css"><script src="gsap.min.js"></script><script src="data.js"></script><script>const IMAGES={json.dumps(im)};</script><script src="scene.js"></script>
-<style>*{{margin:0;padding:0}}html,body{{width:1080px;height:1920px;overflow:hidden;background:#0A0E17}}canvas{{display:block}}</style></head>
+<style>*{{margin:0;padding:0}}html,body{{width:1080px;height:1920px;overflow:hidden;background:#DCE8EE}}canvas{{display:block}}</style></head>
 <body><div id="root" data-composition-id="main" data-start="0" data-duration="{T}" data-width="1080" data-height="1920">
 <canvas id="c" width="1080" height="1920"></canvas>
 <audio id="a" src="mix.wav" data-start="0" data-duration="{T}" data-track-index="1" data-volume="1"></audio></div>

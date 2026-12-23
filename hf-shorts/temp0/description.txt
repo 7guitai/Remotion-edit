@@ -16,6 +16,5 @@ https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/
 VOICEVOX:ずんだもん / VOICEVOX:四国めたん
 立ち絵：坂本アヒル
 BGM：碧い回路の夜明け／しんさんわーくす（OpenTracks）
-効果音：効果音ラボ
 
 #LLM #AI #Shorts
