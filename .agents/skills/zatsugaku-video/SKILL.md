@@ -42,7 +42,7 @@ description: YouTube「今から雑学チャンネル」の3DCG物理ショー�
 1. `bash .agents/prepare.sh zatsugaku-long`（立ち絵、効果音、BGM）。
 2. `cg-lab/long-count3` を写し、`build_script2.py` に台本を書く → `script2.json`。
 3. `python3 audio/voice2.py` → `python3 plan2.py` → 使うショートごとに `BG=0 python3 ../<ショート>/audio/make_audio.py`（実験の音だけ）→ `python3 audio/make_audio2.py`。
-4. `remotion/public/<ショート>` を `../../../<ショート>/render/full` へのリンクにし、`remotion/public/audio/mix2.wav` を `audio/out/mix2.wav` へのリンクにする。
+4. `remotion/public/<ショート>` を `../../../<ショート>/render/full` へのリンクにし、`audio/out/mix2.wav` を `remotion/public/audio/` に**コピー**する（リンクだと読めない）。
 5. `cd remotion && npm install && npx remotion render Comic ../out/raw.mp4 --concurrency=4` → loudnorm -14 LUFS。サムネは `npx remotion still Thumb`。
 
 効いた工夫:
