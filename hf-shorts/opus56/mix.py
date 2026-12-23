@@ -11,39 +11,38 @@ def add(buf, x, at, g):
     a = max(0, int(at * SR)); x = x[: max(0, len(buf) - a)]; buf[a : a + len(x)] += x * g
 s = lambda i: T[i]["start"]
 p = lambda i, j: T[i]["start"] + T[i]["pauses"][j]
-def blip(f0, f1, d=0.09):
-    t = np.arange(int(d * SR)) / SR
-    return (np.sin(2 * np.pi * np.cumsum(f0 + (f1 - f0) * t / d) / SR) * np.exp(-t / d * 4) * np.minimum(1, t / 0.003)).astype(np.float32)
-def whoosh(d=0.28):
-    t = np.linspace(0, 1, int(d * SR)); n = np.convolve(np.random.default_rng(1).normal(size=len(t)), np.ones(14) / 14, "same")
-    return (n * np.sin(np.pi * t) ** 2).astype(np.float32)
-
 voice, fx = np.zeros(N, np.float32), np.zeros(N, np.float32)
 for i in range(len(T)):
     v = load(f"voice/{i:02d}.wav"); add(voice, v * (0.11 / np.sqrt(np.mean(v[np.abs(v) > 0.01] ** 2))), s(i), 1)
-# 効果音は4種類だけ: 送り（air）、文字が乗る音（tap）、数が進む音（tick）、熱い画面に切り替わる低音（hit）
-def air(at, g=0.20): add(fx, whoosh(0.34), at - 0.12, g)
-def tap(at, g=0.30):
-    t = np.arange(int(0.12 * SR)) / SR; n = np.random.default_rng(3).normal(size=len(t))
-    add(fx, ((np.sin(2 * np.pi * 190 * t) * np.exp(-t * 55) + 0.18 * n * np.exp(-t * 320)) * np.minimum(1, t / 0.001)).astype(np.float32), at, g)
-def tick(at, g=0.05, f=1500): add(fx, blip(f, f * 0.9, 0.022), at, g)
-def hit(at, g=0.55):
-    t = np.arange(int(0.9 * SR)) / SR; f = 46 + 70 * np.exp(-t * 22)
-    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 5.5) + 0.35 * np.sin(4 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 12)
-    add(fx, (x * np.minimum(1, t / 0.002)).astype(np.float32), at, g); add(fx, whoosh(0.4), at - 0.22, 0.32)
+# 効果音は Mixkit のフリー素材（se.sh で取得）。いちばん強い瞬間を、画の動きが止まる時刻に合わせる
+def sample(n):
+    x = load(f"se/{n}.wav"); e = np.sqrt(np.convolve(x ** 2, np.ones(480) / 480, "same")); return x / e.max(), e.argmax() / SR
+SE = {n: sample(n) for n in (1468, 1471, 1461, 1143, 498, 2299, 2568, 3124, 2364, 2585, 2073, 2520, 2569)}
+def se(n, at, g):
+    x, pk = SE[n]; cut = max(0, int((pk - at) * SR)); add(fx, x[cut:], max(0, at - pk), g)
+turn = 0
+def air(at, g=0.11):  # 場面の送り。風の音を3種類で回す
+    global turn; se((1468, 1471, 1461)[turn % 3], at + 0.14, g); turn += 1
+def tap(at, g=0.13): se(2568, at, g)      # 文字が乗る
+def pick(at, g=0.12): se(3124, at, g)     # 図の要素が乗る
+def big(at, g=0.24): se(2299, at, g); se(2364, at, g * 0.45)  # 大きな数字が決まる
+def tick(at, g=0.05): se(2585, at, g)     # 数字が進む
 
 for i in (3, 4, 5, 6, 8, 10, 12, 14): air(s(i))
-tap(p(0, 1) + 0.4, 0.5); hit(p(2, 0)); air(p(2, 2)); tap(p(2, 2) + 0.15); tap(p(2, 2) + 0.97); tap(p(2, 3) + 0.02)
-tap(s(3) + 0.1); tap(s(3) + 0.58, 0.42)
-for k in range(34): tick(s(4) + 0.4 + k * 0.17, 0.035, 1300)
-tap(p(4, 3) + 0.42, 0.5)
-for k in range(24): tick(s(5) + 0.1 + k * 0.1, 0.035, 1300 + k * 25)
-tap(p(5, 0) + 0.1, 0.5); tap(s(6) + 0.15)
-air(p(6, 1) + 0.25); tap(s(7) + 0.7); tap(p(7, 1) + 0.3, 0.42); tap(p(7, 2) + 0.3)
-tap(s(8) + 0.55); tap(p(9, 0) - 0.08, 0.42); tap(p(9, 0) + 0.27); air(p(9, 1)); tap(p(9, 2) + 0.4); tap(p(9, 3) + 0.35, 0.5)
-tap(s(10) + 0.08); air(s(11) + 0.6); tap(p(11, 1) + 0.4); tap(p(11, 2) + 0.3)
-tap(s(12) + 0.1); tap(p(12, 1)); tap(p(12, 1) + 0.77); air(p(12, 3) + 0.1, 0.26); tap(p(12, 3) + 0.4)
-hit(s(13) + 0.03); tap(p(13, 0), 0.42); tap(s(14) + 0.25); tap(s(14) + 1.0); tap(p(14, 0) + 0.1, 0.42)
+big(p(0, 1) + 0.42); se(1143, p(2, 0) + 0.1, 0.34); air(p(2, 2)); tap(p(2, 2) + 0.2); tap(p(2, 2) + 1.03); tap(p(2, 3) + 0.08)
+tap(s(3) + 0.15); big(s(3) + 0.63, 0.2)
+for k in range(12): se(2073, s(4) + 0.5 + k * 0.48 + 0.07 * (k % 3), 0.07)
+se(2569, p(4, 3) + 0.42, 0.24)
+for k in range(9): se(2073, s(5) + 0.15 + k * 0.105, 0.05 + 0.005 * k)
+se(2520, p(5, 0) + 0.12, 0.16); big(p(5, 0) + 0.08, 0.2); tap(s(6) + 0.2)
+def grow(at, d=0.5, g=0.2, last=big):  # 棒が伸びる間は数字の音、止まった所で決まる音
+    for k in range(6): tick(at + 0.1 + k * d / 7, 0.045)
+    last(at + d, g)
+air(p(6, 1) + 0.25); grow(s(7) + 0.35, last=pick, g=0.14); grow(p(7, 1) - 0.1); grow(p(7, 2) - 0.05, last=pick, g=0.14)
+tap(s(8) + 0.6); big(p(9, 0) - 0.02, 0.18); big(p(9, 0) + 0.33, 0.22); air(p(9, 1)); grow(p(9, 2) + 0.1, last=pick, g=0.14); grow(p(9, 3) + 0.02, g=0.25)
+tap(s(10) + 0.12); air(s(11) + 0.6); grow(p(11, 1) + 0.05); grow(p(11, 2) - 0.05, last=pick, g=0.14)
+big(s(12) + 0.15, 0.18); tap(p(12, 1) + 0.05); tap(p(12, 1) + 0.82); air(p(12, 3) + 0.1); se(2569, p(12, 3) + 0.45, 0.18)
+se(1143, s(13) + 0.12, 0.34); se(498, p(13, 0) + 0.08, 0.2); tap(s(14) + 0.3); tap(s(14) + 1.05); big(p(14, 0) + 0.15, 0.2)
 
 b = load("bgm.mp3")[:N]; b = np.pad(b, (0, N - len(b))); b *= 0.040 / np.sqrt(np.mean(b ** 2))
 env = np.ones(N, np.float32)
