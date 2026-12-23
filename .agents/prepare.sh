@@ -22,8 +22,10 @@ zundamon)
 konoha)
   deps explainer; bash .agents/assets.sh konoha; python3 explainer/scripts/fetch_audio.py ;;
 zatsugaku)
-  pys soundfile soundfile; pys bpy bpy
-  python3 -c "import soundfile"
+  pys soundfile soundfile
+  # 下見用の Blender（Colab と同じ 4.5.4）。本番の全フレームは Colab のGPUで描く
+  BL="$HOME/.cache/blender"; [ -x "$BL/blender" ] || { mkdir -p "$BL"; curl -fsSL --retry 3 https://download.blender.org/release/Blender4.5/blender-4.5.4-linux-x64.tar.xz | tar xJ -C "$BL" --strip-components=1; }
+  "$BL/blender" -b --version >/dev/null 2>&1 || { S=""; [ "$(id -u)" -ne 0 ] && S=sudo; $S apt-get update -qq; $S apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libxrender1 libgl1 libegl1 libxxf86vm1 libxfixes3; }
   # BGM: 2:23 AM（13494）と 10℃（12420）。make_audio.py は <動画>/assets_bgm/bgm.wav を読む
   B="$R/cg-lab/.bgm"; bgm "$B/223am.mp3" 13494; bgm "$B/10c.mp3" 12420
   for d in cg-lab/*/; do d="${d%/}"; f="$d/audio/make_audio.py"; [ -f "$f" ] && grep -q 'assets_bgm/bgm.wav' "$f" || continue
