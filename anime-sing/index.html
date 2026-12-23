@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>anime-sing</title>
+<style>body{margin:0;background:#dfe6f8;display:grid;place-items:center;min-height:100vh}canvas{height:96vh}</style>
+<canvas id="c" width="1080" height="1920"></canvas><audio id="a" src="out/audio.wav"></audio>
+<script src="out/timeline.js"></script><script src="lib.js"></script><script src="bg.js"></script><script src="cat.js"></script><script src="girl.js"></script><script src="main.js"></script>
+<script>/* クリックで再生・停止 */const A=document.getElementById('a');document.onclick=()=>A.paused?A.play():A.pause();(function f(){if(!A.paused)draw(A.currentTime);requestAnimationFrame(f)})()</script>
