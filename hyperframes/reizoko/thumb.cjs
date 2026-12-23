@@ -1,0 +1,5 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files','--disable-web-security']});const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file:///home/user/w/kara/index.html');await p.waitForFunction('window.fr');
+const d=await p.evaluate(()=>{TT=0;CI=0;g.setTransform(1,0,0,1,0,0);g.fillStyle='#cfe6f4';g.fillRect(0,0,W,H);kit(1);g.save();g.translate(-60,60);fridge(1,[MAYO,ICE1],3);g.restore();const G=g.createLinearGradient(0,0,0,760);G.addColorStop(0,'#123a63');G.addColorStop(.75,'#1f5f96');G.addColorStop(1,'rgba(31,95,150,0)');g.fillStyle=G;g.fillRect(0,0,W,760);
+spr('yh',9,{x:800,y:1990,h:960});spr('ml',9,{x:250,y:1960,h:700});
+st('実家の冷蔵庫',540,190,165,{c:'#fff',o:'#0d2440',o2:'#fff',f:'Dela',w:.2});st('空っぽ',540,470,290,{c:'#ffe91f',o:'#d01818',o2:'#fff',f:'Dela',w:.2,rot:-.04});
+return document.getElementById('c').toDataURL('image/jpeg',.92)});fs.writeFileSync('out/thumb.jpg',Buffer.from(d.split(',')[1],'base64'));await b.close()})()
