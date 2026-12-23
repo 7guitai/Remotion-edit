@@ -1,0 +1,19 @@
+# 素材と生成物は再配布できない・大きいので入れない（assets.sh で取り直す）
+node_modules
+package-lock.json
+shared
+episodes/*/raw
+episodes/*/img
+episodes/*/se
+episodes/*/f
+episodes/*/wv
+episodes/*/out
+episodes/*/shots
+episodes/*/*.wav
+episodes/*/*.mp3
+episodes/*/*.jpg
+episodes/*/lines.json
+episodes/*/lines.js
+episodes/*/mouth.js
+episodes/*/index.html
+episodes/*/gsap.min.js
