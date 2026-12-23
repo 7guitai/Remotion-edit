@@ -17,10 +17,15 @@ for who, d in (("z", "zundamon-ahiru"), ("m", "metan-ahiru")):
     for f in sorted(os.listdir(f"{CH}/{d}")):
         shutil.copy(f"{CH}/{d}/{f}", f"{B}/c/{who}_{f}"); im[f"{who}_{f[:-4]}"] = f"c/{who}_{f}"
 shutil.copy(f"{NM}/gsap/dist/gsap.min.js", B); shutil.copy(f"{D}/scene.js", B)
+kit = "" if "function draw(t)" in open(f"{D}/scene.js").read() else '<script src="kit.js"></script>'
+if kit: shutil.copy(f"{D}/../kit.js", B)
+clips = {}
+if os.path.isdir(f"{D}/clips"):  # 引用映像。<名前>/0001.jpg … を30コマ毎秒で置く
+    shutil.copytree(f"{D}/clips", f"{B}/clips"); clips = {c: len(os.listdir(f"{D}/clips/{c}")) for c in os.listdir(f"{D}/clips")}
 if os.path.exists(f"{D}/mix.wav"): shutil.copy(f"{D}/mix.wav", B)
 T = t["total"]
 open(f"{B}/index.html", "w").write(f"""<!doctype html><html lang="ja" data-resolution="portrait"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
-<link rel="stylesheet" href="fonts.css"><script src="gsap.min.js"></script><script src="data.js"></script><script>const IMAGES={json.dumps(im)};</script><script src="scene.js"></script>
+<link rel="stylesheet" href="fonts.css"><script src="gsap.min.js"></script><script src="data.js"></script><script>const IMAGES={json.dumps(im)},CLIPS={json.dumps(clips)};</script>{kit}<script src="scene.js"></script>
 <style>*{{margin:0;padding:0}}html,body{{width:1080px;height:1920px;overflow:hidden;background:#DCE8EE}}canvas{{display:block}}</style></head>
 <body><div id="root" data-composition-id="main" data-start="0" data-duration="{T}" data-width="1080" data-height="1920">
 <canvas id="c" width="1080" height="1920"></canvas>

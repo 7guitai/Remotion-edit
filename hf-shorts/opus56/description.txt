@@ -1,0 +1,22 @@
+2026年12月21日に発表された Claude Opus 5.6。前の5.5から何が変わったのかを、Anthropicが公開した実演映像と数字で短く解説します。
+
+・144ピースのジグソーパズル（同じ制限時間、マウス操作だけ）: 5.5は5回中0回、5.6は5回中5回完成（13〜17分）
+・FrontierCode 2.0: Opus 5.5 47.3%、Opus 5.6 57.6%、GPT-6.3 Astra 44.1%
+・同じ試験のMedium設定: 5.5は31%、5.6は56%（1回あたりの費用は5.6の方が低い）
+・AutomationBench 1.5: Gemini 4 Neon 71.0%、Opus 5.6 63.0%
+・APIの値段: 100万トークンあたり入力$4、出力$20（5.5と同じ）
+・暗号、整数論、計算複雑性、量子アルゴリズムの研究の多くは、安全のためOpus 5.5に回されます
+
+数字はすべてAnthropicの発表値で、この動画で測り直したものではありません。引用した映像は、早送りや切り抜きをしています。
+
+出典・映像の引用元
+Anthropic「Introducing Claude Opus 5.6 and Claude Sonnet 5.6」
+https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+
+クレジット
+VOICEVOX:ずんだもん
+VOICEVOX:四国めたん
+立ち絵：坂本アヒル
+BGM：碧い回路の夜明け／しんさんわーくす（OpenTracks）
+
+#Claude #Opus56 #AI #Shorts
