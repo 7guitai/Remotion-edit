@@ -1,0 +1,235 @@
+{
+  "format": "short",
+  "pr": false,
+  "bgm": {
+    "file": "simplestyle.mp3",
+    "title": "シンプルスタイル",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_simplestyle.html",
+    "url": "https://amachamusic.chagasi.com/mp3/simplestyle.mp3"
+  },
+  "character": {
+    "name": "ずんだもん",
+    "credit": "坂本アヒル「ずんだもん立ち絵素材」",
+    "page": "https://twitter.com/sakamoto_ahr",
+    "howto": "坂本アヒル「ずんだもん立ち絵素材」の PSD をダウンロードして python3 scripts/build_character.py <PSD> を実行",
+    "spriteHeight": 720,
+    "images": {
+      "normal": {
+        "file": "characters/zundamon-ahiru/normal.png",
+        "talk": "characters/zundamon-ahiru/normal_talk.png"
+      },
+      "question": {
+        "file": "characters/zundamon-ahiru/question.png",
+        "talk": "characters/zundamon-ahiru/question_talk.png"
+      },
+      "happy": {
+        "file": "characters/zundamon-ahiru/happy.png",
+        "talk": "characters/zundamon-ahiru/happy_talk.png"
+      },
+      "alert": {
+        "file": "characters/zundamon-ahiru/alert.png",
+        "talk": "characters/zundamon-ahiru/alert_talk.png"
+      },
+      "wink": {
+        "file": "characters/zundamon-ahiru/wink.png",
+        "talk": "characters/zundamon-ahiru/wink_talk.png"
+      }
+    }
+  },
+  "sounds": {
+    "impact_soft": {
+      "file": "se/impact_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/question1.mp3",
+      "title": "クイズ出題1"
+    },
+    "slide_in": {
+      "file": "se/slide_in.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision34.mp3",
+      "title": "決定ボタンを押す34"
+    },
+    "chime_up": {
+      "file": "se/chime_up.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/correct2.mp3",
+      "title": "クイズ正解2"
+    },
+    "alert_soft": {
+      "file": "se/alert_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/warning1.mp3",
+      "title": "警告音1"
+    },
+    "outro_chime": {
+      "file": "se/outro_chime.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision24.mp3",
+      "title": "決定ボタンを押す24"
+    }
+  },
+  "soundCredit": {
+    "name": "効果音ラボ",
+    "page": "https://soundeffect-lab.info/"
+  },
+  "bgmVolume": 0.067,
+  "voice": {
+    "speed": 1.2,
+    "pre": 0.05,
+    "post": 0.05
+  },
+  "id": "ai-gijiroku",
+  "title": "AIで会議メモの整理、Lv.1→Lv.3でこんなに変わる【ずんだもんのAIノート No.11】",
+  "series": "AIへの頼み方 No.11",
+  "headline": "AIで会議メモ整理 Lv.1→Lv.3",
+  "look": {
+    "theme": "paper",
+    "layout": "paper",
+    "label": "AIへの頼み方ノート"
+  },
+  "description": "走り書きの会議メモをAIに整理してもらうとき、頼み方をLv.1→Lv.3に変えるだけで、決まったこと・宿題・期限がひと目で分かる議事録になるのだ。社外秘や個人名はそのまま入れない、という注意点もまとめたのだ。",
+  "hashtags": [
+    "AI活用",
+    "ChatGPT",
+    "Gemini",
+    "議事録",
+    "ずんだもん"
+  ],
+  "readings": {
+    "AI": "エーアイ",
+    "Lv.1": "レベルワン",
+    "Lv.2": "レベルツー",
+    "Lv.3": "レベルスリー",
+    "Lv.": "レベル"
+  },
+  "illustrations": {},
+  "slides": [
+    {
+      "type": "hook",
+      "headline": "会議メモの整理\n【Lv.3】なら議事録に",
+      "text": "会議メモの整理も\n頼み方で激変するのだ",
+      "speech": "走り書きの会議メモ、AIの頼み方ひとつで、議事録に変わるのだ！",
+      "sub": "Lv.1 → Lv.3 で比べてみた",
+      "expression": "question",
+      "se": "impact_soft",
+      "voiceSpeed": 1.3
+    },
+    {
+      "type": "versus",
+      "lead": "Lv.1 ひとことで頼む",
+      "leadTone": "bad",
+      "leadNote": "何を残したいかが伝わらず、メモを並べ直すだけ",
+      "text": "「まとめて」だけだと\n並べ直して終わりなのだ",
+      "speech": "Lv.1は、まとめて、だけ。メモを並べ直すだけで、結局何が決まったのか分からないのだ。",
+      "left": {
+        "label": "頼み方",
+        "lines": [
+          "「このメモ",
+          "まとめて」"
+        ],
+        "tone": "neutral"
+      },
+      "right": {
+        "label": "返ってくる答え",
+        "lines": [
+          "話した順に並ぶだけ",
+          "決定事項が埋もれる"
+        ],
+        "tone": "bad"
+      },
+      "expression": "alert",
+      "se": "alert_soft"
+    },
+    {
+      "type": "versus",
+      "lead": "Lv.2 何を拾うか指定する",
+      "leadTone": "good",
+      "leadNote": "「決まったこと」と「宿題」に分けるだけで読みやすくなる",
+      "text": "決まったことと宿題に\n分けてと頼むのだ",
+      "speech": "Lv.2は、決まったことと、宿題に分けて、と頼むのだ。これだけで、読む人がすぐ動けるメモになるのだ。",
+      "left": {
+        "label": "足す条件",
+        "lines": [
+          "決まったこと",
+          "宿題（やること）"
+        ],
+        "tone": "neutral"
+      },
+      "right": {
+        "label": "返ってくる答え",
+        "lines": [
+          "2つに分かれた",
+          "すぐ動けるメモ"
+        ],
+        "tone": "good"
+      },
+      "expression": "happy",
+      "se": "slide_in"
+    },
+    {
+      "type": "flow",
+      "text": "Lv.3は担当と期限を\n表にしてもらうのだ",
+      "speech": "Lv.3は形まで指定するのだ。宿題は、担当と期限の表にして、決まっていないことは、未決として最後に並べて、と頼むのだ。",
+      "steps": [
+        {
+          "label": "決まったこと",
+          "sub": "箇条書きで3行まで"
+        },
+        {
+          "label": "宿題の表",
+          "sub": "やること・担当・期限"
+        },
+        {
+          "label": "未決事項",
+          "sub": "次の会議で決めること"
+        }
+      ],
+      "note": "出してほしい「形」まで書くのが Lv.3",
+      "expression": "happy",
+      "se": "chime_up"
+    },
+    {
+      "type": "versus",
+      "lead": "注意：入れる前に確認",
+      "leadTone": "bad",
+      "leadNote": "会社のルールでAIに入れてよい情報か先に確かめる",
+      "text": "社外秘や個人名は\nそのまま入れないのだ",
+      "speech": "ただし、社外秘や個人名は、そのまま入れないのだ。会社のルールも先に確認するのだ。",
+      "left": {
+        "label": "入れてOK",
+        "lines": [
+          "伏せ字にしたメモ",
+          "一般的な話題"
+        ],
+        "tone": "good"
+      },
+      "right": {
+        "label": "そのまま入れない",
+        "lines": [
+          "社外秘・取引先名",
+          "個人名・連絡先"
+        ],
+        "tone": "bad"
+      },
+      "expression": "alert",
+      "se": "alert_soft"
+    },
+    {
+      "type": "points",
+      "text": "分け方と形を書けば\n議事録がすぐできるのだ",
+      "speech": "分け方と形を書けば、議事録がすぐできるのだ！次に試したい頼みごと、コメントで教えてなのだ！",
+      "items": [
+        {
+          "label": "Lv.1",
+          "body": "まとめて、だと並べ直すだけ"
+        },
+        {
+          "label": "Lv.2",
+          "body": "決まったことと宿題に分ける"
+        },
+        {
+          "label": "Lv.3",
+          "body": "担当・期限の表と未決事項まで"
+        }
+      ],
+      "expression": "wink",
+      "se": "outro_chime"
+    }
+  ]
+}

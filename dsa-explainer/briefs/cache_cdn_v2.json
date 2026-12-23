@@ -1,0 +1,390 @@
+{
+  "id": "cache_cdn_v2",
+  "title": "Webが一瞬で開く理由。キャッシュとCDNの仕組み",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "speakerId": 13,
+  "speedScale": 1.12,
+  "bgmFile": "bgm/haguruma_no_yuuutsu.mp3",
+  "bgmVolume": 0.045,
+  "totalFrames": 0,
+  "thumbnail": {
+    "badge": "60秒 図解",
+    "topTitle": "Webが一瞬な理由",
+    "subTitle": "キャッシュとCDNの仕組み",
+    "leftIcons": [
+      "browser",
+      "cdn"
+    ],
+    "leftLabels": [
+      "ユーザー",
+      "最寄りEdge"
+    ],
+    "arrowLabel": "Cache Hit",
+    "kpiLabel": "応答レイテンシ比較",
+    "kpiBefore": "180ms",
+    "kpiAfter": "10ms",
+    "kpiFootnote": "地球の裏側まで行かずに即配信"
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "template": "TitleCover",
+      "sfx": "page",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "海外のWebサイトでも、なぜクリックした瞬間に画像やページが開くのか？",
+          "speech": "海外のウェブサイトでも、なぜクリックした瞬間に画像やページが開くのか？",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "今回は、Web高速化の切り札「キャッシュとCDN」の仕組みを図解します。",
+          "speech": "今回は、ウェブ高速化の切り札、キャッシュとシーディーエヌの仕組みを図解します。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "eyebrow": "WEB INFRASTRUCTURE / 60s VISUAL",
+        "title": "Webが一瞬で開く理由",
+        "subtitle": "キャッシュと CDN（エッジ配信）の仕組み",
+        "badges": [
+          "物理距離の壁",
+          "HTTPキャッシュ",
+          "エッジサーバー",
+          "TTL制御"
+        ]
+      }
+    },
+    {
+      "id": "S02",
+      "template": "TopologyFlow",
+      "chapter": "第1章 課題",
+      "heading": "毎回オリジンまで往復すると「物理距離」が壁になる",
+      "sfx": "switch",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "キャッシュがないと、東京のブラウザから毎回アメリカのサーバーへ通信します。",
+          "speech": "キャッシュがないと、東京のブラウザから毎回アメリカのサーバーへ通信します。",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "光ファイバーでも往復約180ミリ秒かかり、アクセス集中でサーバーもパンクします。",
+          "speech": "光ファイバーでも往復約180ミリ秒かかり、アクセス集中でサーバーもパンクします。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "groups": [
+          {
+            "label": "太平洋横断の直接通信 (RTT ~180ms)",
+            "x": 520,
+            "y": 150,
+            "w": 940,
+            "h": 280,
+            "tone": "peach",
+            "beat": 1
+          }
+        ],
+        "nodes": [
+          {
+            "id": "browser",
+            "icon": "browser",
+            "label": "東京のブラウザ",
+            "sublabel": "GET /hero.webp",
+            "x": 220,
+            "y": 290,
+            "tone": "sky",
+            "beat": 1
+          },
+          {
+            "id": "cloud",
+            "icon": "cloud",
+            "label": "海底ケーブル",
+            "sublabel": "約10,000kmを往復",
+            "x": 760,
+            "y": 290,
+            "tone": "peach",
+            "beat": 1
+          },
+          {
+            "id": "origin",
+            "icon": "server",
+            "label": "Origin Server",
+            "sublabel": "US-East（負荷集中）",
+            "x": 1280,
+            "y": 290,
+            "tone": "peach",
+            "beat": 2
+          }
+        ],
+        "edges": [
+          {
+            "from": "browser",
+            "to": "cloud",
+            "label": "HTTP Request",
+            "tone": "sky",
+            "packet": true,
+            "beat": 1
+          },
+          {
+            "from": "cloud",
+            "to": "origin",
+            "label": "毎回オリジン処理",
+            "tone": "peach",
+            "packet": true,
+            "beat": 2
+          }
+        ],
+        "thoughtBubble": {
+          "text": "光速の限界＋オリジン過負荷の二重苦！",
+          "x": 1020,
+          "y": 84,
+          "beat": 2
+        },
+        "callout": {
+          "text": "ボトルネック：物理距離による遅延（180ms）とオリジン集中負荷",
+          "tone": "peach",
+          "beat": 2
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "template": "CompareStack",
+      "chapter": "第2章 仕組み",
+      "heading": "2層のキャッシュで「距離」と「負荷」を同時に削る",
+      "sfx": "pin",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "解決策は、手元と最寄り拠点の2か所にコピーを置く多層キャッシュです。",
+          "speech": "解決策は、手元と最寄り拠点の2か所にコピーを置く多層キャッシュです。",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "1度取得した画像やCSSを記憶し、2回目以降は遠くのオリジンへ取りに行きません。",
+          "speech": "1度取得した画像やシーエスエスを記憶し、2回目以降は遠くのオリジンへ取りに行きません。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "cards": [
+          {
+            "badge": "Layer 1",
+            "title": "ブラウザキャッシュ（端末ローカル）",
+            "subtitle": "最も速い0ms応答",
+            "metric": "0ms",
+            "tone": "sky",
+            "points": [
+              "同一ユーザーの再訪問時にローカルディスクから即表示",
+              "Cache-Control: max-age で有効期限（TTL）を制御"
+            ],
+            "cornerTag": "Private Cache",
+            "beat": 1
+          },
+          {
+            "badge": "Layer 2",
+            "title": "CDN エッジキャッシュ（最寄り拠点）",
+            "subtitle": "全ユーザーで共有",
+            "metric": "~10ms",
+            "tone": "mint",
+            "points": [
+              "東京など世界数百拠点のエッジサーバーに複製を保持",
+              "初回だけオリジンから取得し、以降はエッジが代理応答"
+            ],
+            "cornerTag": "Shared Edge Cache",
+            "beat": 2
+          }
+        ],
+        "takeaway": {
+          "text": "「近い場所にコピーを置く」だけで応答速度も耐障害性も劇的に向上",
+          "tone": "mint"
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "template": "SequenceDiagram",
+      "chapter": "第3章 配信フロー",
+      "heading": "Cache Miss から Cache Hit への切り替わり",
+      "sfx": "pon",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "初回アクセスはキャッシュミスとなり、エッジがオリジンから取得して保存します。",
+          "speech": "初回アクセスはキャッシュミスとなり、エッジがオリジンから取得して保存します。",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "次の人からはキャッシュヒットとなり、東京エッジからわずか10ミリ秒で返ります。",
+          "speech": "次の人からはキャッシュヒットとなり、東京エッジからわずか10ミリ秒で返ります。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "leftActor": {
+          "label": "ユーザー端末",
+          "sublabel": "Tokyo Browser",
+          "icon": "browser",
+          "tone": "sky"
+        },
+        "rightActor": {
+          "label": "東京 CDN Edge",
+          "sublabel": "Nearest PoP",
+          "icon": "cdn",
+          "tone": "mint"
+        },
+        "phaseLabel": "Cache Hit Flow",
+        "phaseTone": "mint",
+        "steps": [
+          {
+            "from": "left",
+            "to": "right",
+            "label": "1. 初回リクエスト（X-Cache: MISS）",
+            "sublabel": "EdgeがUS Originから取得しTTL付きで保存",
+            "tone": "peach",
+            "beat": 1
+          },
+          {
+            "from": "right",
+            "to": "left",
+            "label": "2. 取得したコンテンツを返却（~180ms）",
+            "sublabel": "HTTP 200 OK + Cache-Control: max-age=3600",
+            "tone": "peach",
+            "dashed": true,
+            "beat": 1
+          },
+          {
+            "from": "left",
+            "to": "right",
+            "label": "3. 2人目のリクエスト（X-Cache: HIT）",
+            "sublabel": "Origin通信ゼロ・Edgeメモリから即応答",
+            "tone": "mint",
+            "beat": 2
+          },
+          {
+            "from": "right",
+            "to": "left",
+            "label": "4. 最寄りEdgeから爆速配信（~10ms）",
+            "sublabel": "レイテンシ 1/18 ＆ Origin負荷 99%削減",
+            "tone": "mint",
+            "dashed": true,
+            "beat": 2
+          }
+        ],
+        "statusNote": {
+          "text": "Hit率 99% なら、100万アクセスでもオリジン処理はわずか数回",
+          "tone": "mint"
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "template": "PioneerProfile",
+      "chapter": "第4章 分散設計",
+      "heading": "世界中にエッジを配置して光速の壁を超える",
+      "sfx": "page",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "CDNは1998年にMITのトム・レイトンらが、インターネット混雑を解決するため商用化しました。",
+          "speech": "シーディーエヌは1998年にエムアイティーのトムレイトンらが、インターネット混雑を解決するため商用化しました。",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "DNSやAnycastで最寄り拠点へ自動誘導し、世界中のユーザーへ均一な速度を届けます。",
+          "speech": "ディーエヌエスやエニーキャストで最寄り拠点へ自動誘導し、世界中のユーザーへ均一な速度を届けます。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "yearBadge": "1998 / MIT → Akamai",
+        "name": "Tom Leighton & Daniel Lewin",
+        "role": "商用CDNアーキテクチャの先駆者",
+        "tone": "sky",
+        "bullets": [
+          "Consistent Hashingによりエッジ間でキャッシュを効率分散",
+          "Anycast / GeoDNSでユーザーを最短距離の拠点へ自動ルーティング",
+          "DDoS攻撃やスパイクアクセスもエッジ側で吸収しオリジンを保護"
+        ],
+        "diagramType": "cdn_map",
+        "diagramCaption": "グローバルエッジ配信網：原本1か所から世界各都市へ近接配信"
+      }
+    },
+    {
+      "id": "S06",
+      "template": "SummaryTable",
+      "chapter": "まとめ",
+      "heading": "課題と解決策の整理",
+      "sfx": "pin",
+      "startFrame": 0,
+      "durationFrames": 0,
+      "beat2Frame": 0,
+      "narration": [
+        {
+          "text": "最後に整理しましょう。物理距離の遅延とサーバー負荷は、キャッシュとCDNで同時に解決します。",
+          "speech": "最後に整理しましょう。物理距離の遅延とサーバー負荷は、キャッシュとシーディーエヌで同時に解決します。",
+          "startFrame": 0,
+          "durationFrames": 0
+        },
+        {
+          "text": "適切なTTL設計とキャッシュ無効化を組み合わせれば、速さと最新性を両立できます。",
+          "speech": "適切なティーティーエル設計とキャッシュ無効化を組み合わせれば、速さと最新性を両立できます。",
+          "startFrame": 0,
+          "durationFrames": 0
+        }
+      ],
+      "data": {
+        "columns": [
+          "課題（ボトルネック）",
+          "キャッシュ＆CDNの仕組み",
+          "得られる効果"
+        ],
+        "rows": [
+          {
+            "problem": "海外往復の遅延 (180ms)",
+            "mechanism": "最寄りEdgeからの近接配信",
+            "effect": "約10msへ劇的短縮",
+            "tone": "mint"
+          },
+          {
+            "problem": "オリジンへの負荷集中",
+            "mechanism": "Edge共有キャッシュ (Hit)",
+            "effect": "オリジン負荷99%削減",
+            "tone": "sky"
+          },
+          {
+            "problem": "古い情報が残る懸念",
+            "mechanism": "TTL制御＋即時パージ",
+            "effect": "高速性と鮮度を両立",
+            "tone": "peach"
+          }
+        ],
+        "synthesisPill": "CDN＆キャッシュ = 「物理距離をゼロに近づける」Web高速化の基本設計"
+      }
+    }
+  ]
+}

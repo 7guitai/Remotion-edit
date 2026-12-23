@@ -1,0 +1,244 @@
+{
+  "format": "short",
+  "pr": false,
+  "bgm": {
+    "file": "simplestyle.mp3",
+    "title": "シンプルスタイル",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_simplestyle.html",
+    "url": "https://amachamusic.chagasi.com/mp3/simplestyle.mp3"
+  },
+  "character": {
+    "name": "ずんだもん",
+    "credit": "坂本アヒル「ずんだもん立ち絵素材」",
+    "page": "https://twitter.com/sakamoto_ahr",
+    "howto": "坂本アヒル「ずんだもん立ち絵素材」の PSD をダウンロードして python3 scripts/build_character.py <PSD> を実行",
+    "spriteHeight": 720,
+    "images": {
+      "normal": {
+        "file": "characters/zundamon-ahiru/normal.png",
+        "talk": "characters/zundamon-ahiru/normal_talk.png"
+      },
+      "question": {
+        "file": "characters/zundamon-ahiru/question.png",
+        "talk": "characters/zundamon-ahiru/question_talk.png"
+      },
+      "happy": {
+        "file": "characters/zundamon-ahiru/happy.png",
+        "talk": "characters/zundamon-ahiru/happy_talk.png"
+      },
+      "alert": {
+        "file": "characters/zundamon-ahiru/alert.png",
+        "talk": "characters/zundamon-ahiru/alert_talk.png"
+      },
+      "wink": {
+        "file": "characters/zundamon-ahiru/wink.png",
+        "talk": "characters/zundamon-ahiru/wink_talk.png"
+      }
+    }
+  },
+  "sounds": {
+    "impact_soft": {
+      "file": "se/impact_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/question1.mp3",
+      "title": "クイズ出題1"
+    },
+    "slide_in": {
+      "file": "se/slide_in.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision34.mp3",
+      "title": "決定ボタンを押す34"
+    },
+    "chime_up": {
+      "file": "se/chime_up.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/correct2.mp3",
+      "title": "クイズ正解2"
+    },
+    "alert_soft": {
+      "file": "se/alert_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/warning1.mp3",
+      "title": "警告音1"
+    },
+    "outro_chime": {
+      "file": "se/outro_chime.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision24.mp3",
+      "title": "決定ボタンを押す24"
+    }
+  },
+  "soundCredit": {
+    "name": "効果音ラボ",
+    "page": "https://soundeffect-lab.info/"
+  },
+  "bgmVolume": 0.067,
+  "voice": {
+    "speed": 1.2,
+    "pre": 0.05,
+    "post": 0.05
+  },
+  "id": "ai-kondate",
+  "title": "AIで献立づくり、Lv.1→Lv.3でこんなに変わる【ずんだもんのAIノート No.10】",
+  "series": "AIへの頼み方 No.10",
+  "headline": "AIで献立づくり Lv.1→Lv.3",
+  "look": {
+    "theme": "paper",
+    "layout": "paper",
+    "label": "AIへの頼み方ノート"
+  },
+  "description": "「今日のごはん何にしよう」をAIに頼むとき、頼み方をLv.1→Lv.3に変えるだけで、冷蔵庫の残り物で作れる1週間分の献立と買い物リストまで出してもらえるのだ。アレルギーや加熱の確認は自分でする、という注意点もまとめたのだ。",
+  "hashtags": [
+    "AI活用",
+    "ChatGPT",
+    "Gemini",
+    "献立",
+    "ずんだもん"
+  ],
+  "readings": {
+    "AI": "エーアイ",
+    "Lv.1": "レベルワン",
+    "Lv.2": "レベルツー",
+    "Lv.3": "レベルスリー",
+    "Lv.": "レベル"
+  },
+  "illustrations": {},
+  "slides": [
+    {
+      "type": "hook",
+      "headline": "AIで献立づくり\n【Lv.3】なら5日分",
+      "text": "献立をAIに頼むなら\n頼み方で答えが激変するのだ",
+      "speech": "AIに献立を頼むとき、頼み方ひとつで答えが激変するのだ！",
+      "sub": "Lv.1 → Lv.3 で比べてみた",
+      "expression": "question",
+      "se": "impact_soft",
+      "voiceSpeed": 1.3
+    },
+    {
+      "type": "versus",
+      "lead": "Lv.1 ひとことで頼む",
+      "leadTone": "bad",
+      "leadNote": "条件がないので、ありがちな定番料理が返ってくる",
+      "text": "「夕飯考えて」だけだと\n冷蔵庫にない食材ばかりなのだ",
+      "speech": "Lv.1は、夕飯考えて、だけ。定番料理は出るけど、家にない食材ばかりで結局買い物なのだ。",
+      "left": {
+        "label": "頼み方",
+        "lines": [
+          "「今日の夕飯",
+          "考えて」"
+        ],
+        "tone": "neutral"
+      },
+      "right": {
+        "label": "返ってくる答え",
+        "lines": [
+          "カレー・肉じゃが…",
+          "材料がそろわない"
+        ],
+        "tone": "bad"
+      },
+      "expression": "alert",
+      "se": "alert_soft"
+    },
+    {
+      "type": "versus",
+      "lead": "Lv.2 条件を3つ足す",
+      "leadTone": "good",
+      "leadNote": "人数・時間・冷蔵庫の中身を書くと、今すぐ作れる案になる",
+      "text": "人数・時間・冷蔵庫の中身を\n書くだけで使える献立になるのだ",
+      "speech": "Lv.2は条件を足すのだ。2人分、30分以内、冷蔵庫にはキャベツと豚こまと卵。これだけで、今ある食材で作れる案になるのだ。",
+      "left": {
+        "label": "足す条件",
+        "lines": [
+          "2人分・30分以内",
+          "キャベツ・豚こま・卵"
+        ],
+        "tone": "neutral"
+      },
+      "right": {
+        "label": "返ってくる答え",
+        "lines": [
+          "回鍋肉風炒め",
+          "＋かき玉スープ"
+        ],
+        "tone": "good"
+      },
+      "expression": "happy",
+      "se": "slide_in"
+    },
+    {
+      "type": "flow",
+      "text": "Lv.3は5日分の献立と\n買い物リストまで頼むのだ",
+      "speech": "Lv.3は、出してほしい形まで指定するのだ。平日5日分の献立を表で、足りない食材は売り場ごとの買い物リスト、作り置きの順番もつけて、と頼むのだ。",
+      "steps": [
+        {
+          "label": "5日分の献立",
+          "sub": "表にして一覧で"
+        },
+        {
+          "label": "買い物リスト",
+          "sub": "売り場ごとにまとめる"
+        },
+        {
+          "label": "作り置きの段取り",
+          "sub": "日曜に何から作るか"
+        }
+      ],
+      "note": "出してほしい「形」まで書くのが Lv.3",
+      "expression": "happy",
+      "se": "chime_up"
+    },
+    {
+      "type": "emphasis",
+      "big": "条件＋形",
+      "text": "コツは「条件」と\n「出してほしい形」なのだ",
+      "speech": "コツは、条件と、出してほしい形をセットで書くこと。これはメールや要約でも同じなのだ。",
+      "sub": "献立以外のどんな頼みごとにも使える",
+      "expression": "wink",
+      "se": "slide_in"
+    },
+    {
+      "type": "versus",
+      "lead": "注意：最後は自分で確認",
+      "leadTone": "bad",
+      "leadNote": "AIは家族の体質や食材の状態までは知らない",
+      "text": "アレルギーと加熱は\nAIまかせにしないのだ",
+      "speech": "ただし、アレルギーの食材や、肉にしっかり火が通るかは、AIまかせにせず自分で確認するのだ。",
+      "left": {
+        "label": "AIに任せる",
+        "lines": [
+          "献立の案出し",
+          "買い物リスト"
+        ],
+        "tone": "good"
+      },
+      "right": {
+        "label": "自分で確認",
+        "lines": [
+          "アレルギー食材",
+          "加熱・保存の安全"
+        ],
+        "tone": "bad"
+      },
+      "expression": "alert",
+      "se": "alert_soft"
+    },
+    {
+      "type": "points",
+      "text": "条件と形を書けば\n献立づくりがラクになるのだ",
+      "speech": "条件と形を書けば、毎日の献立がぐっとラクになるのだ！次に試したい頼みごと、コメントで教えてなのだ！",
+      "items": [
+        {
+          "label": "Lv.1",
+          "body": "ひとことだと定番料理だけ"
+        },
+        {
+          "label": "Lv.2",
+          "body": "人数・時間・冷蔵庫の中身を書く"
+        },
+        {
+          "label": "Lv.3",
+          "body": "5日分＋買い物リストの形で頼む"
+        }
+      ],
+      "expression": "wink",
+      "se": "outro_chime"
+    }
+  ]
+}

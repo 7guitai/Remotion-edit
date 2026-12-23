@@ -1,0 +1,9 @@
+{
+  "name": "chokotto-short",
+  "private": true,
+  "description": "ちょこっと日和のショートを作る道具",
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "playwright": "^1.49.0"
+  }
+}

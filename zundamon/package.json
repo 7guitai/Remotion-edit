@@ -1,0 +1,27 @@
+{
+  "name": "sleep-trivia-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ずんだもんが解説するテロップ＋イラスト動画（Remotion）",
+  "scripts": {
+    "dev": "remotion studio",
+    "assets": "python3 scripts/download_assets.py",
+    "voice": "python3 scripts/generate_voice.py",
+    "build": "remotion render",
+    "lint": "tsc --noEmit",
+    "description": "python3 scripts/make_description.py"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.529",
+    "@remotion/fonts": "^4.0.529",
+    "@remotion/media-utils": "^4.0.529",
+    "@remotion/transitions": "4.0.529",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.529"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}

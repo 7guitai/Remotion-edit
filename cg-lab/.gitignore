@@ -1,1 +1,5 @@
 .venv
+.bgm/
+.long/
+assets
+audio/voice2/

@@ -1,0 +1,235 @@
+{
+  "format": "short",
+  "pr": false,
+  "bgm": {
+    "file": "simplestyle.mp3",
+    "title": "シンプルスタイル",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_simplestyle.html",
+    "url": "https://amachamusic.chagasi.com/mp3/simplestyle.mp3"
+  },
+  "character": {
+    "name": "ずんだもん",
+    "credit": "坂本アヒル「ずんだもん立ち絵素材」",
+    "page": "https://twitter.com/sakamoto_ahr",
+    "howto": "坂本アヒル「ずんだもん立ち絵素材」の PSD をダウンロードして python3 scripts/build_character.py <PSD> を実行",
+    "spriteHeight": 720,
+    "images": {
+      "normal": {
+        "file": "characters/zundamon-ahiru/normal.png",
+        "talk": "characters/zundamon-ahiru/normal_talk.png"
+      },
+      "question": {
+        "file": "characters/zundamon-ahiru/question.png",
+        "talk": "characters/zundamon-ahiru/question_talk.png"
+      },
+      "happy": {
+        "file": "characters/zundamon-ahiru/happy.png",
+        "talk": "characters/zundamon-ahiru/happy_talk.png"
+      },
+      "alert": {
+        "file": "characters/zundamon-ahiru/alert.png",
+        "talk": "characters/zundamon-ahiru/alert_talk.png"
+      },
+      "wink": {
+        "file": "characters/zundamon-ahiru/wink.png",
+        "talk": "characters/zundamon-ahiru/wink_talk.png"
+      }
+    }
+  },
+  "sounds": {
+    "impact_soft": {
+      "file": "se/impact_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/question1.mp3",
+      "title": "クイズ出題1"
+    },
+    "slide_in": {
+      "file": "se/slide_in.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision34.mp3",
+      "title": "決定ボタンを押す34"
+    },
+    "chime_up": {
+      "file": "se/chime_up.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/correct2.mp3",
+      "title": "クイズ正解2"
+    },
+    "alert_soft": {
+      "file": "se/alert_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/warning1.mp3",
+      "title": "警告音1"
+    },
+    "outro_chime": {
+      "file": "se/outro_chime.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision24.mp3",
+      "title": "決定ボタンを押す24"
+    }
+  },
+  "soundCredit": {
+    "name": "効果音ラボ",
+    "page": "https://soundeffect-lab.info/"
+  },
+  "bgmVolume": 0.067,
+  "voice": {
+    "speed": 1.2,
+    "pre": 0.05,
+    "post": 0.05
+  },
+  "id": "ai-ryoko",
+  "title": "AIで旅行プラン、Lv.1→Lv.3でこんなに変わる【ずんだもんのAIノート No.12】",
+  "series": "AIへの頼み方 No.12",
+  "headline": "AIで旅行プラン Lv.1→Lv.3",
+  "look": {
+    "theme": "paper",
+    "layout": "paper",
+    "label": "AIへの頼み方ノート"
+  },
+  "description": "AIに旅行プランを頼むとき、頼み方をLv.1→Lv.3に変えるだけで、有名スポットの詰め込みから、移動時間と雨の日の代案まで入った使えるプランに変わるのだ。営業時間や料金は公式サイトで確認する、という注意点もまとめたのだ。",
+  "hashtags": [
+    "AI活用",
+    "ChatGPT",
+    "Gemini",
+    "旅行",
+    "ずんだもん"
+  ],
+  "readings": {
+    "AI": "エーアイ",
+    "Lv.1": "レベルワン",
+    "Lv.2": "レベルツー",
+    "Lv.3": "レベルスリー",
+    "Lv.": "レベル"
+  },
+  "illustrations": {},
+  "slides": [
+    {
+      "type": "hook",
+      "headline": "旅行プランも\n【Lv.3】なら使える",
+      "text": "旅行プランも\n頼み方で激変するのだ",
+      "speech": "AIに旅行プラン、頼み方ひとつで、そのまま使えるしおりになるのだ！",
+      "sub": "Lv.1 → Lv.3 で比べてみた",
+      "expression": "question",
+      "se": "impact_soft",
+      "voiceSpeed": 1.3
+    },
+    {
+      "type": "versus",
+      "lead": "Lv.1 ひとことで頼む",
+      "leadTone": "bad",
+      "leadNote": "条件が分からないので、定番スポットを並べるだけ",
+      "text": "「プラン作って」だけだと\n詰め込みすぎなのだ",
+      "speech": "Lv.1は、京都旅行のプラン作って、だけ。有名な所を詰め込んで、移動が大変なプランになりがちなのだ。",
+      "left": {
+        "label": "頼み方",
+        "lines": [
+          "「京都旅行の",
+          "プラン作って」"
+        ],
+        "tone": "neutral"
+      },
+      "right": {
+        "label": "返ってくる答え",
+        "lines": [
+          "定番スポットの羅列",
+          "移動がきつい"
+        ],
+        "tone": "bad"
+      },
+      "expression": "alert",
+      "se": "alert_soft"
+    },
+    {
+      "type": "versus",
+      "lead": "Lv.2 条件を書く",
+      "leadTone": "good",
+      "leadNote": "日数・人数・移動手段・やりたいことを書く",
+      "text": "日数と移動手段を\n書いて頼むのだ",
+      "speech": "Lv.2は、1泊2日、親子3人、電車とバスで、と条件を書くのだ。これだけで、無理のないプランに近づくのだ。",
+      "left": {
+        "label": "足す条件",
+        "lines": [
+          "1泊2日・親子3人",
+          "電車とバスで移動"
+        ],
+        "tone": "neutral"
+      },
+      "right": {
+        "label": "返ってくる答え",
+        "lines": [
+          "回れる数にしぼる",
+          "現実的なプラン"
+        ],
+        "tone": "good"
+      },
+      "expression": "happy",
+      "se": "slide_in"
+    },
+    {
+      "type": "flow",
+      "text": "Lv.3は時間割の表と\n雨の日の案まで頼むのだ",
+      "speech": "Lv.3は形まで指定するのだ。時間ごとの表にして、移動時間も書いて、雨の日の代わりの案もつけて、と頼むのだ。",
+      "steps": [
+        {
+          "label": "時間割の表",
+          "sub": "何時にどこへ"
+        },
+        {
+          "label": "移動時間",
+          "sub": "乗り換えも書く"
+        },
+        {
+          "label": "雨の日の案",
+          "sub": "屋内の代わり"
+        }
+      ],
+      "note": "出してほしい「形」まで書くのが Lv.3",
+      "expression": "happy",
+      "se": "chime_up"
+    },
+    {
+      "type": "versus",
+      "lead": "注意：最後は自分で確認",
+      "leadTone": "bad",
+      "leadNote": "AIの情報は古かったり、まちがっていることがある",
+      "text": "営業時間や料金は\n公式サイトで確認なのだ",
+      "speech": "ただし、営業時間や料金、休みの日は、AIがまちがえることもあるのだ。行く前に公式サイトで確認するのだ。",
+      "left": {
+        "label": "AIに任せてOK",
+        "lines": [
+          "回る順番の案",
+          "時間割のたたき台"
+        ],
+        "tone": "good"
+      },
+      "right": {
+        "label": "自分で確認",
+        "lines": [
+          "営業時間・休み",
+          "料金・予約"
+        ],
+        "tone": "bad"
+      },
+      "expression": "alert",
+      "se": "alert_soft"
+    },
+    {
+      "type": "points",
+      "text": "条件と形を書けば\nしおりがすぐできるのだ",
+      "speech": "条件と形を書けば、旅のしおりがすぐできるのだ！次に試したい頼みごと、コメントで教えてなのだ！",
+      "items": [
+        {
+          "label": "Lv.1",
+          "body": "プラン作って、だと詰め込み"
+        },
+        {
+          "label": "Lv.2",
+          "body": "日数・人数・移動手段を書く"
+        },
+        {
+          "label": "Lv.3",
+          "body": "時間割の表と雨の日の案まで"
+        }
+      ],
+      "expression": "wink",
+      "se": "outro_chime"
+    }
+  ]
+}

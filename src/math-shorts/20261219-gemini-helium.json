@@ -1,0 +1,134 @@
+{
+  "id": "20261219-gemini-helium",
+  "title": "Googleの新AI「Gemini Helium」、数字で見ると何がすごい？",
+  "description": "2026年12月18日（米国時間）、Googleが新しいAIモデル「Gemini Helium（ジェミニ・ヘリウム）」を公開しました。約1か月前の Gemini 4 Hydrogen（水素）の後継で、原子番号1の次＝2番のヘリウム。\n\n▼ 数字で見るポイント\n・Hydrogenと同じ賢さのスコアを、出力トークン4割以上少なく出せる（Google発表）\n・料金の単価はHydrogenと同じ：入力100万トークン1.50ドル／出力7.50ドル\n・単価 × 量 なので、量が減ればそのまま安くなる。Googleの社内テストではコーディング費用が20〜30%減\n・長い文章を読むテスト GraphWalks：58.5% → 86.8%\n・考える深さは minimal / low / medium / high（標準）/ xhigh の5段階\n・100万トークンの文脈を1つの枠で共有\n・Gemini API・Google AI Studio（無料枠あり）で利用可能。Geminiアプリは AI Pro / Ultra から順次\n\n※ ベンチマークと費用削減の数値は Google の発表・社内テストによるものです。\n\n最後の問題、あなたの答えはコメントで！\n答えはこの下に↓\n\n.\n.\n.\n\n【答え】Hydrogenの0.9倍（1割安い）。出力の量は 0.6 × 1.5 = 0.9 倍、単価は同じなので、出力の料金も0.9倍。深く考えさせても、まだHydrogenより安い計算です。\n\n▼ 出典\n・Google AI Studio「What's new in Gemini Helium」https://aistudio.google.com/docs/whats-new-gemini-helium\n・Google AI Studio「Gemini Helium」モデルページ https://aistudio.google.com/docs/models/gemini-helium\n・9to5Google（2026/12/18）https://9to5google.com/2026/12/18/gemini-helium/\n画面の一部は Google AI Studio 公式ドキュメントから引用しています。",
+  "hashtags": [
+    "Gemini",
+    "GeminiHelium",
+    "AI",
+    "数学",
+    "Shorts"
+  ],
+  "bgm": {
+    "file": "Mineral.mp3",
+    "title": "Mineral",
+    "credit": "zukisuzuki BGM",
+    "url": "https://zukisuzukibgm.com/wp-content/uploads/2022/03/Mineral.mp3",
+    "page": "https://zukisuzukibgm.com/mineral/"
+  },
+  "voice": {
+    "speaker": 13,
+    "speed": 1.08
+  },
+  "voices": {
+    "t": {
+      "speaker": 13,
+      "speed": 1.12,
+      "name": "青山龍星"
+    },
+    "s": {
+      "speaker": 3,
+      "speed": 1.15,
+      "name": "ずんだもん"
+    }
+  },
+  "readings": {},
+  "slides": [
+    {
+      "who": "s",
+      "scene": "official",
+      "text": "Googleが新しいAI「Gemini Helium」を出したのだ！",
+      "speech": "グーグルが、新しいAI、ジェミニ・ヘリウムを出したのだ！"
+    },
+    {
+      "who": "t",
+      "scene": "elements",
+      "text": "1か月前のモデルは Hydrogen、水素。原子番号1の次、2番がヘリウムです。",
+      "speech": "いっかげつ前のモデルは、ハイドロジェン、水素。原子番号いちの次、にばんがヘリウムです。"
+    },
+    {
+      "who": "s",
+      "scene": "elements",
+      "text": "名前が元素の順なのだ！で、何がすごいのだ？",
+      "speech": "名前が元素の順なのだ！で、何がすごいのだ？"
+    },
+    {
+      "who": "t",
+      "scene": "tokens",
+      "text": "同じ賢さのスコアを、出力トークン4割以上少なく出せる、とGoogleは発表しています。",
+      "speech": "同じ賢さのスコアを、出力トークン、よんわり以上少なく出せる、とグーグルは発表しています。",
+      "pause": 0.3
+    },
+    {
+      "who": "s",
+      "scene": "price",
+      "text": "でも値段が上がってたら意味ないのだ",
+      "speech": "でも、値段が上がってたら、意味ないのだ。"
+    },
+    {
+      "who": "t",
+      "scene": "price",
+      "text": "単価はHydrogenと同じ。出力100万トークンで7.5ドルです。",
+      "speech": "単価は、ハイドロジェンと同じ。出力ひゃくまんトークンで、ななてんごドルです。"
+    },
+    {
+      "who": "t",
+      "scene": "formula",
+      "text": "料金は「単価 × 量」。単価が同じなら、量が減った分だけ安くなります。",
+      "speech": "料金は、単価かける量。単価が同じなら、量が減った分だけ、安くなります。",
+      "pause": 0.3
+    },
+    {
+      "who": "t",
+      "scene": "cost",
+      "text": "Googleの社内テストでは、コーディングの費用が2〜3割減ったそうです。",
+      "speech": "グーグルの社内テストでは、コーディングの費用が、にからさんわり減ったそうです。"
+    },
+    {
+      "who": "s",
+      "scene": "bench",
+      "text": "賢さは落ちてないのだ？",
+      "speech": "賢さは、落ちてないのだ？"
+    },
+    {
+      "who": "t",
+      "scene": "bench",
+      "text": "長い文章を読むテストは、58.5%から86.8%に上がりました。",
+      "speech": "長い文章を読むテストは、ごじゅうはってんごパーセントから、はちじゅうろくてんはちパーセントに上がりました。",
+      "pause": 0.3
+    },
+    {
+      "who": "t",
+      "scene": "think",
+      "text": "考える深さも、minimalからxhighまで5段階で選べます。",
+      "speech": "考える深さも、ミニマルから、エックスハイまで、ごだんかいで選べます。"
+    },
+    {
+      "who": "s",
+      "scene": "where",
+      "text": "もう使えるのだ？",
+      "speech": "もう使えるのだ？"
+    },
+    {
+      "who": "t",
+      "scene": "where",
+      "text": "AI Studioなら無料枠でも使えます。Geminiアプリは有料プランから順次です。",
+      "speech": "エーアイスタジオなら、無料枠でも使えます。ジェミニアプリは、有料プランから順次です。",
+      "pause": 0.4
+    },
+    {
+      "who": "t",
+      "scene": "quiz",
+      "text": "では問題。出力は4割減。でも深く考えさせて、量が1.5倍になったら？",
+      "speech": "では問題。出力は、よんわり減。でも、深く考えさせて、量がいってんごばいになったら？",
+      "pause": 0.3
+    },
+    {
+      "who": "t",
+      "scene": "quiz",
+      "text": "料金はHydrogenより高い？安い？答えは概要欄で。",
+      "speech": "料金は、ハイドロジェンより、高い？安い？答えは概要欄で。",
+      "pause": 0.6
+    }
+  ]
+}

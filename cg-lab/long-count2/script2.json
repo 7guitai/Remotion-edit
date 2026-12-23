@@ -1,0 +1,1309 @@
+{
+ "title": "数で勝負！第2弾",
+ "voices": {
+  "z": {
+   "name": "ずんだもん",
+   "speaker": 3,
+   "speed": 1.3,
+   "pitch": 0.0,
+   "intonation": 1.3
+  },
+  "m": {
+   "name": "四国めたん",
+   "speaker": 2,
+   "speed": 1.27,
+   "pitch": 0.0,
+   "intonation": 1.2
+  }
+ },
+ "lines": [
+  {
+   "id": "c01",
+   "who": "m",
+   "emo": "normal",
+   "text": "ずんだもん、クイズよ。輪ゴムに1kgのおもりをつけて、上から落とすの。",
+   "speech": "ずんだもんクイズよ。輪ゴムに1キロのおもりをつけて上から落とすの。",
+   "slide": {
+    "type": "question",
+    "q": "輪ゴム何本で\n落ちる1kgを\n止められる？"
+   },
+   "demo": {
+    "src": "rubber",
+    "from": 0.0,
+    "to": 0.15,
+    "rate": 0.03,
+    "quiet": true
+   },
+   "se": [
+    "quiz_q"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c02",
+   "who": "z",
+   "emo": "wink",
+   "text": "1本で十分なのだ。輪ゴムはよく伸びるのだ！",
+   "speech": "1本で十分なのだ。輪ゴムはよく伸びるのだ！",
+   "slide": null,
+   "demo": {
+    "src": "rubber",
+    "from": 0.15,
+    "to": 0.25,
+    "rate": 0.03,
+    "quiet": true
+   },
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c03",
+   "who": "m",
+   "emo": "happy",
+   "text": "ブッブー。1本だと一瞬でブチッ。",
+   "speech": "ブッブー。1本だと一瞬でブチッ。",
+   "slide": {
+    "type": "big",
+    "value": "1本 ×",
+    "note": "落ちた瞬間に、ブチッ",
+    "at": 0.3
+   },
+   "demo": {
+    "src": "rubber",
+    "from": 0.0,
+    "to": 2.5,
+    "rate": 0.6
+   },
+   "se": [],
+   "fx": [
+    "zoom"
+   ],
+   "pop": null,
+   "fxat": 0.3,
+   "pre": 0.5,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c04",
+   "who": "z",
+   "emo": "alert",
+   "text": "1本じゃダメなのだ！？ じゃあどれだけいるのだ！？",
+   "speech": "1本じゃダメなのだ！？ じゃあどれだけいるのだ！？",
+   "slide": {
+    "type": "big",
+    "value": "？本",
+    "note": "落ちる1kgを止めるには？"
+   },
+   "demo": {
+    "src": "rubber",
+    "from": 0.4,
+    "to": 2.5,
+    "rate": 0.5,
+    "quiet": true
+   },
+   "se": [
+    "shock"
+   ],
+   "fx": [
+    "shake",
+    "lines"
+   ],
+   "pop": "何本！？",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c05",
+   "who": "m",
+   "emo": "think",
+   "text": "もう1問。紙を1枚、本の山に渡して、10円玉をのせていくわ。",
+   "speech": "もう1問。紙を1枚、本の山に渡して10円玉をのせていくわ。",
+   "slide": {
+    "type": "question",
+    "q": "紙1枚の橋に\n10円玉は\n何枚のせられる？"
+   },
+   "demo": {
+    "src": "paper",
+    "from": 0.0,
+    "to": 1.45,
+    "rate": 0.3,
+    "quiet": true
+   },
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c06",
+   "who": "m",
+   "emo": "normal",
+   "text": "平らなままだと、2枚目でグシャッ。",
+   "speech": "平らなままだと2枚目でグシャッ。",
+   "slide": {
+    "type": "big",
+    "value": "平ら 2枚目 ×",
+    "note": "1枚しかのらない",
+    "at": 0.3
+   },
+   "demo": {
+    "src": "paper",
+    "from": 1.45,
+    "to": 3.25,
+    "rate": 0.8
+   },
+   "se": [],
+   "fx": [
+    "shake"
+   ],
+   "pop": null,
+   "fxat": 0.3,
+   "pre": 0.4,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c07",
+   "who": "z",
+   "emo": "happy",
+   "text": "数で勝負の第2弾！ 今度こそ2問とも当てて、ずんだ餅をおごってもらうのだ！",
+   "speech": "数で勝負の第2弾！ 今度こそ2問とも当ててずんだもちをおごってもらうのだ！",
+   "slide": {
+    "type": "title",
+    "title": "数で勝負！ 第2弾",
+    "sub": "輪ゴムと紙で、3DCGの実験"
+   },
+   "demo": null,
+   "se": [
+    "jajan"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "オープニング"
+  },
+  {
+   "id": "c08",
+   "who": "m",
+   "emo": "normal",
+   "text": "では1問目。",
+   "speech": "では1問目。",
+   "slide": {
+    "type": "chapter",
+    "no": 1,
+    "title": "輪ゴム何本で1kgを止める？"
+   },
+   "demo": null,
+   "se": [
+    "switch"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c09",
+   "who": "m",
+   "emo": "think",
+   "text": "1本はダメだった。ずんだもん、何本だと思う？",
+   "speech": "1本はダメだった。ずんだもんなんぼんだと思う？",
+   "slide": {
+    "type": "question",
+    "q": "落ちる1kgを止めるには\n輪ゴム何本？"
+   },
+   "demo": {
+    "src": "rubber",
+    "from": 0.0,
+    "to": 0.6,
+    "rate": 0.15,
+    "quiet": true
+   },
+   "se": [
+    "quiz_q"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c10",
+   "who": "z",
+   "emo": "wink",
+   "text": "うーん……2本！ 2倍ならきっと大丈夫なのだ！",
+   "speech": "うーん、、にほん！ 2倍ならきっと大丈夫なのだ！",
+   "slide": null,
+   "demo": {
+    "src": "rubber",
+    "from": 0.6,
+    "to": 2.5,
+    "rate": 0.5,
+    "quiet": true
+   },
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c11",
+   "who": "m",
+   "emo": "think",
+   "text": "じゃあずんだもんの2本。",
+   "speech": "じゃあずんだもんのにほん。",
+   "slide": {
+    "type": "big",
+    "value": "2本 …",
+    "note": "1kgを落とすと…"
+   },
+   "demo": {
+    "src": "rubber",
+    "from": 2.626,
+    "to": 2.631,
+    "rate": 0.004,
+    "quiet": true
+   },
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c12",
+   "who": "z",
+   "emo": "question",
+   "text": "……ブチッて切れたのだ！",
+   "speech": "ブチッて切れたのだ！",
+   "slide": {
+    "type": "big",
+    "value": "2本 ×",
+    "note": "一瞬で、ブチッ",
+    "at": 0.3
+   },
+   "demo": {
+    "src": "rubber",
+    "from": 2.631,
+    "to": 5.25,
+    "rate": 0.8,
+    "quiet": true
+   },
+   "se": [],
+   "fx": [],
+   "pop": "ブチッ！",
+   "fxat": 0.3,
+   "pre": 0.5,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c13",
+   "who": "m",
+   "emo": "happy",
+   "text": "ずんだもんの読み、今回もあやしいわね。",
+   "speech": "ずんだもんの読み今回もあやしいわね。",
+   "slide": null,
+   "demo": "keep",
+   "se": [
+    "tsukkomi"
+   ],
+   "fx": [
+    "shake",
+    "stop"
+   ],
+   "pop": "あやしい！",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c14",
+   "who": "m",
+   "emo": "think",
+   "text": "3本だと……スローで見てみましょう。",
+   "speech": "3本だと、、スローで見てみましょう。",
+   "slide": {
+    "type": "big",
+    "value": "3本 …",
+    "note": "スローで見ると…"
+   },
+   "demo": {
+    "src": "rubber",
+    "from": 5.334,
+    "to": 5.3389999999999995,
+    "rate": 0.0024,
+    "quiet": true
+   },
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c15",
+   "who": "z",
+   "emo": "alert",
+   "text": "伸びて……伸びて……！",
+   "speech": "伸びて、、伸びて、、！",
+   "slide": null,
+   "demo": {
+    "src": "rubber",
+    "from": 5.3389999999999995,
+    "to": 6.62,
+    "rate": 0.6,
+    "quiet": true,
+    "slow": true
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [
+    "lines"
+   ],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c16",
+   "who": "z",
+   "emo": "alert",
+   "text": "ああっ切れたのだー！",
+   "speech": "ああっ！ 切れたのだあー！",
+   "slide": {
+    "type": "big",
+    "value": "3本 ×",
+    "note": "伸びきって、ブチッ",
+    "at": 0.25
+   },
+   "demo": {
+    "src": "rubber",
+    "from": 6.62,
+    "to": 8.85,
+    "rate": 0.7
+   },
+   "se": [],
+   "fx": [
+    "zoom",
+    "shake"
+   ],
+   "pop": "ブチッ！",
+   "fxat": 0.25,
+   "pre": 0.5,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c17",
+   "who": "m",
+   "emo": "think",
+   "text": "そして4本……",
+   "speech": "そして4本、、",
+   "slide": {
+    "type": "big",
+    "value": "4本 …",
+    "note": "これでどうだ"
+   },
+   "demo": {
+    "src": "rubber",
+    "from": 8.918,
+    "to": 8.923,
+    "rate": 0.0059,
+    "quiet": true
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c18",
+   "who": "z",
+   "emo": "alert",
+   "text": "伸びる……机にぶつかるのだ……！",
+   "speech": "伸びる、、机にぶつかるのだ、、！",
+   "slide": null,
+   "demo": {
+    "src": "rubber",
+    "from": 8.923,
+    "to": 10.22,
+    "rate": 0.5,
+    "quiet": true,
+    "slow": true
+   },
+   "se": [],
+   "fx": [
+    "lines"
+   ],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c19",
+   "who": "z",
+   "emo": "happy",
+   "text": "止まったのだー！！",
+   "speech": "止まったのだあー！！",
+   "slide": {
+    "type": "big",
+    "value": "4本 ○",
+    "note": "机のすぐ上で止まった！"
+   },
+   "demo": {
+    "src": "rubber",
+    "from": 10.22,
+    "to": 12.5,
+    "rate": 1.0,
+    "slow": true
+   },
+   "se": [
+    "@end:correct"
+   ],
+   "fx": [
+    "zoom",
+    "lines"
+   ],
+   "pop": "止まった！！",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c20",
+   "who": "m",
+   "emo": "happy",
+   "text": "机まであと6cmくらい。ギリギリだったわね。",
+   "speech": "机まであと6センチくらい。ギリギリだったわね。",
+   "slide": null,
+   "demo": {
+    "src": "rubber",
+    "from": 12.5,
+    "to": 16.9,
+    "rate": 0.8
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c21",
+   "who": "m",
+   "emo": "normal",
+   "text": "この輪ゴムは、1本で、約780gぶんの力まで耐えられるの。",
+   "speech": "この輪ゴムは1本でやく780グラムぶんの力まで耐えられるの。",
+   "slide": {
+    "type": "formula",
+    "f": "輪ゴム1本 ≒ 780gまで",
+    "note": "そっと吊るしたとき（ここより伸びると切れる）"
+   },
+   "demo": null,
+   "se": [
+    "shakin"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c22",
+   "who": "m",
+   "emo": "normal",
+   "text": "だからそっと吊るすだけなら、2本で足りるわ。",
+   "speech": "だからそっと吊るすだけなら2本で足りるわ。",
+   "slide": {
+    "type": "formula",
+    "f": "1kg → 2本で足りる",
+    "note": "そっと吊るしたとき"
+   },
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c23",
+   "who": "z",
+   "emo": "question",
+   "text": "じゃあ落としたら4本もいったのは、なんでなのだ？",
+   "speech": "じゃあ落としたら4本もいったのはなんでなのだ？",
+   "slide": null,
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c24",
+   "who": "m",
+   "emo": "normal",
+   "text": "落ちてくる勢いを止めるとき、輪ゴムには、\n重さの何倍もの力がかかるからよ。",
+   "speech": "落ちてくる勢いを止めるとき輪ゴムには重さの何倍もの力がかかるからよ。",
+   "slide": {
+    "type": "twobox",
+    "a": [
+     "そっと",
+     "1kgぶんの力"
+    ],
+    "b": [
+     "落とす",
+     "約2.7kgぶんの力"
+    ]
+   },
+   "demo": {
+    "src": "rubber",
+    "from": 9.6,
+    "to": 11.633,
+    "rate": 0.5
+   },
+   "se": [
+    "hirameki"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c25",
+   "who": "z",
+   "emo": "alert",
+   "text": "2.7倍！？ そんなにかかるのだ！？",
+   "speech": "2.7倍！？ そんなにかかるのだ！？",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "shock"
+   ],
+   "fx": [],
+   "pop": "2.7倍！？",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c26",
+   "who": "m",
+   "emo": "normal",
+   "text": "一番伸びたときにね。4本なら1本あたり約680g。\nギリギリ耐えたのよ。",
+   "speech": "一番伸びたときにね。4本なら1本あたりやく680グラム。ギリギリ耐えたのよ。",
+   "slide": {
+    "type": "formula",
+    "f": "2.7kg ÷ 4本 ≒ 680g",
+    "note": "1本の限界 780g に、あと少し"
+   },
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c27",
+   "who": "z",
+   "emo": "hirameki",
+   "text": "わかったのだ！ だからバンジージャンプのゴムは、太くて長いのだ！",
+   "speech": "わかったのだ！ だからバンジージャンプのゴムは太くて長いのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "hirameki"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c28",
+   "who": "m",
+   "emo": "happy",
+   "text": "正解。長く伸びるゴムで、ゆっくり止めると、\n体にかかる力が小さくなるの。",
+   "speech": "正解。長く伸びるゴムでゆっくり止めると体にかかる力が小さくなるの。",
+   "slide": {
+    "type": "formula",
+    "f": "長く伸びる → ゆっくり止まる → 力が小さい",
+    "note": "バンジージャンプ・エアバッグと同じ"
+   },
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "01 輪ゴム何本で1kgを止める？"
+  },
+  {
+   "id": "c29",
+   "who": "m",
+   "emo": "normal",
+   "text": "2問目。すき間12cmに、コピー用紙を1枚。",
+   "speech": "2問目。すき間12センチにコピー用紙を1枚。",
+   "slide": {
+    "type": "chapter",
+    "no": 2,
+    "title": "紙1枚の橋に、10円玉は何枚のせられる？"
+   },
+   "demo": null,
+   "se": [
+    "switch"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c30",
+   "who": "m",
+   "emo": "think",
+   "text": "じゃあ同じ紙をじゃばらに折ったら、何枚のせられると思う？",
+   "speech": "じゃあおなじかみをじゃばらに折ったら何枚のせられると思う？",
+   "slide": {
+    "type": "question",
+    "q": "じゃばらに折ったら\n10円玉 何枚？"
+   },
+   "demo": {
+    "src": "paper",
+    "from": 3.334,
+    "to": 3.339,
+    "rate": 0.0017,
+    "quiet": true
+   },
+   "se": [
+    "quiz_q"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c31",
+   "who": "z",
+   "emo": "wink",
+   "text": "折っただけで、変わるわけないのだ。……3枚！",
+   "speech": "折っただけで変わるわけないのだ。、、3枚！",
+   "slide": null,
+   "demo": "keep",
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c32",
+   "who": "m",
+   "emo": "think",
+   "text": "じゃあのせていくわよ。",
+   "speech": "じゃあのせていくわよ。",
+   "slide": {
+    "type": "big",
+    "value": "じゃばら …",
+    "note": "10円玉を、どんどんのせると…"
+   },
+   "demo": {
+    "src": "paper",
+    "from": 3.339,
+    "to": 8.0,
+    "rate": 1.0
+   },
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c33",
+   "who": "z",
+   "emo": "alert",
+   "text": "10枚……20枚……まだ落ちないのだ！？",
+   "speech": "10枚、、20枚、、まだ落ちないのだ！？",
+   "slide": null,
+   "demo": {
+    "src": "paper",
+    "from": 8.0,
+    "to": 11.2,
+    "rate": 1.0
+   },
+   "se": [],
+   "fx": [
+    "lines"
+   ],
+   "pop": "まだ！？",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c34",
+   "who": "z",
+   "emo": "alert",
+   "text": "50枚……どこまでいくのだ……！",
+   "speech": "50枚、、どこまでいくのだ、、！",
+   "slide": null,
+   "demo": {
+    "src": "paper",
+    "from": 11.2,
+    "to": 14.4,
+    "rate": 1.0
+   },
+   "se": [
+    "drumroll"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c35",
+   "who": "m",
+   "emo": "happy",
+   "text": "そして……100枚！",
+   "speech": "そして、、100枚！",
+   "slide": {
+    "type": "big",
+    "value": "じゃばら ○",
+    "note": "100枚（約450g）でも平気！",
+    "at": 0.6
+   },
+   "demo": {
+    "src": "paper",
+    "from": 14.4,
+    "to": 16.6,
+    "rate": 1.0
+   },
+   "se": [
+    "@end:correct"
+   ],
+   "fx": [
+    "zoom",
+    "lines"
+   ],
+   "pop": "100枚！！",
+   "fxat": 0.6,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c36",
+   "who": "z",
+   "emo": "question",
+   "text": "3枚どころか、100枚なのだ……",
+   "speech": "3枚どころか100枚なのだ、、",
+   "slide": null,
+   "demo": {
+    "src": "paper",
+    "from": 16.6,
+    "to": 19.0,
+    "rate": 0.8,
+    "quiet": true
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c37",
+   "who": "m",
+   "emo": "happy",
+   "text": "平らな紙は1枚、じゃばらは100枚。同じ紙なのに、100倍以上よ。",
+   "speech": "平らな紙は1枚。じゃばらは100枚。同じ紙なのに100倍以上よ。",
+   "slide": {
+    "type": "twobox",
+    "a": [
+     "平らな紙",
+     "1枚まで"
+    ],
+    "b": [
+     "じゃばら",
+     "100枚でも平気"
+    ]
+   },
+   "demo": null,
+   "se": [
+    "shakin"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c38",
+   "who": "z",
+   "emo": "question",
+   "text": "なんで折るだけで、そんなに強くなるのだ？",
+   "speech": "なんで折るだけでそんなに強くなるのだ？",
+   "slide": null,
+   "demo": {
+    "src": "paper",
+    "from": 16.6,
+    "to": 19.0,
+    "rate": 0.3,
+    "quiet": true
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c39",
+   "who": "m",
+   "emo": "normal",
+   "text": "曲がりにくさは、曲げる向きの「高さ」で決まるの。\n平らな紙は、高さが0.1mmしかない。",
+   "speech": "曲がりにくさは曲げる向きの高さで決まるの。平らな紙は高さが0.1ミリしかない。",
+   "slide": {
+    "type": "formula",
+    "f": "平らな紙: 高さ 0.1mm",
+    "note": "曲げる向きに、うすい"
+   },
+   "demo": {
+    "src": "paper",
+    "from": 0.0,
+    "to": 1.45,
+    "rate": 0.3,
+    "quiet": true
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c40",
+   "who": "m",
+   "emo": "normal",
+   "text": "じゃばらに折ると、紙が立って、高さ8mmの板になる。\n高さが大きいほど、ぐんと曲がりにくくなるのよ。",
+   "speech": "じゃばらに折ると紙が立って高さ8ミリの板になる。高さが大きいほどぐんと曲がりにくくなるのよ。",
+   "slide": {
+    "type": "twobox",
+    "a": [
+     "平らな紙",
+     "高さ 0.1mm"
+    ],
+    "b": [
+     "じゃばら",
+     "高さ 8mm"
+    ]
+   },
+   "demo": {
+    "src": "paper",
+    "from": 4.2,
+    "to": 8.0,
+    "rate": 0.4,
+    "quiet": true
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c41",
+   "who": "z",
+   "emo": "hirameki",
+   "text": "前回のパスタの回と同じなのだ！ 太くすると強いのだ！",
+   "speech": "前回のパスタの回と同じなのだ！ 太くすると強いのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "hirameki"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c42",
+   "who": "m",
+   "emo": "happy",
+   "text": "そう。太くするかわりに、折って高さを出したのね。\nしかも紙は1枚のまま。材料はふやしていないの。",
+   "speech": "そう。太くするかわりに折って高さを出したのね。しかも紙は1枚のまま。材料はふやしていないの。",
+   "slide": {
+    "type": "formula",
+    "f": "材料はそのまま → 形で強くする",
+    "note": "段ボールの中の波・トタン屋根・コップのすじ"
+   },
+   "demo": {
+    "src": "paper",
+    "from": 11.0,
+    "to": 16.0,
+    "rate": 0.5,
+    "quiet": true
+   },
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c43",
+   "who": "z",
+   "emo": "happy",
+   "text": "段ボールの中が波々なのも、そのためなのだ！",
+   "speech": "段ボールの中がなみなみなのもそのためなのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c44",
+   "who": "m",
+   "emo": "happy",
+   "text": "その通り。軽くて強い、形の工夫ね。",
+   "speech": "その通り。軽くて強い形の工夫ね。",
+   "slide": null,
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "02 紙1枚の橋に10円玉は何枚？"
+  },
+  {
+   "id": "c45",
+   "who": "m",
+   "emo": "happy",
+   "text": "まとめ！ 落ちる物を止めると、重さの何倍もの力がかかる。\n輪ゴムは4本で止まったわ。",
+   "speech": "まとめ！ 落ちる物を止めると重さの何倍もの力がかかる。輪ゴムは4本で止まったわ。",
+   "slide": {
+    "type": "summary",
+    "items": [
+     "落とすと輪ゴムに約2.7倍の力（4本で止まった）",
+     "そっと吊るすなら2本でOK（1本 約780gまで）",
+     "紙はじゃばらに折ると、10円玉100枚でも平気",
+     "材料はそのまま、形で強くする（段ボール）"
+    ],
+    "n": 1
+   },
+   "demo": null,
+   "se": [
+    "switch"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c46",
+   "who": "m",
+   "emo": "normal",
+   "text": "そっと吊るすだけなら、2本で足りる。",
+   "speech": "そっと吊るすだけなら2本で足りる。",
+   "slide": {
+    "type": "summary",
+    "items": [
+     "落とすと輪ゴムに約2.7倍の力（4本で止まった）",
+     "そっと吊るすなら2本でOK（1本 約780gまで）",
+     "紙はじゃばらに折ると、10円玉100枚でも平気",
+     "材料はそのまま、形で強くする（段ボール）"
+    ],
+    "n": 2,
+    "cont": true
+   },
+   "demo": null,
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c47",
+   "who": "z",
+   "emo": "happy",
+   "text": "紙はじゃばらに折ると、100枚でも平気なのだ！",
+   "speech": "紙はじゃばらに折ると100枚でも平気なのだ！",
+   "slide": {
+    "type": "summary",
+    "items": [
+     "落とすと輪ゴムに約2.7倍の力（4本で止まった）",
+     "そっと吊るすなら2本でOK（1本 約780gまで）",
+     "紙はじゃばらに折ると、10円玉100枚でも平気",
+     "材料はそのまま、形で強くする（段ボール）"
+    ],
+    "n": 3,
+    "cont": true
+   },
+   "demo": null,
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c48",
+   "who": "m",
+   "emo": "normal",
+   "text": "材料をふやさずに、形で強くする。段ボールと同じね。",
+   "speech": "材料をふやさずに形で強くする。段ボールと同じね。",
+   "slide": {
+    "type": "summary",
+    "items": [
+     "落とすと輪ゴムに約2.7倍の力（4本で止まった）",
+     "そっと吊るすなら2本でOK（1本 約780gまで）",
+     "紙はじゃばらに折ると、10円玉100枚でも平気",
+     "材料はそのまま、形で強くする（段ボール）"
+    ],
+    "n": 4,
+    "cont": true
+   },
+   "demo": null,
+   "se": [
+    "pa"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c49",
+   "who": "m",
+   "emo": "think",
+   "text": "で、ずんだもんの予想は2本と3枚。",
+   "speech": "でずんだもんの予想は2本と3枚。",
+   "slide": {
+    "type": "big",
+    "value": "2問とも ×",
+    "note": "2本 → 4本 ／ 3枚 → 100枚"
+   },
+   "demo": null,
+   "se": [
+    "tsukkomi"
+   ],
+   "fx": [],
+   "pop": "2問とも外れ！",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c50",
+   "who": "z",
+   "emo": "wink",
+   "text": "……ずんだ餅を、じゃばらに折って、強くするのだ！",
+   "speech": "ずんだもちをじゃばらに折って強くするのだ！",
+   "slide": {
+    "type": "big",
+    "value": "じゃばら餅？",
+    "note": "……強くなるのだ？"
+   },
+   "demo": null,
+   "se": [
+    "piko"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c51",
+   "who": "m",
+   "emo": "think",
+   "text": "それはただの、つぶれたお餅よ！",
+   "speech": "それはただのつぶれたおもちよ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "tsukkomi"
+   ],
+   "fx": [
+    "shake",
+    "stop"
+   ],
+   "pop": "つぶれただけ！",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c52",
+   "who": "z",
+   "emo": "question",
+   "text": "……やっぱり1個ほしいのだ。",
+   "speech": "やっぱり1個ほしいのだ。",
+   "slide": {
+    "type": "big",
+    "value": "ずんだ餅 ×1",
+    "note": "……1個だけでいいのだ"
+   },
+   "demo": null,
+   "se": [
+    "manuke"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c53",
+   "who": "m",
+   "emo": "happy",
+   "text": "……しかたないわね。今日も1個だけよ。",
+   "speech": "しかたないわね。今日も1個だけよ。",
+   "slide": {
+    "type": "big",
+    "value": "ずんだ餅 ×1 ○",
+    "note": "しかたないわね"
+   },
+   "demo": null,
+   "se": [
+    "kira"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c54",
+   "who": "z",
+   "emo": "happy",
+   "text": "やったのだー！",
+   "speech": "やったのだあー！",
+   "slide": null,
+   "demo": null,
+   "se": [],
+   "fx": [],
+   "pop": "やった！",
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c55",
+   "who": "m",
+   "emo": "happy",
+   "text": "みんなは何本、何枚だと思った？ コメントで教えてね。",
+   "speech": "みんなはなんぼん何枚だと思った？ コメントで教えてね。",
+   "slide": {
+    "type": "question",
+    "q": "何本・何枚だと思った？\nコメント欄で教えて！"
+   },
+   "demo": null,
+   "se": [
+    "kira"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  },
+  {
+   "id": "c56",
+   "who": "z",
+   "emo": "happy",
+   "text": "チャンネル登録もよろしくなのだ！",
+   "speech": "チャンネル登録もよろしくなのだ！",
+   "slide": null,
+   "demo": null,
+   "se": [
+    "@end:chanchan"
+   ],
+   "fx": [],
+   "pop": null,
+   "fxat": 0.0,
+   "pre": 0.0,
+   "chapter": "まとめ"
+  }
+ ]
+}

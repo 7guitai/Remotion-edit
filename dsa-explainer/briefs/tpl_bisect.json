@@ -1,0 +1,5 @@
+{"id":"tpl_bisect","title":"t","fps":30,"width":1920,"height":1080,"speakerId":13,"speedScale":1.12,"bgmFile":"bgm/haguruma_no_yuuutsu.mp3","bgmVolume":0.022,"totalFrames":0,
+"thumbnail":{"badge":"a","topTitle":"a","subTitle":"a","leftIcons":["disk","server"],"leftLabels":["a","b"],"arrowLabel":"a","kpiLabel":"a","kpiBefore":"a","kpiAfter":"b","kpiFootnote":"a"},
+"scenes":[{"id":"b1","template":"ArrayStrip","chapter":"第3章 探す","heading":"二分探索","sfx":"pin","startFrame":0,"durationFrames":0,"beat2Frame":0,
+"narration":[{"text":"小さい順に並んだ16個の中から、77を探します。","speech":"小さい順にならんだ16個の中から、77を探します。"},{"text":"真ん中を見て、77より小さければ、左半分はもう見なくていいのです。","speech":"真ん中を見て、77より小さければ、左半分はもう見なくていいのです。"},{"text":"これを繰り返すと、たった4回で見つかります。","speech":"これを繰り返すと、たった4回で見つかります。"}],
+"data":{"title":"77はどこ？","cells":["3","8","12","19","23","31","38","42","50","57","63","77","77","84","90","96"],"hideIndex":true,"ops":[{"type":"bisect","target":"77","at":1}],"caption":"真ん中を見て、半分を捨てる"}}]}

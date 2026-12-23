@@ -1,0 +1,728 @@
+{
+  "voice": {
+    "speed": 1.15,
+    "pre": 0.03,
+    "post": 0.05
+  },
+  "sounds": {
+    "impact_soft": {
+      "file": "se/impact_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/question1.mp3",
+      "title": "クイズ出題1"
+    },
+    "slide_in": {
+      "file": "se/slide_in.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision34.mp3",
+      "title": "決定ボタンを押す34"
+    },
+    "chime_up": {
+      "file": "se/chime_up.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/correct2.mp3",
+      "title": "クイズ正解2"
+    },
+    "alert_soft": {
+      "file": "se/alert_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/warning1.mp3",
+      "title": "警告音1"
+    },
+    "outro_chime": {
+      "file": "se/outro_chime.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision24.mp3",
+      "title": "決定ボタンを押す24"
+    },
+    "drum_roll1": {
+      "file": "se/drum-roll1.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/drum-roll1.mp3",
+      "title": "ドラムロール1"
+    },
+    "pa1": {
+      "file": "se/pa1.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/pa1.mp3",
+      "title": "パッ1"
+    },
+    "sceneswitch1": {
+      "file": "se/sceneswitch1.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/sceneswitch1.mp3",
+      "title": "場面転換1"
+    }
+  },
+  "soundCredit": {
+    "name": "効果音ラボ",
+    "page": "https://soundeffect-lab.info/"
+  },
+  "character": {
+    "name": "ずんだもん",
+    "credit": "坂本アヒル「ずんだもん立ち絵素材」",
+    "page": "https://twitter.com/sakamoto_ahr",
+    "howto": "坂本アヒル「ずんだもん立ち絵素材」の PSD をダウンロードして python3 scripts/build_character.py <PSD> を実行",
+    "spriteHeight": 720,
+    "images": {
+      "normal": {
+        "file": "characters/zundamon-ahiru/normal.png",
+        "talk": "characters/zundamon-ahiru/normal_talk.png"
+      },
+      "question": {
+        "file": "characters/zundamon-ahiru/question.png",
+        "talk": "characters/zundamon-ahiru/question_talk.png"
+      },
+      "happy": {
+        "file": "characters/zundamon-ahiru/happy.png",
+        "talk": "characters/zundamon-ahiru/happy_talk.png"
+      },
+      "alert": {
+        "file": "characters/zundamon-ahiru/alert.png",
+        "talk": "characters/zundamon-ahiru/alert_talk.png"
+      },
+      "wink": {
+        "file": "characters/zundamon-ahiru/wink.png",
+        "talk": "characters/zundamon-ahiru/wink_talk.png"
+      }
+    }
+  },
+  "speakers": {
+    "zundamon": {
+      "id": 3,
+      "name": "ずんだもん",
+      "color": "#3E8E41",
+      "side": "left",
+      "height": 600,
+      "images": {
+        "normal": {
+          "file": "characters/zundamon-ahiru/normal.png",
+          "talk": "characters/zundamon-ahiru/normal_talk.png"
+        },
+        "question": {
+          "file": "characters/zundamon-ahiru/question.png",
+          "talk": "characters/zundamon-ahiru/question_talk.png"
+        },
+        "happy": {
+          "file": "characters/zundamon-ahiru/happy.png",
+          "talk": "characters/zundamon-ahiru/happy_talk.png"
+        },
+        "alert": {
+          "file": "characters/zundamon-ahiru/alert.png",
+          "talk": "characters/zundamon-ahiru/alert_talk.png"
+        },
+        "wink": {
+          "file": "characters/zundamon-ahiru/wink.png",
+          "talk": "characters/zundamon-ahiru/wink_talk.png"
+        }
+      }
+    },
+    "metan": {
+      "id": 2,
+      "name": "四国めたん",
+      "color": "#C2185B",
+      "side": "right",
+      "height": 660,
+      "images": {
+        "normal": {
+          "file": "characters/metan-ahiru/normal.png",
+          "talk": "characters/metan-ahiru/normal_talk.png"
+        },
+        "question": {
+          "file": "characters/metan-ahiru/think.png",
+          "talk": "characters/metan-ahiru/think_talk.png"
+        },
+        "think": {
+          "file": "characters/metan-ahiru/think.png",
+          "talk": "characters/metan-ahiru/think_talk.png"
+        },
+        "happy": {
+          "file": "characters/metan-ahiru/happy.png",
+          "talk": "characters/metan-ahiru/happy_talk.png"
+        },
+        "wink": {
+          "file": "characters/metan-ahiru/happy.png",
+          "talk": "characters/metan-ahiru/happy_talk.png"
+        },
+        "alert": {
+          "file": "characters/metan-ahiru/normal.png",
+          "talk": "characters/metan-ahiru/normal_talk.png"
+        }
+      }
+    }
+  },
+  "bgm": {
+    "file": "pugtoosanpo.mp3",
+    "title": "パグとお散歩",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_pugtoosanpo.html",
+    "url": "https://amachamusic.chagasi.com/mp3/pugtoosanpo.mp3"
+  },
+  "bgmVolume": 0.09,
+  "id": "deck-v2",
+  "title": "ChatGPTは同じ質問でも、なぜ毎回答えが違うのか【ずんだもん解説】",
+  "pr": false,
+  "look": {
+    "layout": "deck",
+    "label": "ずんだもんのAIノート"
+  },
+  "readings": {
+    "ChatGPT": "チャットジーピーティー",
+    "AI": "エーアイ",
+    "OpenAI": "オープンエーアイ"
+  },
+  "illustrations": {},
+  "slides": [
+    {
+      "speaker": "zundamon",
+      "speech": "めたん、大変なのだ！ChatGPTに同じ質問をしたのに、毎回ちがう答えが返ってくるのだ！",
+      "text": "めたん、大変なのだ！ChatGPTに同じ質問をしたのに、毎回ちがう答えが返ってくるのだ！",
+      "type": "statement",
+      "title": "同じ質問なのに、答えが違う",
+      "big": "同じ質問でも\n答えは【毎回ちがう】",
+      "sub": "こわれているの？",
+      "chapter": "同じ質問なのに、答えが違う",
+      "expression": "alert",
+      "se": "impact_soft"
+    },
+    {
+      "speaker": "metan",
+      "speech": "本当に？じゃあ、実際に試してみましょう。",
+      "text": "本当に？じゃあ、実際に試してみましょう。",
+      "keep": true,
+      "expression": "wink"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "ChatGPTに、猫の名前を1つだけ考えて、と聞いてみるのだ。",
+      "text": "ChatGPTに、猫の名前を1つだけ考えて、と聞いてみるのだ。",
+      "type": "screen",
+      "title": "実際に3回聞いてみた",
+      "still": "capture/demo_a_final.png",
+      "url": "chatgpt.com",
+      "video": "capture/demo_a.mp4",
+      "videoDur": 18.2,
+      "chapter": "実際に3回聞いてみた",
+      "at": 2.0,
+      "focus": [
+        0.33,
+        0.24,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "speaker": "metan",
+      "speech": "送信すると…答えが出てきたわね。",
+      "text": "送信すると…答えが出てきたわね。",
+      "keep": true,
+      "at": 8.0,
+      "focus": [
+        0.33,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "marks": [
+        {
+          "r": [
+            0.335,
+            0.215,
+            0.24,
+            0.085
+          ],
+          "label": "1回目"
+        }
+      ],
+      "markDelay": 2.0
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "もう一度、まったく同じ質問をしてみるのだ。",
+      "text": "もう一度、まったく同じ質問をしてみるのだ。",
+      "type": "screen",
+      "title": "実際に3回聞いてみた",
+      "still": "capture/demo_b_final.png",
+      "url": "chatgpt.com",
+      "video": "capture/demo_b.mp4",
+      "videoDur": 15.28,
+      "at": 8.6,
+      "focus": [
+        0.33,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "speaker": "metan",
+      "speech": "あら、今度は別の名前ね。",
+      "text": "あら、今度は別の名前ね。",
+      "keep": true,
+      "marks": [
+        {
+          "r": [
+            0.335,
+            0.215,
+            0.225,
+            0.085
+          ],
+          "label": "2回目"
+        }
+      ]
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "3回目も…やっぱり違うのだ！",
+      "text": "3回目も…やっぱり違うのだ！",
+      "type": "screen",
+      "title": "実際に3回聞いてみた",
+      "still": "capture/demo_c_final.png",
+      "url": "chatgpt.com",
+      "video": "capture/demo_c.mp4",
+      "videoDur": 18.68,
+      "at": 9.8,
+      "focus": [
+        0.33,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "marks": [
+        {
+          "r": [
+            0.335,
+            0.215,
+            0.27,
+            0.085
+          ],
+          "label": "3回目"
+        }
+      ],
+      "markDelay": 1.4,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "並べてみると、よくわかるわね。もち、モナ、こむぎ。3回とも違う名前よ。",
+      "text": "並べてみると、よくわかるわね。もち、モナ、こむぎ。3回とも違う名前よ。",
+      "type": "shots",
+      "title": "同じ質問「猫の名前を1つだけ考えて」の答え",
+      "items": [
+        {
+          "image": "capture/shot_a.png",
+          "head": "1回目",
+          "big": "もち"
+        },
+        {
+          "image": "capture/shot_b.png",
+          "head": "2回目",
+          "big": "モナ"
+        },
+        {
+          "image": "capture/shot_c.png",
+          "head": "3回目",
+          "big": "こむぎ",
+          "tone": "sub"
+        }
+      ],
+      "note": "ログインなしのChatGPTで、新しいチャットごとに質問（2026年12月）",
+      "reveal": 3,
+      "se": "chime_up"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "やっぱりこわれてるのだ？",
+      "text": "やっぱりこわれてるのだ？",
+      "keep": true,
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "こわれてないわ。これは、AIのしくみ通りの動きなの。",
+      "text": "こわれてないわ。これは、AIのしくみ通りの動きなの。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "metan",
+      "speech": "AIは文章を、一気に考えているわけじゃないの。次に来る言葉を、ひとつずつ選んでつなげているのよ。",
+      "text": "AIは文章を、一気に考えているわけじゃないの。次に来る言葉を、ひとつずつ選んでつなげているのよ。",
+      "type": "steps",
+      "title": "AIは「次の言葉」を選び続ける",
+      "items": [
+        {
+          "head": "「今日は」",
+          "body": "まで書いた"
+        },
+        {
+          "head": "次の言葉の候補",
+          "body": "をいくつも考える"
+        },
+        {
+          "head": "ひとつ選んで",
+          "body": "つなげる"
+        }
+      ],
+      "chapter": "AIは次の言葉を選び続ける",
+      "reveal": 1
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "今日は、のあとに何が来るか、候補を考えるのだ。",
+      "text": "今日は、のあとに何が来るか、候補を考えるのだ。",
+      "keep": true,
+      "reveal": 2
+    },
+    {
+      "speaker": "metan",
+      "speech": "そう。そして一つを選んで、またその次を選ぶ。これをくり返して文章になるの。",
+      "text": "そう。そして一つを選んで、またその次を選ぶ。これをくり返して文章になるの。",
+      "keep": true,
+      "reveal": 3
+    },
+    {
+      "speaker": "metan",
+      "speech": "ちなみに、AIが選ぶ言葉は、正確にはトークンという小さなかたまりなの。OpenAIの公式ツールで見てみましょう。",
+      "text": "ちなみに、AIが選ぶ言葉は、正確にはトークンという小さなかたまりなの。OpenAIの公式ツールで見てみましょう。",
+      "type": "screen",
+      "title": "OpenAI公式ツール「Tokenizer」で見てみた",
+      "still": "capture/tokenizer_final.png",
+      "url": "platform.openai.com/tokenizer",
+      "video": "capture/tokenizer.mp4",
+      "videoDur": 15.4,
+      "at": 4.0,
+      "focus": [
+        0.26,
+        0.3,
+        0.46,
+        0.46
+      ]
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "今日はいい天気ですね。猫の名前はもちです。と入れると…21文字が、13トークンに分かれたのだ！",
+      "text": "今日はいい天気ですね。猫の名前はもちです。と入れると…21文字が、13トークンに分かれたのだ！",
+      "keep": true,
+      "at": 11.0,
+      "focus": [
+        0.24,
+        0.6,
+        0.4,
+        0.4
+      ],
+      "marks": [
+        {
+          "r": [
+            0.278,
+            0.77,
+            0.13,
+            0.08
+          ]
+        },
+        {
+          "r": [
+            0.285,
+            0.85,
+            0.2,
+            0.04
+          ]
+        }
+      ],
+      "markDelay": 1.5,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "大きくするとこう。今日は、や、ですね、は1つのかたまり。でも天気は、天と気の2つに分かれているわね。",
+      "text": "大きくするとこう。今日は、や、ですね、は1つのかたまり。でも天気は、天と気の2つに分かれているわね。",
+      "type": "split",
+      "title": "トークンに分けるとこうなる",
+      "pieces": [
+        "今日は",
+        "いい",
+        "天",
+        "気",
+        "ですね",
+        "。",
+        "猫",
+        "の",
+        "名前",
+        "は",
+        "もち",
+        "です",
+        "。"
+      ],
+      "hl": [
+        2,
+        3
+      ],
+      "stats": "21文字 → 13トークン（GPT-5.x & O1/3）",
+      "cite": "OpenAI Tokenizer（2026年12月に確認）"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "AIは、このかたまりを1つずつ選んで、文章をつくっているのだ。",
+      "text": "AIは、このかたまりを1つずつ選んで、文章をつくっているのだ。",
+      "keep": true,
+      "expression": "happy"
+    },
+    {
+      "speaker": "metan",
+      "speech": "ポイントは、いつも一番の候補を選ぶとは限らないこと。くじ引きのように、確率で選んでいるの。",
+      "text": "ポイントは、いつも一番の候補を選ぶとは限らないこと。くじ引きのように、確率で選んでいるの。",
+      "type": "tokens",
+      "title": "次の言葉は「くじ引き」で選ばれる",
+      "prefix": "今日は",
+      "cands": [
+        {
+          "w": "いい天気",
+          "p": 60
+        },
+        {
+          "w": "晴れ",
+          "p": 30
+        },
+        {
+          "w": "雨",
+          "p": 10
+        }
+      ],
+      "runs": [
+        {
+          "pick": "いい天気",
+          "result": "今日はいい天気ですね"
+        },
+        {
+          "pick": "晴れ",
+          "result": "今日は晴れて暖かい"
+        },
+        {
+          "pick": "雨",
+          "result": "今日は雨が降りそう"
+        }
+      ],
+      "note": "確率はイメージです（実際の値ではありません）",
+      "reveal": 0
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "1回目は…いい天気、が出たのだ。",
+      "text": "1回目は…いい天気、が出たのだ。",
+      "keep": true,
+      "reveal": 1
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "もう1回引くと…今度は、晴れ、なのだ！",
+      "text": "もう1回引くと…今度は、晴れ、なのだ！",
+      "keep": true,
+      "reveal": 2,
+      "expression": "happy"
+    },
+    {
+      "speaker": "metan",
+      "speech": "確率の低い、雨が出ることもある。途中で一つ違う言葉を選ぶと、その先の文章もまるごと変わっていくのよ。",
+      "text": "確率の低い、雨が出ることもある。途中で一つ違う言葉を選ぶと、その先の文章もまるごと変わっていくのよ。",
+      "keep": true,
+      "reveal": 3
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "だから同じ質問でも、答えが毎回変わるのだ！",
+      "text": "だから同じ質問でも、答えが毎回変わるのだ！",
+      "keep": true,
+      "expression": "happy",
+      "se": "chime_up"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "ChatGPT本人にも、今日は、に続く言葉を聞いてみたのだ。",
+      "text": "ChatGPT本人にも、今日は、に続く言葉を聞いてみたのだ。",
+      "type": "screen",
+      "title": "ChatGPT本人にも聞いてみた",
+      "still": "capture/demo_d_final.png",
+      "url": "chatgpt.com",
+      "video": "capture/demo_d.mp4",
+      "videoDur": 15.72,
+      "at": 8.4,
+      "focus": [
+        0.27,
+        0.06,
+        0.42,
+        0.42
+      ]
+    },
+    {
+      "speaker": "metan",
+      "speech": "いい天気ですね、が一番上で、ほかにも候補がいくつもあるわね。ただしこれはAIが考えた例で、本当の確率の値ではないわ。",
+      "text": "いい天気ですね、が一番上で、ほかにも候補がいくつもあるわね。ただしこれはAIが考えた例で、本当の確率の値ではないわ。",
+      "keep": true,
+      "marks": [
+        {
+          "r": [
+            0.335,
+            0.255,
+            0.2,
+            0.15
+          ],
+          "label": "候補がいくつもある"
+        }
+      ]
+    },
+    {
+      "speaker": "metan",
+      "speech": "このくじ引きのゆらぎ具合を決める設定が、温度、テンパラチャーよ。開発者向けの公式ドキュメントにも説明があるわ。",
+      "text": "このくじ引きのゆらぎ具合を決める設定が、温度、テンパラチャーよ。開発者向けの公式ドキュメントにも説明があるわ。",
+      "type": "screen",
+      "title": "公式ドキュメントでは「temperature」",
+      "still": "capture/docs.png",
+      "url": "developers.openai.com/api/reference/resources/chat",
+      "aspect": 1.7777777777777777,
+      "chapter": "ゆらぎを決める「温度」",
+      "focus": [
+        0.17,
+        0.47,
+        0.4,
+        0.4
+      ],
+      "marks": [
+        {
+          "r": [
+            0.178,
+            0.508,
+            0.375,
+            0.16
+          ]
+        }
+      ],
+      "quote": {
+        "pos": "bottom",
+        "text": "temperature：0〜2で指定。0.8のような高い値は出力をよりランダムに、\n0.2のような低い値は、より焦点をしぼった決定的な出力にする",
+        "src": "OpenAI API リファレンス（Chat Completions／temperature）より要約"
+      }
+    },
+    {
+      "speaker": "metan",
+      "speech": "温度が低いと、一番の候補ばかり選ぶから、答えがそろいやすい。",
+      "text": "温度が低いと、一番の候補ばかり選ぶから、答えがそろいやすい。",
+      "type": "compare",
+      "title": "ゆらぎを決める「温度」",
+      "items": [
+        {
+          "head": "温度が低い",
+          "tone": "accent"
+        },
+        {
+          "head": "温度が高い",
+          "tone": "sub"
+        },
+        {
+          "body": "一番の候補を選びやすい"
+        },
+        {
+          "body": "いろいろな候補を選ぶ"
+        },
+        {
+          "body": "答えがそろいやすい"
+        },
+        {
+          "body": "答えがバラバラ・発想が広がる"
+        }
+      ],
+      "reveal": 2,
+      "cite": "OpenAI API リファレンス（temperature）"
+    },
+    {
+      "speaker": "metan",
+      "speech": "温度が高いと、いろんな候補を選ぶから、答えはバラバラになるけど、発想は広がるの。",
+      "text": "温度が高いと、いろんな候補を選ぶから、答えはバラバラになるけど、発想は広がるの。",
+      "keep": true,
+      "reveal": 3
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "アイデア出しなら高め、決まった答えがほしいなら低め、なのだ。",
+      "text": "アイデア出しなら高め、決まった答えがほしいなら低め、なのだ。",
+      "keep": true,
+      "expression": "happy"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "でもボク、ふだんはアプリで聞いてるだけなのだ。答えをそろえたいときはどうするのだ？",
+      "text": "でもボク、ふだんはアプリで聞いてるだけなのだ。答えをそろえたいときはどうするのだ？",
+      "type": "chips",
+      "title": "答えをそろえたいときのコツ",
+      "items": [
+        {
+          "head": "条件",
+          "body": "人数・長さ・相手をはっきり書く",
+          "tone": "accent"
+        },
+        {
+          "head": "形",
+          "body": "箇条書き・表など、出し方を決める",
+          "tone": "accent"
+        },
+        {
+          "head": "確認",
+          "body": "大事な答えは、もう一度聞いて比べる",
+          "tone": "sub"
+        }
+      ],
+      "chapter": "答えをそろえるコツ",
+      "reveal": 0,
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "一つ目は、条件をはっきり書くこと。あいまいな質問ほど、くじ引きの幅が広がるの。",
+      "text": "一つ目は、条件をはっきり書くこと。あいまいな質問ほど、くじ引きの幅が広がるの。",
+      "keep": true,
+      "reveal": 1
+    },
+    {
+      "speaker": "metan",
+      "speech": "二つ目は、出し方の形を決めること。表で、三つまで、と決めると答えのブレが小さくなるわ。",
+      "text": "二つ目は、出し方の形を決めること。表で、三つまで、と決めると答えのブレが小さくなるわ。",
+      "keep": true,
+      "reveal": 2
+    },
+    {
+      "speaker": "metan",
+      "speech": "そして大事な答えは、もう一度聞いて比べてみて。答えが変わるところは、AIも自信がないところかもしれないわ。",
+      "text": "そして大事な答えは、もう一度聞いて比べてみて。答えが変わるところは、AIも自信がないところかもしれないわ。",
+      "keep": true,
+      "reveal": 3
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "なるほどなのだ！答えが違うのは、こわれてるんじゃなくて、くじ引きのしくみだったのだ。",
+      "text": "なるほどなのだ！答えが違うのは、こわれてるんじゃなくて、くじ引きのしくみだったのだ。",
+      "type": "statement",
+      "title": "まとめ",
+      "big": "答えが違うのは\n【くじ引きのしくみ】",
+      "sub": "条件と形をはっきり書くと、ブレは小さくなる",
+      "chapter": "まとめ",
+      "expression": "happy"
+    },
+    {
+      "speaker": "metan",
+      "speech": "次は、AIがもっともらしいウソをつく理由も解説するわね。チャンネル登録して待っていてね。",
+      "text": "次は、AIがもっともらしいウソをつく理由も解説するわね。チャンネル登録して待っていてね。",
+      "keep": true,
+      "expression": "wink",
+      "se": "outro_chime"
+    }
+  ],
+  "description": "ChatGPTに同じ質問を3回してみたら、答えは3回とも違いました。こわれているのではなく、AIが「次の言葉」を確率で選んでいるから。実際の画面と図解で、しくみと答えをそろえるコツを解説するのだ。",
+  "hashtags": [
+    "ずんだもん",
+    "ChatGPT",
+    "AI",
+    "生成AI",
+    "ずんだもん解説"
+  ],
+  "sources": [
+    {
+      "label": "OpenAI API リファレンス（temperature）",
+      "url": "https://developers.openai.com/api/reference/resources/chat"
+    },
+    {
+      "label": "OpenAI Tokenizer",
+      "url": "https://platform.openai.com/tokenizer"
+    }
+  ]
+}

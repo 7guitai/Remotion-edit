@@ -1,0 +1,139 @@
+{
+ "names": [
+  "もち",
+  "モナ",
+  "こむぎ"
+ ],
+ "demo_a": {
+  "video": "capture/demo_a.mp4",
+  "still": "capture/demo_a_final.png",
+  "dur": 18.2,
+  "url": "chatgpt.com",
+  "typeAt": 2.0,
+  "inputFocus": [
+   0.33,
+   0.24,
+   0.5,
+   0.5
+  ],
+  "answerAt": 8.0,
+  "answerFocus": [
+   0.33,
+   0.0,
+   0.5,
+   0.5
+  ],
+  "answerMark": [
+   0.335,
+   0.215,
+   0.24,
+   0.085
+  ]
+ },
+ "demo_b": {
+  "video": "capture/demo_b.mp4",
+  "still": "capture/demo_b_final.png",
+  "dur": 15.28,
+  "url": "chatgpt.com",
+  "answerAt": 8.6,
+  "answerFocus": [
+   0.33,
+   0.0,
+   0.5,
+   0.5
+  ],
+  "answerMark": [
+   0.335,
+   0.215,
+   0.225,
+   0.085
+  ]
+ },
+ "demo_c": {
+  "video": "capture/demo_c.mp4",
+  "still": "capture/demo_c_final.png",
+  "dur": 18.68,
+  "url": "chatgpt.com",
+  "answerAt": 9.8,
+  "answerFocus": [
+   0.33,
+   0.0,
+   0.5,
+   0.5
+  ],
+  "answerMark": [
+   0.335,
+   0.215,
+   0.27,
+   0.085
+  ]
+ },
+ "demo_d": {
+  "video": "capture/demo_d.mp4",
+  "still": "capture/demo_d_final.png",
+  "dur": 15.72,
+  "url": "chatgpt.com",
+  "answerAt": 8.4,
+  "answerFocus": [
+   0.27,
+   0.06,
+   0.42,
+   0.42
+  ],
+  "answerMark": [
+   0.335,
+   0.255,
+   0.2,
+   0.15
+  ]
+ },
+ "docs": {
+  "still": "capture/docs.png",
+  "url": "developers.openai.com/api/reference/resources/chat",
+  "focus": [
+   0.17,
+   0.47,
+   0.4,
+   0.4
+  ],
+  "mark": [
+   0.178,
+   0.508,
+   0.375,
+   0.16
+  ],
+  "quote": "temperature：0〜2で指定。0.8のような高い値は出力をよりランダムに、\n0.2のような低い値は、より焦点をしぼった決定的な出力にする"
+ },
+ "tokenizer": {
+  "video": "capture/tokenizer.mp4",
+  "still": "capture/tokenizer_final.png",
+  "dur": 15.4,
+  "url": "platform.openai.com/tokenizer",
+  "typeAt": 4.0,
+  "inputFocus": [
+   0.26,
+   0.3,
+   0.46,
+   0.46
+  ],
+  "resultAt": 11.0,
+  "resultFocus": [
+   0.24,
+   0.6,
+   0.4,
+   0.4
+  ],
+  "countMark": [
+   0.278,
+   0.77,
+   0.13,
+   0.08
+  ],
+  "lineMark": [
+   0.285,
+   0.85,
+   0.2,
+   0.04
+  ]
+ }
+}
