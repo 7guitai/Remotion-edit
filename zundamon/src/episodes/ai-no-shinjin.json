@@ -1,0 +1,936 @@
+{
+  "id": "ai-no-shinjin",
+  "title": "「新人はもう雇わない、AIで十分だ」と決めた会社の3年後【ずんだもん解説】",
+  "pr": false,
+  "look": {
+    "layout": "talk",
+    "label": "ずんだもんのAIノート"
+  },
+  "bgm": {
+    "file": "simplestyle.mp3",
+    "title": "シンプルスタイル",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_simplestyle.html",
+    "url": "https://amachamusic.chagasi.com/mp3/simplestyle.mp3"
+  },
+  "bgmVolume": 0.05,
+  "voice": {
+    "speed": 1.15,
+    "pre": 0.03,
+    "post": 0.05
+  },
+  "sounds": {
+    "impact_soft": {
+      "file": "se/impact_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/question1.mp3",
+      "title": "クイズ出題1"
+    },
+    "slide_in": {
+      "file": "se/slide_in.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision34.mp3",
+      "title": "決定ボタンを押す34"
+    },
+    "chime_up": {
+      "file": "se/chime_up.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/correct2.mp3",
+      "title": "クイズ正解2"
+    },
+    "alert_soft": {
+      "file": "se/alert_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/warning1.mp3",
+      "title": "警告音1"
+    },
+    "outro_chime": {
+      "file": "se/outro_chime.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision24.mp3",
+      "title": "決定ボタンを押す24"
+    }
+  },
+  "soundCredit": {
+    "name": "効果音ラボ",
+    "page": "https://soundeffect-lab.info/"
+  },
+  "character": {
+    "name": "ずんだもん",
+    "credit": "坂本アヒル「ずんだもん立ち絵素材」",
+    "page": "https://twitter.com/sakamoto_ahr",
+    "howto": "坂本アヒル「ずんだもん立ち絵素材」の PSD をダウンロードして python3 scripts/build_character.py <PSD> を実行",
+    "spriteHeight": 720,
+    "images": {
+      "normal": {
+        "file": "characters/zundamon-ahiru/normal.png",
+        "talk": "characters/zundamon-ahiru/normal_talk.png"
+      },
+      "question": {
+        "file": "characters/zundamon-ahiru/question.png",
+        "talk": "characters/zundamon-ahiru/question_talk.png"
+      },
+      "happy": {
+        "file": "characters/zundamon-ahiru/happy.png",
+        "talk": "characters/zundamon-ahiru/happy_talk.png"
+      },
+      "alert": {
+        "file": "characters/zundamon-ahiru/alert.png",
+        "talk": "characters/zundamon-ahiru/alert_talk.png"
+      },
+      "wink": {
+        "file": "characters/zundamon-ahiru/wink.png",
+        "talk": "characters/zundamon-ahiru/wink_talk.png"
+      }
+    }
+  },
+  "speakers": {
+    "zundamon": {
+      "id": 3,
+      "name": "ずんだもん",
+      "color": "#3E8E41",
+      "side": "left",
+      "height": 720,
+      "images": {
+        "normal": {
+          "file": "characters/zundamon-ahiru/normal.png",
+          "talk": "characters/zundamon-ahiru/normal_talk.png"
+        },
+        "question": {
+          "file": "characters/zundamon-ahiru/question.png",
+          "talk": "characters/zundamon-ahiru/question_talk.png"
+        },
+        "happy": {
+          "file": "characters/zundamon-ahiru/happy.png",
+          "talk": "characters/zundamon-ahiru/happy_talk.png"
+        },
+        "alert": {
+          "file": "characters/zundamon-ahiru/alert.png",
+          "talk": "characters/zundamon-ahiru/alert_talk.png"
+        },
+        "wink": {
+          "file": "characters/zundamon-ahiru/wink.png",
+          "talk": "characters/zundamon-ahiru/wink_talk.png"
+        }
+      }
+    },
+    "metan": {
+      "id": 2,
+      "name": "四国めたん",
+      "color": "#C2185B",
+      "side": "right",
+      "height": 800,
+      "images": {
+        "normal": {
+          "file": "characters/metan-official/normal.png"
+        },
+        "wink": {
+          "file": "characters/metan-official/wink.png"
+        },
+        "happy": {
+          "file": "characters/metan-official/happy.png"
+        }
+      }
+    }
+  },
+  "description": "「新人はもう雇わない。AIで十分だ」――新卒採用をやめて、新人の仕事をAIに任せた会社は、3年後どうなるのか。架空の会社「ずんだ物産」のお話で、AIに仕事を任せるときの落とし穴と、うまくいく会社の使い方を、ずんだもんと四国めたんが解説するのだ。\n※登場する会社・出来事はフィクションです。",
+  "hashtags": [
+    "ずんだもん",
+    "AI",
+    "生成AI",
+    "仕事",
+    "ずんだもん解説"
+  ],
+  "readings": {
+    "AI": "エーアイ",
+    "Lv.1": "レベルワン",
+    "Lv.3": "レベルスリー",
+    "50人": "ごじゅうにん",
+    "1年目": "いちねんめ",
+    "2年目": "にねんめ",
+    "3年目": "さんねんめ",
+    "3年": "さんねん",
+    "3つ": "みっつ",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "1人": "ひとり",
+    "一人": "ひとり",
+    "24時間": "にじゅうよじかん",
+    "下積み": "したづみ",
+    "物産": "ぶっさん",
+    "経緯": "けいい",
+    "一行": "いちぎょう"
+  },
+  "illustrations": {},
+  "slides": [
+    {
+      "speaker": "zundamon",
+      "speech": "めたん、聞いてほしいのだ。ボクの知り合いの会社が、今年から新人を一人も採らないって決めたらしいのだ！",
+      "text": "「新人はもう雇わない。\n【AIで十分だ】」",
+      "type": "hook",
+      "headline": "「新人はもう雇わない。\n【AIで十分だ】」",
+      "sub": "ある会社の決断と、その3年後",
+      "chapter": "はじめに",
+      "expression": "question",
+      "se": "impact_soft"
+    },
+    {
+      "speaker": "metan",
+      "speech": "あら、最近よく聞く話ね。新人の仕事はAIに任せれば、人件費も教える手間もいらない、ってことでしょう？",
+      "text": "あら、最近よく聞く話ね。新人の仕事はAIに任せれば、人件費も教える手間もいらない、ってことでしょう？",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "そうなのだ。AIなら文句も言わないし、24時間働いてくれるのだ。むしろ賢い決断なのだ！",
+      "text": "そうなのだ。AIなら文句も言わないし、24時間働いてくれるのだ。むしろ賢い決断なのだ！",
+      "keep": true,
+      "expression": "happy"
+    },
+    {
+      "speaker": "metan",
+      "speech": "一見そう見えるわよね。でも実は、こういう決断をした会社には、数年たってから困ったことが起きやすいって言われているの。",
+      "text": "一見そう見えるわよね。でも実は、こういう決断をした会社には、数年たってから困ったことが起きやすいって言われているの。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "ええっ、何が起きるのだ？",
+      "text": "ええっ、何が起きるのだ？",
+      "keep": true,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "今日は、ある架空の会社のお話で、その3年間を見ていきましょう。",
+      "text": "※この物語はフィクションです\n実際に議論されている問題をもとにしています",
+      "type": "illust"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "架空の会社なのだ。でも、なんだかリアルにありそうでこわいのだ…",
+      "text": "架空の会社なのだ。でも、なんだかリアルにありそうでこわいのだ…",
+      "keep": true,
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "舞台は、従業員50人ほどの中堅の商社、ずんだ物産。営業と事務の仕事が中心の会社よ。",
+      "text": "舞台：ずんだ物産\n従業員50人の中堅商社",
+      "type": "illust",
+      "image": "omoi_businessman.png",
+      "chapter": "1年目 大成功に見えた"
+    },
+    {
+      "speaker": "metan",
+      "speech": "ある年、社長がこう宣言したの。今年から新卒採用はゼロ。新人がやっていた仕事は、全部AIにやらせる、って。",
+      "text": "社長の宣言\n「新卒採用は【ゼロ】」",
+      "type": "illust"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "思い切ったのだ！新人がやっていた仕事って、どんなのがあるのだ？",
+      "text": "思い切ったのだ！新人がやっていた仕事って、どんなのがあるのだ？",
+      "keep": true,
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "たとえば、議事録づくり、見積書の下書き、データの入力や集計、取引先へのお礼メール。こういう、いわゆる下積みの仕事ね。",
+      "text": "新人が担当していた仕事",
+      "type": "points",
+      "items": [
+        {
+          "label": "議事録",
+          "body": "会議メモをまとめて共有"
+        },
+        {
+          "label": "見積書",
+          "body": "過去の例をもとに下書き"
+        },
+        {
+          "label": "集計",
+          "body": "売上や在庫の表づくり"
+        },
+        {
+          "label": "メール",
+          "body": "お礼・日程調整の連絡"
+        }
+      ]
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "それ、全部AIが得意なやつなのだ！ボクのノートでも、頼み方次第でぜんぶできるって紹介したのだ。",
+      "text": "それ、全部AIが得意なやつなのだ！ボクのノートでも、頼み方次第でぜんぶできるって紹介したのだ。",
+      "keep": true,
+      "expression": "happy"
+    },
+    {
+      "speaker": "metan",
+      "speech": "そうね。だから1年目は、本当にうまくいったの。仕事は早くなって、採用や研修のお金もかからない。",
+      "text": "1年目：数字は大成功",
+      "type": "versus",
+      "lead": "1年目：数字は大成功",
+      "leadNote": "採用・研修の費用がなくなり、作業も早くなった",
+      "leadTone": "good",
+      "left": {
+        "label": "これまで",
+        "lines": [
+          "新人の採用・研修",
+          "教える手間"
+        ],
+        "tone": "neutral"
+      },
+      "right": {
+        "label": "1年目",
+        "lines": [
+          "採用費・研修費ゼロ",
+          "下書きはAIが一瞬"
+        ],
+        "tone": "good"
+      }
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "大成功なのだ！社長もニコニコなのだ！",
+      "text": "大成功なのだ！社長もニコニコなのだ！",
+      "keep": true,
+      "expression": "happy",
+      "se": "chime_up"
+    },
+    {
+      "speaker": "metan",
+      "speech": "ベテラン社員たちも、最初は喜んでいたわ。面倒な作業をAIが片付けてくれるんだもの。",
+      "text": "ベテラン社員たちも、最初は喜んでいたわ。面倒な作業をAIが片付けてくれるんだもの。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "じゃあ、何も問題ないのだ。このお話、ここで終わりでいいのだ。",
+      "text": "じゃあ、何も問題ないのだ。このお話、ここで終わりでいいのだ。",
+      "keep": true,
+      "expression": "wink"
+    },
+    {
+      "speaker": "metan",
+      "speech": "ふふ、そうはいかないのよ。小さなほころびは、もう1年目から始まっていたの。",
+      "text": "ふふ、そうはいかないのよ。小さなほころびは、もう1年目から始まっていたの。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "ほころび…？",
+      "text": "ほころび…？",
+      "keep": true,
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "2年目に入ると、ベテラン社員の仕事が、なぜかどんどん増えていったの。",
+      "text": "2年目\nベテランの仕事が【増えた】",
+      "type": "illust",
+      "chapter": "2年目 小さなほころび"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "えっ、AIが手伝ってるのに、増えるのはおかしいのだ。",
+      "text": "えっ、AIが手伝ってるのに、増えるのはおかしいのだ。",
+      "keep": true,
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "理由はシンプルよ。AIが作った下書きを、最後に確認する人が必要だから。",
+      "text": "確認する人",
+      "type": "emphasis",
+      "big": "確認する人",
+      "sub": "AIの下書きには、必ず最後のチェックがいる"
+    },
+    {
+      "speaker": "metan",
+      "speech": "新人がいた頃は、新人が下書きをして、先輩が確認していたわよね。今はAIが下書きをして、確認は全部ベテランの仕事になったの。",
+      "text": "確認の流れが変わった",
+      "type": "flow",
+      "steps": [
+        {
+          "label": "AIが下書き",
+          "sub": "議事録・見積書・メール"
+        },
+        {
+          "label": "ベテランが確認",
+          "sub": "全部の確認が集中"
+        },
+        {
+          "label": "ベテランが手一杯",
+          "sub": "本来の仕事が後回し"
+        }
+      ]
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "なるほどなのだ。下書きは早くなったけど、確認する人の数が足りないのだ。",
+      "text": "なるほどなのだ。下書きは早くなったけど、確認する人の数が足りないのだ。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "metan",
+      "speech": "しかもAIは、ときどき、もっともらしい間違いをするでしょう？",
+      "text": "しかもAIは、ときどき、もっともらしい間違いをするでしょう？",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "知ってるのだ。自信満々にウソをつくやつなのだ。",
+      "text": "知ってるのだ。自信満々にウソをつくやつなのだ。",
+      "keep": true,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "そう。だからベテランは、一つ一つ気を抜けない。忙しいのに、確認の量だけが増えていったの。",
+      "text": "そう。だからベテランは、一つ一つ気を抜けない。忙しいのに、確認の量だけが増えていったの。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "ベテランさん、かわいそうなのだ…",
+      "text": "ベテランさん、かわいそうなのだ…",
+      "keep": true,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "そしてもう一つ、2年目には大事なことが起きていたの。会社に、後輩が一人もいないのよ。",
+      "text": "もう一つの問題\n後輩が【一人もいない】",
+      "type": "illust"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "それって、そんなに困るのだ？",
+      "text": "それって、そんなに困るのだ？",
+      "keep": true,
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "困るのはすぐじゃないの。でも、仕事のコツを教える相手がいない、ってことは、そのコツが誰にも受け継がれない、ってことなのよ。",
+      "text": "困るのはすぐじゃないの。でも、仕事のコツを教える相手がいない、ってことは、そのコツが誰にも受け継がれない、ってことなのよ。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "コツ…？マニュアルに書いてあるんじゃないのだ？",
+      "text": "コツ…？マニュアルに書いてあるんじゃないのだ？",
+      "keep": true,
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "いい質問ね。実は、仕事の大事な部分って、マニュアルに書いていないことが多いの。",
+      "text": "マニュアルに書いていないこと",
+      "type": "points",
+      "items": [
+        {
+          "label": "相手のクセ",
+          "body": "この取引先は電話のほうが早い"
+        },
+        {
+          "label": "過去の経緯",
+          "body": "この値引きには理由がある"
+        },
+        {
+          "label": "危ないサイン",
+          "body": "この数字が出たら要注意"
+        }
+      ]
+    },
+    {
+      "speaker": "metan",
+      "speech": "この取引先は、メールより電話のほうが話が早い。この値引きには、昔のトラブルの経緯がある。こういう知識は、ベテランの頭の中にしかないのよね。",
+      "text": "この取引先は、メールより電話のほうが話が早い。この値引きには、昔のトラブルの経緯がある。こういう知識は、ベテランの頭の中にしかないのよね。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "それは、AIに聞いても分からないのだ。AIはその会社の昔のことなんて知らないのだ。",
+      "text": "それは、AIに聞いても分からないのだ。AIはその会社の昔のことなんて知らないのだ。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "metan",
+      "speech": "その通り。新人なら、先輩の横で働きながら自然と覚えていくんだけど、ずんだ物産にはその新人がいない。",
+      "text": "その通り。新人なら、先輩の横で働きながら自然と覚えていくんだけど、ずんだ物産にはその新人がいない。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "なんだか、だんだん雲行きが怪しくなってきたのだ…",
+      "text": "なんだか、だんだん雲行きが怪しくなってきたのだ…",
+      "keep": true,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "そして3年目。ついに事件が起きるの。",
+      "text": "3年目\nついに【事件】が起きる",
+      "type": "illust",
+      "chapter": "3年目 回らなくなった",
+      "se": "alert_soft"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "ごくり…なのだ。",
+      "text": "ごくり…なのだ。",
+      "keep": true,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "会社を支えていたベテラン社員の一人が、家庭の事情で急に退職することになったの。",
+      "text": "ベテラン社員が\n急に退職",
+      "type": "illust",
+      "image": "omoi_businessman.png"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "でも、他の人が引き継げばいいのだ。",
+      "text": "でも、他の人が引き継げばいいのだ。",
+      "keep": true,
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "それが、引き継げる人がいなかったの。ほかのベテランも手一杯だし、後輩は一人もいない。",
+      "text": "引き継ぎができない",
+      "type": "versus",
+      "lead": "引き継ぎができない",
+      "leadNote": "引き継ぐ相手も、教わる時間もなかった",
+      "leadTone": "bad",
+      "left": {
+        "label": "本来なら",
+        "lines": [
+          "後輩が横で見て覚える",
+          "少しずつ任せていく"
+        ],
+        "tone": "good"
+      },
+      "right": {
+        "label": "ずんだ物産",
+        "lines": [
+          "後輩がいない",
+          "ベテランは手一杯"
+        ],
+        "tone": "bad"
+      }
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "そ、それはまずいのだ！",
+      "text": "そ、それはまずいのだ！",
+      "keep": true,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "仕方なく、その人の担当していた取引先の見積もりも、AIの下書きをそのまま使うことが増えていったわ。",
+      "text": "仕方なく、その人の担当していた取引先の見積もりも、AIの下書きをそのまま使うことが増えていったわ。",
+      "keep": true
+    },
+    {
+      "speaker": "metan",
+      "speech": "そしてある日、AIが過去の資料から作った見積書に、もう使っていない古い条件が入っていたの。",
+      "text": "AIの見積書に\n【古い条件】が混ざっていた",
+      "type": "illust"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "誰も気付かなかったのだ？",
+      "text": "誰も気付かなかったのだ？",
+      "keep": true,
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "気付けなかったのよ。その条件が古いってことを知っていたのは、辞めたベテランだけだったから。",
+      "text": "気付けない",
+      "type": "emphasis",
+      "big": "気付けない",
+      "sub": "間違いを見抜くには「知っている人」が必要"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "ひえぇ…取引先に、そのまま出しちゃったのだ…？",
+      "text": "ひえぇ…取引先に、そのまま出しちゃったのだ…？",
+      "keep": true,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "ええ。取引先からは信用を失って、大きな契約を一つなくしてしまったの。",
+      "text": "ええ。取引先からは信用を失って、大きな契約を一つなくしてしまったの。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "1年目に浮いたお金より、ずっと大きな損なのだ…",
+      "text": "1年目に浮いたお金より、ずっと大きな損なのだ…",
+      "keep": true,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "しかも慌てて中途採用をしようとしても、すぐに即戦力が来てくれるとは限らないわ。",
+      "text": "しかも慌てて中途採用をしようとしても、すぐに即戦力が来てくれるとは限らないわ。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "新人を育ててこなかったツケが、一気に来たのだ。",
+      "text": "新人を育ててこなかったツケが、一気に来たのだ。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "metan",
+      "speech": "そういうこと。これが、ずんだ物産の3年間よ。",
+      "text": "ずんだ物産の3年間\n1年目：大成功\n2年目：ほころび\n3年目：回らない",
+      "type": "illust"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "でもめたん、AIを使ったこと自体が悪かったのだ？",
+      "text": "でもめたん、AIを使ったこと自体が悪かったのだ？",
+      "keep": true,
+      "chapter": "何が問題だったのか",
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "いいえ、AIを使ったこと自体は悪くないの。問題は、AIの使い方と、人の育て方をセットで考えなかったことね。",
+      "text": "AI＋人の育成",
+      "type": "emphasis",
+      "big": "AI＋人の育成",
+      "sub": "どちらか片方ではうまくいかない"
+    },
+    {
+      "speaker": "metan",
+      "speech": "ポイントを3つに分けて整理してみましょう。",
+      "text": "ずんだ物産の3つのミス",
+      "type": "points",
+      "items": [
+        {
+          "label": "確認役の不足",
+          "body": "AIの出力をチェックする人を増やさなかった"
+        },
+        {
+          "label": "育成の停止",
+          "body": "後輩がいなくなり、知識が受け継がれなかった"
+        },
+        {
+          "label": "丸投げ",
+          "body": "最後はAIの下書きをそのまま使った"
+        }
+      ]
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "1つ目は、確認する人が足りなかったことなのだ。",
+      "text": "1つ目は、確認する人が足りなかったことなのだ。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "metan",
+      "speech": "そう。AIは下書きを速く作れるけど、それが正しいかどうかを判断するのは、今のところ人の仕事なの。",
+      "text": "そう。AIは下書きを速く作れるけど、それが正しいかどうかを判断するのは、今のところ人の仕事なの。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "2つ目は、後輩がいなくて、知識が受け継がれなかったことなのだ。",
+      "text": "2つ目は、後輩がいなくて、知識が受け継がれなかったことなのだ。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "metan",
+      "speech": "新人の下積み仕事って、実は仕事のコツを覚えるための練習でもあったのよね。その練習の場を、まるごとなくしてしまったの。",
+      "text": "新人の下積み仕事って、実は仕事のコツを覚えるための練習でもあったのよね。その練習の場を、まるごとなくしてしまったの。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "そっか。議事録を書くのも、会議の流れや、誰が何を決めるのかを覚える勉強になってたのだ。",
+      "text": "そっか。議事録を書くのも、会議の流れや、誰が何を決めるのかを覚える勉強になってたのだ。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "metan",
+      "speech": "その通り。そして3つ目が、最後にAIへ丸投げしてしまったこと。",
+      "text": "その通り。そして3つ目が、最後にAIへ丸投げしてしまったこと。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "確認できる人がいないのに、AIの答えをそのまま信じちゃったのだ。",
+      "text": "確認できる人がいないのに、AIの答えをそのまま信じちゃったのだ。",
+      "keep": true,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "これは個人のAI活用でも同じね。自分で正しいか判断できないことほど、AIの答えをうのみにするのは危ないの。",
+      "text": "自分で判断できないことほど\n【うのみにしない】",
+      "type": "illust"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "肝に銘じるのだ…",
+      "text": "肝に銘じるのだ…",
+      "keep": true,
+      "expression": "alert"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "じゃあ、うまくいく会社は、どうやってAIを使ってるのだ？",
+      "text": "じゃあ、うまくいく会社は、どうやってAIを使ってるのだ？",
+      "keep": true,
+      "chapter": "うまくいく会社の使い方",
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "考え方は逆よ。新人をなくすんじゃなくて、新人がAIを使って、もっと早く育つようにするの。",
+      "text": "考え方を逆にする",
+      "type": "versus",
+      "lead": "考え方を逆にする",
+      "leadNote": "AIで人を減らすのではなく、人が育つ速さを上げる",
+      "leadTone": "good",
+      "left": {
+        "label": "ずんだ物産",
+        "lines": [
+          "新人をなくす",
+          "AIに置き換える"
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "label": "うまくいく会社",
+        "lines": [
+          "新人がAIを使う",
+          "早く一人前になる"
+        ],
+        "tone": "good"
+      }
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "新人とAIの、合わせ技なのだ！",
+      "text": "新人とAIの、合わせ技なのだ！",
+      "keep": true,
+      "expression": "happy"
+    },
+    {
+      "speaker": "metan",
+      "speech": "具体的には、こんな流れね。",
+      "text": "新人×AIの流れ",
+      "type": "flow",
+      "steps": [
+        {
+          "label": "新人がAIで下書き",
+          "sub": "まず自分で頼み方を考える"
+        },
+        {
+          "label": "先輩がチェック",
+          "sub": "直した理由も伝える"
+        },
+        {
+          "label": "コツを書き残す",
+          "sub": "次からAIへの指示に入れる"
+        }
+      ],
+      "note": "直した理由を残すと、知識が会社にたまっていく"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "新人が自分でAIに頼んで、先輩が確認する。前とほとんど同じ流れなのだ。",
+      "text": "新人が自分でAIに頼んで、先輩が確認する。前とほとんど同じ流れなのだ。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "metan",
+      "speech": "そう。違うのは、下書きが速くなるぶん、先輩から教わる回数が増えること。たくさん直してもらえるから、早く育つのよ。",
+      "text": "そう。違うのは、下書きが速くなるぶん、先輩から教わる回数が増えること。たくさん直してもらえるから、早く育つのよ。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "なるほどなのだ！それに、直した理由を書き残すのもいいのだ。",
+      "text": "なるほどなのだ！それに、直した理由を書き残すのもいいのだ。",
+      "keep": true,
+      "expression": "happy"
+    },
+    {
+      "speaker": "metan",
+      "speech": "ええ。ベテランの頭の中にしかなかったコツを、文章にして残していく。そうすれば、AIへの指示にも使えるし、誰かが辞めても困らない。",
+      "text": "ベテランのコツを\n【文章にして残す】",
+      "type": "illust"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "ずんだ物産も、それをやっていれば、古い条件の見積もりも防げたのだ。",
+      "text": "ずんだ物産も、それをやっていれば、古い条件の見積もりも防げたのだ。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "metan",
+      "speech": "その通り。この条件はもう使っていない、って一行書いてあるだけで、AIにも人にも伝わるもの。",
+      "text": "その通り。この条件はもう使っていない、って一行書いてあるだけで、AIにも人にも伝わるもの。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "ボクたちのノートも、まさにそういうことなのだ！書き残すのは大事なのだ。",
+      "text": "ボクたちのノートも、まさにそういうことなのだ！書き残すのは大事なのだ。",
+      "keep": true,
+      "expression": "wink"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "でも、ボクは社長じゃないのだ。働く人としては、何に気をつければいいのだ？",
+      "text": "でも、ボクは社長じゃないのだ。働く人としては、何に気をつければいいのだ？",
+      "keep": true,
+      "chapter": "働く人ができること",
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "いい質問ね。3つおすすめしたいことがあるわ。",
+      "text": "AI時代に働く人ができること",
+      "type": "points",
+      "items": [
+        {
+          "label": "確認できる力",
+          "body": "AIの答えが正しいか判断できる分野を持つ"
+        },
+        {
+          "label": "AIを使い慣れる",
+          "body": "下書きはAI、仕上げは自分で"
+        },
+        {
+          "label": "経緯を知る",
+          "body": "なぜそうなっているかを聞いておく"
+        }
+      ]
+    },
+    {
+      "speaker": "metan",
+      "speech": "1つ目は、AIの答えが正しいかどうか、判断できる分野を持つこと。AIが下書きを作る時代ほど、確認できる人の価値は上がるの。",
+      "text": "1つ目は、AIの答えが正しいかどうか、判断できる分野を持つこと。AIが下書きを作る時代ほど、確認できる人の価値は上がるの。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "ずんだ物産で一番困ったのも、確認できる人がいないことだったのだ。",
+      "text": "ずんだ物産で一番困ったのも、確認できる人がいないことだったのだ。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "metan",
+      "speech": "2つ目は、AIを道具として使い慣れておくこと。下書きはAIに任せて、自分は仕上げと判断に時間を使うの。",
+      "text": "2つ目は、AIを道具として使い慣れておくこと。下書きはAIに任せて、自分は仕上げと判断に時間を使うの。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "頼み方のコツは、ボクのショートでもLv.1からLv.3で紹介してるのだ！",
+      "text": "頼み方のコツは、ボクのショートでもLv.1からLv.3で紹介してるのだ！",
+      "keep": true,
+      "expression": "wink"
+    },
+    {
+      "speaker": "metan",
+      "speech": "そして3つ目は、なぜそうなっているのか、という経緯を先輩に聞いておくこと。これはAIが一番苦手な部分よ。",
+      "text": "そして3つ目は、なぜそうなっているのか、という経緯を先輩に聞いておくこと。これはAIが一番苦手な部分よ。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "会社の昔の話や、取引先のクセは、ネットには載ってないのだ。",
+      "text": "会社の昔の話や、取引先のクセは、ネットには載ってないのだ。",
+      "keep": true,
+      "expression": "normal"
+    },
+    {
+      "speaker": "metan",
+      "speech": "そういうこと。AIが知らないことを知っている人は、これからも頼りにされるはずよ。",
+      "text": "AIが知らないこと",
+      "type": "emphasis",
+      "big": "AIが知らないこと",
+      "sub": "を知っている人は、これからも頼りにされる"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "今日のお話、まとめるのだ！",
+      "text": "今日のまとめ",
+      "type": "points",
+      "items": [
+        {
+          "label": "1年目",
+          "body": "AIで新人の仕事を置き換え、費用は下がった"
+        },
+        {
+          "label": "2〜3年目",
+          "body": "確認役と後輩が足りず、知識が途切れた"
+        },
+        {
+          "label": "教訓",
+          "body": "AIで人を減らすより、人が育つ速さを上げる"
+        }
+      ],
+      "chapter": "まとめ",
+      "expression": "happy"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "新人の仕事をAIに置き換えたら、最初は大成功。でも、確認できる人と、知識を受け継ぐ人がいなくなって、会社が回らなくなったのだ。",
+      "text": "新人の仕事をAIに置き換えたら、最初は大成功。でも、確認できる人と、知識を受け継ぐ人がいなくなって、会社が回らなくなったのだ。",
+      "keep": true
+    },
+    {
+      "speaker": "metan",
+      "speech": "AIは、とても便利な道具よ。でも、道具を正しく使えるのは、仕事をよく知っている人。その人を育て続けることが大事なのね。",
+      "text": "AIは、とても便利な道具よ。でも、道具を正しく使えるのは、仕事をよく知っている人。その人を育て続けることが大事なのね。",
+      "keep": true
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "みんなの職場では、AIはどんなふうに使われているのだ？コメントで教えてほしいのだ！",
+      "text": "あなたの職場では\nAIをどう使っていますか？",
+      "type": "illust",
+      "image": "pop_osusume.png",
+      "expression": "wink"
+    },
+    {
+      "speaker": "metan",
+      "speech": "チャンネル登録をして、次のお話も見てね。",
+      "text": "チャンネル登録をして、次のお話も見てね。",
+      "keep": true,
+      "expression": "wink"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "また見てほしいのだ！",
+      "text": "また見てほしいのだ！",
+      "keep": true,
+      "expression": "happy",
+      "se": "outro_chime"
+    }
+  ]
+}

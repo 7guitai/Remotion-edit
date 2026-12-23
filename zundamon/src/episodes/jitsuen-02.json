@@ -1,0 +1,355 @@
+{
+  "voice": {
+    "speed": 1.15,
+    "pre": 0.03,
+    "post": 0.05
+  },
+  "sounds": {
+    "impact_soft": {
+      "file": "se/impact_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/question1.mp3",
+      "title": "クイズ出題1"
+    },
+    "slide_in": {
+      "file": "se/slide_in.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision34.mp3",
+      "title": "決定ボタンを押す34"
+    },
+    "chime_up": {
+      "file": "se/chime_up.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/correct2.mp3",
+      "title": "クイズ正解2"
+    },
+    "alert_soft": {
+      "file": "se/alert_soft.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/warning1.mp3",
+      "title": "警告音1"
+    },
+    "outro_chime": {
+      "file": "se/outro_chime.mp3",
+      "url": "https://soundeffect-lab.info/sound/button/mp3/decision24.mp3",
+      "title": "決定ボタンを押す24"
+    },
+    "drum_roll1": {
+      "file": "se/drum-roll1.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/drum-roll1.mp3",
+      "title": "ドラムロール1"
+    },
+    "pa1": {
+      "file": "se/pa1.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/pa1.mp3",
+      "title": "パッ1"
+    },
+    "sceneswitch1": {
+      "file": "se/sceneswitch1.mp3",
+      "url": "https://soundeffect-lab.info/sound/anime/mp3/sceneswitch1.mp3",
+      "title": "場面転換1"
+    }
+  },
+  "soundCredit": {
+    "name": "効果音ラボ",
+    "page": "https://soundeffect-lab.info/"
+  },
+  "character": {
+    "name": "ずんだもん",
+    "credit": "坂本アヒル「ずんだもん立ち絵素材」",
+    "page": "https://twitter.com/sakamoto_ahr",
+    "howto": "坂本アヒル「ずんだもん立ち絵素材」の PSD をダウンロードして python3 scripts/build_character.py <PSD> を実行",
+    "spriteHeight": 720,
+    "images": {
+      "normal": {
+        "file": "characters/zundamon-ahiru/normal.png",
+        "talk": "characters/zundamon-ahiru/normal_talk.png"
+      },
+      "question": {
+        "file": "characters/zundamon-ahiru/question.png",
+        "talk": "characters/zundamon-ahiru/question_talk.png"
+      },
+      "happy": {
+        "file": "characters/zundamon-ahiru/happy.png",
+        "talk": "characters/zundamon-ahiru/happy_talk.png"
+      },
+      "alert": {
+        "file": "characters/zundamon-ahiru/alert.png",
+        "talk": "characters/zundamon-ahiru/alert_talk.png"
+      },
+      "wink": {
+        "file": "characters/zundamon-ahiru/wink.png",
+        "talk": "characters/zundamon-ahiru/wink_talk.png"
+      }
+    }
+  },
+  "speakers": {
+    "zundamon": {
+      "id": 3,
+      "name": "ずんだもん",
+      "color": "#3E8E41",
+      "side": "left",
+      "height": 400,
+      "images": {
+        "normal": {
+          "file": "characters/zundamon-ahiru/normal.png",
+          "talk": "characters/zundamon-ahiru/normal_talk.png"
+        },
+        "question": {
+          "file": "characters/zundamon-ahiru/question.png",
+          "talk": "characters/zundamon-ahiru/question_talk.png"
+        },
+        "happy": {
+          "file": "characters/zundamon-ahiru/happy.png",
+          "talk": "characters/zundamon-ahiru/happy_talk.png"
+        },
+        "alert": {
+          "file": "characters/zundamon-ahiru/alert.png",
+          "talk": "characters/zundamon-ahiru/alert_talk.png"
+        },
+        "wink": {
+          "file": "characters/zundamon-ahiru/wink.png",
+          "talk": "characters/zundamon-ahiru/wink_talk.png"
+        }
+      }
+    },
+    "metan": {
+      "id": 2,
+      "name": "四国めたん",
+      "color": "#C2185B",
+      "side": "right",
+      "height": 420,
+      "images": {
+        "normal": {
+          "file": "characters/metan-ahiru/normal.png",
+          "talk": "characters/metan-ahiru/normal_talk.png"
+        },
+        "question": {
+          "file": "characters/metan-ahiru/think.png",
+          "talk": "characters/metan-ahiru/think_talk.png"
+        },
+        "think": {
+          "file": "characters/metan-ahiru/think.png",
+          "talk": "characters/metan-ahiru/think_talk.png"
+        },
+        "happy": {
+          "file": "characters/metan-ahiru/happy.png",
+          "talk": "characters/metan-ahiru/happy_talk.png"
+        },
+        "wink": {
+          "file": "characters/metan-ahiru/happy.png",
+          "talk": "characters/metan-ahiru/happy_talk.png"
+        },
+        "alert": {
+          "file": "characters/metan-ahiru/normal.png",
+          "talk": "characters/metan-ahiru/normal_talk.png"
+        }
+      }
+    }
+  },
+  "bgm": {
+    "file": "pugtoosanpo.mp3",
+    "title": "パグとお散歩",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_pugtoosanpo.html",
+    "url": "https://amachamusic.chagasi.com/mp3/pugtoosanpo.mp3"
+  },
+  "bgmVolume": 0.09,
+  "look": {
+    "layout": "deck",
+    "label": "ずんだもんのAIノート"
+  },
+  "readings": {
+    "ChatGPT": "チャットジーピーティー",
+    "AI": "エーアイ"
+  },
+  "sources": [
+    {
+      "label": "OpenAI API リファレンス（temperature）",
+      "url": "https://developers.openai.com/api/reference/resources/chat"
+    }
+  ],
+  "hashtags": [
+    "ずんだもん",
+    "ChatGPT",
+    "AI",
+    "生成AI",
+    "Shorts"
+  ],
+  "id": "jitsuen-02",
+  "format": "short",
+  "title": "ChatGPTに条件をつけて3回聞いたら、答えはそろう？【ずんだもん】",
+  "pr": false,
+  "headline": "条件をつけて3回聞いたら\n答えは【そろう？】",
+  "illustrations": {},
+  "slides": [
+    {
+      "speaker": "zundamon",
+      "speech": "条件をつけて3回聞いたら、答えがそろってきたのだ！",
+      "text": "条件をつけて3回聞いたら、答えがそろってきたのだ！",
+      "type": "shots",
+      "title": "条件をつけて3回聞いたら…",
+      "items": [
+        {
+          "image": "capture/shot_e.png",
+          "head": "1回目",
+          "big": "きな"
+        },
+        {
+          "image": "capture/shot_f.png",
+          "head": "2回目",
+          "big": "もち",
+          "tone": "sub"
+        },
+        {
+          "image": "capture/shot_g.png",
+          "head": "3回目",
+          "big": "きな"
+        }
+      ],
+      "reveal": 3,
+      "expression": "alert",
+      "se": "impact_soft"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "前回バラバラだった猫の名前。今度は、条件と形をつけて聞くのだ。",
+      "text": "前回バラバラだった猫の名前。今度は、条件と形をつけて聞くのだ。",
+      "type": "screen",
+      "title": "1回目",
+      "still": "capture/demo_e_final.png",
+      "url": "chatgpt.com",
+      "video": "capture/demo_e.mp4",
+      "videoDur": 21.1,
+      "aspect": 1.15,
+      "at": 5.0,
+      "focus": [
+        0.38,
+        0.4,
+        0.42,
+        0.17
+      ],
+      "expression": "question"
+    },
+    {
+      "speaker": "metan",
+      "speech": "ひらがな2文字、食べ物が由来、理由は15字以内、1行だけ、ね。",
+      "text": "ひらがな2文字、食べ物が由来、理由は15字以内、1行だけ、ね。",
+      "keep": true,
+      "at": 10.6,
+      "focus": [
+        0.48,
+        0.06,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "speaker": "metan",
+      "speech": "1回目の答えは、きな。きなこが由来ね。",
+      "text": "1回目の答えは、きな。きなこが由来ね。",
+      "keep": true,
+      "at": 14.6,
+      "focus": [
+        0.325,
+        0.17,
+        0.22,
+        0.17
+      ],
+      "marks": [
+        {
+          "r": [
+            0.333,
+            0.245,
+            0.15,
+            0.042
+          ],
+          "label": "きな"
+        }
+      ],
+      "markDelay": 0.3
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "同じ文面で、2回目…もち！ちがうのだ！",
+      "text": "同じ文面で、2回目…もち！ちがうのだ！",
+      "type": "screen",
+      "title": "2回目",
+      "still": "capture/demo_f_final.png",
+      "url": "chatgpt.com",
+      "video": "capture/demo_f.mp4",
+      "videoDur": 21.1,
+      "aspect": 1.15,
+      "at": 13.4,
+      "focus": [
+        0.325,
+        0.17,
+        0.22,
+        0.17
+      ],
+      "marks": [
+        {
+          "r": [
+            0.333,
+            0.245,
+            0.13,
+            0.042
+          ],
+          "label": "もち"
+        }
+      ],
+      "markDelay": 1.4,
+      "expression": "alert"
+    },
+    {
+      "speaker": "metan",
+      "speech": "3回目は…また、きな！理由はちがうけど、名前は同じね。",
+      "text": "3回目は…また、きな！理由はちがうけど、名前は同じね。",
+      "type": "screen",
+      "title": "3回目",
+      "still": "capture/demo_g_final.png",
+      "url": "chatgpt.com",
+      "video": "capture/demo_g.mp4",
+      "videoDur": 21.1,
+      "aspect": 1.15,
+      "at": 14.2,
+      "focus": [
+        0.325,
+        0.17,
+        0.22,
+        0.17
+      ],
+      "marks": [
+        {
+          "r": [
+            0.333,
+            0.245,
+            0.125,
+            0.042
+          ],
+          "label": "きな"
+        }
+      ],
+      "markDelay": 0.4,
+      "expression": "happy"
+    },
+    {
+      "speaker": "zundamon",
+      "speech": "3回中2回は、きな。全部バラバラだった前回より、ぐっとそろったのだ！",
+      "text": "3回中2回は、きな。全部バラバラだった前回より、ぐっとそろったのだ！",
+      "type": "statement",
+      "title": "結果",
+      "big": "3回中【2回】\nそろった",
+      "sub": "前回は3回とも別の名前",
+      "se": "chime_up",
+      "expression": "happy"
+    },
+    {
+      "speaker": "metan",
+      "speech": "でも、完全には同じにならないわ。条件は、くじ引きの箱を小さくするだけ。大事な答えは、何回か聞いて確かめてね。",
+      "text": "でも、完全には同じにならないわ。条件は、くじ引きの箱を小さくするだけ。大事な答えは、何回か聞いて確かめてね。",
+      "type": "statement",
+      "title": "コツ",
+      "big": "条件で\n【くじの箱を小さく】",
+      "sub": "それでも完全には同じにならない",
+      "se": "outro_chime"
+    }
+  ],
+  "description": "前回、ChatGPTに「猫の名前を1つだけ考えて」と3回聞いたら全部ちがう答えでした。今回は「ひらがな2文字・食べ物が由来・理由15字以内・1行だけ」と条件と形をつけて、同じ文面で3回聞いてみました。結果は「きな」「もち」「きな」。3回中2回そろいましたが、完全には同じになりません。大事な答えは何回か聞いて確かめるのがおすすめなのだ。\n\n画面はログインなしのChatGPTで実際に操作して録画したものです（2026年12月12日）。前回：https://youtube.com/shorts/E_5TLxsmBOE"
+}

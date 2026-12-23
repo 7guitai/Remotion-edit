@@ -1,0 +1,25 @@
+{
+  "name": "explainer-channel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "参考動画型の解説動画（図＋ミニキャラ＋極太字幕）を台本JSONから作る",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.529",
+    "@remotion/media-utils": "4.0.529",
+    "@remotion/noise": "4.0.529",
+    "@remotion/shapes": "4.0.529",
+    "@remotion/paths": "4.0.529",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.529"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "bgm": {
+    "file": "simplestyle.mp3",
+    "title": "シンプルスタイル",
+    "credit": "甘茶の音楽工房",
+    "page": "https://amachamusic.chagasi.com/music_simplestyle.html",
+    "url": "https://amachamusic.chagasi.com/mp3/simplestyle.mp3"
+  },
+  "id": "ai-tanomikata-5",
+  "title": "【保存版】AIへの頼み方 Lv.1→Lv.3｜メール・要約・献立・旅行・調べもの 毎日使える5つの場面【ずんだもんのAIノート】",
+  "pr": false,
+  "description": "AI（ChatGPT・Gemini・Claudeなど）に頼んだのにピンとこない…そんなときは「頼み方」を変えるだけで答えが大きく変わるのだ。\nメール返信・長文の要約・毎日の献立・旅行の計画・調べものの5つの場面で、頼み方をLv.1→Lv.3で比べて、どの場面でも使える3つのコツ（役割・条件・形）と注意点をまとめたのだ。",
+  "hashtags": [
+    "AI活用",
+    "ChatGPT",
+    "Gemini",
+    "プロンプト",
+    "ずんだもん"
+  ],
+  "readings": {
+    "AI": "エーアイ",
+    "Lv.1": "レベルワン",
+    "Lv.2": "レベルツー",
+    "Lv.3": "レベルスリー",
+    "Lv.": "レベル",
+    "〇〇": "なになに"
+  },
+  "illustrations": {
+    "pc_smartphone_battery_juuden.png": {
+      "emoji": "🔌",
+      "irasutoya": "通信機器の充電のイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQXrmcco8Ig-u_g33P_XmUsW0ssxmlZ7F63Axd9a6GL4jlNv8ebZ7MDrfx7cWOdPcrB0t0yLio0JPa2f3eKv-F_gsmb8hD-uTBKPycZB-8oGW1Tm7wUyZ4iQQTHwOyWMd6D8M9FF5YBEH8/s800/pc_smartphone_battery_juuden.png"
+    },
+    "battery_juudenki.png": {
+      "emoji": "🔋",
+      "irasutoya": "充電器のイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6sz5uWJM7iREhGyvTFwIVc_HfPr255Ggp-V3TWOGVFGm4IwDYCPwsyM8ZvNvylg6SeoFBxFLmaWVy0Nkw9tuCG1aIr1mm0H7uiW-xy3r0mrqE4lLDUG2fqeME3bG3vgNDgtTGS1cKnhI/s800/battery_juudenki.png"
+    },
+    "study_daigakusei_woman.png": {
+      "emoji": "👩‍🎓",
+      "irasutoya": "勉強をしている人のイラスト（女性）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGrR46yFXe4Czs6smGcJhVInuQa6Ktz34kVUoxG89wjh8zikCJBiYdf0b7Vz3pQwseIaSNX3y-LkGMAsrZkSTbpwx3gMC3xBExk8_JHZrwqFjexVH0EjkVMLeaDmzJncRUyZJVw6FEuAE/s800/study_daigakusei_woman.png"
+    },
+    "computer_laptop.png": {
+      "emoji": "💻",
+      "irasutoya": "ノートパソコンのイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1njivV-RMRSlV6fL2dVGG9cj39Gy7ZUbIZ0Jk4qzfLno2x-gd6QpCbjD9vG0dqxt_KeOsT0YEzhHJfkZMVXN4BBOzkfaBWLLXiCAkrKGdQusT1aJ3JjRV7jj5EZzeKRWOxz8d9Y5u7soN/s800/computer_laptop.png"
+    },
+    "setsumeisyo_man.png": {
+      "emoji": "📖",
+      "irasutoya": "説明書を読む人のイラスト（男性）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmcwF7Ohb78tu5ximB70V8xEdUMR0jl748ctk4_Z_IbGoAHDObaZltGr9pk-jn0ilmepSRNRtSbpJDhKU-cMZh7BUQf5iTN787zAhVR6XpFpx-Yle5P0rQXormNefqhCHlY0z7J06Aqk-h/s800/setsumeisyo_man.png"
+    },
+    "computer_adapter.png": {
+      "emoji": "🔌",
+      "irasutoya": "ACアダプターのイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghk7xHzGrOuwPwQ2s8luNuCfJChbTNnmjutgEUSIa8-dSwHlp5E0UpLVuii5LpH0lcFwYf5WkCPgB4UcmhhgVXVqgJCGhgsDss8mF8bgBxM11nUHie8wdctv47ZYlqyuQACsmaRMgbihDL/s800/computer_adapter.png"
+    },
+    "smartphone_battery_off.png": {
+      "emoji": "🪫",
+      "irasutoya": "スマートフォンのバッテリー切れのイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHbWDZ0MTbqQJ5lHiWWOl9jz-nT9YXLAmx95f13dMnwxbuVTqZivtKolFku-vYCM3ns6DoyXpzj6VQ1ZQIULEtajUowZTM3IrAQkqF1b0uYH-zk3lpA-oUlKLMQnbBj8qV3tAH5KBuXxU/s800/smartphone_battery_off.png"
+    },
+    "computer_side_woman.png": {
+      "emoji": "💻",
+      "irasutoya": "ノートパソコンを使う女性のイラスト（横向き）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7ftiMRFiSRnixXKFmI1ZtM5QuwTFSiQgyoVsgsaSW_iIUj4jNZnRVPwVH9xJHYJKeO4GrdR8srhO_dRibfaWOJiRT77-X5-cntOLCjE1-PhbkEFLBQHFaEdFFikfpf-XWyZ_C_SFs4ueg/s800/computer_side_woman.png"
+    },
+    "travel_nidukuri.png": {
+      "emoji": "🧳",
+      "irasutoya": "旅行の荷物をまとめている人のイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhh1c-7Yh59kggFHG4fIyVeVY5pbKX0NqRTq7m8xLSFUFMPtQ4yJ3ocZ0I1vRXve0bkGdl6XMwvBvyt2eobCv5PlQanoOE0XKlzMXio5wloefp8RmcbSWEtiONK744XiAQCwCeK8w3-ZPTv/s800/travel_nidukuri.png"
+    },
+    "omoi_businessman.png": {
+      "emoji": "🏋️",
+      "irasutoya": "重いものに苦しむ人のイラスト（会社員）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVKqteoz8DdPaYroVtVnaF785Py2SC-j-icbSTXmol62Sx0r0p3zJMRoUtFvVhtNo2szXmEfm5y_q5-GwF2G9iBvh89TcKQJ8jaskO3GLxZT785r4T7HCeu9bUkCdzFeyj8yyJLzVWVJw-/s800/omoi_businessman.png"
+    },
+    "computer_usb_cable.png": {
+      "emoji": "🔗",
+      "irasutoya": "USBケーブルのイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiNhX8u9OGtba2qlfvJItXgleFzhFzre792kf2JJvT5FOpWEY4WjUUs-LPSj9vslzId9ymmBx4jX68bUKRba92xWgfoOutxQ1IYi_l-h76FmCzgtvuPPm5I-fJq0Cdw1VxWZ9_vpZp8fM/s800/computer_usb_cable.png"
+    },
+    "pose_yubisashi_kakunin_businessman.png": {
+      "emoji": "☝️",
+      "irasutoya": "指差し確認のイラスト（男性会社員）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkuojhQBvDrJQ-dtRpcYL62XnAwejiJsRNm6hslX7kQshO2zNSbGLmPVqBgH4jt1Nr7-146e_WjaLP9zqP6lD6R_TZt7av5jVHNqKgzmrfZs2_EDEWKugqhpmmV7A3UbyHQ2Us0eyJwKKn/s800/pose_yubisashi_kakunin_businessman.png"
+    },
+    "kangaeruhito.png": {
+      "emoji": "🤔",
+      "irasutoya": "考える人のイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcuypX2JbyiD4JVxLKSb-wEau7GHS1WjK4ITmIk2QYGzwwRhYGidjl1FWbb6OeBRYS2bJEQEDxjnMvsGuB895DBHn9bb_2L5BfBTnNRkkO2TTWu94h7TAHYt38pX2pwnBRfg9Npy9EUySq/s800/kangaeruhito.png"
+    },
+    "pop_osusume.png": {
+      "emoji": "👍",
+      "irasutoya": "「おすすめ」のPOPイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYRi79Cz6UuGP35v92FGY1jbn4P84R8GDct3zWspSs07rJjmAiFUDidYEKnWgIB66_UHP6v8jATdbzXOgBC4wRKOuitB2vnjTUTqUH4fhJieJZFVbaCVjO2hmdYTbEc9TSFAT-WfvhT651/s800/pop_osusume.png"
+    },
+    "banner_yokuaru_goshitsumon.png": {
+      "emoji": "❓",
+      "irasutoya": "「よくあるご質問」のイラスト文字・バナー",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2Rh8SnC_j42AYcHkoTgqfz67vfy-s9Z9Ukxmu4eT311w-6W7Aq4XVR-5zK9s7hPd7R8ayBypO7KiOVELmuelKjD8izKGDjOEikDika3SwAWoR67pu5BHdaTzsLRApUBSD0bI7FLoRDJP0/s800/banner_yokuaru_goshitsumon.png"
+    },
+    "mark_chuui.png": {
+      "emoji": "⚠️",
+      "irasutoya": "注意のマーク",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzMqkpQ7vLUKvumbm6AFwTLQiCe7tlDb2Q0MAiISLsesZHnhj0kbRjB4U3se3UrDIHfIy0hlahyphenhyphenQu-V2tOR2LcV_lX7U8P5a8jtqPYv3Ah4L-JoYi8PhoaoehumGIdp2vrsX0rRyhXqwA/s800/mark_chuui.png"
+    },
+    "smartphone_juuden.png": {
+      "emoji": "📱",
+      "irasutoya": "スマートフォンの充電のイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZjl_Jtcuz9MaDSgyJFr_51IzNEabMFnJ48uoDVx7IPuejhTNl9Y7qJOdM0B4dkIV6xSqYvkpVXVN9Smwz9Z_n4Y8ZxZfFlsFLxVhVS2eF-ZYlThp-EHrAuuE7P-zLJ4lQDKIDkiJnMFA/s800/smartphone_juuden.png"
+    },
+    "tv_video_hensyu_hard.png": {
+      "emoji": "🎬",
+      "irasutoya": "徹夜で動画編集をする人のイラスト",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTKjaWyNcCBxDob86li6Wfi3Or6quzA0jON9_kHhqbP5oe9fLVj2rbjB95IPXAE14q4WlGNdJv4to8kus8BqI3LzGZoIyy6Js19imyRG6F91P8DdYy6mEJ55Fra7YIqKGV6UhhyphenhyphenkVVdrE/s800/tv_video_hensyu_hard.png"
+    },
+    "computer_nekorogaru_woman.png": {
+      "emoji": "💻",
+      "irasutoya": "寝転がってノートパソコンを使っている人のイラスト（女性）",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuefGut6GuBqrFFDc0aRI5suY8U0zImQz2P8908EIvFLvfK8kNacuaCzxK8KpKMiYcMeLvaXYunYX9ZaYFTTyPbIK5K_BAvIoO-LrKQul2OiI3wVia4zICjIKnwp6BvLBdHZ7Zo27k91p5/s800/computer_nekorogaru_woman.png"
+    }
+  },
+  "slides": [
+    {
+      "text": "AIに頼んだのに、ピンとこない答えが返ってきた…\nそんな経験はないのだ？",
+      "image": "kangaeruhito.png",
+      "chapter": "はじめに"
+    },
+    {
+      "text": "それ、AIが悪いんじゃなくて\n「頼み方」で損しているかもしれないのだ。",
+      "image": "computer_side_woman.png"
+    },
+    {
+      "text": "今日は毎日使える5つの場面で、\n頼み方をLv.1→Lv.3で比べていくのだ！",
+      "image": "pop_osusume.png",
+      "speech": "今日は、毎日使える5つの場面で、頼み方をLv.1からLv.3まで比べていくのだ！"
+    },
+    {
+      "type": "points",
+      "text": "先に、どの場面でも使える3つのコツなのだ！",
+      "items": [
+        {
+          "label": "役割",
+          "body": "「あなたは〇〇です」と立場を決める"
+        },
+        {
+          "label": "条件",
+          "body": "人数・長さ・相手・締め切りを書く"
+        },
+        {
+          "label": "形",
+          "body": "表・箇条書き・3案など出し方を指定"
+        }
+      ],
+      "speech": "先に、どの場面でも使える3つのコツなのだ。役割を決める、条件を書く、出してほしい形を指定する。この3つなのだ。",
+      "chapter": "3つのコツ"
+    },
+    {
+      "text": "Lv.1はひとことだけ、Lv.2は条件を足す、\nLv.3は形まで指定する。この順で見ていくのだ。",
+      "image": "setsumeisyo_man.png",
+      "speech": "Lv.1はひとことだけ、Lv.2は条件を足す、Lv.3は形まで指定する。この順番で見ていくのだ。"
+    },
+    {
+      "type": "table",
+      "text": "場面1：メールの返信",
+      "columns": [
+        "レベル",
+        "頼み方",
+        "返ってくる答え"
+      ],
+      "rows": [
+        [
+          "Lv.1",
+          "「返信書いて」",
+          "丁寧だけど長くて固い"
+        ],
+        [
+          "Lv.2",
+          "相手は取引先・日程を断る・3行で",
+          "すぐ送れる短い返信"
+        ],
+        [
+          "Lv.3",
+          "＋代わりの日程を2つ・件名も",
+          "そのまま送れる完成形"
+        ]
+      ],
+      "speech": "1つ目はメールの返信なのだ。返信書いて、だけだと、丁寧だけど長くて固い文になりがち。相手は取引先、日程を断る、3行で、と条件を足すと、すぐ送れる短い返信になるのだ。さらに代わりの日程を2つと件名もつけて、と頼めば、そのまま送れる完成形なのだ。",
+      "chapter": "場面1 メール返信"
+    },
+    {
+      "text": "ポイントは「相手」と「目的」を書くこと。\n断るのか、お願いするのかで文面は全然違うのだ。",
+      "image": "pose_yubisashi_kakunin_businessman.png",
+      "speech": "ポイントは、相手と目的を書くこと。断るのか、お願いするのかで、文面は全然違うのだ。"
+    },
+    {
+      "type": "table",
+      "text": "場面2：長い文章の要約",
+      "columns": [
+        "レベル",
+        "頼み方",
+        "返ってくる答え"
+      ],
+      "rows": [
+        [
+          "Lv.1",
+          "「要約して」",
+          "長さも視点もバラバラ"
+        ],
+        [
+          "Lv.2",
+          "忙しい上司向けに・3行で",
+          "読む人に合った要約"
+        ],
+        [
+          "Lv.3",
+          "＋結論→理由→次にやること の順で",
+          "会議でそのまま使えるメモ"
+        ]
+      ],
+      "speech": "2つ目は長い文章の要約なのだ。要約して、だけだと、長さも視点もバラバラ。忙しい上司向けに3行で、と読む人と長さを決めると、ぐっと読みやすくなるのだ。さらに、結論、理由、次にやること、の順で、と形を決めれば、会議でそのまま使えるメモになるのだ。",
+      "chapter": "場面2 要約"
+    },
+    {
+      "text": "要約は「誰が読むか」で正解が変わるのだ。\n読む人を書くだけで、ムダな情報が減るのだ。",
+      "image": "study_daigakusei_woman.png",
+      "speech": "要約は、誰が読むかで正解が変わるのだ。読む人を書くだけで、ムダな情報が減るのだ。"
+    },
+    {
+      "type": "table",
+      "text": "場面3：毎日の献立",
+      "columns": [
+        "レベル",
+        "頼み方",
+        "返ってくる答え"
+      ],
+      "rows": [
+        [
+          "Lv.1",
+          "「夕飯考えて」",
+          "定番料理・材料がない"
+        ],
+        [
+          "Lv.2",
+          "2人分・30分・冷蔵庫の食材",
+          "今ある食材で作れる案"
+        ],
+        [
+          "Lv.3",
+          "＋平日5日分を表で・買い物リスト",
+          "1週間の段取りまで完成"
+        ]
+      ],
+      "speech": "3つ目は毎日の献立なのだ。夕飯考えて、だけだと、家にない材料を使う定番料理が出てくるのだ。2人分、30分以内、冷蔵庫の中身を書けば、今ある食材で作れる案になるのだ。平日5日分を表にして、買い物リストもつけて、と頼めば、1週間の段取りまで完成なのだ。",
+      "chapter": "場面3 献立"
+    },
+    {
+      "text": "ただし、アレルギーの食材や加熱の具合は\nAIまかせにせず、自分で確認するのだ。",
+      "image": "mark_chuui.png",
+      "speech": "ただし、アレルギーの食材や、加熱の具合は、AIまかせにせず自分で確認するのだ。"
+    },
+    {
+      "type": "table",
+      "text": "場面4：旅行の計画",
+      "columns": [
+        "レベル",
+        "頼み方",
+        "返ってくる答え"
+      ],
+      "rows": [
+        [
+          "Lv.1",
+          "「京都の観光プラン」",
+          "有名な場所の詰め込み"
+        ],
+        [
+          "Lv.2",
+          "1泊2日・電車移動・人混みが苦手",
+          "自分に合ったゆったりプラン"
+        ],
+        [
+          "Lv.3",
+          "＋時間ごとの表・雨の日の代わり案",
+          "当日迷わない行程表"
+        ]
+      ],
+      "speech": "4つ目は旅行の計画なのだ。京都の観光プラン、だけだと、有名な場所を詰め込んだ忙しいプランになりがち。1泊2日、電車移動、人混みが苦手、と条件を書けば、自分に合ったプランになるのだ。時間ごとの表にして、雨の日の代わり案もつけて、と頼めば、当日迷わない行程表になるのだ。",
+      "chapter": "場面4 旅行の計画"
+    },
+    {
+      "text": "営業時間や料金は変わることがあるのだ。\n最後は公式サイトで確かめるのだ。",
+      "image": "travel_nidukuri.png",
+      "speech": "営業時間や料金は変わることがあるのだ。最後は公式サイトで確かめるのだ。"
+    },
+    {
+      "type": "table",
+      "text": "場面5：調べもの",
+      "columns": [
+        "レベル",
+        "頼み方",
+        "返ってくる答え"
+      ],
+      "rows": [
+        [
+          "Lv.1",
+          "「〇〇について教えて」",
+          "それっぽいけど根拠が不明"
+        ],
+        [
+          "Lv.2",
+          "中学生にも分かるように・要点3つ",
+          "分かりやすい説明"
+        ],
+        [
+          "Lv.3",
+          "＋確かな点と不確かな点を分けて",
+          "どこを確認すべきか分かる"
+        ]
+      ],
+      "speech": "5つ目は調べものなのだ。教えて、だけだと、それっぽいけど根拠が分からない答えになることがあるのだ。中学生にも分かるように要点3つで、と頼めば分かりやすくなるのだ。さらに、確かな点と不確かな点を分けて、と頼めば、どこを自分で確認すべきかが分かるのだ。",
+      "chapter": "場面5 調べもの"
+    },
+    {
+      "text": "AIは、もっともらしいウソをつくことがあるのだ。\n大事な数字や日付は、元の資料で確かめるのだ。",
+      "image": "medical_doctor_stop.png",
+      "speech": "エーアイは、もっともらしいウソをつくことがあるのだ。大事な数字や日付は、元の資料で確かめるのだ。"
+    },
+    {
+      "type": "points",
+      "text": "AIを使うときの注意点なのだ",
+      "items": [
+        {
+          "label": "個人情報",
+          "body": "名前・住所・社外秘はそのまま入れない"
+        },
+        {
+          "label": "最終確認",
+          "body": "送る前・決める前に自分の目で見る"
+        },
+        {
+          "label": "やり直し",
+          "body": "イマイチなら条件を足して聞き直す"
+        }
+      ],
+      "speech": "最後に注意点なのだ。名前や住所、会社の秘密はそのまま入れない。送る前、決める前には自分の目で確認する。イマイチなら、条件を足して聞き直せばいいのだ。",
+      "chapter": "注意点"
+    },
+    {
+      "text": "1回で完璧を狙わなくて大丈夫なのだ。\n会話しながら育てるのが、AIと上手に付き合うコツなのだ。",
+      "image": "computer_nekorogaru_woman.png",
+      "speech": "1回で完璧を狙わなくて大丈夫なのだ。会話しながら育てるのが、エーアイと上手に付き合うコツなのだ。"
+    },
+    {
+      "type": "points",
+      "text": "今日のまとめなのだ！",
+      "items": [
+        {
+          "label": "Lv.1",
+          "body": "ひとことだと、ありがちな答え"
+        },
+        {
+          "label": "Lv.2",
+          "body": "相手・長さ・条件を書く"
+        },
+        {
+          "label": "Lv.3",
+          "body": "表・順番など「形」まで指定する"
+        }
+      ],
+      "speech": "今日のまとめなのだ。ひとことだけだと、ありがちな答え。相手や長さなどの条件を書くと、自分向けの答え。表や順番など、形まで指定すると、そのまま使える答えになるのだ。",
+      "chapter": "まとめ"
+    },
+    {
+      "text": "どの場面を試してみたいか、コメントで教えてなのだ！\nチャンネル登録もしてくれると嬉しいのだ！",
+      "image": "pop_osusume.png",
+      "speech": "どの場面を試してみたいか、コメントで教えてなのだ！チャンネル登録もしてくれると嬉しいのだ！"
+    }
+  ]
+}
