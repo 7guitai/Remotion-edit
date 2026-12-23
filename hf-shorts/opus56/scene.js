@@ -90,4 +90,22 @@ function recap(t) {
   });
   if (t > p(14, 1)) note("数字はAnthropicの発表値（2026年12月）");
 }
-const CUTS = [[0, hook, COLD], [p(2, 0) - 0.05, name, HOT], [p(2, 2) - 0.05, made, COLD], [s(3), versus, COLD], [s(4), puzzle55, COLD], [s(5), puzzle56, COLD], [s(6), bridge, COLD], [p(6, 1) + 0.25, code, COLD], [s(8), price, COLD], [p(9, 1) - 0.02, medium, COLD], [s(10), all1, COLD], [s(11) + 0.6, lose, COLD], [s(12), detour, COLD], [s(13), brake, HOT], [s(14), recap, COLD]];
+// 15: 次に見たくなる疑問。答えは同じチャンネルの「温度0」の回
+function why(t) {
+  rise("同じ質問", W / 2, 560, 226, INK, t, s(15) + 0.1, { align: "center" }); if (t > p(15, 2) - 0.2) box(M, 690, FULL * ease(t, p(15, 2) - 0.2, 0.5), 4, INK);
+  rise("違う答え", W / 2, 960, 226, HEAT, t, p(15, 2) + 0.02, { align: "center" });
+}
+// 16: 登録ボタンが押される
+const PRESS = () => p(16, 3) + 0.62;
+function join(t) {
+  const a = s(16), b = p(16, 1), at = PRESS(), done = t >= at + 0.06;
+  if (t < b) { rise("答えは", W / 2, 560, 190, WHITE, t, a + 0.1, { align: "center" }); rise("ここに。", W / 2, 860, 256, WHITE, t, a + 0.5, { align: "center" }); return; }
+  rise("AIの中身を", W / 2, 440, 172, WHITE, t, b, { align: "center" }); rise("数字で見る", W / 2, 660, 172, WHITE, t, b + 0.3, { align: "center" });
+  const c = p(16, 3) - 0.1, k = ease(t, c, 0.45); if (t < c) return;
+  const z = (0.7 + 0.3 * k) * (1 - 0.07 * Math.sin(Math.PI * clamp((t - at + 0.1) / 0.28))), w = 800, h = 220;
+  g.save(); g.globalAlpha = clamp((t - c) / 0.1); g.translate(W / 2, 930); g.scale(z, z); g.fillStyle = done ? INK : WHITE; g.beginPath(); g.roundRect(-w / 2, -h / 2, w, h, h / 2); g.fill();
+  T(done ? "登録済み" : "チャンネル登録", 0, 36, 100, done ? WHITE : HEAT, { align: "center" }); g.restore();
+  const m = move(t, c + 0.15, 0.5), dn = 14 * Math.sin(Math.PI * clamp((t - at + 0.1) / 0.28)), x = 1130 - 330 * m, y = 1230 - 260 * m + dn; // カーソル
+  g.save(); g.translate(x, y); g.scale(5, 5); g.beginPath(); [[0, 0], [0, 24], [6, 19], [10, 28], [14, 26], [10, 17], [18, 17]].forEach((q, i) => (i ? g.lineTo(...q) : g.moveTo(...q))); g.closePath(); g.lineJoin = "round"; g.lineWidth = 3; g.strokeStyle = WHITE; g.stroke(); g.fillStyle = INK; g.fill(); g.restore();
+}
+const CUTS = [[0, hook, COLD], [p(2, 0) - 0.05, name, HOT], [p(2, 2) - 0.05, made, COLD], [s(3), versus, COLD], [s(4), puzzle55, COLD], [s(5), puzzle56, COLD], [s(6), bridge, COLD], [p(6, 1) + 0.25, code, COLD], [s(8), price, COLD], [p(9, 1) - 0.02, medium, COLD], [s(10), all1, COLD], [s(11) + 0.6, lose, COLD], [s(12), detour, COLD], [s(13), brake, HOT], [s(14), recap, COLD], [s(15), why, COLD], [s(16), join, HOT]];
