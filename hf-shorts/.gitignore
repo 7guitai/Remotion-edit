@@ -1,0 +1,10 @@
+# 再配布できない素材（声・曲・効果音・引用映像）と、作り直せるもの
+node_modules/
+voice/
+build/
+out/
+clips/
+mix.wav
+bgm.mp3
+tools/se/
+tools/bgm/

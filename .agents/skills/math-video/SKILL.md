@@ -1,6 +1,6 @@
 ---
 name: math-video
-description: YouTube「直感が裏切る数学」のショート（どっち？型、AIニュースを数字で読む型）と、方眼紙の図解ロング（歴史・院試対策）を作るときに使う。「数学ショート作って」「数学チャンネルのロング」など。
+description: YouTube「直感が裏切る数学」のショート（どっち？型）と、方眼紙の図解ロング（歴史・院試対策）を作るときに使う。「数学ショート作って」「数学チャンネルのロング」など。AIの仕組みやAIの新モデルを解説するショートは ai-short を使う。
 ---
 # 直感が裏切る数学
 
@@ -14,11 +14,11 @@ description: YouTube「直感が裏切る数学」のショート（どっち？
 - 題名は15〜20字で、答えを言わない。「AとB、先に出るのはどっち？」の型。定理名を題名に付けない。
 - 答えが2つに割れる問題を選ぶ。直感が外れる理由を、図の動きで見せる。最後はもう1問出して終わり、答えは概要欄の下の方に書く。
 - 計算は必ずPythonの全列挙か乱数で確かめてから台本にする。
-- AIニュースを扱うときは公式の資料だけを使い、数字の画面を見せて計算してみせる。
+- AIの解説やニュースは、この型ではなく `.agents/skills/ai-short/SKILL.md` で作る。
 
 **手順**
 1. `bash .agents/prepare.sh math`、`bash .agents/upload.sh list math` でかぶりを見る。
-2. `src/math-shorts/20261211-v2-coin-race.json` と `CoinRace.tsx` を写して新しいidにする（ニュース型は `20261219-gemini-helium.json` と `GeminiHelium.tsx`）。`src/math-shorts/index.ts` に登録する。
+2. `src/math-shorts/20261211-v2-coin-race.json` と `CoinRace.tsx` を写して新しいidにする。`src/math-shorts/index.ts` に登録する。
    - `slides[].who` は `t`（先生）か `s`（生徒）。`text` が字幕、`speech` が読み。
 3. 声だけ先に作る: `bash chokotto/tools/voicevox.sh; python3 scripts/generate_voice.py <id> --engine voicevox`。声の長さで絵の時刻が決まる。
 4. 静止画で全場面を見る: `bash scripts/render_math_stills.sh <id> out/stills 30 200 400 …`。`out/stills/sheet.png` を目で見て、字の重なり、答えの先出し、右170px・下250pxの文字を直す。

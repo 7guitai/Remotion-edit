@@ -1,0 +1,28 @@
+同じ質問をしても、AIの答えは毎回変わります。ランダムさを決める「温度（temperature）」を0にしても、答えは揃いません。残る原因は、サーバーの混み具合でした。
+
+■ 出典
+Defeating Nondeterminism in LLM Inference（Horace He ほか、Thinking Machines Lab、2025年9月）
+https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/
+
+■ 動画の数字
+・1000回で80通り、102トークン目まで一致、992回と8回、修正後に1000回一致：Qwen3-235B-A22B-Instruct-2507、温度0、各1000トークン
+・26秒→42秒：Qwen3-8B、GPU1枚で1000件を処理した別の実験（通常のvLLM → 計算の順番を固定した改良版）
+・(0.1 + 1e20) - 1e20 = 0 は64ビット小数、58.99 と 58.989998 は32ビット小数で実際に計算した値
+
+■ 補足
+動画の「○個目の単語」は、正確にはトークン（AIが文章を扱う単位）です。実験は英語で行われ、「クイーンズ」「ニューヨーク市」は Queens / New York City の訳です。天気の確率は説明用の例です。
+足し算の順番の図は簡略化しています。「次の単語のスコア」の値は説明用の例です。バッチの影響を受けないように作られたサービスや、手元で同じ条件のまま動かす場合は、同じ答えになることもあります。
+
+■ 最後に流れた映像（AIがコードだけで描いたもの）
+出典：Anthropic「Introducing Claude Opus 5.6 and Claude Sonnet 5.6」
+https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+くわしい解説（12月25日19:00公開）
+https://youtube.com/shorts/I5wGF2SSvsk
+
+■ クレジット
+VOICEVOX:ずんだもん / VOICEVOX:四国めたん
+立ち絵：坂本アヒル
+BGM：碧い回路の夜明け／しんさんわーくす（OpenTracks）
+効果音：Mixkit
+
+#LLM #AI #Shorts

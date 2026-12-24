@@ -9,3 +9,6 @@ public/bgm/
 __pycache__/
 # 作り直せる読み上げ音声
 public/voice/
+
+# 立ち絵は再配布しない（素材リポジトリから入れる）
+public/characters/
