@@ -1,5 +1,5 @@
 /* Opus 5.6 の紹介。オレンジは、いつも 5.6 を指す。引用映像は tools/clips.sh で切り出す。 */
-const FULL = W - 2 * M, SHOT = "映像　Anthropic公式発表";
+const SHOT = "映像　Anthropic公式発表";
 // 0: 撮影に見える映像が、コードだけで描かれている
 function hook(t) {
   const at = p(0, 1) + 0.02, k = move(t, at, 0.5);
@@ -34,13 +34,6 @@ function bridge(t) {
   const a = s(6);
   footage("b55", t - a, 0, 216, W, 340); footage("b56", t - a, 0, 700, W, 340, 1, 0.35);
   T("5.5", M, 656, 104, INK); rise("5.6", M, 1140, 104, HEAT, t, a + 0.1); T(SHOT, W - M, 1132, 40, INK, { w: 700, align: "right" });
-}
-/** 横棒の比べ。rows = [名前, 値, 出る秒, 色] */
-function bars(t, rows, y0, step, h) {
-  rows.forEach(([n, v, at, c], i) => {
-    const y = y0 + i * step, k = move(t, at, 0.65); if (t < at) return;
-    T(n, M, y, 60, INK); T((v * k).toFixed(1) + "%", W - M, y + 6, 124, c, { align: "right" }); box(M, y + 40, FULL * (v / 75) * k, h, c);
-  });
 }
 function code(t) {
   bars(t, [["Opus 5.5", 47.3, s(7) + 0.35, MID], ["Opus 5.6", 57.6, p(7, 1) - 0.1, HEAT], ["GPT-6.3 Astra", 44.1, p(7, 2) - 0.05, INK]], 350, 280, 120);

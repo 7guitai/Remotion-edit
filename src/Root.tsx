@@ -9,7 +9,6 @@ import { NapierEThumb } from "./math-long/NapierEThumb";
 import { AiMathThumb } from "./math-long/AiMathThumb";
 import { calculateMetadata, FPS } from "./slides";
 import { Video } from "./Video";
-import { Ai95, AI95_FRAMES } from "./ai-shorts/ai95/Ai95";
 
 // src/episodes/*.json の1ファイル＝1本の動画（コンポジションIDはエピソードの id）
 export const RemotionRoot: React.FC = () => {
@@ -29,7 +28,6 @@ export const RemotionRoot: React.FC = () => {
           calculateMetadata={calculateMetadata}
         />
       ))}
-      <Composition id="ai95" component={Ai95} durationInFrames={AI95_FRAMES} fps={30} width={1080} height={1920} />
       {MATH_SHORTS.map((m) => (
         <Composition
           key={m.id}

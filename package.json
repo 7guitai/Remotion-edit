@@ -12,7 +12,6 @@
     "description": "python3 scripts/make_description.py"
   },
   "dependencies": {
-    "@fontsource/dela-gothic-one": "^5.3.1",
     "@remotion/cli": "4.0.529",
     "@remotion/fonts": "^4.0.529",
     "@remotion/media-utils": "^4.0.529",

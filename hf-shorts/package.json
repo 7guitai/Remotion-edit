@@ -1,0 +1,11 @@
+{
+  "name": "hf-shorts",
+  "private": true,
+  "description": "AI解説ショート（直感が裏切る数学）を HyperFrames で作る道具",
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/line-seed-jp": "5.3.3",
+    "gsap": "3.15.1",
+    "hyperframes": "0.10.65"
+  }
+}

@@ -6,7 +6,7 @@ const W = 1080, H = 1920, L = DATA.script.lines, TM = DATA.timing.lines, TOTAL =
 const ICE = "#DCE8EE", INK = "#0B1C2C", MID = "#8FA6B4", PALE = "#C3D4DD", HEAT = "#FF4316", WHITE = "#FFFFFF";
 const COLD = { bg: ICE, fg: INK }, HOT = { bg: HEAT, fg: WHITE };
 const SANS = '"LINE Seed JP"', MONO = '"IBM Plex Mono"';
-const M = 72; // 左右の余白
+const M = 72, FULL = W - 2 * M; // 左右の余白と、その内側の幅
 const s = (i) => TM[i].start, p = (i, j) => (j < 0 ? TM[i].start : TM[i].start + TM[i].pauses[j]);
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lin = (t, a, b, x = 0, y = 1) => x + (y - x) * clamp((t - a) / (b - a));
@@ -47,10 +47,17 @@ function footage(name, sec, x, y, w, h, z = 1, cy = 0.5) {
   g.drawImage(m, (m.width - sw) / 2, (m.height - sh) * cy, sw, sh, x, y, w, h);
 }
 
+/** 横棒の比べ。rows = [名前, 値, 出る秒, 色]。y0 は1本目の名前の高さ、step は間隔、h は棒の太さ、max は棒が画面の幅いっぱいになる値、unit は単位 */
+function bars(t, rows, y0, step, h, max = 75, unit = "%", digits = 1) {
+  rows.forEach(([n, v, at, c], i) => {
+    const y = y0 + i * step, k = move(t, at, 0.65); if (t < at) return;
+    T(n, M, y, 60, INK); T((v * k).toFixed(digits) + unit, W - M, y + 6, 124, c, { align: "right" }); box(M, y + 40, FULL * (v / max) * k, h, c);
+  });
+}
 /** 締めの場面。a から2行の誘い、b から見出し、btn で登録ボタンが出て押される */
 function subscribe(t, a, b, btn, l1, l2) {
   const at = btn + 0.62, done = t >= at + 0.06;
-  if (t < b) { rise(l1, W / 2, 560, 190, WHITE, t, a + 0.1, { align: "center" }); rise(l2, W / 2, 860, Math.min(256, (256 * (W - 2 * M)) / width(l2, 256)), WHITE, t, a + 0.5, { align: "center" }); return; }
+  if (t < b) { rise(l1, W / 2, 560, Math.min(190, (190 * (W - 2 * M)) / width(l1, 190)), WHITE, t, a + 0.1, { align: "center" }); rise(l2, W / 2, 860, Math.min(256, (256 * (W - 2 * M)) / width(l2, 256)), WHITE, t, a + 0.5, { align: "center" }); return; }
   rise("AIの中身を", W / 2, 440, 172, WHITE, t, b, { align: "center" }); rise("数字で見る", W / 2, 660, 172, WHITE, t, b + 0.3, { align: "center" });
   const c = btn - 0.1, k = ease(t, c, 0.45); if (t < c) return;
   const z = (0.7 + 0.3 * k) * (1 - 0.07 * Math.sin(Math.PI * clamp((t - at + 0.1) / 0.28))), w = 800, h = 220;
@@ -97,6 +104,6 @@ async function setup(cv) {
   g = cv.getContext("2d");
   await Promise.all(Object.entries(IMAGES).map(async ([k, u]) => { const i = new Image(); i.src = u; await i.decode(); img[k] = i; }));
   await Promise.all(Object.entries(typeof CLIPS === "undefined" ? {} : CLIPS).map(async ([k, n]) => { clip[k] = await Promise.all(Array.from({ length: n }, (_, i) => new Promise((r) => { const m = new Image(); m.onload = () => r(m); m.src = `clips/${k}/${String(i + 1).padStart(4, "0")}.jpg`; }))); }));
-  const all = JSON.stringify(DATA.script) + CUTS.map((c) => c[1].toString()).join("") + subscribe + "答えはここに。次の動画で ABCD0123456789.%回目 −()+=";
+  const all = (typeof EXTRA === "undefined" ? "" : EXTRA) + JSON.stringify(DATA.script) + CUTS.map((c) => c[1].toString()).join("") + subscribe + "答えはここに。次の動画で ABCD0123456789.%回目 −()+=";
   await Promise.all([`800 40px ${SANS}`, `700 40px ${SANS}`, `600 40px ${MONO}`].map((f) => document.fonts.load(f, all)));
 }

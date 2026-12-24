@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # チャンネルごとの準備。何度実行してもよい。
-#   bash .agents/prepare.sh math | math-long | zundamon | konoha | zatsugaku | zatsugaku-long
+#   bash .agents/prepare.sh ai-short | math | math-long | zundamon | konoha | zatsugaku | zatsugaku-long
 set -euo pipefail
 cd "$(dirname "$0")/.."; R="$PWD"
 . .agents/env.sh
@@ -10,6 +10,9 @@ fetch() { [ -s "$1" ] || { mkdir -p "$(dirname "$1")"; curl -fsSL --retry 3 -A M
 gfont() { [ -s "$1" ] || { local u; u=$(curl -fsSL "https://fonts.googleapis.com/css2?family=$2" | grep -o 'https://[^)]*\.ttf' | head -1); fetch "$1" "$u"; }; }
 bgm() { [ -s "$1" ] || ( local d; d=$(mktemp -d); cd "$d"; python3 "$R/chokotto/tools/bgm.py" get "$2" "${3:-1}"; mkdir -p "$(dirname "$1")"; mv bgm.mp3 "$1"; ); }
 case "${1:-}" in
+ai-short)
+  ( cd hf-shorts; [ -d node_modules/hyperframes ] || npm ci --silent --no-audit --no-fund )
+  bash .agents/assets.sh zunda; bash hf-shorts/tools/se.sh ;;
 math) deps . ;;
 math-long)
   deps dsa-explainer
