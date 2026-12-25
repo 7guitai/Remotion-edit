@@ -1,0 +1,3 @@
+// node render.cjs worker workers W dir step [a b]   (interleaved chunks of 15 frames)
+const {open}=require('./shot.cjs');const fs=require('fs');(async()=>{const[,,k,n,W,dir,step,a,b]=process.argv;fs.mkdirSync(dir,{recursive:true});let{p}=await open(+W);const N=await p.evaluate('N');
+for(let i=+(a||0);i<Math.min(N,+(b||N));i+=+step){if(Math.floor(i/(15*step))%n!=k)continue;const f=`${dir}/${String(i).padStart(5,'0')}.jpg`;if(fs.existsSync(f))continue;const d=await p.evaluate(t=>frame(t,.95),i/30);fs.writeFileSync(f+'.t',Buffer.from(d.split(',')[1],'base64'));fs.renameSync(f+'.t',f)}console.log('done');process.exit(0)})()
