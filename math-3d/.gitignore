@@ -1,0 +1,10 @@
+node_modules
+package-lock.json
+dl
+font
+se
+bgm
+out
+__pycache__
+videos/*/v
+videos/*/mix.wav

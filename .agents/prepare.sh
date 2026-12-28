@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # チャンネルごとの準備。何度実行してもよい。
-#   bash .agents/prepare.sh ai-short | math | math-long | zundamon | konoha | zatsugaku | zatsugaku-long
+#   bash .agents/prepare.sh ai-short | math-3d | math | math-long | zundamon | konoha | zatsugaku | zatsugaku-long
 set -euo pipefail
 cd "$(dirname "$0")/.."; R="$PWD"
 . .agents/env.sh
@@ -13,6 +13,7 @@ case "${1:-}" in
 ai-short)
   ( cd hf-shorts; [ -d node_modules/hyperframes ] || npm ci --silent --no-audit --no-fund )
   bash .agents/assets.sh zunda; bash hf-shorts/tools/se.sh ;;
+math-3d) bash math-3d/get.sh ;;
 math) deps . ;;
 math-long)
   deps dsa-explainer
