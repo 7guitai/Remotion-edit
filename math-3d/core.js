@@ -9,7 +9,7 @@ export const TM=await(await fetch(`/videos/${VID}/timing.json`)).json(),L=Object
 export const A=id=>L[id].t,P=(id,j)=>L[id].caps[j][0],Z=id=>L[id].t+L[id].dur; // 行の始まり・j番目の字幕の始まり・行の終わり
 window.N=Math.round(TM.end*30);
 export const ICE='#DCE8EE',INK='#0B1C2C',RED='#FF4316',BLU='#1F62E0',WH='#FFFFFF';
-export const F=s=>`800 ${s}px "LINE Seed JP"`;
+export const F=s=>`800 ${s}px "LINE Seed JP","Inter Display","Inter","DejaVu Sans"`;
 export const fonts=async s=>document.fonts.load(F(60),s+TM.lines.map(l=>l.caps.map(c=>c[1]).join('')).join('')+'0123456789−＋+×÷=＝？?！²（）().,-/ チャンネル登録しました次の動画は');
 export const cv=document.createElement('canvas'),ren=new THREE.WebGLRenderer({canvas:cv,antialias:true,preserveDrawingBuffer:true});ren.setSize(w,h,false);ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.PCFSoftShadowMap;
 export const out=document.createElement('canvas');out.width=w;out.height=h;document.body.append(out);export const g=out.getContext('2d');

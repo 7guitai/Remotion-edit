@@ -5,7 +5,7 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'videos',sys.ar
 J=json.load(open('script.json'));L=J['lines'];SP=dict(z=3,m=2);G=J.get('gap',{});SPD=J.get('speed',1.2)
 def post(p,q,b=None): return R.urlopen(R.Request('http://localhost:50021/'+p+'?'+Q.urlencode(q),data=json.dumps(b).encode() if b is not None else b'',headers={'Content-Type':'application/json'})).read()
 def one(i):
-    who,id,txt,*rd=L[i];caps=txt.split('/');rs=(rd[0] if rd else txt).split('/');assert len(caps)==len(rs),id;q=None;st=[];ph=[]
+    who,id,txt,*rd=L[i];caps=[c.replace('¦','/') for c in txt.split('/')];rs=(rd[0] if rd else txt).split('/');assert len(caps)==len(rs),id;q=None;st=[];ph=[]
     for n,r in enumerate(rs):
         x=json.loads(post('audio_query',dict(text=r,speaker=SP[who])));st.append(len(ph));ph+=x['accent_phrases'];q=q or x
         if n<len(rs)-1 and not ph[-1]['pause_mora']: ph[-1]['pause_mora']=dict(text='、',consonant=None,consonant_length=None,vowel='pau',vowel_length=.2,pitch=0)
