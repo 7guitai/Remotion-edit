@@ -6,7 +6,7 @@ YouTube動画を作るためのリポジトリ。頼まれたチャンネルの�
 |---|---|---|---|
 | ちょこっと日和 | `.agents/skills/chokotto-short/SKILL.md` | `chokotto/` | `bash chokotto/upload.sh` |
 | 直感が裏切る数学（AIの解説ショート） | `.agents/skills/ai-short/SKILL.md` | `hf-shorts/` | `bash .agents/upload.sh math` |
-| 直感が裏切る数学（ほかのショートとロング） | `.agents/skills/math-video/SKILL.md` | `src/math-shorts/` `dsa-explainer/` | `bash .agents/upload.sh math` |
+| 直感が裏切る数学（ほかのショートとロング） | `.agents/skills/math-video/SKILL.md` | `math-3d/`（ショートの標準） `src/math-shorts/` `dsa-explainer/` | `bash .agents/upload.sh math` |
 | ずんだもんのAIノート | `.agents/skills/zundamon-ainote/SKILL.md` | `zundamon/` | `bash .agents/upload.sh zundamon` |
 | 今から雑学チャンネル | `.agents/skills/zatsugaku-video/SKILL.md` | `cg-lab/` | `bash .agents/upload.sh zatsugaku` |
 | コノハのAI工作室 | `.agents/skills/konoha-explainer/SKILL.md` | `explainer/` | なし（チャンネル未開設） |

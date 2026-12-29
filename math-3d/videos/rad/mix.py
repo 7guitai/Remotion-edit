@@ -1,0 +1,16 @@
+import sys;sys.path.insert(0,sys.path[0]+'/../..')
+from mixlib import *
+air(.05,.12);[tap(.1+i*.27,.11) for i in range(8)];big(2.1,.28);se(2520,2.15,.1)
+a=A('ans');air(a-.05,.08);air(P('ans',1)-.3,.13,1);tap(P('ans',1),.2)
+b=A('a1');air(b-.05,.07);tap(b+.1,.15);pick(b+.4,.16);c=P('a1',1);air(c,.17,2);big(c+.75,.22);tap(c,.14)
+d=A('a2');air(d-.05,.07,1);air(d+.1,.12);tap(d+.35,.17)
+e=A('a3');[(pick(e+.47+i*.62,.2),tap(e+.5+i*.62,.13)) for i in range(3)];f=P('a3',1);air(f-.05,.15,1);se(2520,f+.4,.12)
+g=A('a4');air(g,.1);pick(g+.35,.2);air(g+.35,.12,2);big(g+.95,.24);tap(P('a4',1),.19)
+h=A('b1');air(h+.1,.19,1);big(h+.8,.22);tap(h+.15)
+i=A('b2');air(i-.05,.07);[tap(i+.05+x*.2,.11) for x in range(7)];pick(i+1.4,.18);tap(P('b2',1),.19)
+j=A('b3');air(j-.05,.07);tap(j+.4,.15);k=P('b3',1);big(k,.38);[tap(k+.2+x*.18,.1) for x in range(6)]
+air(A('how')-.05,.07,2);tap(A('how')+.05);tap(P('how',1),.16)
+l=A('u1');air(l-.05,.07);[tap(l+.1+x*.26,.1) for x in range(8)];tap(P('u1',1),.18)
+m=A('u2');air(m-.05,.07,1);tap(m+.3);tap(m+.9);big(P('u2',1)+.25,.24)
+o=A('next');air(o-.05,.08);[big(o+.4+x*.22,.14) for x in range(3)];tap(o+.35);tap(P('next',1)+.1);x=P('next',2);tap(x-.05);se(2520,x+.47,.17)
+finish(bgm=BGM,g=.034,cuts=[(P('b3',1)-.1,P('b3',1)+.4)])

@@ -1,0 +1,27 @@
+解の公式は、どこから来た？
+
+庭のすみにある、1辺3mの正方形の花壇。その上と左に同じ幅でタイルを敷いて、全体を正方形にします。タイルの面積が16m²なら、幅は何mでしょう？
+
+幅をxメートルとすると、タイルの面積は x²＋3x＋3x＝16。
+花壇の分も足せば、(x＋3)²＝16＋9＝25。
+2乗すると25になる数は5と−5なので、x＝5−3＝2、または x＝−5−3＝−8 です。
+
+元の式で確かめると
+2²＋6×2＝4＋12＝16
+(−8)²＋6×(−8)＝64−48＝16
+どちらも式の答えです。タイルの幅は正の長さなので、図にできるのは2mのほうだけです。
+
+この「正方形を作る」方法を平方完成といいます。
+ax²＋bx＋c＝0（a≠0）の両辺を4a倍して整理すると
+(2ax＋b)²＝b²−4ac
+ここから x＝(−b±√(b²−4ac))／(2a) が出てきます。
+実数の範囲では、根号の中が正なら答えは2つ、0なら1つ、負ならありません。
+
+参考　OpenStax『Contemporary Mathematics』5.6（平方完成と庭の寸法の例。動画の数値・配置は独自）
+https://openstax.org/books/contemporary-mathematics/pages/5-6-quadratic-equations-in-one-variable-with-applications
+
+声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん
+BGM：Aurora Circuit／MFP【Marron Fields Production】（OpenTracks）
+効果音：Mixkit
+
+#数学 #解の公式 #平方完成 #Shorts

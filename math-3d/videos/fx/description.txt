@@ -1,0 +1,20 @@
+f(x)って、結局なに？ 「fに、xを入れろ」という意味です。
+
+f は、機械の名前。( ) は、入れる口。
+動画の機械は「2倍して、1を足す」なので、f(x)＝2x＋1。
+・f(3)＝2×3＋1＝7
+・f(5)＝2×5＋1＝11
+f×3 という、かけ算ではありません。
+
+「7」とだけ書くと、何を入れて7になったのか分かりません。f(3)＝7 と書けば、入れた数と出てきた数が両方見えます。
+
+使い道の例：写真を明るくする時。写真は小さな点の集まりで、1つ1つの点の「明るさ」を決まった式に入れて、新しい明るさに置きかえます。動画の写真は、しくみを見せるための絵です。
+参考：OpenCV「Changing the contrast and brightness of an image」 https://docs.opencv.org/4.x/d3/dc1/tutorial_basic_linear_transform.html
+
+次回は「因数分解って、結局なに？」。
+
+声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん
+BGM：ぽこぽこ珍道中／alaki paca（OpenTracks）
+効果音：Mixkit
+
+#数学 #関数 #中学数学 #Shorts

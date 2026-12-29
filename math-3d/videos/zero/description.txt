@@ -1,0 +1,23 @@
+「0で割っちゃダメ」と習ったけれど、どうしてダメなのか。割り算の機械に0を入れて確かめました。
+
+6÷2は「6から2を何回引けるか」で、答えは3回です。
+6÷0は、0を何回引いても6が減りません。だから、いつまでも終わりません。
+
+では、割る数を0に近づけるとどうなるか。
+6÷0.1＝60、6÷0.01＝600。答えはどこまでも大きくなります。
+ところがマイナスの側から近づけると、
+6÷（−0.1）＝−60、6÷（−0.01）＝−600。今度はどこまでも小さくなります。
+行き先が2つに分かれるので、答えを1つに決められません。
+だから、数学では「0で割らない」と決めています。
+
+昔の機械式の計算機に0での割り算をさせると、本当に歯車が止まらなくなります。
+参考：Tom's Hardware「1950s mechanical calculator crumbles in the face of divide by zero conundrum」
+https://www.tomshardware.com/pc-components/cpus/1950s-mechanical-calculator-crumbles-in-the-face-of-divide-by-zero-conundrum-relic-spins-its-gears-uncontrollably-in-chaotic-loop-of-endless-motion
+
+※棒の高さは、見やすいように縮めています。
+
+声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん
+BGM：ぽこぽこ珍道中／alaki paca（OpenTracks）
+効果音：Mixkit
+
+#数学 #算数 #Shorts

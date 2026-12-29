@@ -1,0 +1,14 @@
+Σ（シグマ）って、結局なに？ 「下の数から上の数まで、順番に入れて、全部足せ」という記号です。
+
+1日目に1円、2日目に2円…と、毎日1円ずつ増やして100日。1＋2＋3＋…＋100 を、Σを使うと1つの記号で書けます。
+
+100回足さなくても大丈夫。同じ山をもう1つ、さかさまに重ねると、横100、縦101の長方形になります。100×101＝10100、その半分で 5050円です。
+
+使い道：Excelなどの表計算ソフトで、合計を出す「オートSUM」ボタンの絵が Σ です。
+参考：Microsoft サポート https://support.microsoft.com/ja-JP/excel/use-autosum-to-sum-numbers-in-excel
+
+声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん
+BGM：December Shuffle／MFP【Marron Fields Production】（OpenTracks）
+効果音：Mixkit
+
+#数学 #シグマ #Shorts
